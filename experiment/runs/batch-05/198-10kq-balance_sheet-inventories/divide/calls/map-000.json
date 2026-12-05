@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ee10cd8314b6e65dc3eb142e8c89d5418c430c021a1e80a6498cfa9e8d2454eb",
+  "seconds": 12.97,
+  "usage": {
+    "input_tokens": 24516,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5 (printed page 3), NIKE, Inc. Unaudited Condensed Consolidated Balance Sheets, reports Inventories of 7,981 at November 30, 2024 (FY2025 Q2), and 7,519 at May 31, 2024 (FY2024). Both are actual company-level balances in USD millions (scale 1000000, segment_name NA). PDF page 1 confirms the quarterly period ended November 30, 2024. No conflicting inventory figures appear in the fragment."
+  },
+  "tool_actions": []
+}

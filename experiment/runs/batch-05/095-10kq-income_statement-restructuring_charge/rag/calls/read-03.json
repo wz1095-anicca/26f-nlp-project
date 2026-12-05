@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "89162b7bc2de443ba9951f0e78d66fc05de8bc859a70c61b31464d9147d01e8e",
+  "seconds": 5.52,
+  "usage": {
+    "input_tokens": 23942,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 13
+  },
+  "values": {
+    "tool": "search",
+    "argument": "restructuring charges fiscal 2025 up to $1 billion fiscal 2024 $654 million first quarter $665 million",
+    "notes": "PDF p.4 reports consolidated restructuring and other charges in USD millions: FY2025 Q2 10, FY2024 Q2 12, FY2025 H1 675, FY2024 H1 135. PDF p.15 confirms the FY2025 actuals, gives an estimated plan total of up to USD 1 billion with substantial completion expected by FY2025 year-end, and gives USD 654 million in cumulative charges for the completed Fiscal 2024 Plan. Check for explicit quarterly or full-year amounts and timing."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d2ae554b3078cd0ec3a4c02d95e98106e7db976c651ee1fefd4e486eb382ff8a",
+  "seconds": 6.27,
+  "usage": {
+    "input_tokens": 24104,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. consolidated actuals. The Consolidated Statements of Equity report share-based compensation of USD 802 million for FY2024 Q2 and USD 1,463 million for FY2024 H1 (PDF p. 8). The cropped equity table on PDF p. 7 reports 1,748 for the period ended January 25, 2025, likely USD millions for FY2025 H1 based on the table sequence and the $0.80 per-share dividend shown in the same period. The period and unit headers are cropped. PDF p. 9 confirms the filing covers Q2 and H1 of FY2025 and FY2024. These figures are equity entries. The fragment does not verify the corresponding income-statement expense amounts or provide a separate FY2025 Q2 figure."
+  },
+  "tool_actions": []
+}

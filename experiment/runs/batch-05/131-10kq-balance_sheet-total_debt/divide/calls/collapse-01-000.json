@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3ff28eba5c0954f66a36d3d27dc5c1ce4f5ba97ae4a32684de6db4f8bd2fc233",
+  "seconds": 16.34,
+  "usage": {
+    "input_tokens": 24250,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 322,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. consolidated balance sheets (PDF p. 3) support calculated total debt of USD 31,038 million for FY2025 Q2 (January 25, 2025, unaudited; 11,413 short-term + 19,625 long-term) and USD 30,962 million for FY2024 (July 27, 2024 year-end, derived from audited statements; 11,341 short-term + 19,621 long-term). Both entries are actual, segment_type company, segment_name NA, unit USD, scale 1000000. Page 3 has no separate total debt line. Pages 1, 9, and 40–41 corroborate the reporting dates. Note 12(a) on p. 26 confirms short-term totals, and Note 12(b) on p. 27 confirms noncurrent long-term balances. For FY2025 Q2, p. 27 deducts a current portion of 497 million, while p. 26 lists 496 million in current senior notes and p. 28 lists 496 million in hedged items classified as short-term debt. Use the p. 3 balances and avoid adding current portions again. Financing cash flows (p. 6), operating lease liabilities (p. 18), debt investments (pp. 22–24), the undrawn credit facility (p. 28), and purchase commitments and channel financing guarantees (pp. 30–31) do not establish consolidated debt balances."
+  },
+  "tool_actions": []
+}

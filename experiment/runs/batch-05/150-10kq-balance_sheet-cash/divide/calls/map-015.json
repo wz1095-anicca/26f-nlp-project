@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b8c3cbee32cec389b6ac3b2c127fae7b64e8c13ee95cd4e6cd4bb2109eafdda5",
+  "seconds": 12.6,
+  "usage": {
+    "input_tokens": 23963,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 38 mentions corporate cash balances as a source of liquidity but provides no amount. It also describes money market securities and other cash equivalents held within client funds, without a separate balance. The dollar amounts on page 38 refer to financing capacity. PDF page 39 reports average investment balances at cost and period-end fair values of available-for-sale securities, with no separate cash and cash equivalents line. No company-level balance_sheet.cash value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

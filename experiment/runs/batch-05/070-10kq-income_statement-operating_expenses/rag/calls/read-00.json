@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1a3bbe68935612aeb8015535c0a03305f1e321212045f9d035506cb0ecf2db50",
+  "seconds": 2.69,
+  "usage": {
+    "input_tokens": 22578,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "total operating expenses consolidated statements of operations",
+    "notes": ""
+  },
+  "tool_actions": []
+}

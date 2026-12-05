@@ -1,0 +1,53 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f34eb893fee536721add42efbd407551a5ee6c93270c32a6965988906e313b5b",
+  "seconds": 16.42,
+  "usage": {
+    "input_tokens": 23465,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 333,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 and FY2024 predictions match their gold entries exactly across all seven fields, including the inventory values of 2927 and 3373 in millions of USD. Both gold entries are accounted for. The FY2023 prediction of 3644 million USD is spurious because the gold array has no FY2023 entry.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2927
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3373
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2023",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3644
+      }
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

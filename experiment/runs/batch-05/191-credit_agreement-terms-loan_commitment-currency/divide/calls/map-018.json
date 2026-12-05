@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "21ab3124bd68c819f7adf795e3be377e08667f5239aedff469e5fe29f0decf86",
+  "seconds": 11.66,
+  "usage": {
+    "input_tokens": 23556,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 108, Exhibit C, states the form Note’s principal in “Dollars” ($) and refers to the “Dollar Equivalent” of Advances denominated in “Committed Currencies.” This suggests USD as the commitment currency, but the fragment provides neither an explicit ISO code nor the operative commitment denomination. PDF page 111 uses $ for EBITDA and interest in the compliance certificate, which does not establish the commitment currency."
+  },
+  "tool_actions": []
+}

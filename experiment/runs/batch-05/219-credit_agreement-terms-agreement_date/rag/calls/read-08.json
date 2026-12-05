@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "27ad6abb543703d4c6d8d2832ffa453b9fd466ab8f9d4f10a6940a1c96fb2ae5",
+  "seconds": 4.52,
+  "usage": {
+    "input_tokens": 22537,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Termination Date” “Effective Date” “July 18, 2019”",
+    "notes": "PDF pp. 156 and 164 identify July 18, 2019 as the agreement’s as-of date. PDF p. 76 §5.1 conditions effectiveness, and p. 114 §11.22 gives no date. Definitions reach Sanctions and Secured Debt on p. 37. Look for an express effective date or a definition linking effectiveness to a calendar date."
+  },
+  "tool_actions": []
+}

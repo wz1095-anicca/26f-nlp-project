@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "50add2e91088e520e68c4e22fd9d61f9210a13dd9e873ed9086f0f169a492e15",
+  "seconds": 3.35,
+  "usage": {
+    "input_tokens": 21966,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 35,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Figure",
+    "notes": "Find printed numbered figure captions across the paper, including appendices. No document passages inspected yet."
+  },
+  "tool_actions": []
+}

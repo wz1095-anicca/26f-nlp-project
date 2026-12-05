@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5540c8148a55401f9c5a2fd60271466fa676dae78bfea1774ff70c3e282ad816",
+  "seconds": 14.15,
+  "usage": {
+    "input_tokens": 22348,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 193,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 39 (printed page 37), Liquidity and Capital Resources, Cash Flow Activity, reports NIKE’s company-level actual net cash used in financing activities. FY2025 H1 (six months ended November 30, 2024) was -3070 and FY2024 H1 was -3151, both in USD with scale 1000000 and segment_name NA. The negative signs reflect reported outflows. The same page cites share repurchase cash outflows of 2280 and 2331 and dividend payments of 1115 and 1047 for FY2025 H1 and FY2024 H1, respectively, in USD millions. The separately reported FY2025 H1 repurchase amount of 2254 under the authorized plan has a different description from the 2280 financing cash-flow component. PDF page 40 provides capital resources disclosures but no additional financing cash-flow totals."
+  },
+  "tool_actions": []
+}

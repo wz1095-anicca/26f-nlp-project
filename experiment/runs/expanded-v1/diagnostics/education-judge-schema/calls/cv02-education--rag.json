@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "17a37a9a5e5458d79ede8bf7558e43fe0969f08aaed0fa05363068753f22bf5a",
+  "seconds": 7.69,
+  "usage": {
+    "input_tokens": 23703,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 276,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All three predictions agree with their corresponding gold entries on institution, degree title, and exact start and end years. The master's description differs only by a trailing period, so it passes semantic matching. The PhD and bachelor's descriptions retain the gold details but each adds a substantive scholarship claim absent from the reference. Under a conservative semantic evaluation with no threshold specified, those additions cause the description fields to fail, so both pairs are mismatches.",
+    "matched_items": [
+      "Seoul National University, Master of Science in Mechanical Engineering (2003–2005)"
+    ],
+    "missed_gold_items": [
+      "Massachusetts Institute of Technology (MIT), PhD in Mechanical Engineering (2005–2009)",
+      "Seoul National University, Bachelor of Science in Mechanical Engineering (1999–2003)"
+    ],
+    "spurious_pred_items": [
+      "MIT PhD in Mechanical Engineering (2005–2009), with an added Samsung Scholarship claim",
+      "Seoul National University Bachelor of Science in Mechanical Engineering (1999–2003), with an added Korean Government Presidential Science Scholarship claim"
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

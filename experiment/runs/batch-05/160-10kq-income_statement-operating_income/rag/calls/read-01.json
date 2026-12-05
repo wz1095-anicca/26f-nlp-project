@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1b5da975790c89e674478f951a688b47beff53b46e12c6aa188f5ee494baf799",
+  "seconds": 3.94,
+  "usage": {
+    "input_tokens": 24021,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 51,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "34",
+    "notes": "Page 33 identifies Adjusted EBIT. Page 34 contains its reconciliation and defines the interest adjustments. Inspect the table for period headings, units, and reported EBIT figures."
+  },
+  "tool_actions": []
+}

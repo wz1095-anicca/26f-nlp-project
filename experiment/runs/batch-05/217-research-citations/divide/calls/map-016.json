@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e6a1c42893171a69ca4ecad2b35c2d19e7f7f5316c6d0ce559086c3a867e04b3",
+  "seconds": 16.02,
+  "usage": {
+    "input_tokens": 24081,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 268,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 26 cites [29] for prefix language modeling, [24] and [82] for denoising autoencoding, [82] for T5, [93] for GLM-130B, [89] for Mixture-of-Denoisers (UL2 loss), [120] for PaLM 2, and [305] for greedy search in input-dependent generation tasks. PDF p. 27 cites [306] for repetitive greedy generation and top-p (nucleus) sampling, [307] for beam search, [308] for performance declines with larger beam sizes, [309] for length penalty, [310] for penalizing repeated tokens or n-grams, [311] for diverse beam search, [312] for top-k sampling, [313] for η-sampling, [314] for contrastive search, [315] for typical sampling, [316] for contrastive decoding, [317] for DoLa, [201] for Transformers, [82] for T5, [55] for GPT-3, [146] for Alpaca, and [57] for LLaMA. The fragment contains no bibliography entries, so these labels describe what each reference supports and may differ from the formal work titles."
+  },
+  "tool_actions": []
+}

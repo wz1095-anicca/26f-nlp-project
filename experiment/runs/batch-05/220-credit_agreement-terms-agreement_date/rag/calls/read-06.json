@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "281a7b2bc9933de0fd8621eabab935ddcc86ad68120abb0b1be616158472591f",
+  "seconds": 4.04,
+  "usage": {
+    "input_tokens": 23993,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Closing Date\" means the first date all the conditions precedent in Section 4.01 are satisfied or waived",
+    "notes": "PDF p. 1 and p. 118 identify August 17, 2007 as the agreement’s as-of date. PDF pp. 67–68 make effectiveness conditional under §4.01 and give no date of satisfaction or waiver. Locate the Closing Date definition and any dated closing confirmation."
+  },
+  "tool_actions": []
+}

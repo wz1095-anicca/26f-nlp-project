@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e16cce7a82b72a1890fdaf78c72171485fdeb2278c8e88f801d67a6fc6daafef",
+  "seconds": 11.72,
+  "usage": {
+    "input_tokens": 23899,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 states that the company may use derivatives to manage foreign currency exchange-rate risk. It does not identify any swap agreements or report their notional value. PDF p. 40, Item 3, refers to the market-risk disclosures in Item 2 of MD&A. No notional swaps value is disclosed on pp. 39–41."
+  },
+  "tool_actions": []
+}

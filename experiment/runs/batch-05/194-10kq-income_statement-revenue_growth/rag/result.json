@@ -1,0 +1,112 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 6,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 7,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Employer Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Employer Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "PEO Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "PEO Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 7,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Other",
+      "unit": "%",
+      "scale": 1,
+      "value": "n/m",
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Other",
+      "unit": "%",
+      "scale": 1,
+      "value": "n/m",
+      "comparison_type": "Yoy"
+    }
+  ],
+  "completed_calls": 8,
+  "max_input_units": 9982,
+  "usage": {
+    "input_tokens": 189402,
+    "cached_input_tokens": 152832,
+    "output_tokens": 1232
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f543d69a9ed3034d9bda9ef305afcb52144d77de6645c234fcca6b58a2f3e6c4",
+  "seconds": 12.38,
+  "usage": {
+    "input_tokens": 24269,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 18, Note 11 (Debt), reports consolidated total long-term debt of USD 2,982.0 million at December 31, 2024 (FY2025 Q2) and USD 2,991.3 million at June 30, 2024 (FY2024). Both are actual company-level values (segment_name NA, scale 1000000). The reported totals deduct the current portion and unamortized discount and debt issuance costs. PDF page 17 discusses short-term financing and undrawn credit facilities."
+  },
+  "tool_actions": []
+}

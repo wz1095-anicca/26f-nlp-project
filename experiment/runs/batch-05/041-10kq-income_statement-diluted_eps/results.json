@@ -1,0 +1,148 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 2.35
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 2.13
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 4.69
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 4.2
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 118632,
+    "usage": {
+      "input_tokens": 52587,
+      "cached_input_tokens": 19328,
+      "output_tokens": 265
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 2.35,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 2.13,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 4.69,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 4.2,
+        "metric_type": "actual"
+      }
+    ],
+    "completed_calls": 4,
+    "max_input_units": 9982,
+    "usage": {
+      "input_tokens": 95841,
+      "cached_input_tokens": 77312,
+      "output_tokens": 402,
+      "reasoning_output_tokens": 10
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1,
+        "value": 2.35
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1,
+        "value": 2.13
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1,
+        "value": 4.69
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1,
+        "value": 4.2
+      }
+    ],
+    "completed_calls": 19,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 456533,
+      "cached_input_tokens": 352384,
+      "output_tokens": 1638,
+      "reasoning_output_tokens": 35
+    }
+  }
+}

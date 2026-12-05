@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "555b6f412b488e6bdb179d371d229f47c429a2a9178b7059355d0095e22b90f1",
+  "seconds": 16.29,
+  "usage": {
+    "input_tokens": 24501,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 307,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 31, Revenues table: actual YoY changes compare the three and six months ended Dec. 31, 2024 with the corresponding 2023 periods. In three-month/six-month order, as-reported growth was 8%/8% for the consolidated company, 8%/8% for Employer Services, and 8%/7% for PEO Services. Organic constant currency growth was 8%/7% for the company, 7%/7% for Employer Services, and 8%/7% for PEO Services. The schema has no field for the organic constant currency basis. The Other row shows 'n/m' (not meaningful) in both periods on both bases. For numeric entries use unit '%', scale 1, metric_type 'actual', comparison_type 'Yoy', segment_type 'company' with segment_name 'NA' for consolidated totals, and segment_type 'business_segment' for Employer Services and PEO Services. The fragment gives period-end dates and durations. Confirm the fiscal-year convention before assigning canonical FY labels. PDF p. 32 repeats PEO Services' as-reported 8%/7% and shows a supplemental revenue measure excluding zero-margin benefits pass-throughs, up 6% for the three-month period. The six-month growth rate for that measure is cut off. Pass-throughs themselves rose 9%/8%. No guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

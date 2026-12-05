@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bb8d854023732c3f65296e7e6443e679120abeb0a523ddd2b8f6291d1337fc55",
+  "seconds": 13.34,
+  "usage": {
+    "input_tokens": 24001,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 161,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 8 reports McKesson Corporation’s consolidated actual cash and cash equivalents at end of period as $2,509 in the first column and $2,524 in the second. The first amount excludes $2 of restricted cash from the combined balance of $2,511. The second column shows no restricted cash deduction. The fragment omits the cash-flow column headers and scale. PDF p. 9 identifies the interim periods ended September 30, 2024 and 2023 and an April 1–March 31 fiscal year, supporting FY2025 Q2 and FY2024 Q2 as the likely respective period-end labels. Verify the column dates, currency code, and scale against the statement header or balance sheet."
+  },
+  "tool_actions": []
+}

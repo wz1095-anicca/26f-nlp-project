@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cdacb7ced9c2b692cb0f60425f85569075b7b384d20c4f65b24fd21e12465212",
+  "seconds": 11.39,
+  "usage": {
+    "input_tokens": 22580,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 20,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "basic earnings per share",
+    "notes": ""
+  },
+  "tool_actions": []
+}

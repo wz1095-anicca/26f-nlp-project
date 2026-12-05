@@ -1,0 +1,71 @@
+{
+  "case": "134-resume-personalInfo-fullName",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.fullName",
+  "gold_present": true,
+  "gold": "Sarah Mitchell",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.fullName",
+      "normalized_path": "fullName",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Sarah Mitchell",
+      "extracted_value": "Sarah Mitchell",
+      "reasoning": "The predicted full name exactly matches the gold reference.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "05b6ceece8c85d17006bc94769394b81fbdb3c6134ec389bdda958024f5fce76"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.fullName",
+      "normalized_path": "fullName",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Sarah Mitchell",
+      "extracted_value": "Sarah Mitchell",
+      "reasoning": "The predicted full name exactly matches the gold reference.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "05b6ceece8c85d17006bc94769394b81fbdb3c6134ec389bdda958024f5fce76"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.fullName",
+      "normalized_path": "fullName",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Sarah Mitchell",
+      "extracted_value": "Sarah Mitchell",
+      "reasoning": "The predicted full name exactly matches the gold reference.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "05b6ceece8c85d17006bc94769394b81fbdb3c6134ec389bdda958024f5fce76"
+      ]
+    }
+  }
+}

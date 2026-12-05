@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "47a9fda5aec608446df14bb685b609c831d74d5f46795726c49ed4de18f95abe",
+  "seconds": 10.91,
+  "usage": {
+    "input_tokens": 21902,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 27,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "media press coverage featured interviewed podcast television radio newspaper magazine appearances",
+    "notes": ""
+  },
+  "tool_actions": []
+}

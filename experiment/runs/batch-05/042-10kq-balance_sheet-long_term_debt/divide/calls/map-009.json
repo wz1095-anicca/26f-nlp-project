@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1926d4ec00799a9bd57365bcc2de0686d580f487a709b27525e91f269ea033af",
+  "seconds": 11.97,
+  "usage": {
+    "input_tokens": 23882,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 26 says ADP generates sufficient free cash flow to meet its debt obligations, but gives no debt balance or maturity breakdown. It discusses financial condition as of December 31, 2024. PDF p. 25 identifies June 30, 2024 as the FY2024 year-end, so December 31, 2024 corresponds to FY2025 Q2 for a point-in-time balance. Pages 25–27 provide no extractable long-term debt value."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+    "completed_calls": 1,
+    "max_input_units": 113275,
+    "usage": {
+      "input_tokens": 53661,
+      "cached_input_tokens": 17536,
+      "output_tokens": 28
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+    "completed_calls": 2,
+    "max_input_units": 4848,
+    "usage": {
+      "input_tokens": 44775,
+      "cached_input_tokens": 38656,
+      "output_tokens": 56
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+    "completed_calls": 14,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 338529,
+      "cached_input_tokens": 268800,
+      "output_tokens": 716
+    }
+  }
+}

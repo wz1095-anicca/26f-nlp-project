@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5affd7e6c0063d73376c742d3f154db02363dd4daeeb45c2adfeda741f280a46",
+  "seconds": 3.79,
+  "usage": {
+    "input_tokens": 24196,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"commercial paper\"",
+    "notes": "Page 9 reports generic debt proceeds. Page 22 identifies a revolving credit facility draw. Neither passage establishes a commercial paper amount. Page 20 identifies December 27, 2024 as FY2025 Q2 and June 28, 2024 as FY2024 Q4."
+  },
+  "tool_actions": []
+}

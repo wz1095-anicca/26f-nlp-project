@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d860777d1df1f5461498b38a697f55f09f5365fdcfaa440cc1a6797d4fc31f15",
+  "seconds": 7.72,
+  "usage": {
+    "input_tokens": 24190,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 280,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited Condensed Consolidated Statements of Operations (PDF p. 3) report consolidated Net income in USD millions: FY2025 Q2 287, FY2024 Q2 703, FY2025 H1 1,247, FY2024 H1 1,700. Q2 and H1 are the three and six months ended September 30, 2024 and 2023, respectively. PDF p. 9 confirms the April 1–March 31 fiscal year, and p. 18 confirms the September 2024 quarter is FY2025 Q2. PDF pp. 4 and 17 corroborate all four values, p. 6 corroborates the quarterly values, and pp. 7–8 corroborate the half-year values. Use metric_type actual, segment_type company, segment_name NA, unit USD, scale 1000000. The separate parent-attributable amounts are 241, 664, 1,156, and 1,622 in the same order (PDF pp. 3, 17), with noncontrolling interests of 46, 39, 91, and 78 (PDF pp. 6–7). Extract the consolidated Net income row. No segment net income or guidance appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

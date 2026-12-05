@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca577404b256c8a35f0c0065d8a341496ffef72ac24f8b313e4857d35699d666",
+  "seconds": 3.47,
+  "usage": {
+    "input_tokens": 24503,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 72,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17 (Appendix A, “Related Work”) identifies FlashAttention-3 as the improvement discussed in connection with distributed attention. “FlashAttention-3” is a likely title component, but the full paper title is not shown. PDF pp. 14–16 contain bibliography entries for cited works."
+  },
+  "tool_actions": []
+}

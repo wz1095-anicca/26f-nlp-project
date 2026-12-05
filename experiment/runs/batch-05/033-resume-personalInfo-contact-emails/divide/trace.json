@@ -1,0 +1,37 @@
+{
+  "map_spans": [
+    {
+      "id": 0,
+      "pages": [
+        1
+      ],
+      "start": 0,
+      "end": 2206
+    }
+  ],
+  "collapse_groups": [],
+  "calls": {
+    "map-000": {
+      "input_units": 2763,
+      "usage": {
+        "input_tokens": 22303,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 30,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.77
+    },
+    "supervisor": {
+      "input_units": 642,
+      "usage": {
+        "input_tokens": 21850,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.75
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "de7ddf695930843f3edaf00bd5e68d8abbbc88196adbe193d00f45e2c5a0efdd",
+  "seconds": 3.63,
+  "usage": {
+    "input_tokens": 22312,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 67,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 14 mentions “Agreement Currency” in a provision about rate administration without identifying a currency. PDF page 16 defines Daily Simple SOFR and refers to lenders’ funding obligations, but does not specify the loan commitment currency. No ISO 4217 code can be determined from this fragment."
+  },
+  "tool_actions": []
+}

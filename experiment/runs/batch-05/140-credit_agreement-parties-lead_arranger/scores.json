@@ -1,0 +1,65 @@
+{
+  "case": "140-credit_agreement-parties-lead_arranger",
+  "judge": "gpt-6.2-sol",
+  "field": "parties.lead_arranger",
+  "gold_present": true,
+  "gold": null,
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": "both_null",
+      "gold_value": null,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": "both_null",
+      "gold_value": null,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": "both_null",
+      "gold_value": null,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

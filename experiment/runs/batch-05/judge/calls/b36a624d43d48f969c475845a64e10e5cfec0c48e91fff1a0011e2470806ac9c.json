@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b36a624d43d48f969c475845a64e10e5cfec0c48e91fff1a0011e2470806ac9c",
+  "seconds": 13.15,
+  "usage": {
+    "input_tokens": 23669,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for each of the four periods. The arrays are evaluated without regard to item order, and each gold item has one corresponding prediction. No gold items are missing, and no predictions are spurious.",
+    "matched_items": [
+      "FY2025 Q2 — 12,354 million USD",
+      "FY2025 H1 — 23,943 million USD",
+      "FY2024 Q2 — 13,388 million USD",
+      "FY2024 H1 — 26,327 million USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

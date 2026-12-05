@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dd695ae280c76a530a4508f4e1bbec433ae6137a5d78e184db79d598c0f1a3a1",
+  "seconds": 11.54,
+  "usage": {
+    "input_tokens": 23015,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 258,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All five Financial Expertise entries and all six Technical Skills entries match exactly. In Soft Skills, Strategic thinking and planning and Stakeholder management also match exactly. The garbled prediction \"Cresentationand colatiaton\" does not clearly express either \"Cross-functional collaboration\" or \"Presentation and reporting,\" so it is spurious and both gold entries are unmatched.",
+    "matched_items": [
+      "Financial modeling and forecasting",
+      "Risk management and mitigation",
+      "M&A analysis and valuation",
+      "Budget planning and cost control",
+      "Regulatory compliance",
+      "Advanced Excel (VBA, Power Query)",
+      "Financial software platforms",
+      "SAP Financial Suite",
+      "Tableau",
+      "Power BI",
+      "Python for financial analysis",
+      "Strategic thinking and planning",
+      "Stakeholder management"
+    ],
+    "missed_gold_items": [
+      "Cross-functional collaboration",
+      "Presentation and reporting"
+    ],
+    "spurious_pred_items": [
+      "Cresentationand colatiaton"
+    ],
+    "matches_summary": {
+      "matched": 13,
+      "missed_gold": 2,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

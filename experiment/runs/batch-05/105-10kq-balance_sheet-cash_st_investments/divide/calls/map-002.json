@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a5578d9032796afe4f97956aaed2a02d4d3a6c19f38237359f5f2594af668145",
+  "seconds": 12.28,
+  "usage": {
+    "input_tokens": 22499,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 145,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 11, Note 3, reports NIKE, Inc. consolidated actuals in USD millions (scale 1000000). FY2025 Q2 (November 30, 2024): cash and equivalents 7,979 plus short-term investments 1,782 equals 9,761. FY2024 (May 31, 2024): cash and equivalents 9,860 plus short-term investments 1,722 equals 11,582. Both sums match the table's reported total. Use segment_type company and segment_name NA. PDF page 10 confirms May 31, 2024 was the FY2024 year-end."
+  },
+  "tool_actions": []
+}

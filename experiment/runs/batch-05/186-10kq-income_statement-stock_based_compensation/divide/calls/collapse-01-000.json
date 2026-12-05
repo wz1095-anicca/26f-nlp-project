@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b20c1cc0d1775d123270211ce2ba0b4b5380731f27f0f0df1927da84daceaa13",
+  "seconds": 16.54,
+  "usage": {
+    "input_tokens": 24137,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 341,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s consolidated actual pre-tax stock-based compensation expense for equity-settled employee awards is reported in USD millions (scale 1000000, segment_type company, segment_name NA). Note 11 (PDF p. 31) reports FY2025 Q2 77, FY2024 Q2 72, FY2025 H1 161, and FY2024 H1 149. The respective quarter and half-year periods ended December 27, 2024 and December 29, 2023. Shareholders’ equity shows FY2025 Q1 84 (ended September 27, 2024) and FY2024 Q1 77 (ended September 29, 2023), and corroborates both Q2 amounts (PDF pp. 10–11). The quarterly amounts sum to the H1 totals, which also appear in cash flows (PDF p. 9). The visible income statement excerpt does not separately present the expense (PDF p. 7). The gross-profit reconciliation shows only unallocated corporate deductions of −12, −13, −26, and −26 for FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively, with no HDD or Flash allocation (PDF pp. 14, 43). Exclude those components, the after-tax totals of 66, 62, 140, and 129 in the same order, and the $611 million of unamortized cost for unvested awards (PDF p. 31). No guidance is reported in the supplied evidence."
+  },
+  "tool_actions": []
+}

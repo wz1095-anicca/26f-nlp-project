@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9355e158a661f22676926467ba59fb53aebb34849b3d3b15805e8d2ef8bb4656",
+  "seconds": 14.5,
+  "usage": {
+    "input_tokens": 23936,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 220,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 18–19: Large Language Models (LLMs); Pre-training Data Preprocessing; Corpus Quality; Data Filtering and Selection; Classifier-based Filtering; Heuristic-based Filtering; Language Filtering; Metric-based Filtering; Statistical Filtering; Keyword-based Filtering; Perplexity; LLM-based Data Selection; Corpus Diversity and Bias; Sentence-, Document-, and Dataset-level De-duplication; Dataset Contamination; Privacy Reduction; Personally Identifiable Information (PII) Removal; Tokenization; Subword Tokenization; Byte-Pair Encoding (BPE); Byte-level BPE; WordPiece; Unigram Tokenization; SentencePiece. Page 18 covers filtering and de-duplication, including the risk that classifiers remove high-quality dialectal, colloquial, and sociolectal text. Page 19 continues de-duplication and covers privacy and tokenization. Figure 7 on p. 19 summarizes the pipeline and names SentencePiece. These keywords are inferred from the fragment, which contains no explicit keyword list."
+  },
+  "tool_actions": []
+}

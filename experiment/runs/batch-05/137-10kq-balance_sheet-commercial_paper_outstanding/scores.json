@@ -1,0 +1,297 @@
+{
+  "case": "137-10kq-balance_sheet-commercial_paper_outstanding",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.commercial_paper_outstanding",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 0
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 0
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.commercial_paper_outstanding",
+      "normalized_path": "commercial_paper_outstanding",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 0
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 0
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000000,
+          "value": 0
+        }
+      ],
+      "reasoning": "The FY2025 Q2 prediction agrees with the gold item on every field except scale. Its scale is 1000000000, while the gold scale is 1000000. The shared value of 0 passes the value comparison, but the sca...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 2,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 0
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 0
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000000,
+            "value": 0
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "61adc23d9410750dd1252152cd21e9e55bf99fedbeb57cf8ec78ba49a7f8f02c"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.commercial_paper_outstanding",
+      "normalized_path": "commercial_paper_outstanding",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 0
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 0
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": null,
+          "value": 0,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "For FY2025 Q2, every field except scale agrees. The predicted scale is null and the gold scale is 1000000, so the pair fails even though both values are zero. The FY2024 gold item has no corresponding...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 2,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 0
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 0
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": null,
+            "value": 0
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "ea1da61960ce17b46c53750efbf37983f9991588a421475b9bcfe2976f14a5e5"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.commercial_paper_outstanding",
+      "normalized_path": "commercial_paper_outstanding",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 0
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 0
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1,
+          "value": 0
+        }
+      ],
+      "reasoning": "The FY2025 Q2 prediction agrees with the gold item on every field except scale. Its scale is 1, while the gold scale is 1000000. The matching zero values do not resolve the scale mismatch because ever...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 2,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 0
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 0
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": 0
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "9726ee15cc84250c0fb375c4b44a9f5af2fe17a3270ee7207cd61ae5943c0c13"
+      ]
+    }
+  }
+}

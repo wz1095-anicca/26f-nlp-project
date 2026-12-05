@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "df3b8034e716b8151633a1b87c816717135128604cce9a960006875094430361",
+  "seconds": 5.05,
+  "usage": {
+    "input_tokens": 23775,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": "Retrieval-Augmented Generation (RAG) supplies reliable, up-to-date external knowledge to improve the quality of generative AI outputs. Large Language Models (LLMs) excel at understanding and generating language but can hallucinate and rely on outdated internal knowledge. Retrieval-Augmented Large Language Models (RA-LLMs) address these limitations by drawing on authoritative external knowledge bases. This survey introduces LLM foundations and recent advances, then systematically reviews RA-LLM architectures, training strategies, and applications, examining the challenges and capabilities in each area. It concludes by discussing current limitations and promising directions for future research and points readers to a website for survey updates."
+  },
+  "tool_actions": []
+}

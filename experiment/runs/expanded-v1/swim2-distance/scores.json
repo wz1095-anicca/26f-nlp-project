@@ -1,0 +1,43 @@
+{
+  "field": "event_details.length",
+  "gold": "50m",
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.length",
+      "normalized_path": "length",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "50m",
+      "extracted_value": "50m",
+      "reasoning": null,
+      "array_breakdown": null
+    },
+    "rag": {
+      "path": "$.properties.length",
+      "normalized_path": "length",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "50m",
+      "extracted_value": "50m",
+      "reasoning": null,
+      "array_breakdown": null
+    },
+    "divide": {
+      "path": "$.properties.length",
+      "normalized_path": "length",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "50m",
+      "extracted_value": "50m",
+      "reasoning": null,
+      "array_breakdown": null
+    }
+  }
+}

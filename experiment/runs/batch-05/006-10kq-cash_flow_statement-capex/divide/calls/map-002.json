@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ccddec5fac9e2ed82b67b0bad2f82ac5ccd877e9765a98b218b1f74b58a77a63",
+  "seconds": 6.2,
+  "usage": {
+    "input_tokens": 24000,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 180,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 8, consolidated investing activities, reports payments for property, plant, and equipment of (242) and (153) and capitalized software expenditures of (143) and (111), in displayed column order. Combined actual company-level capex is (385) and (264), calculated from the two rows and preserving the cash outflow sign. The column headers and scale are absent from the fragment. The statement displays a dollar sign, but the currency code is not explicit. PDF p. 9 gives an April 1–March 31 fiscal year and references the three and six months ended September 30, 2024 and 2023. If the cash flow columns cover those six-month periods in that order, the labels are FY2025 H1 and FY2024 H1. Verify against the statement header."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,378 @@
+{
+  "case": "045-10kq-income_statement-effective_tax_rate",
+  "judge": "gpt-6.2-sol",
+  "field": "income_statement.effective_tax_rate",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 15.9
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 16.7
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 0.3
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 17.5
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.effective_tax_rate",
+      "normalized_path": "effective_tax_rate",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 15.9
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 16.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 0.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 17.5
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 15.9
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 16.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 0.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 17.5
+        }
+      ],
+      "reasoning": "Each gold item has exactly one predicted item with identical values in all seven fields. The effective tax rates match exactly for all four periods, leaving zero unmatched gold items and zero spurious...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 (15.9%)",
+          "FY2024 Q2 (16.7%)",
+          "FY2025 H1 (0.3%)",
+          "FY2024 H1 (17.5%)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "784437b9f594ee4d8323e5e2a6b782866f33c9033f14ec319e63ae43a653196d"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.effective_tax_rate",
+      "normalized_path": "effective_tax_rate",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 15.9
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 16.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 0.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 17.5
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 15.9
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 16.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 0.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 17.5
+        }
+      ],
+      "reasoning": "Each gold item has one prediction with exactly the same period, metric type, segment type, segment name, unit, scale, and effective tax rate. All four pairs match, with zero unmatched gold items and z...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 (15.9%)",
+          "FY2024 Q2 (16.7%)",
+          "FY2025 H1 (0.3%)",
+          "FY2024 H1 (17.5%)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "cd2a9ae026ef95b7a24ec1a2832249cf37b5831781cc60c95a08f0ea18d3a351"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.effective_tax_rate",
+      "normalized_path": "effective_tax_rate",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 15.9
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 16.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 0.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 17.5
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 15.9
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 16.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 0.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 17.5
+        }
+      ],
+      "reasoning": "Each gold item has one prediction with exactly the same period, metric type, segment type, segment name, unit, scale, and effective tax rate. All four pairs match, with zero unmatched gold items and z...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 (15.9%)",
+          "FY2024 Q2 (16.7%)",
+          "FY2025 H1 (0.3%)",
+          "FY2024 H1 (17.5%)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "cd2a9ae026ef95b7a24ec1a2832249cf37b5831781cc60c95a08f0ea18d3a351"
+      ]
+    }
+  }
+}

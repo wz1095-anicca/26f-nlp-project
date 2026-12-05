@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6ff3578b0ded48c85bf6ec2471d0fa6abceca929ecb9357c8b9ffe78196c7de1",
+  "seconds": 2.77,
+  "usage": {
+    "input_tokens": 22588,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "property, plant and equipment, net",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a875e18203b4af9bcf00eb852da959f4f4aa5e510735fddd1bb27f9ffcde31dc",
+  "seconds": 6.81,
+  "usage": {
+    "input_tokens": 23449,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 224,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The company-level equity rollforward reports additional paid-in capital as “Capital in Excess of Par Value.” Actual balances were 2,619.6 at December 31, 2024 (FY2025 Q2) and 2,262.9 at December 31, 2023 (FY2024 Q2), each shown on PDF pages 20 and 21. Opening balances were 2,188.7 at September 30, 2023 (FY2024 Q1, p. 20), 2,406.9 at June 30, 2024 (FY2024, p. 21), and 2,102.3 at June 30, 2023 (FY2023, p. 21). Fiscal labels are inferred from the June 30 opening balances in the December six-month rollforwards. The fragment shows a $ symbol but does not specify the currency code or numeric scale. The September 30, 2024 balance for this metric is outside the visible fragment. The repeated December balances agree."
+  },
+  "tool_actions": []
+}

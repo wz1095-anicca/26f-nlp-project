@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8cf63a86dc44ca7a91ada8769fd1296ad3c42a40bab498398fba499865b38378",
+  "seconds": 5.89,
+  "usage": {
+    "input_tokens": 24245,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 195,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 57 reports GAAP gross margin in USD millions. In period order FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1, consolidated gross margin is 5,311 / 5,387 / 10,117 / 10,405, product gross margin is 2,875 / 2,933 / 5,236 / 5,594, and services gross margin is 2,436 / 2,454 / 4,881 / 4,811. The quarter and half-year columns end August 2, 2024 and August 4, 2023. Cost of revenue is not reported directly in this fragment. It can be derived by subtracting the corresponding GAAP gross margin from matching revenue if revenue is supplied elsewhere. The product and services figures are category figures, with no business segment designation established here."
+  },
+  "tool_actions": []
+}

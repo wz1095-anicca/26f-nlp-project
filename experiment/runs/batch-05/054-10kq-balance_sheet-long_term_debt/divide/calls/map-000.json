@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "40b4cb0baac5f396f4b4baa6de6ffb2a4a5ac2de6706d774f0eb80b35007f76d",
+  "seconds": 5.74,
+  "usage": {
+    "input_tokens": 22824,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 2 lists McKesson Corporation’s Condensed Consolidated Balance Sheets as of September 30, 2024 and March 31, 2024 on p. 5, and Note 7, Debt and Financing Activities, on p. 19. The fragment ends on PDF p. 4, so the consolidated long-term debt balances and their reporting scale are unavailable. The cover (PDF p. 1) identifies the 10-Q quarter ended September 30, 2024 and lists 1.500% notes due 2025, 1.625% notes due 2026, and 3.125% notes due 2029. It gives no balances, and the 2025 maturity year alone does not establish whether those notes were due more than one year after September 30, 2024."
+  },
+  "tool_actions": []
+}

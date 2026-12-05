@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d0167088533aa2e9e0010693852efc20974548232da8b6a678769ab0bbd9da44",
+  "seconds": 13.12,
+  "usage": {
+    "input_tokens": 24749,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment provides total revenue for NIKE, Inc. but no gross profit, cost of sales, or gross margin percentage, so no gross margin entry can be extracted or calculated. PDF page 19 reports consolidated revenue of $12,354 million and $13,388 million for the three months ended November 30, 2024 and 2023, respectively. PDF page 20 reports consolidated revenue of $23,943 million and $26,327 million for the six months ended on those same dates. Pages 19–20 also provide segment revenues for those periods, without the corresponding gross profit or cost of sales. PDF page 21 identifies North America, Europe, Middle East & Africa, Greater China, and Asia Pacific & Latin America as NIKE Brand geographic segments, and Converse as a separate reportable segment."
+  },
+  "tool_actions": []
+}

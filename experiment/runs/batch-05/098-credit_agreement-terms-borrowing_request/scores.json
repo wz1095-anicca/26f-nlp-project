@@ -1,0 +1,71 @@
+{
+  "case": "098-credit_agreement-terms-borrowing_request",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.borrowing_request",
+  "gold_present": true,
+  "gold": "Each Borrowing shall be made on notice, given not later than (i) 11:00 A.M. (New York City time) on the same Business Day as the date of a proposed Borrowing comprised of Base Rate Advances, (ii) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of EURIBOR Advances or TIBOR Advances, (iii) 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of SONIA Advances and (iv)(A) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of Term SOFR Advances or (B) if applicable pursuant to Section 2.08, 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of Daily Simple SOFR Advances, by the Borrower to the Designated Agent, which shall give to each Lender prompt notice thereof.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.borrowing_request",
+      "normalized_path": "borrowing_request",
+      "metric_id": "string_semantic",
+      "score": 0.9,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Each Borrowing shall be made on notice, given not later than (i) 11:00 A.M. (New York City time) on the same Business Day as the date of a proposed Borrowing comprised of Base Rate Advances, (ii) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of EURIBOR Advances or TIBOR Advances, (iii) 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of SONIA Advances and (iv)(A) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of Term SOFR Advances or (B) if applicable pursuant to Section 2.08, 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of Daily Simple SOFR Advances, by the Borrower to the Designated Agent, which shall give to each Lender prompt notice thereof.",
+      "extracted_value": "The Borrower must give the Designated Agent a Notice of Borrowing substantially in the form of Exhibit A, either in writing or by telephone with immediate written confirmation. The deadline is 11:00 a.m. New York City time on the borrowing date for Base Rate Advances, on the third Business Day before borrowing for Term SOFR, EURIBOR, or TIBOR Advances, and on the fifth RFR Business Day before borrowing for SONIA or, where applicable under Section 2.08, Daily Simple SOFR Advances.",
+      "reasoning": "The prediction preserves the 11:00 a.m. New York City cutoff, the notice periods for all advance types, the Section 2.08 condition for Daily Simple SOFR, and the Designated Agent as recipient. It adds...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "1f353e8ec9863d8370de1bfec478c9b9c6f5e03d5e74a4451ebbca10f128c9eb"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.borrowing_request",
+      "normalized_path": "borrowing_request",
+      "metric_id": "string_semantic",
+      "score": 0.95,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Each Borrowing shall be made on notice, given not later than (i) 11:00 A.M. (New York City time) on the same Business Day as the date of a proposed Borrowing comprised of Base Rate Advances, (ii) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of EURIBOR Advances or TIBOR Advances, (iii) 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of SONIA Advances and (iv)(A) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of Term SOFR Advances or (B) if applicable pursuant to Section 2.08, 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of Daily Simple SOFR Advances, by the Borrower to the Designated Agent, which shall give to each Lender prompt notice thereof.",
+      "extracted_value": "Submit a Notice of Borrowing to the Designated Agent in writing or by telephone with immediate written confirmation, substantially in the form of Exhibit A. The deadline is 11:00 a.m. New York City time on the borrowing date for Base Rate Advances, on the third Business Day before borrowing for EURIBOR, TIBOR, or Term SOFR Advances, and on the fifth RFR Business Day before borrowing for SONIA Advances or Daily Simple SOFR Advances if applicable under §2.08 (§2.02(a), PDF p. 26).",
+      "reasoning": "The prediction captures the 11:00 a.m. New York City cutoff, the notice period for each advance type, the Section 2.08 condition for Daily Simple SOFR, and the Designated Agent as recipient. It leaves...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "5c31fe18b557b06ff0ad865adcebaec1a99d3e60e2e900a2a314e63799c874d3"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.borrowing_request",
+      "normalized_path": "borrowing_request",
+      "metric_id": "string_semantic",
+      "score": 0.88,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Each Borrowing shall be made on notice, given not later than (i) 11:00 A.M. (New York City time) on the same Business Day as the date of a proposed Borrowing comprised of Base Rate Advances, (ii) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of EURIBOR Advances or TIBOR Advances, (iii) 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of SONIA Advances and (iv)(A) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of Term SOFR Advances or (B) if applicable pursuant to Section 2.08, 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of Daily Simple SOFR Advances, by the Borrower to the Designated Agent, which shall give to each Lender prompt notice thereof.",
+      "extracted_value": "Submit a Notice of Borrowing substantially in the form of Exhibit A to the Designated Agent in writing or by telephone with immediate written confirmation. The deadline is 11:00 a.m. New York City time on the borrowing date for Base Rate Advances, on the third Business Day before borrowing for EURIBOR, TIBOR, or Term SOFR Advances, and on the fifth RFR Business Day before borrowing for SONIA Advances or Daily Simple SOFR Advances (if applicable under § 2.08).",
+      "reasoning": "The prediction captures the 11:00 a.m. New York City deadline, the correct lead times for each advance type, the Section 2.08 condition for Daily Simple SOFR Advances, and the Designated Agent as the ...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "4b51fb0d34d005e09fc2a753864c04d9a6a75c06f710ee5b41df2f0019f2744f"
+      ]
+    }
+  }
+}

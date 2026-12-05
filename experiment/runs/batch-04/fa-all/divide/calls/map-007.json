@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e478be7111757303e9c0c5784fd5fba4576354718433563e7cf635ff7c544217",
+  "seconds": 4.74,
+  "usage": {
+    "input_tokens": 22551,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Two numbered appendix figures appear in this fragment. PDF p. 20, Appendix B.3: Figure 8, “3-Stage Pipelining,” shows three-stage pipelining. PDF p. 22, Appendix C.2: Figure 9, “Attention forward speed (FP8) on H100 GPU,” shows FP8 attention forward speed on an H100 GPU. Use one entry for Figure 9 across all six subpanels. Algorithm 4 is excluded. No numbered figure captions appear on PDF pp. 19 or 21."
+  },
+  "tool_actions": []
+}

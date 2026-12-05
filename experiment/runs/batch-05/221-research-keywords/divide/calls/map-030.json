@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dbc0db9f761b771f8b34429cbad554ea7d3bd63ab7f627be6e46ce87329de5d8",
+  "seconds": 5.59,
+  "usage": {
+    "input_tokens": 24062,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 47–48: Large Language Models (LLMs), Prompt Design, In-Context Learning, Few-Shot Prompting, Chain-of-Thought Prompting, Tree-of-Thoughts, Discrete Prompt Optimization, Gradient-Based Prompt Optimization, Reinforcement Learning. Page 47 covers role prompting, retrieval of reference documents and examples, task decomposition, exemplar formatting, diversity and ordering, self-checking, tool use through callable APIs, and output constraints. Discrete prompt optimization spans pp. 47–48 and discusses Auto-Prompt, continuous embeddings for gradient computation, RLPrompt, and TEMPERA. Table 13 on p. 48 illustrates prompt design with document-grounded question answering, peer-review synthesis, and SQLite query generation. The fragment contains no explicit author-provided keyword list."
+  },
+  "tool_actions": []
+}

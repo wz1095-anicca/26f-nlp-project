@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1575d81e2b1fa325d305d573b7e9e8e16aa697a69cf5c39e6cd97e9e0f2fbe8d",
+  "seconds": 4.43,
+  "usage": {
+    "input_tokens": 24072,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 101,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is the likely commitment currency. PDF page 36 sets partial reductions of the Commitments at a minimum of $10,000,000, with $1,000,000 increments above that minimum. The page title identifies a $2.5 Billion credit agreement. PDF page 40 uses the same dollar amounts for prepayments of both Base Rate and Eurodollar Rate Committed Borrowings. The fragment does not explicitly state USD or define the $ symbol."
+  },
+  "tool_actions": []
+}

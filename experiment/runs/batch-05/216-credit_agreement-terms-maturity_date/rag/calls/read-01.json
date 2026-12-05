@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8b17d5d5139e13472633946710ed2583fdc6a10ffebe6e8f3e625af326374107",
+  "seconds": 11.75,
+  "usage": {
+    "input_tokens": 23906,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 64,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Maturity Date” means the earlier of anniversary Closing Date Business Day",
+    "notes": "PDF p. 69 permits conditional 364-day extensions from the existing Maturity Date. The supplied passages do not establish the initial date or show that any extension took effect."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2f8eaf7490404e2b8bddada54f84ab41eeb5eb4032c0bd1ee55cc4a00fa1a257",
+  "seconds": 3.84,
+  "usage": {
+    "input_tokens": 23199,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 94,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "25",
+    "notes": "PDF p. 6 consolidated balance sheets in millions: December 27, 2024 and June 28, 2024 accounts receivable, net of 2,597 and 2,166, respectively. The combined Flash Ventures notes receivable and investments line is 861 and 991. Isolate notes receivable from investments on p. 25 before summing."
+  },
+  "tool_actions": []
+}

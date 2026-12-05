@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9ebe939c0f002e2951564e1ca10e87d2befd10614ae998d9bd93122f97256867",
+  "seconds": 3.65,
+  "usage": {
+    "input_tokens": 25561,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "“FlashAttention-3” is a likely title fragment. PDF page 17 mentions “FP8 FlashAttention-3,” and PDF page 18 labels Algorithm 3 “FlashAttention-3 backward pass with warp specialization.” Neither passage gives the full paper title."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "00d727924bdc650e3bd757b2011f668a63454af787ce385698afcfbcb24d2a71",
+  "seconds": 17.86,
+  "usage": {
+    "input_tokens": 20995,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 363,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "employer": "Whitestone & Associates LLP",
+        "startDate": "January 2020",
+        "endDate": null,
+        "category": null,
+        "jobTitle": "Partner",
+        "isCurrent": true,
+        "description": "Lead M&A transactions valued between $50M and $500M across technology and healthcare sectors. Advise C-suite executives and boards on corporate governance and compliance matters. Manage a team of 8 associates and paralegals on complex multi-jurisdictional deals. Successfully negotiated and closed 35+ acquisition agreements with favorable terms."
+      },
+      {
+        "employer": "Silverbridge Legal Group",
+        "startDate": "September 2015",
+        "endDate": "December 2019",
+        "category": null,
+        "jobTitle": "Senior Associate",
+        "isCurrent": false,
+        "description": "Represented clients in commercial litigation cases with settlements exceeding $120M. Drafted and negotiated commercial contracts, licensing agreements, and joint ventures. Conducted legal due diligence for private equity transactions and IPO preparations. Provided regulatory compliance counsel for publicly traded companies."
+      },
+      {
+        "employer": "Crestview & Partners",
+        "startDate": "August 2011",
+        "endDate": "August 2015",
+        "category": null,
+        "jobTitle": "Associate Attorney",
+        "isCurrent": false,
+        "description": "Assisted in preparation of securities filings and regulatory compliance documentation. Researched complex legal issues and prepared memoranda for senior partners. Represented clients in arbitration and mediation proceedings. Managed the document discovery process for major litigation cases."
+      }
+    ]
+  },
+  "tool_actions": []
+}

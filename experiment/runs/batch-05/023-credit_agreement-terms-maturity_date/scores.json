@@ -1,0 +1,69 @@
+{
+  "case": "023-credit_agreement-terms-maturity_date",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.maturity_date",
+  "gold_present": true,
+  "gold": "2004-11-19",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2004-11-19",
+      "extracted_value": "2004-11-19",
+      "reasoning": "The predicted date exactly matches the gold date, 2004-11-19, in the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "86001091137e0ec4b976dcbca54ce82b412e91064d7e57b4b6b117cfab10b79e"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2004-11-19",
+      "extracted_value": "2004-11-19",
+      "reasoning": "The predicted date exactly matches the gold date, 2004-11-19, in the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "86001091137e0ec4b976dcbca54ce82b412e91064d7e57b4b6b117cfab10b79e"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": "2004-11-19",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

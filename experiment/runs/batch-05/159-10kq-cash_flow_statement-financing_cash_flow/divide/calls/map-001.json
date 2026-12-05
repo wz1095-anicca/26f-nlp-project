@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "431d3da5ecb08f56d95a4b0c830222a3c5fb1901b2db644c7c584eb08ef49c5f",
+  "seconds": 12.51,
+  "usage": {
+    "input_tokens": 24584,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6, Cisco Systems, Inc. unaudited Consolidated Statements of Cash Flows, reports consolidated net cash used in financing activities of -6,729 for FY2025 H1 (six months ended January 25, 2025) and -2,721 for FY2024 H1 (six months ended January 27, 2024). Both are actual company-level values in USD millions (scale 1000000, segment_name NA). PDF page 5 confirms the fiscal-year labels for these six-month periods. No standalone quarterly financing cash flow total appears in the fragment."
+  },
+  "tool_actions": []
+}

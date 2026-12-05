@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/amzn_credit_agreement_2014_09_05.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "parties.administrative_agent",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/amzn_credit_agreement_2014_09_05.gold.json"
+}

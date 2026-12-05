@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "919f87eb8c06883fd52ca962499e5583edcc11cd3d63bf88e6e72f1a791ff889",
+  "seconds": 7.83,
+  "usage": {
+    "input_tokens": 24134,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 175,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 7, Western Digital Corporation’s unaudited Condensed Consolidated Statements of Operations, reports consolidated actual Interest expense in USD millions (scale 1000000). Preserving the reported parentheses as negative signs: FY2025 Q2 (three months ended December 27, 2024) -95; FY2024 Q2 (three months ended December 29, 2023) -108; FY2025 H1 (six months ended December 27, 2024) -194; FY2024 H1 (six months ended December 29, 2023) -206. All entries are company-level (segment_type company, segment_name NA). PDF page 4 identifies June 28, 2024 as the FY2024 year-end, supporting the fiscal-period mapping."
+  },
+  "tool_actions": []
+}

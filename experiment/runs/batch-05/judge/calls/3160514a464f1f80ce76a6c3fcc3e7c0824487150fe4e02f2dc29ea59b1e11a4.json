@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3160514a464f1f80ce76a6c3fcc3e7c0824487150fe4e02f2dc29ea59b1e11a4",
+  "seconds": 10.39,
+  "usage": {
+    "input_tokens": 24197,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 396,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both company-level inventory records match every field exactly: FY2025 Q2 at 7,981 million USD and FY2024 at 7,519 million USD. The predictions omit all eight geographic-segment records and all four business-segment records across the two periods. Both predictions match gold records, yielding zero spurious predictions and a coverage score of 2/14 (14.29%).",
+    "matched_items": [
+      "FY2025 Q2 | Company (NA) | 7,981 million USD",
+      "FY2024 | Company (NA) | 7,519 million USD"
+    ],
+    "missed_gold_items": [
+      "FY2025 Q2 | North America | 3,414 million USD",
+      "FY2024 | North America | 3,134 million USD",
+      "FY2025 Q2 | Europe, Middle East & Africa | 1,921 million USD",
+      "FY2024 | Europe, Middle East & Africa | 2,028 million USD",
+      "FY2025 Q2 | Greater China | 1,255 million USD",
+      "FY2024 | Greater China | 1,070 million USD",
+      "FY2025 Q2 | Asia Pacific & Latin America | 907 million USD",
+      "FY2024 | Asia Pacific & Latin America | 810 million USD",
+      "FY2025 Q2 | Converse | 306 million USD",
+      "FY2024 | Converse | 296 million USD",
+      "FY2025 Q2 | Corporate | 12 million USD",
+      "FY2024 | Corporate | 15 million USD"
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 12,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

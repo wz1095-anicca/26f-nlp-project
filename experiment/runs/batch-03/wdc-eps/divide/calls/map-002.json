@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "deee9d20ec7ebde75e1cda9946dd15bc57ad26e2131c618ffbce673ed4672c8c",
+  "seconds": 14.17,
+  "usage": {
+    "input_tokens": 24623,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 201,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7 reports Western Digital Corporation’s consolidated actual basic EPS under “Net income (loss) per common share: Basic.” The four values in column order are 1.68, -0.93, 3.08, and -3.09, in dollars per share (USD, scale 1). The p. 7 column headings are outside the fragment. PDF p. 8 shows the same net income values in the same order and identifies the periods as three months ended Dec. 27, 2024 and Dec. 29, 2023, followed by six months ended on those same dates. The June opening balances and September and December quarter-end balances on pp. 10–11 support mapping the four values to FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. The fiscal-year labels are inferred from those dates."
+  },
+  "tool_actions": []
+}

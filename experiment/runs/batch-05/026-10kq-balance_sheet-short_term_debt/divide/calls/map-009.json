@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "65ec633613ed997df1a244950919fb00335b2ef9e8719300c115090f88081836",
+  "seconds": 9.47,
+  "usage": {
+    "input_tokens": 23996,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report Western Digital’s consolidated short-term debt or the current portion of borrowings. PDF p. 29 reports the current portion of long-term operating lease liabilities, included in Accrued expenses, at USD 45 million as of December 27, 2024 and USD 42 million as of June 28, 2024. Keep these separate unless the extraction definition includes operating lease liabilities. The USD 117 million payable to SDSS on p. 28 is a trade payable. The USD 31 million on p. 30 is scheduled operating lease payments for the remaining six months of 2025."
+  },
+  "tool_actions": []
+}

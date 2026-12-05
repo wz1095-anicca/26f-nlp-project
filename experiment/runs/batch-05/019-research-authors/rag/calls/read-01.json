@@ -1,0 +1,47 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3dafab701054a8e4874b5ea323bba88108f53ebe4aa2435f2c7442aa26765064",
+  "seconds": 13.85,
+  "usage": {
+    "input_tokens": 22903,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 200,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "name": "Jay Shah",
+        "email": "jayhshah@colfax-intl.com",
+        "affiliation": "Colfax Research"
+      },
+      {
+        "name": "Ganesh Bikshandi",
+        "email": "ganesh@colfax-intl.com",
+        "affiliation": "Colfax Research"
+      },
+      {
+        "name": "Ying Zhang",
+        "email": "yingz@meta.com",
+        "affiliation": "Meta"
+      },
+      {
+        "name": "Vijay Thakkar",
+        "email": "vithakkar@nvidia.com",
+        "affiliation": "NVIDIA, Georgia Tech"
+      },
+      {
+        "name": "Pradeep Ramani",
+        "email": "prraman@nvidia.com",
+        "affiliation": "NVIDIA"
+      },
+      {
+        "name": "Tri Dao",
+        "email": "tri@tridao.me",
+        "affiliation": "Princeton University, Together AI"
+      }
+    ]
+  },
+  "tool_actions": []
+}

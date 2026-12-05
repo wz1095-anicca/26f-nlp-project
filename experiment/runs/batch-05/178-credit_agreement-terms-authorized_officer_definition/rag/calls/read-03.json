@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c219d6e8172e0693576e8a5e0406a7ab92c38fc34d6fcab838350dfc9a8ee1e7",
+  "seconds": 11.54,
+  "usage": {
+    "input_tokens": 23857,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Responsible Officer” means chief financial officer treasurer president vice president",
+    "notes": "PDF p. 45, §3.01(b)(i)–(iii): board or committee resolutions authorize execution; Secretary or Assistant Secretary certifies the executing officer’s name and signature; a Responsible Officer certifies closing conditions. No executing officer title is stated there."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d7451274d07849536d4e764ee6cdce406490283082f740953d96ffe456fe8dd5",
+  "seconds": 4.24,
+  "usage": {
+    "input_tokens": 24028,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment cannot be determined from PDF pages 21–24. PDF page 22 (agreement p. 15) references Loan proceeds on the Closing Date or the Tranche A Funding Date and points to Section 2.01(d) for the definition of Funding Date. The fragment provides no facility or tranche commitment amounts. PDF page 23 (agreement p. 16) describes how to measure a Guarantee, which does not establish borrowing capacity."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,65 @@
+{
+  "case": "118-credit_agreement-terms-beneficial_ownership_certification_required",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.beneficial_ownership_certification_required",
+  "gold_present": true,
+  "gold": false,
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "boolean_exact"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.beneficial_ownership_certification_required",
+      "normalized_path": "beneficial_ownership_certification_required",
+      "metric_id": "boolean_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": false,
+      "extracted_value": false,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.beneficial_ownership_certification_required",
+      "normalized_path": "beneficial_ownership_certification_required",
+      "metric_id": "boolean_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": false,
+      "extracted_value": false,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.beneficial_ownership_certification_required",
+      "normalized_path": "beneficial_ownership_certification_required",
+      "metric_id": "boolean_exact",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": false,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

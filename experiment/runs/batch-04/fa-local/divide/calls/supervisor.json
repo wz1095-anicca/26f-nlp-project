@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e3ff1551ab831519ff3dd5ae82ba9adcd4aa8f95a733713d0075c97c1336348d",
+  "seconds": 4.16,
+  "usage": {
+    "input_tokens": 22252,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling for two warpgroups, where one warpgroup runs softmax while the other runs GEMMs. Matching colors indicate the same iteration."
+      },
+      {
+        "figure": 2,
+        "description": "Two-stage WGMMA–softmax pipelining."
+      }
+    ]
+  },
+  "tool_actions": []
+}

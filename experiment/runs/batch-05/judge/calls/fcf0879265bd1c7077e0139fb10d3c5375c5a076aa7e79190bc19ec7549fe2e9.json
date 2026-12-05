@@ -1,0 +1,64 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fcf0879265bd1c7077e0139fb10d3c5375c5a076aa7e79190bc19ec7549fe2e9",
+  "seconds": 18.31,
+  "usage": {
+    "input_tokens": 23168,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 419,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Two predictions match every field present in their gold items. The National Bar Association entry matches both the organization and the description 'Member'. The Association of Corporate Counsel entry matches the organization, which is its only gold field. Additional predicted fields have no corresponding gold values to compare. The State Bar Association prediction places 'Corporate Law Section' in the description and omits it from the organization field, so the pair fails the field-by-field comparison. That prediction, the three bar admissions, and the university honor are spurious.",
+    "matched_items": [
+      {
+        "organization": "National Bar Association (NBA)",
+        "description": "Member"
+      },
+      {
+        "organization": "Association of Corporate Counsel (ACC)"
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "organization": "State Bar Association - Corporate Law Section"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "date": "2011",
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Riverside State Bar"
+      },
+      {
+        "date": "2012",
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Northern District State Bar"
+      },
+      {
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Federal District Court, Southern Region"
+      },
+      {
+        "category": "Affiliation",
+        "description": "Corporate Law Section affiliation",
+        "organization": "State Bar Association"
+      },
+      {
+        "category": "Honor",
+        "description": "Summa Cum Laude for the BA in Political Science. The degree period ended in May 2008.",
+        "organization": "Northgate University"
+      }
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 5
+    }
+  },
+  "tool_actions": []
+}

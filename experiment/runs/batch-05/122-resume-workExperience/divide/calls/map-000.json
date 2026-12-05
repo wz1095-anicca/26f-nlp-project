@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a15374dca59896a8171feaa5cc754027b1b33545576aa21a2ef2961055c9b679",
+  "seconds": 16.68,
+  "usage": {
+    "input_tokens": 22515,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 277,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1, WORK EXPERIENCE. No experience categories are explicitly labeled.\n\nSenior Software Engineer, NexaTech Solutions | January 2021–Present | isCurrent: true, endDate: null. Architected and developed a microservices platform serving 2M+ daily users (the source contains a stray word, \"derve,\" between \"daily\" and \"users\"). Led the migration from monolithic architecture to containerized infrastructure. Mentored six junior developers and conducted code reviews. Reduced API response times by 45% through optimization and caching strategies.\n\nSoftware Developer, CloudFlow Systems | March 2018–December 2020 | isCurrent: false. Built a real-time data processing pipeline handling 500K events per second. Implemented CI/CD pipelines that reduced deployment time by 60%. Developed RESTful APIs and GraphQL endpoints for mobile applications. Collaborated with the product team to define technical requirements and the roadmap.\n\nJunior Developer, VentureSpace Digital | July 2016–February 2018 | isCurrent: false. Created responsive web applications using React and Node.js. Integrated third-party payment systems into an e-commerce platform. Wrote unit and integration tests that achieved 85% code coverage. Participated in agile development, including daily standups and sprint planning."
+  },
+  "tool_actions": []
+}

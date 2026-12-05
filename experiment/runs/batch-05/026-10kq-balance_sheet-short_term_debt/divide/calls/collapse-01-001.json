@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c3a4c8df6a2edf4269a77b66ae5df254fc714872d0a9231be12f93c3c46db589",
+  "seconds": 9.84,
+  "usage": {
+    "input_tokens": 23333,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 309,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The supplied pages do not report a consolidated short-term debt balance for FY2025 Q2/H1 (December 27, 2024) or FY2024 (June 28, 2024). The strongest partial evidence is PDF p. 51, which reports USD 1,675 million of contractual principal under “Long-term debt, including current portion” in the “1 Year (Remaining Six Months of 2025)” bucket, out of USD 7,413 million total. The bucket covers six months. Principal excludes issuance costs and interest is shown separately, so the amount does not establish a balance-sheet carrying amount for debt due within 12 months. PDF p. 52 classifies USD 1.60 billion of 2028 Convertible Notes as long-term, gives January 2027 as the revolving facility maturity, and identifies USD 2.25 billion as available borrowing capacity. PDF p. 56 reports USD 2.5 billion outstanding under Term Loan A-2 without a maturity or current portion. PDF pp. 52 and 56 refer to Note 7 (Debt), which is absent from the supplied evidence. Financing flows (pp. 48–49), Obligor Group current liabilities without a debt breakout (p. 53), and tax and purchase obligations (pp. 40, 54) do not establish the requested balance. PDF p. 39 gives June 27, 2025 as FY2025 year-end."
+  },
+  "tool_actions": []
+}

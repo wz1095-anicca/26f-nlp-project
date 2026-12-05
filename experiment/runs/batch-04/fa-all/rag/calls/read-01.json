@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cd9690b561f9de91f3d0b9249e876cb27a61b26dd2af0d5d27231dc1892707e6",
+  "seconds": 5.03,
+  "usage": {
+    "input_tokens": 24444,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Figure 1:\" \"Figure 2:\" \"Figure 3:\" \"Figure 4:\" \"Figure 5:\"",
+    "notes": "PDF p. 11 confirms Figure 6, attention backward speed (FP16/BF16) on H100 GPU, and Figure 7, attention forward speed (FP8) on H100 GPU. PDF pp. 5–6 reference Figure 1 for pingpong GEMM–softmax scheduling. PDF p. 8 references Figures 3 and 4 for FP8 WGMMA register layouts. Verify printed captions and check appendix pages through p. 22."
+  },
+  "tool_actions": []
+}

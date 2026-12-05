@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "da35a528bed3fc9a3769af469ac3de54542670a6ab353509031ac3b3f186d99b",
+  "seconds": 13.07,
+  "usage": {
+    "input_tokens": 22842,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 155,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, Cisco Systems, Inc. unaudited Consolidated Balance Sheets, lists Accounts payable under current liabilities. Company-level actual balances (segment_name NA) are 1,902 as of January 25, 2025 (FY2025 Q2) and 2,304 as of July 27, 2024 (FY2024). Both are in USD millions (scale 1000000). PDF pp. 1–2 confirm January 25, 2025 is the 10-Q quarter-end and July 27, 2024 is the comparative balance-sheet date. Fiscal-period labels are inferred from the dates and reporting context. No conflicting values appear in the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a65d024438658f3c546bb907b6221a96f09c6d9eb3bc5c49b81a5c1b5bd1d471",
+  "seconds": 6.87,
+  "usage": {
+    "input_tokens": 23519,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 205,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four predictions name the correct institutions and preserve the meaning of the qualifications and any descriptions. Every predicted start and end date, however, gives only a year and month and falls one calendar month after the corresponding gold timestamp as written in UTC. The schema specifies no date tolerance or timezone conversion rule. Both date fields fail for every pair, leaving zero complete matches.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Clearwater Medical Institute",
+      "Pinewood General Hospital",
+      "Bayshore Medical College",
+      "Springdale University"
+    ],
+    "spurious_pred_items": [
+      "Clearwater Medical Institute",
+      "Pinewood General Hospital",
+      "Bayshore Medical College",
+      "Springdale University"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

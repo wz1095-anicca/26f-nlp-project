@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1ab5aa8d1dfa9af5747d98f997cdd79dfd9a6f1cdf9e45485bcb11e7ec78c3d9",
+  "seconds": 15.61,
+  "usage": {
+    "input_tokens": 24200,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 290,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 32 reports actual year-over-year revenue growth for the PEO Services business segment. The clipped opening row appears to be total PEO Services revenue, based on the adjacent narrative and the separately labeled row excluding pass-throughs. It shows 9% for the three months ended December 31, 2024 (FY2025 Q2) and 8% for the six months ended December 31, 2024 (FY2025 H1), each versus the corresponding 2023 period. The six-month amounts are 2,104.4 versus 1,947.5, an increase of 156.9. The explicitly labeled PEO Services revenue excluding zero-margin benefits pass-throughs grew 6% YoY in both periods (608.1 versus 575.4 for Q2 and 1,133.4 versus 1,068.2 for H1). Keep those figures qualified because the schema has no field for the exclusion. For the total growth entries, use metric_type actual, segment_type business_segment, segment_name PEO Services, comparison_type Yoy, unit %, and scale 1. The 3% figure refers to average worksite employee growth. PDF p. 33 identifies organic constant currency as a non-GAAP revenue measure but provides no growth rate. PDF p. 34 contains no revenue growth figures in the supplied excerpt."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "01ce7f57893ebcd89f098c07f4ba0ff2e3fd265d8887d8bbd887df618aadd3ed",
+  "seconds": 12.38,
+  "usage": {
+    "input_tokens": 23950,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 53 states that replacement Term Loan Notes are dated the Revolving Loan Maturity Date. This establishes the date to put on those notes, but gives no calendar date or formula for determining when outstanding principal and interest are due. The Assignment Effective Date on p. 53 governs lender assignments. The one-year-and-one-day period on p. 54 governs insolvency proceedings against an SPC. Neither establishes loan maturity. The maturity date remains undetermined from this fragment."
+  },
+  "tool_actions": []
+}

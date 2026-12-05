@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "76b68fc35f5b962ec232c7ef5d21e8e5bede21c9b8266739d22917523420187d",
+  "seconds": 7.21,
+  "usage": {
+    "input_tokens": 23936,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 243,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 44–45. No explicit keyword list appears in the fragment. p. 44: Large language models (LLMs), parameter-efficient fine-tuning (PEFT), adapter tuning, LoRA, AdaLoRA, Alpaca-LoRA, LLaMA-Adapter, zero-initialized attention, prefix-tuning, P-Tuning, prompt-tuning, multimodal visual question answering, and mathematical reasoning. pp. 44–45: LLM utilization, prompting, prompt engineering, automatic prompt optimization, in-context learning (ICL), chain-of-thought prompting (CoT), and planning. p. 45: demonstration selection, generation, formatting, and ordering; self-consistency; reasoning verification; problem decomposition; plan generation and refinement; feedback acquisition; tool use; and Tree of Thoughts. The prompt ingredients discussed across pp. 44–45 are task description, input data, contextual information, and prompt style. p. 44 says one study compared four efficient tuning methods but explicitly names only three in the fragment. The prompt design principles section begins on p. 45 and is cut off."
+  },
+  "tool_actions": []
+}

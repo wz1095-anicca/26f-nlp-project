@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/dell_10q_fy2025q2.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+  "field": "balance_sheet.total_liabilities",
+  "gold": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/dell_10q_fy2025q2.gold.json"
+}

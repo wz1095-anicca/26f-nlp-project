@@ -1,0 +1,62 @@
+[
+  {
+    "id": "037-10kq-balance_sheet-accounts_receivable",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/csco_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+    "field": "balance_sheet.accounts_receivable"
+  },
+  {
+    "id": "011-10kq-balance_sheet-inventories",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+    "field": "balance_sheet.inventories"
+  },
+  {
+    "id": "116-credit_agreement-terms-loan_commitment-amount",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/bkrf_credit-agreement_2020-05-04.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+    "field": "terms.loan_commitment.amount"
+  },
+  {
+    "id": "219-credit_agreement-terms-agreement_date",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/ibm_credit_agreement_2019_07_18.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+    "field": "terms.agreement_date"
+  },
+  {
+    "id": "192-research-number_of_pages",
+    "pdf": "../../../../sources/extract-bench/dataset/academic/research/pdf+gold/survey of dimensionality reduction techniques.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/academic/research/research-schema.json",
+    "field": "number_of_pages"
+  },
+  {
+    "id": "181-research-venue",
+    "pdf": "../../../../sources/extract-bench/dataset/academic/research/pdf+gold/[fan24] rag survey.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/academic/research/research-schema.json",
+    "field": "venue"
+  },
+  {
+    "id": "168-resume-media",
+    "pdf": "../../../../sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Med.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/hiring/resume/resume-schema.json",
+    "field": "media"
+  },
+  {
+    "id": "002-resume-skills",
+    "pdf": "../../../../sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Academic01.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/hiring/resume/resume-schema.json",
+    "field": "skills"
+  },
+  {
+    "id": "001-swimming-championship",
+    "pdf": "../../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table5.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/sport/swimming/swimming-schema.json",
+    "field": "championship"
+  },
+  {
+    "id": "004-swimming-championship",
+    "pdf": "../../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table1.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/sport/swimming/swimming-schema.json",
+    "field": "championship"
+  }
+]

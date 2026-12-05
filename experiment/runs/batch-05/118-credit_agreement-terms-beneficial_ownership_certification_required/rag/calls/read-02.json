@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3aac3da3cdffb6e7cf3557d32fc92afcdad63d2018878f09004a28c8fe36b2f0",
+  "seconds": 11.6,
+  "usage": {
+    "input_tokens": 24159,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Schedule 3.01\" \"Initial Conditions Precedent\"",
+    "notes": "Prior FinCEN and beneficial ownership searches found no submission mandate. PDF pp. 2–3 identify §3.01 and Schedule 3.01 as the closing requirements. PDF p. 7 confirms §3.01 governs delivery of credit documents. PDF p. 31 concerns tax withholding forms. Locate the operative schedule."
+  },
+  "tool_actions": []
+}

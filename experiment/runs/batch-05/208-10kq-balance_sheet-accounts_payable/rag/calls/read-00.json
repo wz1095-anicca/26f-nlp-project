@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c864588b393844d6a0e6cdc854f613e27f3907cc6e574134a2a3af428e3e9a4b",
+  "seconds": 10.41,
+  "usage": {
+    "input_tokens": 22585,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "accounts payable consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

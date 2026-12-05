@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a077f03e515499a1d1a39cc2fe64e63efdc8984f088bd4032912235213966f31",
+  "seconds": 4.44,
+  "usage": {
+    "input_tokens": 24077,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 28–30 do not specify the drawdown notice period or submission method. Section 2.08(a) (PDF p. 30) provides that an affected Dollar Term SOFR borrowing request is deemed a request for Daily Simple SOFR Advances, or for Base Rate Advances if Adjusted Daily Simple SOFR is also affected. Section 2.04 (PDF p. 28) requires at least three Business Days’ notice to the Designated Agent for terminating or reducing unused Commitments. That deadline applies to Commitment changes."
+  },
+  "tool_actions": []
+}

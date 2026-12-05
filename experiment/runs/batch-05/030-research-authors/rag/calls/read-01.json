@@ -1,0 +1,47 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5f67c24fd449ad521d3797e5383b58b34994cb4183277106c026198f67c0f88e",
+  "seconds": 13.27,
+  "usage": {
+    "input_tokens": 22986,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "name": "Zongxia Li",
+        "email": "zli12321@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Xiyang Wu",
+        "email": "wuxiyang@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Hongyang Du",
+        "email": "hdu1@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Fuxiao Liu",
+        "email": "fl3es@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Huy Nghiem",
+        "email": "nghiemh@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Guangyao Shi",
+        "email": "shig@usc.edu",
+        "affiliation": null
+      }
+    ]
+  },
+  "tool_actions": []
+}

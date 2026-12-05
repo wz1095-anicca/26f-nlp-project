@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b4458db8444ec03c08f2b3f1f1c4c76fc8f744219b04ffdfb41f113dc61ed5f0",
+  "seconds": 13.78,
+  "usage": {
+    "input_tokens": 24518,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 158,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 26 (printed page 24), Results of Operations, reports actual consolidated NIKE, Inc. gross margins: FY2025 Q2 43.6%, FY2024 Q2 44.6%, FY2025 H1 44.5%, and FY2024 H1 44.4%. The three- and six-month periods ended November 30, 2024 and 2023, respectively. PDF page 27 confirms the fiscal-year labels for the quarterly periods. Use segment_type company, segment_name NA, unit %, scale 1, and metric_type actual for all four entries. PDF page 25 reports EBIT margins. No segment gross margins or gross margin guidance appear in this fragment."
+  },
+  "tool_actions": []
+}

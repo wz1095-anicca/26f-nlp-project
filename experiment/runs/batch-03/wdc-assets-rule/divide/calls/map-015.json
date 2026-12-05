@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "51c2a93b1097ac49987ea6d69d489b63a2f713ae4b0aed85d06d944c2cebd550",
+  "seconds": 11.66,
+  "usage": {
+    "input_tokens": 24114,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 92,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 39–41 do not report balance_sheet.total_assets. PDF p. 41 identifies December 27, 2024 and December 29, 2023 as the current and comparative second-quarter end dates. Its '$ in millions' label applies to the Condensed Consolidated Statements of Operations summary on that page. The balance-sheet dates, currency, scale, and total assets values remain unverified."
+  },
+  "tool_actions": []
+}

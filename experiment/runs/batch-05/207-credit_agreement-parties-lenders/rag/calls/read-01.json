@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "25511d9d52f507d32f9dc46d0e8fad5ca36478afd9faec739621983f72c06a76",
+  "seconds": 3.49,
+  "usage": {
+    "input_tokens": 24320,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 73,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "SCHEDULE I COMMITMENTS Name of Lender Total $2,500,000,000",
+    "notes": "PDF pp. 53–55 identify Schedule I as the source for original lenders and the Agent’s Register as the source for actual assignees. The passages retrieved name no assignees."
+  },
+  "tool_actions": []
+}

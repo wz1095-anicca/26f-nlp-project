@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4db85726eae1d500a10de48e1d3f1a09bb109bb4ec7f43e7c1b7a78acb94bc72",
+  "seconds": 6.55,
+  "usage": {
+    "input_tokens": 24329,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 231,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from the fragment (PDF pp. 83–85). P. 83: LLM inference, bottleneck analysis, arithmetic intensity, prefill stage, decoding stage, compute-bound operations, memory-bound operations, memory wall, LLaMA (7B), NVIDIA A100. P. 84: system-level optimization, data transfer, multi-head attention, KV cache, FlashAttention, Flash-Decoding, sequence parallelism, PagedAttention, memory paging, operator fusion, batch management, continuous batching, vLLM. P. 85: DeepSpeed-MII, Dynamic SplitFuse, inference throughput, algorithm-level optimization, autoregressive inference, speculative decoding, cascade inference, FrugalGPT, self-consistency, non-autoregressive decoding, semi-autoregressive decoding. The LLaMA (7B) example characterizes prefill as compute-bound and decoding as memory-bound (p. 83). The fragment contains no explicit keyword list. P. 85 announces four algorithm-level optimization algorithms but ends during the third named discussion, Non-autoregressive Decoding."
+  },
+  "tool_actions": []
+}

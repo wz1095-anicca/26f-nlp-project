@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f476f1964f0c56b022261ea7730416e84784bcd1ae1b0b99b57e29306b8b845c",
+  "seconds": 7.68,
+  "usage": {
+    "input_tokens": 23401,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 254,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for both periods. The predicted totals are 25,456 million USD for FY2025 Q2 and 24,188 million USD for FY2024. Each gold item has one corresponding prediction, leaving no missed gold items or spurious predictions.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 25456
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 24188
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

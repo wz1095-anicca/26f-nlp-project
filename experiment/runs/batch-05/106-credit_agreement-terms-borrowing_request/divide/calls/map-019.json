@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0ba6be5b7d84c45c8ac4733deca147f02b3cba2c08572369d29264ef520fc954",
+  "seconds": 12.77,
+  "usage": {
+    "input_tokens": 23936,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52 (Section 2.13(c)) refers to a notice specifying the date to borrow a Term SOFR Loan or EURIBOR Loan. Failure to borrow on that date can trigger break funding payments. The fragment does not specify the required advance notice period, submission method, or recipient."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f632f97ce5fe4f1d68c758ad2cfe5fc02f171430561f40d236a3a1224f498d88",
+  "seconds": 11.85,
+  "usage": {
+    "input_tokens": 24268,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "35",
+    "notes": "PDF p. 35 Note 13 identifies basic EPS for three and six months ended Dec. 27, 2024 and Dec. 29, 2023. PDF p. 7 confirms consolidated reporting and per-share amounts excluded from millions scale. Retrieve complete basic EPS row."
+  },
+  "tool_actions": []
+}

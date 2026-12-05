@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "eb5a063692b5f4ed395860470c4778fe8d5ed4fe3b56392df25b6e844fc5a8b8",
+  "seconds": 7.3,
+  "usage": {
+    "input_tokens": 21783,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 249,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predictions match their corresponding gold items exactly across all seven fields. Shareholders' equity is -3,017 million USD for FY2025 Q2 and -1,971 million USD for FY2024. Each gold item has one matching prediction.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -3017
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -1971
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

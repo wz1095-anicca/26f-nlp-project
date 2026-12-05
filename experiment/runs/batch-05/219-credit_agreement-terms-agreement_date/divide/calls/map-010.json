@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4b989d8f49513a37b3810ba3cad70405db8a17ed59a721257ee868c6a2952649",
+  "seconds": 4.98,
+  "usage": {
+    "input_tokens": 24009,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 51–55 do not state when the credit agreement becomes binding. The 1/27/26, 3:27 PM timestamp on pages 51–54 appears in the Justia footer. Section 2.12 on page 52 refers to the effective date of an interest-rate change, Section 2.13 on pages 52–53 refers to the effective date of a commitment termination or reduction, and Section 2.14(b) on pages 54–55 concerns when a future benchmark-rate amendment becomes effective. No agreement date can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

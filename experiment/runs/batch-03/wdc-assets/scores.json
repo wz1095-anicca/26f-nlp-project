@@ -1,0 +1,263 @@
+{
+  "field": "balance_sheet.total_assets",
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 25456
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 24188
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.total_assets",
+      "normalized_path": "total_assets",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 25456
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 24188
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 25456
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 24188
+        }
+      ],
+      "reasoning": "All seven fields match exactly for both periods. The predicted totals are 25,456 million USD for FY2025 Q2 and 24,188 million USD for FY2024. Each gold item has one corresponding prediction, leaving n...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    },
+    "rag": {
+      "path": "$.properties.total_assets",
+      "normalized_path": "total_assets",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 25456
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 24188
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 25456
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 24188
+        }
+      ],
+      "reasoning": "All seven fields match exactly for both periods. The predicted totals are 25,456 million USD for FY2025 Q2 and 24,188 million USD for FY2024. Each gold item has one corresponding prediction, leaving n...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    },
+    "divide": {
+      "path": "$.properties.total_assets",
+      "normalized_path": "total_assets",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 25456
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 24188
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 25456
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 24188
+        }
+      ],
+      "reasoning": "All seven fields match exactly for both periods. The predicted totals are 25,456 million USD for FY2025 Q2 and 24,188 million USD for FY2024. Each gold item has one corresponding prediction, leaving n...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    }
+  }
+}

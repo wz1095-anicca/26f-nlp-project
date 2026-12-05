@@ -1,0 +1,429 @@
+{
+  "case": "095-10kq-income_statement-restructuring_charge",
+  "judge": "gpt-6.2-sol",
+  "field": "income_statement.restructuring_charge",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 10
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 12
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 675
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 135
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.restructuring_charge",
+      "normalized_path": "restructuring_charge",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 10
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 675
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 135
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 10,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 675,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 135,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All four predicted items match their corresponding gold items exactly across all seven fields. The restructuring costs are 10 million USD for FY2025 Q2, 12 million USD for FY2024 Q2, 675 million USD f...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2",
+          "FY2024 Q2",
+          "FY2025 H1",
+          "FY2024 H1"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "ec068f7c31d7c98683650df387715d5c3fd3e6a1779bf9abeb76497ea4f669cb"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.restructuring_charge",
+      "normalized_path": "restructuring_charge",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 10
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 675
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 135
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 10,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 675,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 135,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All four predicted items match their corresponding gold items exactly across all seven fields. The restructuring costs are 10 million USD for FY2025 Q2, 12 million USD for FY2024 Q2, 675 million USD f...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2",
+          "FY2024 Q2",
+          "FY2025 H1",
+          "FY2024 H1"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "ec068f7c31d7c98683650df387715d5c3fd3e6a1779bf9abeb76497ea4f669cb"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.restructuring_charge",
+      "normalized_path": "restructuring_charge",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 10
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 675
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 135
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 10,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 675,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 135,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "NA",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000000,
+          "value": "up to 1",
+          "metric_type": "guidance"
+        }
+      ],
+      "reasoning": "All seven fields match exactly for each of the four gold items. The extra prediction reports guidance of up to USD 1 billion with data_period set to NA. Every gold item reports an actual cost for a sp...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 1,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 10
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 12
+          },
+          {
+            "data_period": "FY2025 H1",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 675
+          },
+          {
+            "data_period": "FY2024 H1",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 135
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          {
+            "data_period": "NA",
+            "metric_type": "guidance",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000000,
+            "value": "up to 1"
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "ba19b84fbb49543a81a48078037a033f66171105f59bb58f792a39f4d67f6193"
+      ]
+    }
+  }
+}

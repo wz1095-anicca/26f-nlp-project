@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "15ae0680e921f2089f759799ec63a1e59e273f376185ebebfb7db158e0547977",
+  "seconds": 12.24,
+  "usage": {
+    "input_tokens": 24223,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "FY2025 Q2 is supported by PDF p. 55, which lists January 25, 2025 as the latest quarter end under Fiscal 2025 and identifies it in the accounts receivable discussion as the second quarter of fiscal 2025. PDF p. 56 uses January 25, 2025 for current balances, and p. 57 also reports first-six-month FY2025 metrics. The fragment lacks the filing cover page, so the report period is inferred from the quarter-end evidence."
+  },
+  "tool_actions": []
+}

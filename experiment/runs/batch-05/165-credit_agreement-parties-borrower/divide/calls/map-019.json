@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "13e18683c0222bdd32d090d57bf1aa908bd40d7640dc2546fb7993aa2f0a7fb2",
+  "seconds": 4.09,
+  "usage": {
+    "input_tokens": 22459,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely Borrower: BKRF OCB, LLC. PDF p. 59 lists this entity as the payment reference in both sets of instructions for Borrower payments. PDF p. 58, Section 2.12(a), requires Borrower to make payments of principal, interest, fees, and other amounts when due. The fragment does not explicitly define Borrower by legal name."
+  },
+  "tool_actions": []
+}

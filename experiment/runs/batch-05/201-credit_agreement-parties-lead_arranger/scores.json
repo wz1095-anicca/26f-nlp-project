@@ -1,0 +1,134 @@
+{
+  "case": "201-credit_agreement-parties-lead_arranger",
+  "judge": "gpt-6.2-sol",
+  "field": "parties.lead_arranger",
+  "gold_present": true,
+  "gold": [
+    "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+    "HSBC SECURITIES (USA) INC."
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+        "HSBC SECURITIES (USA) INC."
+      ],
+      "extracted_value": [
+        "Merrill Lynch, Pierce, Fenner & Smith Incorporated",
+        "HSBC Securities (USA) Inc."
+      ],
+      "reasoning": "Both predicted names match their gold counterparts. The Merrill Lynch and HSBC entries differ only in capitalization, with identical wording and punctuation. Each gold item has one matching prediction...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+          "HSBC SECURITIES (USA) INC."
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "30c6d75b7705030a8fc3cba0ae4ce81f08a1834d4aa425b4314330c1660257fa"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+        "HSBC SECURITIES (USA) INC."
+      ],
+      "extracted_value": [
+        "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+        "HSBC SECURITIES (USA) INC."
+      ],
+      "reasoning": "Both predicted institution names exactly match their corresponding gold entries. Each gold entry has one matching prediction, leaving zero unmatched gold entries and zero spurious predictions.",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+          "HSBC SECURITIES (USA) INC."
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3d6e2e10667b3aeb38f1d00f06bb09b53854f4bbdd0bae4682ecdf533c389796"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+        "HSBC SECURITIES (USA) INC."
+      ],
+      "extracted_value": [
+        "Merrill Lynch, Pierce, Fenner & Smith Incorporated",
+        "HSBC Securities (USA) Inc."
+      ],
+      "reasoning": "Both predicted names match their gold counterparts. The Merrill Lynch and HSBC entries differ only in capitalization, with identical wording and punctuation. Each gold item has one matching prediction...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+          "HSBC SECURITIES (USA) INC."
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "30c6d75b7705030a8fc3cba0ae4ce81f08a1834d4aa425b4314330c1660257fa"
+      ]
+    }
+  }
+}

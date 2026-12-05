@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0fbd80aaad811e24c84456ecbcb03afa823becfb39c535ffca5aac81362fb2c1",
+  "seconds": 4.52,
+  "usage": {
+    "input_tokens": 23893,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 117,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 24 (printed p. 23) reports McKesson’s long-term debt including current maturities. Carrying values were $5,744 million at September 30, 2024 and $5,629 million at March 31, 2024. The current maturities are not separately quantified, so these totals cannot be used as short-term debt values. The note describes how commercial paper is valued but gives no outstanding balance. The fragment provides no extractable short-term debt amount for either date."
+  },
+  "tool_actions": []
+}

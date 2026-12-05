@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bc14f8c99e5c3dcc64967afe41e1817d058fac761b4420c88c60645a6a16866e",
+  "seconds": 12.31,
+  "usage": {
+    "input_tokens": 24041,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 79,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 40–42 do not identify the loan commitment currency. PDF page 40 uses $200,000,000 in an other-indebtedness cap, and PDF page 42 uses $55,000,000 in an asset-disposition cap. Neither amount is tied to the loan commitment or identifies an ISO 4217 currency code."
+  },
+  "tool_actions": []
+}

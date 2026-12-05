@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": null,
+    "completed_calls": 1,
+    "max_input_units": 197472,
+    "usage": {
+      "input_tokens": 65301,
+      "cached_input_tokens": 13696,
+      "output_tokens": 9
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": null,
+    "completed_calls": 2,
+    "max_input_units": 9982,
+    "usage": {
+      "input_tokens": 46549,
+      "cached_input_tokens": 38656,
+      "output_tokens": 36
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": null,
+    "completed_calls": 31,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 738828,
+      "cached_input_tokens": 593792,
+      "output_tokens": 751
+    }
+  }
+}

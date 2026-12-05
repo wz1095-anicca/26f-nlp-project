@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "56694d6756d66cc67887ceaec0070934e66b23196a7375ddc9d7fb51394eed4e",
+  "seconds": 11.6,
+  "usage": {
+    "input_tokens": 22417,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No aggregate borrowing commitment amount is stated in PDF pages 56–62. PDF page 57 refers to Borrowings, the Commitment Termination Date, and a Term Loan Election under Section 6.2(c), whose terms are outside this fragment. PDF page 61 refers to termination of the Commitments without quantifying them."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,344 @@
+{
+  "case": "102-10kq-balance_sheet-additional_paid_in_capital",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.additional_paid_in_capital",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 13778
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 13409
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.additional_paid_in_capital",
+      "normalized_path": "additional_paid_in_capital",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13778
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13409
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13778,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13557,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13409,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12871,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12590,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2023",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12412,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "FY2025 Q2 and FY2024 each match a distinct prediction exactly across all seven fields. The four remaining predictions report periods absent from the gold array. Removing those four entries would make ...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 4,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "matched_items": [
+          "FY2025 Q2 (13778 million USD)",
+          "FY2024 (13409 million USD)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "FY2025 Q1 (13557 million USD)",
+          "FY2024 Q2 (12871 million USD)",
+          "FY2024 Q1 (12590 million USD)",
+          "FY2023 (12412 million USD)"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "146e53a14a5e54146f3f2defd210ad47964897307679cfe2aeafa565027db014"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.additional_paid_in_capital",
+      "normalized_path": "additional_paid_in_capital",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13778
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13409
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13778
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13409
+        }
+      ],
+      "reasoning": "Both gold items have a unique prediction that matches all seven fields exactly. Additional paid-in capital matches at 13,778 million USD for FY2025 Q2 and 13,409 million USD for FY2024. Differences in...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 13778
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 13409
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "9177bf0ec3f69ac7e2ca9e3c179a6563dacedf04371beb218bc572243010c96b"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.additional_paid_in_capital",
+      "normalized_path": "additional_paid_in_capital",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13778
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13409
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13778
+        },
+        {
+          "data_period": "FY2025 Q1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13557
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13409
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12871
+        },
+        {
+          "data_period": "FY2024 Q1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12590
+        },
+        {
+          "data_period": "FY2023",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12412
+        }
+      ],
+      "reasoning": "All fields match exactly for FY2025 Q2 and FY2024, with additional paid-in capital of 13,778 and 13,409 million USD, respectively. Both gold items are accounted for. The four extra predictions have da...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 4,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "matched_items": [
+          "FY2025 Q2",
+          "FY2024"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "FY2025 Q1",
+          "FY2024 Q2",
+          "FY2024 Q1",
+          "FY2023"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "77cbf9b0a30e432ab59ed10ab5329c3a64eb370ed49112e43ceb014359484e8c"
+      ]
+    }
+  }
+}

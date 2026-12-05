@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c1a8cb53741f0f894f4deecf2c2624f384ecee3266de58a187696935a21c7447",
+  "seconds": 15.35,
+  "usage": {
+    "input_tokens": 24099,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 252,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. Form 10-Q, PDF p. 35, Summary of Share-Based Compensation Expense, reports consolidated actual expense in USD millions (scale 1000000, segment_type company, segment_name NA). FY2025 Q2 = 921 and FY2025 H1 = 1748 for the three and six months ended January 25, 2025. FY2024 Q2 = 802 and FY2024 H1 = 1463 for the corresponding periods ended January 27, 2024. The totals include cost of sales and operating expenses. PDF p. 34 confirms the fiscal period labels. The cash flow statement (p. 6) corroborates both H1 values, and the equity statements (pp. 7–8) corroborate both Q2 values. The visible income statement (p. 4) has no separate line. The $5.3 billion on p. 35 is unrecognized compensation cost for unvested awards. Acquisition-related compensation (p. 13) and aggregate unallocated corporate items (pp. 37, 50) do not establish standalone expense values. No standalone segment amounts are supported."
+  },
+  "tool_actions": []
+}

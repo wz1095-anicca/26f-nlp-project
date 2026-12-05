@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7579a05c7860c6ea04e6339d4444707f034a27ecd90b5dd0c686d031eaa46000",
+  "seconds": 4.08,
+  "usage": {
+    "input_tokens": 23570,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Consolidated Statements of Earnings in millions earnings before income taxes interest expense fiscal 2025 second quarter segment earnings before income taxes",
+    "notes": "Page 34 reports Adjusted EBIT for the three and six months ended December 31, 2024 and 2023. The reconciliation includes only interest unrelated to the client funds extended investment strategy. Check the statements and segment disclosures for reported operating income or unadjusted EBIT, and confirm units and fiscal periods."
+  },
+  "tool_actions": []
+}

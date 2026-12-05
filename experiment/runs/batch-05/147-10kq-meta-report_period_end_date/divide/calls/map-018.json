@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f024c410c737a2639cb77b3c4bc1485df45f8b7a30f58912c6c60bcb7ba3161d",
+  "seconds": 12.06,
+  "usage": {
+    "input_tokens": 24214,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely report period end date: 2025-01-25. PDF page 55 lists January 25, 2025 as the latest fiscal 2025 quarter end and ties that date to second-quarter accounts receivable. PDF pages 56–57 use the same date for current balances and July 27, 2024 for prior fiscal year-end comparisons. The fragment does not include the report cover or an explicit report period label."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0d02042aa85f9ba2f57250a2c1f75d302e0741c91066bd440e6264b4301e6369",
+  "seconds": 14.47,
+  "usage": {
+    "input_tokens": 23941,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 247,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords by source page. Page 53 — Large Language Models (LLMs), Chain-of-Thought (CoT) Prompting, Tree of Thoughts (ToT), Graph of Thoughts (GoT), TouT, XoT, Monte Carlo Dropout, Lookahead and Backtracking, Emergent Reasoning, Arithmetic Reasoning, Commonsense Reasoning, Symbolic Reasoning. Page 54 — Code Training, Instruction Tuning, CoT Reasoning Components (Symbols, Patterns, and Text), Multimodal Reasoning, Multilingual Reasoning, In-Context Learning (ICL), Prompt-Based Planning, Task Decomposition, Plan Generation, Plan Execution, Environmental Feedback, Plan Refinement, Multi-Hop Question Answering, Text-Based Planning, Plan-and-Solve, Self-planning, DECOMP. Page 55 — ToolFormer, HuggingGPT, API Calls, Code-Based Planning, Executable Plans, Deterministic Solvers, Python, PDDL, Faithful CoT, PAL. Code training as a source of CoT ability is a hypothesis that the fragment says lacks publicly reported ablation evidence. The fragment ends mid-discussion of code-based planning."
+  },
+  "tool_actions": []
+}

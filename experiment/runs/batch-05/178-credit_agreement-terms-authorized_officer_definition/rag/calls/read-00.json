@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f46d52e9ce6c8949a4c73c69bddec07682e2218c4309eb22b8925f5db9efbd70",
+  "seconds": 10.79,
+  "usage": {
+    "input_tokens": 21926,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Authorized Officer\" means",
+    "notes": ""
+  },
+  "tool_actions": []
+}

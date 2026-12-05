@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "23db6f411f65844c681cb3adeefd61c20fc918705d4e233987971b57083248b1",
+  "seconds": 12.65,
+  "usage": {
+    "input_tokens": 24141,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency is USD. PDF page 12 defines each Bank’s Commitment as the Dollar amount in Schedule I or, following an Assignment Certificate, in the Agent’s records, subject to reduction under Section 6.4. PDF page 14 defines Dollars and $ as lawful currency of the United States of America. PDF page 12 separately lists Sterling, Euros, and other freely convertible currencies agreed to by all Banks and the Agent as Committed Currencies, and specifies borrowing minimums for Advances in Dollars, Sterling, and Euros."
+  },
+  "tool_actions": []
+}

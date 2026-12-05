@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9bbaa8bf4247271fc6b1d2b94c8e548bc36be7d64fb804be3c97755d58e7aa9d",
+  "seconds": 10.85,
+  "usage": {
+    "input_tokens": 23970,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 55,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "29133",
+    "notes": "PDF p. 10 states closing Aggregate Commitments of $2,000,000,000. PDF p. 21 starts the definition of Dollar and $ immediately before this offset."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "case": "cv01-education",
+    "arms": [
+      "full"
+    ],
+    "matched": 3,
+    "missed_gold": 0,
+    "spurious_pred": 0,
+    "reasoning": "All three entries match on every field. The dates pass integer_exact because the gold year strings and predicted integers coerce to the same values. Each institution name identifies the same institution, with Italy and Rome omitted as location qualifiers. All qualification titles match. The PhD description preserves the dissertation title, both supervisors, and the posthumous qualifier. The Laurea description is identical, and both diploma entries omit the optional description."
+  },
+  {
+    "case": "cv01-education",
+    "arms": [
+      "rag"
+    ],
+    "matched": 3,
+    "missed_gold": 0,
+    "spurious_pred": 0,
+    "reasoning": "All three records match one-to-one. The gold year strings coerce to the same integers as the predicted years under integer_exact. The PhD record identifies the same institution despite omitting the country, and its reworded description preserves the dissertation title and both supervisors. The Laurea record matches on institution, qualification, honors, and thesis topic. The diploma record matches on institution and qualification, and both versions omit the optional description."
+  },
+  {
+    "case": "cv01-education",
+    "arms": [
+      "divide"
+    ],
+    "matched": 3,
+    "missed_gold": 0,
+    "spurious_pred": 0,
+    "reasoning": "All three entries pass every applicable field criterion. Each predicted integer year equals the corresponding gold year after integer coercion. The institution names identify the same schools despite the omission of the location suffixes “Italy” and “Rome.” All qualification titles match. The PhD description preserves the dissertation title and both supervisors, including the posthumous designation, despite changes in wording and punctuation. The Laurea description matches exactly, and both diploma entries omit the optional description."
+  },
+  {
+    "case": "cv02-education",
+    "arms": [
+      "divide"
+    ],
+    "matched": 3,
+    "missed_gold": 0,
+    "spurious_pred": 0,
+    "reasoning": "All three pairs match. The institutions and degree titles match, and the start and end years are exactly equal. The descriptions preserve all reference facts: the MIT PhD thesis title, advisor, and award; the Seoul National University master's thesis topic; and the bachelor's summa cum laude and valedictorian honors. Punctuation and wording changes preserve meaning. The added award year and scholarship details do not contradict the reference, so the descriptions pass the semantic criterion."
+  },
+  {
+    "case": "cv02-education",
+    "arms": [
+      "rag"
+    ],
+    "matched": 1,
+    "missed_gold": 2,
+    "spurious_pred": 2,
+    "reasoning": "All three predictions agree with their corresponding gold entries on institution, degree title, and exact start and end years. The master's description differs only by a trailing period, so it passes semantic matching. The PhD and bachelor's descriptions retain the gold details but each adds a substantive scholarship claim absent from the reference. Under a conservative semantic evaluation with no threshold specified, those additions cause the description fields to fail, so both pairs are mismatches."
+  },
+  {
+    "case": "cv02-education",
+    "arms": [
+      "full"
+    ],
+    "matched": 1,
+    "missed_gold": 2,
+    "spurious_pred": 2,
+    "reasoning": "The master's entry passes every field. Its description differs only by a final period, which preserves the meaning. The PhD and bachelor's entries have matching institutions, qualifications, and exact integer dates. Their descriptions preserve the reference facts but add substantive claims absent from the gold array. The PhD adds an award year and a Samsung Scholarship, and the bachelor's entry adds a Korean Government Presidential Science Scholarship. Under a conservative semantic comparison, those additions make both descriptions fail, so neither pair counts as a match."
+  }
+]

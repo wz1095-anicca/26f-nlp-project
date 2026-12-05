@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "310a856bc152617ef144a76ec3f31b96e50588f4111baa22927d3d49df7c84a7",
+  "seconds": 15.28,
+  "usage": {
+    "input_tokens": 23533,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 280,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 41 reports Cisco Systems, Inc. consolidated actual total debt of $31,038 for FY2025 Q2 and $30,962 for FY2024. The first date is clipped to ‘5, 2025’; p. 52 confirms FY2025 Q2 ended January 25, 2025. P. 42 confirms July 27, 2024 as FY2024 year-end. P. 41 shows a dollar sign but leaves the currency code and scale unspecified in the supplied fragment. Related disclosures in USD millions and billions support inferring USD and a scale of 1,000,000 for the p. 41 figures. P. 57 shows USD 20,250 million in senior-note principal and about USD 10.9 billion in short-term commercial paper at both dates. P. 60 gives a rounded USD 20.1 billion carrying amount for the notes at January 25, 2025. P. 73 gives rounded principal of USD 20.3 billion and commercial paper of USD 10.9 billion at that date. The resulting approximate sums (USD 31,150 million on p. 57 and USD 31.2 billion on p. 73) use principal and rounded amounts. Use the reported totals on p. 41."
+  },
+  "tool_actions": []
+}

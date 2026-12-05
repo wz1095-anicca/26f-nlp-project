@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6c3e8a4a7b7649ccf2d3faa0c5342928c9b334dfcd5040c946843ecdfebb2b12",
+  "seconds": 6.91,
+  "usage": {
+    "input_tokens": 23412,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 247,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predictions match their corresponding gold items across every field. For FY2025 Q2, 2982.0 and 2982 are numerically equal. For FY2024, both values are 2991.3.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2982
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2991.3
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

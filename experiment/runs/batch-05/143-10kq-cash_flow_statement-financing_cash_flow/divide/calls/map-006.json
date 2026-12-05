@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "47899f16daf54965b40da794a7938eec30739e4552a8e82a59fd4fb542b3b325",
+  "seconds": 13.29,
+  "usage": {
+    "input_tokens": 24424,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 169,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 19, McKesson Note 7, reports $496 million in net cash proceeds from the September 10, 2024 issuance of 4.25% notes due September 15, 2029, after discounts and offering expenses. This is a company-level actual financing inflow (USD, scale 1000000) in FY2025 Q2 and within FY2025 H1. The $500 million is the principal amount. The fragment ends before describing how McKesson used the proceeds. The debt table gives balance-sheet amounts, so the disappearance of the $499 million carrying amount for the 5.25% notes does not establish a cash repayment amount. No consolidated net financing cash flow total is reported on pp. 17–19."
+  },
+  "tool_actions": []
+}

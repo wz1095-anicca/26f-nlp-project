@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "baf4e162a7f595a72c081199ff863e36cae5d0a7b058ee5d6e4cecf63b97b2c5",
+  "seconds": 4.53,
+  "usage": {
+    "input_tokens": 23946,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 52 confirms that each Lender has an obligation to make Advances, but does not quantify the aggregate commitment. The $500,000,000 figures are Event of Default thresholds: at least $500,000,000 in aggregate outstanding Debt excluding Debt under this Agreement (PDF page 51, §6.01(e)), and more than $500,000,000 for certain judgments or similar process, subject to an insurance exclusion (PDF page 52, §6.01(g)). The aggregate principal amount available for borrowing cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

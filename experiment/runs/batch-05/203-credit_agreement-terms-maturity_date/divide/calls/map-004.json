@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2ea22a47eabd9393e5ce2388512573fea1a4a6e8279743e8b2f316495d75071a",
+  "seconds": 12.23,
+  "usage": {
+    "input_tokens": 23983,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 13 defines “Maturity Date” as the Revolving Loan Maturity Date for Revolving Loans and the Term Loan Maturity Date for Term Loans. It separately defines “Maturity” as when an amount becomes due, whether on its stated due date, by acceleration, or otherwise. PDF pp. 12–14 provide neither facility’s maturity date nor a relative term from which to calculate it. No YYYY-MM-DD value can be determined from this fragment."
+  },
+  "tool_actions": []
+}

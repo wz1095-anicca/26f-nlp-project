@@ -1,0 +1,72 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "date": "July 2011",
+        "category": "Honor",
+        "description": "Distinction (Merit: 72%) in MSc Corporate Finance",
+        "organization": "Riverside School of Business"
+      },
+      {
+        "date": "June 2010",
+        "category": "Honor",
+        "description": "First Class Honours (GPA: 3.9/4.0) in BSc Economics and Accounting",
+        "organization": "Harborview University"
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 2845,
+    "usage": {
+      "input_tokens": 22310,
+      "cached_input_tokens": 19328,
+      "output_tokens": 125
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "date": "July 2011",
+        "category": "Honor",
+        "description": "Distinction (Merit: 72%) in MSc Corporate Finance",
+        "organization": "Riverside School of Business"
+      },
+      {
+        "date": "June 2010",
+        "category": "Honor",
+        "description": "First Class Honours (GPA: 3.9/4.0) in BSc Economics and Accounting",
+        "organization": "Harborview University"
+      }
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3462,
+    "usage": {
+      "input_tokens": 44462,
+      "cached_input_tokens": 38656,
+      "output_tokens": 159
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "category": "Honor",
+        "description": "Distinction (Merit: 72%) for the MSc in Corporate Finance",
+        "organization": "Riverside School of Business"
+      },
+      {
+        "category": "Honor",
+        "description": "First Class Honours (GPA: 3.9/4.0) for the BSc in Economics and Accounting",
+        "organization": "Harborview University"
+      }
+    ],
+    "completed_calls": 2,
+    "max_input_units": 2922,
+    "usage": {
+      "input_tokens": 44400,
+      "cached_input_tokens": 38656,
+      "output_tokens": 261
+    }
+  }
+}

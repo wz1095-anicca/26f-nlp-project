@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/csco_credit_agreement_2007_08_17.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "terms.use_of_proceeds",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/csco_credit_agreement_2007_08_17.gold.json"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "27aa43a8cd2e260b3fdbeea97af6c95cc7ef7ced0866b7a62d2d92e49cb793f9",
+  "seconds": 6.03,
+  "usage": {
+    "input_tokens": 23970,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 183,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not identify the legal entity named as Borrower under the Bakersfield Refinery Senior Credit Agreement. PDF p. 24 lists Borrower and HoldCo Borrower as separate parties to the HoldCo Lender Backstop Agreement and identifies HoldCo Borrower as a party to the separate HoldCo Credit Agreement dated May 4, 2020. PDF p. 25 says Borrower selects the Independent Auditor and may select a replacement Independent Engineer. PDF p. 26 gives Borrower an approval role for a replacement Insurance Advisor while no Event of Default is continuing. PDF p. 27 names Borrower as a recipient of Lending Office notices and lists Borrower or Project Company as possible holders of the Liquidity and Capex Project Account. None of these references provides the Borrower’s legal name or establishes that Borrower and Project Company are the same entity."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "770328460b6f2b0c4df63415bd2d9efcf136f52932b828b1c59506099c2ea344",
+  "seconds": 5.15,
+  "usage": {
+    "input_tokens": 24574,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5 contains only the tail of NIKE, Inc.’s consolidated balance sheet and omits the current-liability rows. Equity balances on PDF page 7 corroborate that the balance-sheet columns are November 30, 2024 and May 31, 2024, respectively. PDF page 6 reports a net increase in notes payable of $43 million for the six months ended November 30, 2024 and a dash for the comparable 2023 period. These are financing cash flows. No short-term debt balance or current portion of long-term debt is available in the fragment."
+  },
+  "tool_actions": []
+}

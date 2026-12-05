@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "18d444c4d229a59f9a60458cdb3336e3825af08b8cb4bbd331acf2b13a5db869",
+  "seconds": 15.09,
+  "usage": {
+    "input_tokens": 23909,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 260,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited condensed consolidated cash flow statement (PDF p. 8) reports actual company-level net cash used in financing activities of -2,408 for FY2025 H1 (six months ended September 30, 2024) and -1,752 for FY2024 H1 (six months ended September 30, 2023). The statement heading confirms the column order and USD millions (scale 1000000). Both entries have segment_type company and segment_name NA. PDF p. 9 confirms the March 31 fiscal year-end.\n\nRelated debt activity in USD millions (PDF pp. 19–21): FY2025 H1 included 496 in net note issuance proceeds and redemption of 500 principal at par plus accrued interest. FY2024 H1 included 397 and 592 in net note issuance proceeds and 268 in cash consideration for a note repurchase, including accrued interest. Commercial paper borrowings and repayments offset in both periods (6,900 each in FY2025 H1 and 2,000 each in FY2024 H1). The cash flow classification and purchase amount for U.S. government obligations deposited to fund remaining principal and interest are unspecified."
+  },
+  "tool_actions": []
+}

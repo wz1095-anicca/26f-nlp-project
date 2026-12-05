@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b0aa027cce778000f022851aa88cb1e83462c2ae08b91614438a9b61530f8749",
+  "seconds": 8.84,
+  "usage": {
+    "input_tokens": 23637,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 332,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "For FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, the predictions agree with the gold records on data_period, metric_type, segment_type, and segment_name. In every pair, the predicted unit is \"USD\" while the gold unit is \"NA\", the predicted scale is 1000 while the gold scale is null, and the predicted value is numeric while the gold value is null. Each of these discrepancies independently disqualifies the pair.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2",
+      "FY2024 Q2",
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 235466
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 252589
+      },
+      {
+        "data_period": "FY2025 H1",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 505485
+      },
+      {
+        "data_period": "FY2024 H1",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 502829
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

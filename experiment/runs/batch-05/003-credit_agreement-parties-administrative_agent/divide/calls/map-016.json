@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e09d3446e693da81f8b71354a3d679a5ac126313706e404b565f13a561b715a",
+  "seconds": 12.3,
+  "usage": {
+    "input_tokens": 23961,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment calls the role “Designated Agent” but does not name the institution. PDF p. 40, §2.16 identifies the Designated Agent as a recipient of lender illegality notices and Borrower mitigation notices. PDF p. 41, §2.17 states that the Designated Agent maintains the Register, accepts Assumption Agreements and Assignments and Acceptances, and records sums received from the Borrower and each Lender’s share."
+  },
+  "tool_actions": []
+}

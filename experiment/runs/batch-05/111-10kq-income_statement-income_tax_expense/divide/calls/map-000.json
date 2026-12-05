@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "72569d5a9a26452072c4dfabb43da670c4a9e5b1b0cf74f13d14e5b86043e94c",
+  "seconds": 5.9,
+  "usage": {
+    "input_tokens": 24607,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3, Automatic Data Processing, Inc. and Subsidiaries, Statements of Consolidated Earnings, reports the actual consolidated 'Provision for income taxes' in USD millions (scale 1000000, segment_type company, segment_name NA). Three months ended December 31, 2024 (FY2025 Q2): 298.1. Three months ended December 31, 2023 (FY2024 Q2): 265.4. Six months ended December 31, 2024 (FY2025 H1): 578.0. Six months ended December 31, 2023 (FY2024 H1): 498.8. Fiscal labels are inferred from the June 30 fiscal year-end indicated by the balance sheet dates on PDF page 2."
+  },
+  "tool_actions": []
+}

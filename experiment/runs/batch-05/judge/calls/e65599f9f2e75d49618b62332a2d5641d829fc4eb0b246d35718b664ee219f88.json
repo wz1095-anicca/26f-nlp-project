@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e65599f9f2e75d49618b62332a2d5641d829fc4eb0b246d35718b664ee219f88",
+  "seconds": 3.36,
+  "usage": {
+    "input_tokens": 21986,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 40,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "Both strings identify the State of California as the governing jurisdiction and match exactly."
+  },
+  "tool_actions": []
+}

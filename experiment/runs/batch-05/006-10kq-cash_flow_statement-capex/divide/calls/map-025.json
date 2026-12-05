@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a403b34e79d395445335fd755cd925a1f24487304e36bc17aae2fee777a7ee61",
+  "seconds": 5.03,
+  "usage": {
+    "input_tokens": 24025,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 50 (printed page 49), Investing Activities, reports McKesson consolidated actual capital expenditures for PP&E and capitalized software of USD 385 million for FY2025 H1 (six months ended September 30, 2024) and USD 264 million for FY2024 H1 (six months ended September 30, 2023). Both entries use segment_type company, segment_name NA, unit USD, and scale 1000000. The narrative gives positive spending amounts. The USD 373 million and USD 315 million figures are total net investing cash used. No standalone quarterly capex is provided in the fragment."
+  },
+  "tool_actions": []
+}

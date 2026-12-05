@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7c693ddb738c117b430edd691ef81271f8aca3f6f189f3524743c54a6b9d11b1",
+  "seconds": 14.16,
+  "usage": {
+    "input_tokens": 24354,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 588,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "All exact values below are actual revenue in USD millions (scale 1000000), ordered FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. Q2 and H1 are the three and six months ended November 30, 2024 (FY2025) or November 30, 2023 (FY2024). Consolidated NIKE, Inc. (company, segment_name NA): 12354 / 13388 / 23943 / 26327 (PDF pp. 25–26, 30; fiscal labels pp. 27, 29). Rounded equivalents are 12.4 / 13.4 / 23.9 / 26.3 USD billion (p. 27); use the exact figures. Geographic segments (p. 30 summary, pp. 31–34 detail): North America 5179 / 5625 / 10005 / 11048 (p. 31); Europe, Middle East & Africa 3303 / 3567 / 6446 / 7177 (p. 32); Greater China 1711 / 1863 / 3377 / 3598 (p. 33); Asia Pacific & Latin America 1744 / 1805 / 3206 / 3377 (p. 34). Business segments: Converse 429 / 519 / 930 / 1107 (pp. 26, 30, 36; p. 36 reports the totals directly); Global Brand Divisions 13 / 12 / 27 / 25 (pp. 30, 35; licensing and miscellaneous revenue outside geographic operating segments, mapped to business_segment for this schema). Other rows: TOTAL NIKE BRAND 11950 / 12872 / 23061 / 25225 is a brand subtotal (pp. 26, 30); Corporate -25 / -3 / -48 / -5 is a separate reporting line primarily for centrally managed currency hedges, with uncertain segment classification (pp. 26, 30, 37). Count totals repeated across product and sales-channel breakdowns once. PDF p. 27 also gives rounded channel figures in USD billions: NIKE Direct 5.0 / 5.7 / 9.7 / 11.1 and NIKE Brand Digital 2.8 / 3.5 / 5.1 / 6.4. Neither channel is identified as a reporting segment. Currency-neutral disclosures give growth percentages only. No revenue guidance appears. Map 10 says Q2 consolidated amounts are absent from its fragment, while map 9 attributes rounded Q2 amounts to p. 27; the exact Q2 values are supported by pp. 25–26 and 30."
+  },
+  "tool_actions": []
+}

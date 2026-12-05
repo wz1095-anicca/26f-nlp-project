@@ -1,0 +1,31 @@
+{
+  "case": "086-10kq-balance_sheet-commercial_paper_outstanding",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.commercial_paper_outstanding",
+  "gold_present": false,
+  "benchmark_status": "gold_missing",
+  "benchmark_reason": "Field path absent from the original gold.",
+  "outcomes": {
+    "full": {
+      "status": "gold_missing",
+      "reason": "Field path absent from the original gold.",
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "gold_missing",
+      "reason": "Field path absent from the original gold.",
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "gold_missing",
+      "reason": "Field path absent from the original gold.",
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

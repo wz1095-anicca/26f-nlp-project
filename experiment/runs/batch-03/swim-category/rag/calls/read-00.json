@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9a74673fdd8e1509742f11979a073dbf14f3c4090c6e3b4afd22b60e9b99e95d",
+  "seconds": 3.27,
+  "usage": {
+    "input_tokens": 20305,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "swimming event stroke Freestyle Backstroke Butterfly Breaststroke Individual Medley",
+    "notes": ""
+  },
+  "tool_actions": []
+}

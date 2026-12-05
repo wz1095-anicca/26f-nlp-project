@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "afeb18ab203510a2d5cbd644be7b037ae1f522ee877eb7e1362237ff646199ce",
+  "seconds": 6.06,
+  "usage": {
+    "input_tokens": 23768,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 157,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords by source page. PDF p. 94: long chain-of-thought (CoT) reasoning, long-form CoT data synthesis, MCTS, rollouts, Q-values, multi-agent collaboration, iterative reflection, strategic debate, long CoT instruction tuning, supervised fine-tuning, format adherence, ability elicitation, backtracking, cross-domain generalization, multimodal LLMs. PDF p. 95: rejection sampling, directional preference optimization, imitation learning, reasoning mode selection, scaling reinforcement learning (RL) training, policy models, verifiable reward models, format rewards, RLHF, reinforcement fine-tuning (ReFT). The fragment starts and ends mid-discussion and contains no explicit keyword list."
+  },
+  "tool_actions": []
+}

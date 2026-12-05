@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "84a5d79ed243918ecee66e0b47a551ca1e453c354caa2cbca9b60034e41ff28d",
+  "seconds": 5.33,
+  "usage": {
+    "input_tokens": 24580,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 6: ADP’s consolidated cash flow statement reports common stock repurchase cash outflows of $644.9 million and $504.7 million for the six months ended December 31, 2024 and 2023, respectively. The share counts and whether the repurchased shares were retired are unavailable in this fragment. PDF p. 5 reports treasury stock balances of 231.8 million shares at December 31, 2024 and 230.6 million at June 30, 2024. These balances do not establish the number repurchased or retired."
+  },
+  "tool_actions": []
+}

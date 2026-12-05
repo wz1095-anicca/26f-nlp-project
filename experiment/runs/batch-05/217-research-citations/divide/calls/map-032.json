@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f721fdb80411a9c2e544006f7fd205b4ef9413cd09d35296018678ef8c23d760",
+  "seconds": 12.77,
+  "usage": {
+    "input_tokens": 22365,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 516,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment identifies cited works by reference number and topic. Full bibliographic entries are absent, and the names below are those used in the text.\nPDF p. 50: [483], [484] diversity-based demonstration selection; [55] GPT-3 paper introducing in-context learning (ICL); [485] demonstration selection using relevance and diversity; [486] LLM scoring of example informativeness via performance gain; [421] EPR, a two-stage demonstration retrieval approach; [487] reinforcement learning for demonstration selection with an LLM reward function; [488] LLM text annotation; [489] LLM-generated demonstrations; [490] task informativeness and query relevance in demonstrations; [36] predefined templates filled with input-output pairs; [69] adding task descriptions; [33] chain-of-thought prompts; [179] large-scale dataset of human-written task descriptions; [147] semiautomated generation of task descriptions from human-written seeds; [427] Auto-CoT; [432] least-to-most prompting; [481] recency bias; [420] ordering demonstrations by embedding similarity to the query; [425] global and local entropy metrics for demonstration ordering.\nPDF pp. 50–51: [491] information-theoretic demonstration ordering by minimizing the code length for task labels.\nPDF p. 51: [425] sampling validation data from the LLM; [55] GPT-3 and the effect of model size on ICL; [492] continual pre-training and [493] fine-tuning to strengthen ICL in small pretrained models; [490] long-range coherence in pre-training documents as an explanation for ICL; [494] emergence of ICL through learning compositional structure as parameters and data scale; [495] task recognition versus task learning; [496] Probably Approximately Correct (PAC) framework for ICL learnability with a latent task variable; [480], [497] empirical support for task recognition, including randomized demonstration inputs or labels [480, 495] and irrelevant or misleading prompt templates [497]; [65], [498] ICL as implicit fine-tuning via gradient descent; [499] attention heads performing copying and prefix matching.\nPDF pp. 51–52: [500] ICL as algorithm learning, with implicit models updated through forward computation using methods such as gradient descent or a closed-form solution. The p. 52 fragment ends mid-sentence and shows no additional citation."
+  },
+  "tool_actions": []
+}

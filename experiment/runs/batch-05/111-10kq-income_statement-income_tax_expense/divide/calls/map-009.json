@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca7934c75100211d5505b32b12953bdf09de4309b407ad7b1fbdbfda7cb2639e",
+  "seconds": 12.58,
+  "usage": {
+    "input_tokens": 23927,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No provision for income taxes amount is reported on PDF pp. 25–27. Page 25 identifies June 30, 2024 as the FY2024 year-end and mentions adjusted effective tax rate as a non-GAAP measure. Page 26 reports a 90 bps increase in earnings before income taxes margin for the six months ended December 31, 2024. Page 27 shows consolidated reporting columns for the three and six months ended December 31, 2024 and 2023, but the supplied fragment ends in the revenue table."
+  },
+  "tool_actions": []
+}

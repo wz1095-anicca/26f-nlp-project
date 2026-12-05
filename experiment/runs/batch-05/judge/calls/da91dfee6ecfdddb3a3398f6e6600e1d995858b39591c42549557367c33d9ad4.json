@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "da91dfee6ecfdddb3a3398f6e6600e1d995858b39591c42549557367c33d9ad4",
+  "seconds": 10.61,
+  "usage": {
+    "input_tokens": 20389,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 41,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The predicted date exactly matches the gold date in the required YYYY-MM-DD format."
+  },
+  "tool_actions": []
+}

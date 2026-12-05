@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "methods": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 284852
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 9967,
+      "actions": {
+        "search": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 46,
+      "peak": 10000,
+      "groups_per_collapse_level": [
+        2
+      ]
+    }
+  }
+}

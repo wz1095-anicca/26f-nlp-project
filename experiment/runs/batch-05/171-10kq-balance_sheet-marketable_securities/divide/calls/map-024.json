@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "894f0d87a93ba6bffe115e222bf454bb6ee4556f1a27a81b79f945612261cc3f",
+  "seconds": 4.24,
+  "usage": {
+    "input_tokens": 23936,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 50 mentions McKesson’s short-term investment portfolio as a source of liquidity but gives no balance. PDF p. 49 identifies the quarter ended September 30, 2024 as FY2025 Q2. The $95 million on p. 49 is a six-month net gain related to equity investments and does not establish a marketable-securities balance. No extractable balance appears on PDF pp. 48–50."
+  },
+  "tool_actions": []
+}

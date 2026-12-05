@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d7baf6984b544c6e8d439e5a23c15c55a6244bd1198ec213513892a5568773e6",
+  "seconds": 13.93,
+  "usage": {
+    "input_tokens": 24079,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 180,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 40 (printed page 39), Overview of Consolidated Results, reports McKesson consolidated revenue growth of 21% for FY2025 Q2 ($93,651 million vs. $77,215 million) and 14% for FY2025 H1 ($172,934 million vs. $151,698 million). Both are actual company-level metrics with segment_name NA, unit %, scale 1, and comparison_type Yoy. The three- and six-month periods ended September 30, 2024 are compared with the same periods ended September 30, 2023. PDF page 39 identifies the September 2023 quarter as FY2024 Q2, supporting the fiscal period labels. U.S. Pharmaceutical and International are discussed as growth drivers, with no segment revenue growth percentages reported in this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ec068f7c31d7c98683650df387715d5c3fd3e6a1779bf9abeb76497ea4f669cb",
+  "seconds": 5.61,
+  "usage": {
+    "input_tokens": 23656,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 162,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four predicted items match their corresponding gold items exactly across all seven fields. The restructuring costs are 10 million USD for FY2025 Q2, 12 million USD for FY2024 Q2, 675 million USD for FY2025 H1, and 135 million USD for FY2024 H1.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024 Q2",
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

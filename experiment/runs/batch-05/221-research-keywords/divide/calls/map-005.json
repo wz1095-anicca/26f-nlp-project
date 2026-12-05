@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "871200cec05ef1a88e91d4884a843dfa430ccd399fa3bb897b0f098529760a61",
+  "seconds": 7.16,
+  "usage": {
+    "input_tokens": 24701,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 253,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords: Large Language Models (LLMs), GPT-series models, model scaling, generative pre-training, decoder-only architecture, in-context learning (ICL), few-shot and zero-shot learning, code pre-training, instruction following, human alignment, reinforcement learning from human feedback (RLHF), supervised fine-tuning, Proximal Policy Optimization (PPO), and ChatGPT. PDF p. 8 lists models with training token counts, compute hardware, and training durations where reported. PDF p. 9 shows a timeline of LLMs larger than 10B with publicly reported evaluations, marks publicly available checkpoints, and traces GPT evolution through longer context windows and multimodal capabilities. PDF pp. 9–10 discuss GPT-3 scaling and ICL, code training with Codex, and alignment with human preferences through InstructGPT and RLHF. No explicit keyword list appears in the fragment. The proposed link between code training and stronger chain-of-thought prompting is described as speculative (p. 10). InstructGPT is dated March 2022 in the table (p. 8) and described as proposed in January 2022 in the prose (p. 10)."
+  },
+  "tool_actions": []
+}

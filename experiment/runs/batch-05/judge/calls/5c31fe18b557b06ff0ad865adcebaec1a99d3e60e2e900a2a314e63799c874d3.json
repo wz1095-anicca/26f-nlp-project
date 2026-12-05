@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5c31fe18b557b06ff0ad865adcebaec1a99d3e60e2e900a2a314e63799c874d3",
+  "seconds": 4.41,
+  "usage": {
+    "input_tokens": 22342,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.95,
+    "reasoning": "The prediction captures the 11:00 a.m. New York City cutoff, the notice period for each advance type, the Section 2.08 condition for Daily Simple SOFR, and the Designated Agent as recipient. It leaves the same Business Day requirement for Base Rate Advances implicit and adds submission methods and an Exhibit A requirement that the gold excerpt does not establish. The agent's duty to notify lenders is outside the scope of the borrower's submission."
+  },
+  "tool_actions": []
+}

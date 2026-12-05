@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "31277860edb7966020e8149be5dec34af854513e11285ed0b61daf41d7852700",
+  "seconds": 11.43,
+  "usage": {
+    "input_tokens": 24252,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "4",
+    "notes": "PDF p.15 reports Fiscal 2025 Plan pretax charges of USD 10 million in FY2025 Q2 and USD 675 million in FY2025 H1, with estimated charges of up to USD 1 billion. Check consolidated income statement for the full line item and comparative periods."
+  },
+  "tool_actions": []
+}

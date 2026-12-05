@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a8e3deff12fe0d6272191a7abb6313692c5b8feead5f2bced75341a878d5db0c",
+  "seconds": 12.75,
+  "usage": {
+    "input_tokens": 22329,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 50, Operating Activities: McKesson Corporation reported consolidated net income of $1.2 billion for the six months ended September 30, 2024 (FY2025 H1). Metric entry: {\"data_period\":\"FY2025 H1\",\"segment_type\":\"company\",\"segment_name\":\"NA\",\"metric_type\":\"actual\",\"unit\":\"USD\",\"scale\":1000000000,\"value\":1.2}. This is a rounded MD&A figure. The fragment contains no net income figure for the three-month period or the prior-year six-month period. PDF pages 48–49 discuss segment operating results and corporate expenses."
+  },
+  "tool_actions": []
+}

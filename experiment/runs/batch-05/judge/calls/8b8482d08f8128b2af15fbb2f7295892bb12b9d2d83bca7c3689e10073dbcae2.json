@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8b8482d08f8128b2af15fbb2f7295892bb12b9d2d83bca7c3689e10073dbcae2",
+  "seconds": 10.75,
+  "usage": {
+    "input_tokens": 22005,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 52,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.0,
+    "reasoning": "The gold reference identifies arXiv, while the prediction identifies the KDD 2024 conference proceedings. These are distinct publication venues."
+  },
+  "tool_actions": []
+}

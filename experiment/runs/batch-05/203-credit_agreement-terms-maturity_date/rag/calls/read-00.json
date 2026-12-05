@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "032d60ac1337a8672a9ca5376e39eaf1c89bc00c895014f1fa67cd49b4d1ef80",
+  "seconds": 2.98,
+  "usage": {
+    "input_tokens": 21944,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "maturity date final payment outstanding principal and accrued interest effective date",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4af0187d4208940f1719bf302ab3cb78210a6f21f13fa6802e95d1bf3f5e73c3",
+  "seconds": 6.34,
+  "usage": {
+    "input_tokens": 24017,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 187,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The abstract does not appear in PDF pp. 4–6. The title on p. 5 identifies the paper as a survey of retrieval-augmented large language models (RA-LLMs). Figure 3 on p. 5 presents three main components: retrieval, augmentation, and generation. Retrieval can include optional pre- and post-retrieval enhancements, and augmentation can integrate retrieved content at the generator’s input, intermediate, or output layer. The fragment compares sparse term-based retrieval with dense vector retrieval (pp. 4–5), discusses effectiveness, storage, and search trade-offs across document, passage, token, entity, and mention retrieval (pp. 4–5), and describes retrieval enhancements such as query expansion, hypothetical document embeddings, and query rewriting (pp. 5–6). These points describe the supplied fragment and may help reconstruct the paper’s scope."
+  },
+  "tool_actions": []
+}

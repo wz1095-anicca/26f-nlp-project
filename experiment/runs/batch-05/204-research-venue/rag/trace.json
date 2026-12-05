@@ -1,0 +1,87 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:3616; next_offset=3616]\n[PDF page 1]\nFlashAttention-3:\nFast and Accurate Attention with Asynchrony and Low-precision\nJay Shah∗1, Ganesh Bikshandi∗1, Ying Zhang\n2, Vijay Thakkar\n3,4, Pradeep Ramani\n3, and Tri Dao\n5,6\n1Colfax Research\n2Meta\n3NVIDIA\n4Georgia Tech\n5Princeton University\n6Together AI\n{jayhshah,ganesh}@colfax-intl.com, yingz@meta.com, {vithakkar,prraman}@nvidia.com, tri@tridao.me\nJuly 16, 2024\nAbstract\nAttention, as a core layer of the ubiquitous Transformer architecture, is the bottleneck for large language\nmodels and long-context applications. FlashAttention elaborated an approach to speed up attention on GPUs\nthrough minimizing memory reads/writes. However, it has yet to take advantage of new capabilities present in\nrecent hardware, with FlashAttention-2 achieving only 35% utilization on the H100 GPU. We develop three\nmain techniques to speed up attention on Hopper GPUs: exploiting asynchrony of the Tensor Cores and TMA\nto (1) overlap overall computation and data movement via warp-specialization and (2) interleave block-wise\nmatmul and softmax operations, and (3) block quantization and incoherent processing that leverages hardware\nsupport for FP8 low-precision. We demonstrate that our method, FlashAttention-3, achieves speedup on\nH100 GPUs by 1.5-2.0× with FP16 reaching up to 740 TFLOPs/s (75% utilization), and with FP8 reaching\nclose to 1.2 PFLOPs/s. We validate that FP8 FlashAttention-3 achieves 2.6× lower numerical error than a\nbaseline FP8 attention.\n1\nIntroduction\nFor the Transformer architecture [59], the attention mechanism constitutes the primary computational bottleneck,\nsince computing the self-attention scores of queries and keys has quadratic scaling in the sequence length. Scaling\nattention to longer context will unlock new capabilities (modeling and reasoning over multiple long documents [24,\n43, 50] and files in large codebases [30, 48]), new modalities (high-resolution images [11], audio [23], video [25]), and\nnew applications (user interaction with long history [53], agent workflow with long horizon [62]). This has generated\nsignificant interest in making attention faster in the long-context regime, including by approximation [14, 27, 56]\nand software optimization ([17, 29, 45]), or even alternative architectures [22, 42, 55].\nIn this work, we build on the work of Dao et al. [17] on developing exact-attention algorithms that integrate\nknowledge of the GPU’s execution model and hardware characteristics into their high-level design. In [17], Dao et\nal. introduced FlashAttention, a novel tiling strategy for parallelizing attention that eliminates intermediate\nreads/writes to slow global memory through fusing all of the attention operations into a single GPU kernel. Dao\n[15] restructured the algorithm as FlashAttention-2 to also parallelize over the sequence length dimension and\nperform the inner loop of the forward pass over blocks of the key and value matrices, thus improving the occupancy\nand distribution of work on the GPU. However, we observe that FlashAttention-2 nonetheless achieves poor\nutilization on newer GPUs relative to optimized matrix-multiplication (GEMM) kernels, such as 35% vs. 80-90% on\nthe Hopper H100 GPU. Partially, this may be attributed to implementation-level differences, such as not using\nHopper-specific instructions in place of Ampere ones when targeting the Tensor Cores. Several work such as\nThunkerKitten [52] and cuDNN 9 [39] has shown that with Hopper-specific instructions and tile-based abstractions,\none can speedup attention computation and simplify the implementation.\n∗Equal contribution\n1\narXiv:2407.08608v2  [cs.LG]  12 Jul 2024\n"
+    },
+    {
+      "tool": "search",
+      "argument": "FlashAttention-3 Shah published proceedings NeurIPS Advances in Neural Information Processing Systems conference",
+      "hits": [
+        {
+          "id": 23,
+          "cosine": 0.3819814622402191,
+          "pages": [
+            13
+          ]
+        },
+        {
+          "id": 22,
+          "cosine": 0.3800504207611084,
+          "pages": [
+            12,
+            13
+          ]
+        },
+        {
+          "id": 0,
+          "cosine": 0.37863123416900635,
+          "pages": [
+            1
+          ]
+        },
+        {
+          "id": 18,
+          "cosine": 0.3509436547756195,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "id": 3,
+          "cosine": 0.3465055227279663,
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "returned": "[offset 41738:43440; next_offset=43440]\n[PDF page 13]\nJ Chen, Chengkuan Chen, Yicong Li, Tiffany Y Chen, Andrew D Trister, Rahul G Krishnan, and\nFaisal Mahmood. Scaling vision transformers to gigapixel images via hierarchical self-supervised learning. In\nProceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pages 16144–16155,\n2022.\n[12] Rewon Child, Scott Gray, Alec Radford, and Ilya Sutskever. Generating long sequences with sparse transformers.\narXiv preprint arXiv:1904.10509, 2019.\n[13] Krzysztof Choromanski, Valerii Likhosherstov, David Dohan, Xingyou Song, Andreea Gane, Tamas Sarlos,\nPeter Hawkins, Jared Davis, Afroz Mohiuddin, Lukasz Kaiser, et al. Rethinking attention with performers. In\nThe International Conference on Learning Representations (ICLR), 2021.\n[14] Krzysztof Marcin Choromanski, Valerii Likhosherstov, David Dohan, Xingyou Song, Andreea Gane, Tamas\nSarlos, Peter Hawkins, Jared Quincy Davis, Afroz Mohiuddin, Lukasz Kaiser, et al. Rethinking attention with\nperformers. In International Conference on Learning Representations (ICLR), 2020.\n[15] Tri Dao. FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning, 2023. URL\nhttps://arxiv.org/abs/2307.08691.\n[16] Tri Dao and Albert Gu. Transformers are SSMs: Generalized models and efficient algorithms with structured\nstate space duality. In International Conference on Machine Learning (ICML), 2024.\n[17] Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, and Christopher Ré. FlashAttention: Fast and memory-\nefficient exact attention with IO-awareness. In Advances in Neural Information Processing Systems, 2022.\n[18] Tri Dao, Daniel Y Fu, Khaled K Saab, Armin W Thomas, Atri Rudra, and Christopher Ré. Hungry hungry\nhippos:\n[offset 40115:41737; next_offset=41737]\n[PDF page 12]\n2011. Association for Computing Machinery.\nISBN 9781450307710. doi: 10.1145/2063384.2063400. URL https://doi.org/10.1145/2063384.2063400.\n[5] Maximilian Beck, Korbinian Pöppel, Markus Spanring, Andreas Auer, Oleksandra Prudnikova, Michael Kopp,\nGünter Klambauer, Johannes Brandstetter, and Sepp Hochreiter. xlstm: Extended long short-term memory.\narXiv preprint arXiv:2405.04517, 2024.\n10For our benchmarks, FP16 FlashAttention-3 has a persistent kernel and load balancing strategy, while FP8 FlashAttention-3\ndoes not. This partly explains why FP8 FlashAttention-3 does not perform as well for small sequence length and causal masking\ncompared to the FP8 cuDNN kernels.\n12\n\n[PDF page 13]\n[6] Iz Beltagy, Matthew E Peters, and Arman Cohan. Longformer: The long-document transformer. arXiv preprint\narXiv:2004.05150, 2020.\n[7] Ganesh Bikshandi and Jay Shah. Delivering 1 PFLOP/s of Performance with FP8 FlashAttention-2, 2024.\nURL https://research.colfax-intl.com/adding-fp8-to-flashattention/.\n[8] William Brandon, Aniruddha Nrusimha, Kevin Qian, Zachary Ankner, Tian Jin, Zhiye Song, and Jonathan\nRagan-Kelley. Striped attention: Faster ring attention for causal transformers. arXiv preprint arXiv:2311.09431,\n2023.\n[9] Jerry Chee, Yaohui Cai, Volodymyr Kuleshov, and Christopher M De Sa. Quip: 2-bit quantization of large\nlanguage models with guarantees. Advances in Neural Information Processing Systems, 36, 2024.\n[10] Beidi Chen, Tri Dao, Eric Winsor, Zhao Song, Atri Rudra, and Christopher Ré. Scatterbrain: Unifying sparse\nand low-rank attention. In Advances in Neural Information Processing Systems (NeurIPS), 2021.\n[11] Richard\n[offset 0:1709; next_offset=1709]\n[PDF page 1]\nFlashAttention-3:\nFast and Accurate Attention with Asynchrony and Low-precision\nJay Shah∗1, Ganesh Bikshandi∗1, Ying Zhang\n2, Vijay Thakkar\n3,4, Pradeep Ramani\n3, and Tri Dao\n5,6\n1Colfax Research\n2Meta\n3NVIDIA\n4Georgia Tech\n5Princeton University\n6Together AI\n{jayhshah,ganesh}@colfax-intl.com, yingz@meta.com, {vithakkar,prraman}@nvidia.com, tri@tridao.me\nJuly 16, 2024\nAbstract\nAttention, as a core layer of the ubiquitous Transformer architecture, is the bottleneck for large language\nmodels and long-context applications. FlashAttention elaborated an approach to speed up attention on GPUs\nthrough minimizing memory reads/writes. However, it has yet to take advantage of new capabilities present in\nrecent hardware, with FlashAttention-2 achieving only 35% utilization on the H100 GPU. We develop three\nmain techniques to speed up attention on Hopper GPUs: exploiting asynchrony of the Tensor Cores and TMA\nto (1) overlap overall computation and data movement via warp-specialization and (2) interleave block-wise\nmatmul and softmax operations, and (3) block quantization and incoherent processing that leverages hardware\nsupport for FP8 low-precision. We demonstrate that our method, FlashAttention-3, achieves speedup on\nH100 GPUs by 1.5-2.0× with FP16 reaching up to 740 TFLOPs/s (75% utilization), and with FP8 reaching\nclose to 1.2 PFLOPs/s. We validate that FP8 FlashAttention-3 achieves 2.6× lower numerical error than a\nbaseline FP8 attention.\n1\nIntroduction\nFor the Transformer architecture [59], the attention mechanism constitutes the primary computational bottleneck,\nsince computing the self-attention scores of queries and keys has quadratic scaling in the sequence length. Scaling\nattention \n[offset 33115:34682; next_offset=34682]\n[PDF page 10]\nTriton\ncuDNN\nFlashAttention-3\n(b) Forward, with causal mask, head dim 64\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n74\n100\n119\n133\n139\nOOM\n309\n350\n362\n368\n370\n370\n323\n372\n389\n389\n392\n395\n497\n574\n617\n609\n600\n595\n467\n565\n625\n638\n646\n648\nAttention forward speed, head dim 128 (H100 80GB SXM5)\nStandard attention\nFlashAttention-2\nTriton\ncuDNN\nFlashAttention-3\n(c) Forward, without causal mask, head dim 128\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n26\n31\n34\n35\n35\nOOM\n191\n260\n298\n319\n333\n335\n146\n273\n323\n353\n369\n378\n315\n410\n484\n518\n529\n539\n292\n423\n521\n579\n602\n616\nAttention forward speed, head dim 128 (H100 80GB SXM5)\nStandard attention\nFlashAttention-2\nTriton\ncuDNN\nFlashAttention-3\n(d) Forward, with causal mask, head dim 128\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n275\n313\n321\n323\n324\n326\n470\n546\n580\n581\n580\n581\n482\n627\n707\n736\n746\n756\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nFlashAttention-2\ncuDNN\nFlashAttention-3\n(e) Forward, without causal mask, head dim 256\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n208\n251\n278\n293\n297\n298\n308\n391\n450\n483\n497\n509\n286\n427\n537\n612\n628\n642\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nFlashAttention-2\ncuDNN\nFlashAttention-3\n(f) Forward, with causal mask, head dim 256\nFigure 5: Attention forward speed (FP16/BF16) on H100 GPU\n4.3\nNumerical Error Validation\nAs there has been interest in the numerical error [21] of FlashAttention, we compare FlashAttention-2,\nFlashAttention-3, and a standard implementation of\n[offset 6044:7750; next_offset=7750]\n[PDF page 2]\nin terms of how blocks of FP32 accumulator and FP8\noperand matrices are assumed to be laid out in memory. We use the techniques of block quantization and\nincoherent processing to mitigate the loss of accuracy that results from moving to FP8 precision.\nTo validate our method empirically, we benchmark FlashAttention-3 on the H100 SXM5 GPU over a range\nof parameters and show that (1) FP16 achieves 1.5-2.0× speedup over FlashAttention-2 in the forward pass\n(reaching up to 740 TFLOPs/s) and 1.5-1.75× in the backward pass, (2) FP8 achieves close to 1.2 PFLOPs/s, and\n(3) for large sequence length, FP16 outperforms and FP8 is competitive2 with a state-of-the-art implementation\nof attention from NVIDIA’s cuDNN library. We also validate that FP16 FlashAttention-3 yields the same\nnumerical error as FlashAttention-2 and is better than the standard attention implementation as intermediate\nresults (e.g., softmax rescaling) are kept in FP32. Moreover, FP8 FlashAttention-3 with block quantization and\nincoherent processing is 2.6× more accurate than standard attention with per-tensor quantization in cases with\noutlier features.\nWe open-source FlashAttention-3 with a permissive license3 and plan to integrate it with PyTorch and\nHugging Face libraries to benefit the largest number of researchers and developers.\n2\nBackground: Multi-Head Attention and GPU Characteristics\n2.1\nMulti-Head Attention\nLet Q, K, V ∈R𝑁×𝑑be the query, key and value input sequences associated to a single head, where 𝑁is the sequence\nlength and 𝑑is the head dimension. Then the attention output O is computed as:\nS = 𝛼QK⊤∈R𝑁×𝑁,\nP = softmax(S) ∈R𝑁×𝑁,\nO = PV ∈R𝑁×𝑑,\n1We describe our results in the context of NVIDIA’s Hopper archit"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 942,
+      "usage": {
+        "input_tokens": 21917,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.43
+    },
+    "read-01": {
+      "input_units": 4703,
+      "usage": {
+        "input_tokens": 22824,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 70,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.45
+    },
+    "read-02": {
+      "input_units": 9779,
+      "usage": {
+        "input_tokens": 24537,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.55
+    }
+  }
+}

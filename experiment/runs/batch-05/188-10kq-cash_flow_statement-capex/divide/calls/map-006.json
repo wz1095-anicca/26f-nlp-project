@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ec622e38e52d9ddd62da9a9d0648046253b95afbf6a710b48479a62f8ec479ae",
+  "seconds": 11.06,
+  "usage": {
+    "input_tokens": 24270,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 16–18 contain no cash flow statement or reported capex amounts. Page 16 shows intangible asset balances and amortization, which do not establish cash spent on capitalized assets. Page 17 gives future amortization estimates, which do not represent capex guidance."
+  },
+  "tool_actions": []
+}

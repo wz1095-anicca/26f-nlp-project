@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ef5934f79a036557e7e0a6f7be465e739a835c31c0762e9d0bb3e69d5f83e5bc",
+  "seconds": 2.64,
+  "usage": {
+    "input_tokens": 21911,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 32,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "Inspect the sole PDF page for the candidate’s full name and any title."
+  },
+  "tool_actions": []
+}

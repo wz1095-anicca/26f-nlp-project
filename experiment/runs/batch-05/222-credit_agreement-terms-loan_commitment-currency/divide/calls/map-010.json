@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0357b801008a9ab1878bfa8484ccf5cf9ac5f4efd4771064246f8e3b404435b8",
+  "seconds": 3.57,
+  "usage": {
+    "input_tokens": 23955,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is inferred from PDF page 25, which specifies payment in lawful money of the United States. PDF page 26, §2.10(b), ties each Revolving Loan Note amount to the applicable Lender’s Commitment but does not explicitly state the Commitment currency. No conflicting currency appears in the fragment."
+  },
+  "tool_actions": []
+}

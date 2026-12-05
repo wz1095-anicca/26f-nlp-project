@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3e779d6115703119f7387e4caf542adecf3df512758e25a82f1c154515b47b81",
+  "seconds": 8.48,
+  "usage": {
+    "input_tokens": 24070,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 265,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 26–27. Page 26 covers large language models (LLMs), decoder-only architecture, prefix decoder architecture, language model pre-training, autoregressive next-token prediction, task transfer without fine-tuning, prefix language modeling, denoising autoencoding (DAE), span corruption, Mixture-of-Denoisers (MoD or UL2 loss), and S-, R-, and X-denoisers. It names T5, GLM-130B, and PaLM 2 as model examples and introduces autoregressive decoding and greedy search. Pages 26–27 cover text generation, machine translation, text summarization, and open-ended generation. Page 27 covers sampling-based decoding, encoder-decoder models, beam search, length penalty (length normalization), token and n-gram repetition penalties, diverse beam search, temperature sampling, top-k sampling, top-p (nucleus) sampling, η-sampling, contrastive search, typical sampling, contrastive decoding, and DoLa. Practical examples include Transformers, OpenAI APIs, T5, GPT-3, and Alpaca. The Alpaca entry is cut off after top-k, so its settings are incomplete. The fragment does not provide an explicit author keyword list."
+  },
+  "tool_actions": []
+}

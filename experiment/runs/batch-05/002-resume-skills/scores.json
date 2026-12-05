@@ -1,0 +1,109 @@
+{
+  "case": "002-resume-skills",
+  "judge": "gpt-6.2-sol",
+  "field": "skills",
+  "gold_present": true,
+  "gold": null,
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.skills",
+      "normalized_path": "skills",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_null",
+      "gold_value": null,
+      "extracted_value": {
+        "RESEARCH AREAS": [
+          "Italian Renaissance and Baroque painting (15th-17th centuries)",
+          "Caravaggio and Caravaggism",
+          "Artistic patronage and collecting practices",
+          "Cultural exchange between Italy and Northern Europe",
+          "Gender and art in early modern Italy",
+          "Conservation and technical art history",
+          "Reception history and historiography of Italian art",
+          "Sacred and profane imagery in Counter-Reformation Rome"
+        ],
+        "LANGUAGES": [
+          "Italian (Native)",
+          "English (Fluent)",
+          "French (Fluent)",
+          "German (Reading proficiency)",
+          "Latin (Reading proficiency)"
+        ]
+      },
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.skills",
+      "normalized_path": "skills",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_null",
+      "gold_value": null,
+      "extracted_value": {
+        "LANGUAGES": [
+          "Italian (Native)",
+          "English (Fluent)",
+          "French (Fluent)",
+          "German (Reading proficiency)",
+          "Latin (Reading proficiency)"
+        ]
+      },
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.skills",
+      "normalized_path": "skills",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_null",
+      "gold_value": null,
+      "extracted_value": {
+        "RESEARCH AREAS": [
+          "Italian Renaissance and Baroque painting (15th-17th centuries)",
+          "Caravaggio and Caravaggism",
+          "Artistic patronage and collecting practices",
+          "Cultural exchange between Italy and Northern Europe",
+          "Gender and art in early modern Italy",
+          "Conservation and technical art history",
+          "Reception history and historiography of Italian art",
+          "Sacred and profane imagery in Counter-Reformation Rome"
+        ],
+        "LANGUAGES": [
+          "Italian (Native)",
+          "English (Fluent)",
+          "French (Fluent)",
+          "German (Reading proficiency)",
+          "Latin (Reading proficiency)"
+        ]
+      },
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "306339b0acaa2982b215c57a0174ffaa59e4678638b57f01510b995db9db8fdf",
+  "seconds": 3.81,
+  "usage": {
+    "input_tokens": 23914,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 10 mentions Revolving Commitment Fees and lists Term SOFR, SONIA, EURIBOR, and ABR Loans in a pricing provision. PDF page 12 begins defining a Borrowing as Loans of the same Type and currency. Neither passage specifies the currency of the loan commitment, so no ISO 4217 code can be determined from this fragment."
+  },
+  "tool_actions": []
+}

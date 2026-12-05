@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fcb9111afec7d0882cf353b1071e8a771d015c1473f8a3389aaeaaea9eaba20d",
+  "seconds": 9.72,
+  "usage": {
+    "input_tokens": 24920,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 352,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains bibliography entries. No explicit document keyword list appears. Candidate keywords inferred from the cited titles follow.\nPDF p. 125: Natural Yes/No Questions (Boolq), Commonsense Reasoning about Social Interactions (Socialiqa), Sentence Completion (Hellaswag), Adversarial Winograd Schema Challenge (Winogrande), Commonsense Causal Reasoning (Choice of Plausible Alternatives), Partially Ordered Script Generation (proscript), Procedural Text Comprehension and State Change Tracking, Explanation Graph Generation and Structured Commonsense Reasoning (Explagraphs), Natural Language Implications, Proofs, and Abduction (Proofwriter), Entailment Trees, Chain-of-Thought Reasoning.\nPDF pp. 125–126: Length Generalization in Large Language Models ([593] spans both pages).\nPDF p. 126: Arithmetic and Algebraic Word Problems (Mathqa, Mawps), Program Induction and Rationale Generation, Reading Comprehension and Discrete Reasoning (DROP), Mathematical Theorem Proving in Natural Language (Naturalproofs), Language Models of Isabelle Proofs (Lisa), Formal Olympiad-Level Mathematics (minif2f), Mathematical Autoformalization and Formal Proving (Proofnet), Large Language Model Hallucination Evaluation (Halueval), Social Bias in Masked Language Models (Crows-pairs), Gender Bias in Coreference Resolution, Toxicity in Language Models (Realtoxicityprompts), Household Activity Simulation and Benchmarking (Virtualhome, BEHAVIOR), Grounded Instructions for Everyday Tasks (ALFRED). The Alfworld citation [611] ends after 'Aligning', leaving its full topic uncertain."
+  },
+  "tool_actions": []
+}

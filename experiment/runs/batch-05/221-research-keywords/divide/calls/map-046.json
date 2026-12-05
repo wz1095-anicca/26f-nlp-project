@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c38edc6b57cd035190dbdcc1435ceac3df8f4154ece57fb43ab35cc22b9c401b",
+  "seconds": 6.18,
+  "usage": {
+    "input_tokens": 23844,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 202,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 72–73. Page 72: Large Language Models (LLMs), Information Retrieval (IR), Text Retrieval, Multimedia Retrieval, Recommender Systems, Personalized Recommendation, Zero-Shot Recommendation, Prompt Engineering, In-Context Learning, Instruction Tuning, Self-Instruct, Semantic Identifiers, Collaborative Semantics, User Intent Inference, Cold-Start Recommendation, Domain Transfer, Explainability. Pages 72–73: LLM-Enhanced Recommendation Models, Feature Encoding, Knowledge Distillation. Page 73: Recommendation Simulators, Autonomous AI Agents, User–Item Interactions, Inference Latency, Quantization, Long-Context Modeling, Multimodal Large Language Models (MLLMs), Vision–Language Alignment, Image–Text Pairs, Visual Instruction Tuning. The fragment begins and ends mid-discussion. No author-provided keyword list is visible, so these tags are inferred from the fragment."
+  },
+  "tool_actions": []
+}

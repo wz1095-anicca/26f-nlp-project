@@ -1,0 +1,37 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "70931f6fcae809c1937e2f8d484065e0988cd7f80502a30ba1367fb9ddeec55e",
+  "seconds": 16.63,
+  "usage": {
+    "input_tokens": 24733,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 337,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All 12 gold records have a unique predicted record with identical values in every field. The company, Infrastructure Solutions Group, and Client Solutions Group each match across FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1. Array order is ignored. The match score is 1.0.",
+    "matched_items": [
+      "Infrastructure Solutions Group FY2025 Q2 — 1284 million USD",
+      "Infrastructure Solutions Group FY2024 Q2 — 1049 million USD",
+      "Infrastructure Solutions Group FY2025 H1 — 2020 million USD",
+      "Infrastructure Solutions Group FY2024 H1 — 1789 million USD",
+      "Client Solutions Group FY2025 Q2 — 767 million USD",
+      "Client Solutions Group FY2024 Q2 — 969 million USD",
+      "Client Solutions Group FY2025 H1 — 1499 million USD",
+      "Client Solutions Group FY2024 H1 — 1861 million USD",
+      "Company FY2025 Q2 — 1342 million USD",
+      "Company FY2024 Q2 — 1165 million USD",
+      "Company FY2025 H1 — 2262 million USD",
+      "Company FY2024 H1 — 2234 million USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 12,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

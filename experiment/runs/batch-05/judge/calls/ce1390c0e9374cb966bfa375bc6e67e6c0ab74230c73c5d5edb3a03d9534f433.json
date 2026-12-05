@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ce1390c0e9374cb966bfa375bc6e67e6c0ab74230c73c5d5edb3a03d9534f433",
+  "seconds": 11.82,
+  "usage": {
+    "input_tokens": 22061,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.9,
+    "reasoning": "The prediction captures all permitted uses of Revolving Loan proceeds, including acquisition financing, and preserves the restriction to those uses. It omits the gold reference's separate requirement that Letters of Credit be issued only to support the same purposes. That omission is minor given the schema's focus on borrowed funds."
+  },
+  "tool_actions": []
+}

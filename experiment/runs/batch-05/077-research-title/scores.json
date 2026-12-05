@@ -1,0 +1,71 @@
+{
+  "case": "077-research-title",
+  "judge": "gpt-6.2-sol",
+  "field": "title",
+  "gold_present": true,
+  "gold": "A Survey of Dimensionality Reduction Techniques",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "A Survey of Dimensionality Reduction Techniques",
+      "extracted_value": "A survey of dimensionality reduction techniques",
+      "reasoning": "The prediction contains the full title with identical wording and differs only in capitalization.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b9d6b60cd03abd9b46b01cf95e424f97a9e1424e43c20a8328fcedfbf918f69e"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "A Survey of Dimensionality Reduction Techniques",
+      "extracted_value": "A survey of dimensionality reduction techniques",
+      "reasoning": "The prediction contains the full title with identical wording and differs only in capitalization.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b9d6b60cd03abd9b46b01cf95e424f97a9e1424e43c20a8328fcedfbf918f69e"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "A Survey of Dimensionality Reduction Techniques",
+      "extracted_value": "A survey of dimensionality reduction techniques",
+      "reasoning": "The prediction contains the full title with identical wording and differs only in capitalization.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b9d6b60cd03abd9b46b01cf95e424f97a9e1424e43c20a8328fcedfbf918f69e"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ceb10d57379f45a186f3695293d46cd1126bdd708883729bdca0cdbfb4277741",
+  "seconds": 14.16,
+  "usage": {
+    "input_tokens": 24336,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 204,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 27 provides consolidated total revenues and total costs of revenues. Gross profit is not explicitly reported. Derived actual company gross profit (revenue minus total costs of revenues, in $ millions, scale 1000000): three months ended December 31, 2024, 2305.9 (5048.4 − 2742.5); three months ended December 31, 2023, 2106.4 (4668.0 − 2561.6); six months ended December 31, 2024, 4504.9 (9881.1 − 5376.2); six months ended December 31, 2023, 4103.4 (9180.3 − 5076.9). The fragment uses the $ symbol without an explicit currency code and does not establish canonical fiscal-year or quarter labels. No segment gross profit or gross profit guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

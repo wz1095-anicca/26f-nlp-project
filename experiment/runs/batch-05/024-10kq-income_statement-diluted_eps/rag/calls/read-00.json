@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ec8a8244939c4bef13fc1f09278865e25a71e156f445e265bf5832b4bc9e687b",
+  "seconds": 3.02,
+  "usage": {
+    "input_tokens": 22581,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "diluted earnings per share diluted EPS net income per share",
+    "notes": ""
+  },
+  "tool_actions": []
+}

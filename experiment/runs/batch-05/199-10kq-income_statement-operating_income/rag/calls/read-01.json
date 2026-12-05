@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "90474e529630fcfeb850624a0b44baae367586cc84680e939bd5fe22edb30f06",
+  "seconds": 4.16,
+  "usage": {
+    "input_tokens": 24281,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"segment operating income\" \"Americas\" \"EMEA\" \"APJC\"",
+    "notes": "PDF p. 52 reports consolidated operating income in USD millions: FY2025 Q2 3,113, FY2024 Q2 3,096, FY2025 H1 5,471, FY2024 H1 7,372. Check for geographic segment amounts."
+  },
+  "tool_actions": []
+}

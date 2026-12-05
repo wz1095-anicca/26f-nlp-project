@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2abd38c61d29abcef093be97bc6fe97e336db203f6d5d7d3ede0f865e773702c",
+  "seconds": 11.17,
+  "usage": {
+    "input_tokens": 23609,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "swap swaps forward starting interest rate derivative notional outstanding",
+    "notes": "PDF p. 18 reports $1.0 billion aggregate notional for benchmark interest-rate hedges terminated in the quarter ended September 30, 2024, but does not specify whether they were swaps. PDF p. 37 excludes credit default swaps from the investment portfolio."
+  },
+  "tool_actions": []
+}

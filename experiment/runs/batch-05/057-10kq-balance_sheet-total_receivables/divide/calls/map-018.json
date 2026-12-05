@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c212213fd7cdada8442ceee82bfdc4b86b98a812394cd7f7e226cf1b3460fe29",
+  "seconds": 11.39,
+  "usage": {
+    "input_tokens": 24003,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 82,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 46–48 do not report a balance-sheet total receivables value. PDF page 48 mentions Flash Ventures notes receivable, but the $53 million for 2024 and $794 million for 2023 are combined net cash used for property, plant and equipment purchases and net activity in those notes. Neither figure is a receivables balance."
+  },
+  "tool_actions": []
+}

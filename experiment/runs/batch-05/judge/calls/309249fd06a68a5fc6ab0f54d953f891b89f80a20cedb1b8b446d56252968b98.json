@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "309249fd06a68a5fc6ab0f54d953f891b89f80a20cedb1b8b446d56252968b98",
+  "seconds": 13.26,
+  "usage": {
+    "input_tokens": 23636,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 169,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold record has exactly one predicted record with the same period and matching values in every field. FY2025 H1 matches because 19 and 19.0 are numerically equal. The different array order has no effect.",
+    "matched_items": [
+      "FY2025 Q2 (19.9%)",
+      "FY2025 H1 (19%)",
+      "FY2024 Q2 (-6.9%)",
+      "FY2024 H1 (-13.9%)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

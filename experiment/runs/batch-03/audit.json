@@ -1,0 +1,167 @@
+{
+  "swim-category": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 1810
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 2409,
+      "actions": {
+        "search": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 1887,
+      "groups_per_collapse_level": []
+    }
+  },
+  "swim-groups": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 3097
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 3620,
+      "actions": {
+        "read_offset": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 3174,
+      "groups_per_collapse_level": []
+    }
+  },
+  "wdc-assets": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 161341
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9980,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 27,
+      "peak": 10000,
+      "groups_per_collapse_level": [
+        2
+      ]
+    }
+  },
+  "wdc-eps": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 161321
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9979,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 27,
+      "peak": 10000,
+      "groups_per_collapse_level": [
+        2
+      ]
+    }
+  },
+  "fan-authors": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 126122
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 6421,
+      "actions": {
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 16,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "fan-keywords": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 125742
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 6033,
+      "actions": {
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 17,
+      "peak": 10000,
+      "groups_per_collapse_level": [
+        2
+      ]
+    }
+  },
+  "wdc-assets-rule": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 161629
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 7,
+      "peak": 9981,
+      "actions": {
+        "search": 3,
+        "read_page": 3
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 28,
+      "peak": 10000,
+      "groups_per_collapse_level": [
+        2
+      ]
+    }
+  }
+}

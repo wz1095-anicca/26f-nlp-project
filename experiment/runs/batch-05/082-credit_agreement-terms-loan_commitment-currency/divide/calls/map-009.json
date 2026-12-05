@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f26bede09ce3440a191c437fc55b5b3d1deb9ebc6b2a89e47340ecf964219936",
+  "seconds": 11.53,
+  "usage": {
+    "input_tokens": 24060,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is supported by PDF p. 47, §2.16(a), which expressly requires all payments under the agreement, including payments on Advances and Notes, to be made in U.S. dollars. The page headers on PDF pp. 44–46 identify the facility as a $2.5 billion 364-day credit agreement. The fragment does not show the commitment denomination clause itself."
+  },
+  "tool_actions": []
+}

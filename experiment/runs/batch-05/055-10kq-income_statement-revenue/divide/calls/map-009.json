@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2b5d5de78c27d93601f976b56f1ad3b1f7920cbd887f593a8a18180e36e42386",
+  "seconds": 15.03,
+  "usage": {
+    "input_tokens": 24529,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 243,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 25–26 report actual consolidated NIKE, Inc. revenue in USD millions (scale 1000000, segment_type company, segment_name NA): FY2025 Q2 12354, FY2024 Q2 13388, FY2025 H1 23943, FY2024 H1 26327. The three- and six-month periods ended November 30, 2024 and 2023, respectively. PDF p. 27 confirms the fiscal quarter labels and gives rounded equivalents of $12.4 billion and $13.4 billion. PDF p. 26 also reports NIKE Brand subtotal, Converse, and Corporate revenue in that same period order: NIKE Brand 11950, 12872, 23061, 25225; Converse 429, 519, 930, 1107; Corporate -25, -3, -48, -5. The company-level currency-neutral figures are percentage changes only, with declines of 9% for FY2025 Q2 and FY2025 H1. No separate currency-neutral revenue amounts or revenue guidance appear in this fragment."
+  },
+  "tool_actions": []
+}

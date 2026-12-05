@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ec1e09e7ce52a19a11f081e4133e5469e2b0a77347bef6312bef36682c46f49f",
+  "seconds": 4.93,
+  "usage": {
+    "input_tokens": 23935,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 36 refers to Note 11 of the Consolidated Financial Statements for long-term financing. Note 11 is outside the supplied fragment, so the consolidated long-term debt balance cannot be determined here. PDF p. 37 lists five-year revolving credit facilities of $2.25 billion and $3.5 billion maturing in June 2028 and June 2029, respectively, and reports no borrowings under the credit facilities through December 31, 2024. These amounts are credit commitments. Commercial paper and reverse repurchase agreements on pp. 36–37 are short-term funding."
+  },
+  "tool_actions": []
+}

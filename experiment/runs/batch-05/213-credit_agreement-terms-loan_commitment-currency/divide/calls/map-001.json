@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d3fcd14ef68f09b725293484024dce9099a0340473fe9d2d55e05d429b595aaa",
+  "seconds": 12.84,
+  "usage": {
+    "input_tokens": 22432,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 10 states that Aggregate Commitments at closing were $2,000,000,000 and uses Dollars as the reference currency for Alternative Currency Equivalents. USD is the likely commitment currency, although the fragment does not explicitly give the ISO code or define Dollars. PDF p. 11 caps the Alternative Currency Sublimit at the lesser of Aggregate Commitments and $1,000,000,000 and includes it within Aggregate Commitments. PDF pp. 10 and 14–15 distinguish alternative borrowing currencies from Dollars and specify that all Base Rate Loans are denominated in Dollars. No conflicting commitment currency appears in the fragment."
+  },
+  "tool_actions": []
+}

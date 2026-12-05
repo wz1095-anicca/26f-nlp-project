@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3556eab58e624ee8cce5da320eb2d00b2631546ac8c0a905614eafde33c5566c",
+  "seconds": 3.81,
+  "usage": {
+    "input_tokens": 23963,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 71,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Total Commitment\" \"means\" initial aggregate Schedule I",
+    "notes": "PDF pp. 18 and 20, §§2.01 and 2.03: revolving loans are capped by Total Commitment, and term loans convert outstanding revolving loans without adding borrowing capacity. Need the stated commitment amount."
+  },
+  "tool_actions": []
+}

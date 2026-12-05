@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "469fdd3ebc29ad1d49748d1a9c9bb90bb0b017fd25c26b89af053cd7328894f4",
+  "seconds": 10.98,
+  "usage": {
+    "input_tokens": 22575,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "consolidated statements of income net income net loss years ended in millions",
+    "notes": ""
+  },
+  "tool_actions": []
+}

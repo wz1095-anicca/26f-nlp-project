@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "80860d7074e4db672b09d9181f6de1ae72287b69dd44779bb3059e161e5b88a8",
+  "seconds": 10.11,
+  "usage": {
+    "input_tokens": 20226,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      "English (Native)",
+      "French (Fluent)",
+      "Italian (Professional working proficiency)"
+    ]
+  },
+  "tool_actions": []
+}

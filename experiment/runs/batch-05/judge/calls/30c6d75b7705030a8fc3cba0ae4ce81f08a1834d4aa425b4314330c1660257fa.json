@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30c6d75b7705030a8fc3cba0ae4ce81f08a1834d4aa425b4314330c1660257fa",
+  "seconds": 12.93,
+  "usage": {
+    "input_tokens": 22852,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predicted names match their gold counterparts. The Merrill Lynch and HSBC entries differ only in capitalization, with identical wording and punctuation. Each gold item has one matching prediction.",
+    "matched_items": [
+      "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+      "HSBC SECURITIES (USA) INC."
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

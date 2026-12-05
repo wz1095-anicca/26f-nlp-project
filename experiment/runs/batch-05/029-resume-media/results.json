@@ -1,0 +1,41 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "Campaign featured in Marketing Innovation Magazine as industry best practice, 2021"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 5153,
+    "usage": {
+      "input_tokens": 22732,
+      "cached_input_tokens": 19328,
+      "output_tokens": 23
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "Campaign featured in Marketing Innovation Magazine as an industry best practice in 2021 (PDF page 3)."
+    ],
+    "completed_calls": 2,
+    "max_input_units": 5946,
+    "usage": {
+      "input_tokens": 43202,
+      "cached_input_tokens": 36864,
+      "output_tokens": 70
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "Marketing Innovation Magazine featured the campaign as an industry best practice in 2021."
+    ],
+    "completed_calls": 2,
+    "max_input_units": 5230,
+    "usage": {
+      "input_tokens": 44607,
+      "cached_input_tokens": 38656,
+      "output_tokens": 68
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9451cdcff93d66b079b2bcd8bcc5d70b490a2e58e1c498087bfde78d51a4d196",
+  "seconds": 3.63,
+  "usage": {
+    "input_tokens": 22582,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 18,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "interest expense",
+    "notes": ""
+  },
+  "tool_actions": []
+}

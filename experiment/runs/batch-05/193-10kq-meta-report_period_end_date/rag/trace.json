@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:2562; next_offset=2562]\n[PDF page 1]\nUNITED STATES\nSECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 10-Q\n(Mark One)\n☑ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934\nFOR THE QUARTERLY PERIOD ENDED NOVEMBER 30, 2024\nOR\n☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(D) OF THE SECURITIES EXCHANGE ACT OF 1934\nFOR THE TRANSITION PERIOD FROM                         TO                         .\nCommission File No. 1-10635\nNIKE, Inc.\n(Exact name of Registrant as specified in its charter)\nOregon\n93-0584541\n(State or other jurisdiction of incorporation or organization)\n(I.R.S. Employer Identification No.)\nOne Bowerman Drive, Beaverton, Oregon 97005-6453\n(Address of principal executive offices and zip code)\n(503) 671-6453\n(Registrant's telephone number, including area code)\nSECURITIES REGISTERED PURSUANT TO SECTION 12(B) OF THE ACT:\nClass B Common Stock\nNKE\nNew York Stock Exchange\n(Title of each class)\n(Trading symbol)\n(Name of each exchange on which registered)\nIndicate by check mark:\nYes\nNo\n• whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for\nsuch shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days.\nþ\n☐\n• whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this\nchapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files).\nþ\n☐\n• whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of \"large accelerated filer,\" \"accelerated\nfiler,\" \"smaller reporting company,\" and \"emerging growth company\" in Rule 12b-2 of the Exchange Act.\nLarge accelerated filer\nþ\nAccelerated filer ☐\nNon-accelerated filer ☐\nSmaller reporting company ☐\nEmerging growth company\n☐\n• if an emerging growth company, if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting\nstandards provided pursuant to Section 13(a) of the Exchange Act.\n☐\n• whether the registrant is a shell company (as defined in Rule 12b-2 of the Act).\n☐\nþ\nAs of December 27, 2024, the number of shares of the Registrant's Common Stock outstanding were:\nClass A\n297,887,752 \nClass B\n1,181,239,135 \n1,479,126,887 \n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 979,
+      "usage": {
+        "input_tokens": 21925,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 27,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.56
+    },
+    "read-01": {
+      "input_units": 3664,
+      "usage": {
+        "input_tokens": 22620,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 14,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.33
+    }
+  }
+}

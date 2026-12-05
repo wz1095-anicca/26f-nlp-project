@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "72385547860fd384d407c0493f52f1bdc2e1324ffcdad17936db7f30c617ec92",
+  "seconds": 4.58,
+  "usage": {
+    "input_tokens": 23883,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 56 identifies the quarter ended December 27, 2024 as FY2025 Q2. The Interest Rate Risk disclosure states that a one-percentage-point increase in the variable interest rate on the $2.5 billion outstanding Term Loan A-2 would increase annual interest expense by USD 25 million. This hypothetical sensitivity is neither actual interest expense nor guidance. PDF pp. 54–57 provide no extractable income-statement interest expense value."
+  },
+  "tool_actions": []
+}

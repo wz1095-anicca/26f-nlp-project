@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "02599dfb37a5937661c2e3c953f1f50e73124274930330d70372724c607623ab",
+  "seconds": 13.73,
+  "usage": {
+    "input_tokens": 24159,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 196,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 14 provides consolidated current asset components in USD millions (scale 1000000) as of December 31, 2024 and June 30, 2024, respectively. Cash and cash equivalents were 2,216.4 and 2,913.4. Short-term corporate marketable securities, included within Other current assets, were shown as a dash and 384.0. The company classifies all funds held for clients as a current asset, totaling 47,407.7 and 37,996.1, because the funds are held solely to satisfy current client funds obligations. Those totals already include restricted long-term marketable securities of 26,212.0 and 25,285.4. Client funds obligations are current liabilities. Total consolidated current assets are neither reported nor determinable from this fragment. PDF pp. 15–16 provide no additional current assets total."
+  },
+  "tool_actions": []
+}

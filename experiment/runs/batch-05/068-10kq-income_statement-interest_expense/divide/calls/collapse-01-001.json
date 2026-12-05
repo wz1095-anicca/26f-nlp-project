@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c1ef769a9086db19c4823ac907c65572e4bfcbdb6da5485b31ab209284d14233",
+  "seconds": 7.11,
+  "usage": {
+    "input_tokens": 23346,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 242,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 65, “Interest and Other, Net,” reports consolidated actual interest expense in USD millions (scale 1000000, segment_type company, segment_name NA): FY2025 Q2 -387, FY2024 Q2 -352, FY2025 H1 -730, and FY2024 H1 -757. Preserve the negative signs shown by parentheses. Q2 and H1 are the three and six months ended August 2, 2024 for FY2025 and August 4, 2023 for FY2024 (pp. 60–61, 65, 73). PDF p. 76, footnote (d), separately reports USD 1,585 million of FY2025 H1 interest expense on intercompany loan payables within the combined Obligor Group’s USD (2,085) million “Interest and other, net.” The footnote figure is specific to the Obligor Group and should be excluded from the consolidated extraction. PDF p. 72 discusses potential fluctuations in variable-rate debt interest expense without numerical guidance. The other cited pages provide no additional extractable interest expense amounts."
+  },
+  "tool_actions": []
+}

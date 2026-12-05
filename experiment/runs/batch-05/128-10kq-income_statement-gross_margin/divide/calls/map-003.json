@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "197763c4d6a5ccf1d6888ad07358af381fd1e589413dbf44662750935228d68e",
+  "seconds": 13.52,
+  "usage": {
+    "input_tokens": 24249,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No gross margin, gross profit, or cost of revenue is provided on PDF pages 8–12, so company and segment gross margins cannot be calculated from this fragment. PDF page 9 reports total segment revenues of 9,180.3 for the six months ended December 31, 2023, including 1,947.5 in PEO benefits pass-throughs explicitly described as zero-margin. That description applies only to the pass-through revenue line. PDF page 8 shows a total segment revenue figure of 9,881.1, but its reporting period is cropped out."
+  },
+  "tool_actions": []
+}

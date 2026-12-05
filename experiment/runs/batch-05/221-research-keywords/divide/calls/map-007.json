@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ad071866a100a3f5f5e4e76b15c14ebbd7fe2f036dc4e9fc55533929f5201593",
+  "seconds": 14.16,
+  "usage": {
+    "input_tokens": 24394,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 195,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No explicit keyword list appears in the fragment. Candidate keywords by PDF page: pp. 11–12 — Large Language Models (LLMs), Open-Source LLMs, Conversational Models, Long-Context Models, Bilingual and Multilingual LLMs, GLM-4-9B, Baichuan-2. p. 12 — LLaMA Model Family, Continual Pre-training, Instruction Tuning, Parameter-Efficient Fine-Tuning, Full-Parameter Fine-Tuning, LoRA, RLHF, Multimodal Models. pp. 12–13 — Public LLM APIs, GPT Series, Codex. p. 13 — Pre-training Corpora, Web Data, Data Cleaning and Deduplication, Common Crawl, C4, RedPajama-Data, RefinedWeb. These candidates reflect the fragment’s topics. The document’s official keywords remain unknown."
+  },
+  "tool_actions": []
+}

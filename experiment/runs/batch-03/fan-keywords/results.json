@@ -1,0 +1,56 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "Retrieval-Augmented Generation (RAG)",
+      "Large Language Model (LLM)",
+      "Pre-training",
+      "Fine-tuning",
+      "In-context Learning",
+      "Prompting"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 125742,
+    "usage": {
+      "input_tokens": 53910,
+      "cached_input_tokens": 19328,
+      "output_tokens": 40
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "Retrieval-Augmented Generation (RAG)",
+      "Large Language Model (LLM)",
+      "Pre-training",
+      "Fine-tuning",
+      "In-context Learning",
+      "Prompting"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 6033,
+    "usage": {
+      "input_tokens": 45015,
+      "cached_input_tokens": 33024,
+      "output_tokens": 70
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "Retrieval-Augmented Generation (RAG)",
+      "Large Language Model (LLM)",
+      "Pre-training",
+      "Fine-tuning",
+      "In-context Learning",
+      "Prompting"
+    ],
+    "completed_calls": 17,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 401550,
+      "cached_input_tokens": 309888,
+      "output_tokens": 2684
+    }
+  }
+}

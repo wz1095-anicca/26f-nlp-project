@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cda81fd4c29174df92c643b23453ecd2d15d2cc882f26c54878a6a1e71851fa6",
+  "seconds": 5.04,
+  "usage": {
+    "input_tokens": 23909,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 58,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 50, Section 5.02, refers to a Lender’s Commitment but gives no amount or currency. PDF pages 48–49 provide no commitment currency evidence. No ISO 4217 code can be determined from this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0d76860f4e9b98540126a6185965abcc32987041851a4a3cb8968673e0cc67fe",
+  "seconds": 11.92,
+  "usage": {
+    "input_tokens": 23901,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 26 describes ADP's debt obligations as modest and discusses its financial condition as of December 31, 2024. The fragment provides no total debt figure or short-term and long-term debt balances from which to calculate it. PDF page 25 identifies June 30, 2024 as the fiscal 2024 year-end, and page 26 identifies the quarter ended December 31, 2024 as the second quarter, supporting the period label FY2025 Q2."
+  },
+  "tool_actions": []
+}

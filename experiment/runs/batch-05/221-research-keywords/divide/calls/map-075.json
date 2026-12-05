@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c0bfd85213a88f827fb49d40c8cc016fc88cd4cbbc3106e27b7a62b430984d0a",
+  "seconds": 9.0,
+  "usage": {
+    "input_tokens": 25406,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 346,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 115–117 contain bibliography entries. The following candidate keywords are inferred from reference titles. No explicit keyword list appears in the fragment.\nPDF p. 115: Language models trained on synthetic data (opening title clipped), AlpacaFarm, learning from human feedback, massive multitask language understanding, BIG-Bench, chain-of-thought reasoning, language agent alignment.\nPDF p. 116: Fine-tuning from human preferences, language model alignment, red teaming language models, verified quotes, Constitutional AI, harmlessness, reinforcement learning from human feedback (RLHF), AI feedback (RLAIF), PPO, reward-ranked fine-tuning (RAFT), process- and outcome-based feedback, step-by-step verification, APPS coding benchmark, language model critics (Shepherd), process supervision, step-level reward models, fine-grained reinforcement learning, reverse curriculum reinforcement learning, mathematical reasoning (WizardMath), deep learning and tree search, Go, alignment with human values through text edits. References [366] and [372] cite the same alignment paper.\nPDF p. 117: Controllable text generation, reinforced unlearning (QUARK, reference starts on p. 116), training with language feedback, fine-grained quality signals, socially situated AI, learning from human interaction, Chain of Hindsight, direct preference optimization (DPO) and its limitations, learned reference models, prospect theoretic optimization (KTO), reference-free rewards (SimPO), sDPO, response ranking (RRHF), sequence likelihood calibration with human feedback (SLiC-HF), robust preference optimization, reward model distillation. Reference [400] is clipped at the end."
+  },
+  "tool_actions": []
+}

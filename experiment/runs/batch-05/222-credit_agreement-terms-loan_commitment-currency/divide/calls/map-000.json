@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2f1846f80ce33a7947bfac5db8b6dbb3fbcbd49e66d613562824480d72884edb",
+  "seconds": 11.86,
+  "usage": {
+    "input_tokens": 24611,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 90,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 1–5 do not state the loan commitment currency. PDF page 2 lists Section 2.06, “Increases in Total Commitment, Commitment Reductions, Etc,” on agreement page 27, outside the supplied fragment. PDF page 5 mentions a “Euro-Dollar Lending Office” for LIBOR Loans and Portions, but this specifies a lending office and does not establish the commitment currency."
+  },
+  "tool_actions": []
+}

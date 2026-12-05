@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "40cac2ddc3417ec3e07fe042e65e1846839bdb16b28553f2fdc962138f1a1302",
+  "seconds": 16.03,
+  "usage": {
+    "input_tokens": 22810,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 313,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      "ABN Amro Bank, N.V.",
+      "Australia and New Zealand Banking Group Limited",
+      "Banco Bilbao Vizcaya Argentaria",
+      "Bank One, NA",
+      "Bank of America, N.A.",
+      "The Bank of Tokyo-Mitsubishi, Ltd.",
+      "Barclays Bank PLC",
+      "Bayerische Landesbank, Cayman Island Branch",
+      "BMO Nesbitt Burns Financing, Inc.",
+      "BNP Paribas",
+      "Citibank, N.A.",
+      "Credit Lyonnais New York Branch",
+      "Credit Suisse First Boston, acting through its Cayman Islands Branch",
+      "Deutsche Bank AG New York Branch",
+      "JPMorgan Chase Bank",
+      "KBC Bank, N.V.",
+      "Keybank National Association",
+      "Lloyds TSB Bank Plc",
+      "Merrill Lynch Bank USA",
+      "Mizuho Corporate Bank, Ltd.",
+      "Morgan Stanley Bank",
+      "The Northern Trust Company",
+      "PNC Bank, National Association",
+      "The Royal Bank of Scotland PLC",
+      "SANPAOLO IMI S.p.a.",
+      "Societe Generale",
+      "Standard Chartered Bank",
+      "Sumitomo Mitsui Banking Corporation",
+      "UBS Loan Finance LLC",
+      "U.S. Bank National Association",
+      "Wachovia Bank, National Association",
+      "Westpac Banking Corporation",
+      "William Street Commitment Corporation"
+    ]
+  },
+  "tool_actions": []
+}

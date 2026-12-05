@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4c81489aa43ab236df69f57692690635a2ef5a6d74dd71d938f2ae099a300033",
+  "seconds": 2.66,
+  "usage": {
+    "input_tokens": 22254,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 18,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "0",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "694660e3f2c99333aeecfb8c63221413cda483d454f3e3ad73ebce4509d65590",
+  "seconds": 3.18,
+  "usage": {
+    "input_tokens": 21969,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 39,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Figure 1: Figure 17:",
+    "notes": "Locate the printed captions for Figures 1 and 17, including appendix pages."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6b12a429c19cf2a18997cbd1d4d068c552a319c80c8455a74fa1ef7de7bf5ed6",
+  "seconds": 11.87,
+  "usage": {
+    "input_tokens": 24010,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No notional value of option contracts is reported in PDF pp. 50–52. Page 51 references a later discussion of foreign exchange contracts but gives no contract types or notionals. Page 52 reports $1.60 billion in aggregate principal for convertible senior notes and an initial conversion price of approximately $52.20 per share. These are debt terms."
+  },
+  "tool_actions": []
+}

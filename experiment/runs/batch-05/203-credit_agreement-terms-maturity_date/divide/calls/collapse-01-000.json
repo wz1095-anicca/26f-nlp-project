@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "530d6b64840ca6e62bb3941df459eb089544a809d7bebdf3d3bd0c4480d55eaf",
+  "seconds": 16.42,
+  "usage": {
+    "input_tokens": 24013,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 287,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The Credit Agreement is dated 2000-08-09 (PDF pp. 1, 4). The Revolving Loan Maturity Date is 364 days after that date, giving a base maturity of 2001-08-08 (PDF p. 16). The Term Loan Maturity Date is two years after the applicable Revolving Loan Maturity Date, giving 2003-08-08 if the loans are converted and the revolving maturity is unextended (PDF p. 16). Revolving principal is due at revolving maturity unless all outstanding Revolving Loans convert under §2.03. Conversion occurs on that date if requested and the conditions are met (PDF pp. 19–21). Term Loan principal is due in full at term maturity, and accrued interest on all Loans is due at the applicable Maturity (PDF pp. 13, 21, 23). Under §2.02, a consented extension adds 364 days to the existing revolving maturity. Amounts owed to nonconsenting Lenders remain due on the existing date, subject to replacement (PDF pp. 19–20). Payments due on a non-Business Day move to the next Business Day (PDF pp. 25–26). The supplied evidence confirms neither an actual extension nor a conversion, so it does not establish a single unconditional final repayment date."
+  },
+  "tool_actions": []
+}

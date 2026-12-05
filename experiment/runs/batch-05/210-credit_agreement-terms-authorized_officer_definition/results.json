@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "The Borrower’s chief executive officer, chief financial officer, or any other appointed officer whom the Borrower designates in writing from time to time.",
+    "completed_calls": 1,
+    "max_input_units": 467059,
+    "usage": {
+      "input_tokens": 128275,
+      "cached_input_tokens": 19328,
+      "output_tokens": 38
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "The Borrower’s chief executive officer, chief financial officer, or any other appointed officer the Borrower designates in writing from time to time.",
+    "completed_calls": 2,
+    "max_input_units": 9978,
+    "usage": {
+      "input_tokens": 45797,
+      "cached_input_tokens": 38656,
+      "output_tokens": 70
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Under § 1.01, the Borrower’s Authorized Representative is its chief executive officer, chief financial officer, or another appointed officer the Borrower designates in writing from time to time. The Administrative Agent and Lenders may conclusively presume that documents and certificates signed by an Authorized Representative and delivered under the Financing Documents were duly authorized. Richard Palmer executed this agreement for the Borrower as President. The supplied evidence establishes no separate Authorized Officer definition or general authority to make binding decisions.",
+    "completed_calls": 54,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 1279448,
+      "cached_input_tokens": 1029376,
+      "output_tokens": 4688
+    }
+  }
+}

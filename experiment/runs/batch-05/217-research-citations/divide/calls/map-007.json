@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7229cef8a92233efef6100fa22f2ea3e1d516d5fc6f8eef45e99b5e2ab2bf2f6",
+  "seconds": 19.67,
+  "usage": {
+    "input_tokens": 22788,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 480,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains in-text citation labels but no bibliography entries with full titles, authors, or publication details. PDF p. 11 has no numbered citations. PDF p. 12: [144] JEC-QA, [145] MedQA, [57] LLaMA, [146] Stanford Alpaca, [147] self-instruct, [148] Alpaca-LoRA, [149] LoRA, [150] Koala, [151] BELLE, [152] Vicuna, [153] ShareGPT, [154] LLaVA, [155] MiniGPT-4, [156] InstructBLIP, [157] PandaGPT. The GPT-series API paragraph cites [46], [55], [66], and [105] together. PDF p. 13 identifies [55] with GPT-3 and [105] with Codex. This fragment does not individually identify [46] or [66]. Fig. 5 on p. 12 names additional models without individual citation numbers. PDF p. 13, Table 2: [158] BookCorpus, [159] Gutenberg, [82] C4, [160] CC-Stories-R, [27] CC-NEWS, [161] REALNEWs, [162] OpenWebText, [163] Pushift.io (as printed), [164] Wikipedia, [165] BigQuery, [166] the Pile, [167] ROOTS. PDF p. 13, prose: [168] CommonCrawl, [169] CC-Net, [170] RedPajama-Data, [82] T5, [68] LaMDA, [64] Gopher, [89] UL2, [83] mT5, [171] RefinedWeb, [26] WebText. Reference [82] appears alongside both C4 and T5 and should be reconciled as a single numbered entry when the bibliography is available. PDF p. 13 also gives separate web footnotes 19 (https://platform.openai.com/docs/api-reference/introduction) and 20 (https://platform.openai.com/docs/models/overview). Footnote 21 is marked after the mention of C4 variants, but its text is absent from the fragment."
+  },
+  "tool_actions": []
+}

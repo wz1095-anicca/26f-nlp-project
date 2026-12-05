@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7dd52c6f11d619d8681930860cfb4c8c1e86e3c6c2df48cf991bb44437a61cb0",
+  "seconds": 7.06,
+  "usage": {
+    "input_tokens": 23657,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 176,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold item has exactly one prediction that matches every field. Diluted EPS matches for FY2025 Q2 (2.35 USD), FY2025 H1 (4.69 USD), FY2024 Q2 (2.13 USD), and FY2024 H1 (4.20 USD). The arrays are unordered, so the difference in item order does not affect matching.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 Q2",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9afcc31d7fb73f332ffd1ac86a1a6a4241b6e2ff1a0bedc209ccc502beae55f8",
+  "seconds": 13.55,
+  "usage": {
+    "input_tokens": 24000,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 162,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 8 reports financing cash flows in two columns: short-term borrowing proceeds of 6,876 and 2,000 and repayments of (6,876) and (2,000), respectively. These flows do not establish the period-end short-term debt balance, including any current portion of long-term debt. The column headings and scale are absent from the fragment. PDF p. 9 identifies McKesson Corporation, states that its fiscal year runs April 1 through March 31, and references interim periods ended September 30, 2024 and 2023, corresponding to FY2025 Q2 and FY2024 Q2 balance-sheet dates. No short-term debt balance is shown on PDF pp. 8–10."
+  },
+  "tool_actions": []
+}

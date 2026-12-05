@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a3a1fdbf7482d46b1ab8c3c39a36e4fe6a08572ed0e875e0939285c11b11830a",
+  "seconds": 14.13,
+  "usage": {
+    "input_tokens": 24211,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 198,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 14 (printed page 12), Note 6, reports actual company-level basic earnings per common share of 0.78 for the three months ended November 30, 2024, 1.04 for the three months ended November 30, 2023, 1.48 for the six months ended November 30, 2024, and 1.99 for the six months ended November 30, 2023. Unit USD, scale 1, segment_type company, segment_name NA. The table explicitly excludes per-share data from its millions scale. PDF page 15 shows May 31, 2024 as a comparative balance-sheet date, consistent with an inferred May fiscal year-end and canonical labels FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. Those fiscal labels are not explicit in the fragment."
+  },
+  "tool_actions": []
+}

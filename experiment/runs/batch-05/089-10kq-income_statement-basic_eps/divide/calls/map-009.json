@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3c71249d25ecba93d006f67e5636def94f6233d9b1ed8a8136147b8e63d0e67a",
+  "seconds": 5.2,
+  "usage": {
+    "input_tokens": 24183,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Basic EPS is not reported in the supplied fragment (PDF pp. 25–27). PDF p. 26 (printed p. 24) reports only diluted earnings per common share: $0.78 and $1.03 for the three months ended November 30, 2024 and 2023, respectively, and $1.48 and $1.97 for the corresponding six-month periods. Do not extract these as basic EPS. PDF p. 27 identifies the quarterly periods as FY2025 Q2 and FY2024 Q2, respectively. The corresponding six-month periods are FY2025 H1 and FY2024 H1. No weighted-average basic share counts are shown."
+  },
+  "tool_actions": []
+}

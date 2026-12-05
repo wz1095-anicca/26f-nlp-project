@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "17a61e956a55367c8ad7cee520d1c28565e0171e1acb0b0ace0bae34975ddfc4",
+  "seconds": 7.08,
+  "usage": {
+    "input_tokens": 23928,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 239,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 37–38 contain 12 distinct citation numbers. Named references are GPT-4 [46] (p. 38), Gopher [64] (p. 38), InstructGPT [66] (pp. 37–38), WebGPT [81] (p. 37), Sparrow [116] (pp. 37–38), Proximal Policy Optimization (PPO) [128] (p. 38), and GopherCite [368] (named on p. 38 and cited on p. 37 for 'super raters'). References without names in the fragment are [79] (p. 38, RLHF), [364] (p. 37, difficulty defining and measuring user intent), [365] (pp. 37–38, human annotation, researcher–labeler mismatch, early feedback ranking, and RLHF), [366] (p. 37, helpfulness, honesty, and harmlessness), and [367] (p. 37, red teaming). No bibliography entries are included, so exact titles and authors are unverified."
+  },
+  "tool_actions": []
+}

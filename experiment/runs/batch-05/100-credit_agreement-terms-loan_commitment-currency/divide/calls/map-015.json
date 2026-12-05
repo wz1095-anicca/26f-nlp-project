@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "886aeb195874da338c1708d61d29963e55e3167450f901f7fecd32dafa888f57",
+  "seconds": 4.63,
+  "usage": {
+    "input_tokens": 24022,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is supported as the Revolving Commitment currency. PDF p. 42, §2.06(b), expresses commitment reductions in US$1,000,000 increments with a US$5,000,000 minimum (or the remaining Commitments if lower). PDF p. 44, §2.09(a), requires the Revolving Commitment Fee to be paid in US Dollars. The fragment does not expressly state the denomination of the total commitment. PDF p. 44, §2.08(c), also refers to borrowings denominated in Alternative Currencies."
+  },
+  "tool_actions": []
+}

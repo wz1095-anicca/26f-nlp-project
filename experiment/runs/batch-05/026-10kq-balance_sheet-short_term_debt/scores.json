@@ -1,0 +1,294 @@
+{
+  "case": "026-10kq-balance_sheet-short_term_debt",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.short_term_debt",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 150
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 1750
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.short_term_debt",
+      "normalized_path": "short_term_debt",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 150
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1750
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 150
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1750
+        }
+      ],
+      "reasoning": "Both short-term debt records match field for field. FY2025 Q2 is USD 150 million and FY2024 is USD 1,750 million. Both records also agree on metric type, segment type, and segment name.",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 150
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 1750
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "97fdd8cf693f69ec624a4e0de2c161d518673988c094b1a4fb5b45007f5bc6ee"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.short_term_debt",
+      "normalized_path": "short_term_debt",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 150
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1750
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 150,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1750,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All seven fields match exactly for both records. FY2025 Q2 reports USD 150 million and FY2024 reports USD 1,750 million in actual company-level short-term debt. No gold records were missed, and there ...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 150
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 1750
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "c89e203f10998abb3982a916cee08ef24e9f93f9653241eaf7b800c2b1a0dae9"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.short_term_debt",
+      "normalized_path": "short_term_debt",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 150
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1750
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 150
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1750
+        }
+      ],
+      "reasoning": "Both short-term debt records match field for field. FY2025 Q2 is USD 150 million and FY2024 is USD 1,750 million. Both records also agree on metric type, segment type, and segment name.",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 150
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 1750
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "97fdd8cf693f69ec624a4e0de2c161d518673988c094b1a4fb5b45007f5bc6ee"
+      ]
+    }
+  }
+}

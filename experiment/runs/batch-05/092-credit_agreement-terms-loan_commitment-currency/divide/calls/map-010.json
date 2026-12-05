@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b3865e2993f15c174e7fad471f840dab892275d4353c31cb43d95d006af4c46c",
+  "seconds": 12.11,
+  "usage": {
+    "input_tokens": 24059,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 28–30 discuss currencies of Advances but do not specify the loan commitment currency or its ISO 4217 code. PDF p. 29 expressly identifies Dollars and Sterling as denominations for RFR Advances. PDF pp. 28–29 also list EURIBOR and TIBOR Advance types without expressly naming their denominations. PDF p. 30 distinguishes Advances denominated in Dollars from Advances denominated in Foreign Currencies for benchmark fallback purposes. These provisions establish that Advances can be denominated in multiple currencies and do not resolve the commitment denomination."
+  },
+  "tool_actions": []
+}

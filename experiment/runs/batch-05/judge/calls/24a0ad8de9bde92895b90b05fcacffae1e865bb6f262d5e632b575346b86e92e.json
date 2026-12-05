@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "24a0ad8de9bde92895b90b05fcacffae1e865bb6f262d5e632b575346b86e92e",
+  "seconds": 10.91,
+  "usage": {
+    "input_tokens": 23586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 434,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both H1 predictions agree with their corresponding gold entries on every field except value. FY2025 H1 predicts -652 instead of 652, and FY2024 H1 predicts -545 instead of 545. No rule permits ignoring the sign, so both pairs fail. The predictions also omit all three Q2 gold entries, including the FY2025 Q2 entry with a null value.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 652
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 545
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 314
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 268
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -652
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -545
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 5,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

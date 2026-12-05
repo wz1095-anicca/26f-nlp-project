@@ -1,0 +1,877 @@
+[
+  {
+    "id": "S1",
+    "field": "event_details.category",
+    "pdf": "../../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table3.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/sport/swimming/swimming-schema.json",
+    "answers": {
+      "A": {
+        "answer": "Breaststroke"
+      },
+      "B": {
+        "answer": "Breaststroke"
+      },
+      "C": {
+        "answer": "Breaststroke"
+      }
+    }
+  },
+  {
+    "id": "S2",
+    "field": "age_groups",
+    "pdf": "../../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table3.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/sport/swimming/swimming-schema.json",
+    "answers": {
+      "A": {
+        "answer": [
+          {
+            "age_group": "95-99",
+            "results": [
+              {
+                "rank": 1,
+                "time": "1:29.46",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kazuo YASUIKE",
+                  "country": "JPN",
+                  "year_birth": 1928,
+                  "team": "OISO MSC"
+                }
+              }
+            ]
+          },
+          {
+            "age_group": "90-94",
+            "results": [
+              {
+                "rank": 1,
+                "time": "1:09.12",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Yoichiro ARAI",
+                  "country": "JPN",
+                  "year_birth": 1931,
+                  "team": "BIG S SENDAIIZUMI"
+                }
+              },
+              {
+                "rank": 2,
+                "time": "1:16.36",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kiyoshi FUJII",
+                  "country": "JPN",
+                  "year_birth": 1931,
+                  "team": "RED SHAKE"
+                }
+              }
+            ]
+          },
+          {
+            "age_group": "85-89",
+            "results": [
+              {
+                "rank": 1,
+                "time": "45.42",
+                "records": [
+                  "WR",
+                  "CR"
+                ],
+                "athlete_details": {
+                  "athlete": "Tony GOODWIN",
+                  "country": "AUS",
+                  "year_birth": 1937,
+                  "team": "Manly Masters Swimming Club"
+                }
+              },
+              {
+                "rank": 2,
+                "time": "50.85",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Hirofumi HOSOTANI",
+                  "country": "JPN",
+                  "year_birth": 1935,
+                  "team": "UP SIDE"
+                }
+              },
+              {
+                "rank": 3,
+                "time": "55.88",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Yoshikatsu OSHIKAWA",
+                  "country": "JPN",
+                  "year_birth": 1934,
+                  "team": "RN MIYAZAKI"
+                }
+              },
+              {
+                "rank": 4,
+                "time": "1:00.78",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Shigeru INOUE",
+                  "country": "JPN",
+                  "year_birth": 1936,
+                  "team": "HIROSHIMA SEIFU SHINTO"
+                }
+              },
+              {
+                "rank": 5,
+                "time": "1:08.78",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Lieh Yung CHI",
+                  "country": "HKG",
+                  "year_birth": 1934,
+                  "team": "Sword Fish Club"
+                }
+              },
+              {
+                "rank": 6,
+                "time": "1:13.97",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Iuliu Eugen Lehel FOLLERT",
+                  "country": "ROU",
+                  "year_birth": 1938,
+                  "team": "Tribeach Brasov"
+                }
+              },
+              {
+                "rank": "NA",
+                "time": "DNS",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kazuo HOSOYAMADA",
+                  "country": "JPN",
+                  "year_birth": 1938,
+                  "team": "RE-S AC"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "B": {
+        "answer": [
+          {
+            "age_group": "95-99",
+            "results": [
+              {
+                "rank": 1,
+                "time": "1:29.46",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kazuo YASUIKE",
+                  "country": "JPN",
+                  "year_birth": 1928,
+                  "team": "OISO MSC"
+                }
+              }
+            ]
+          },
+          {
+            "age_group": "90-94",
+            "results": [
+              {
+                "rank": 1,
+                "time": "1:09.12",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Yoichiro ARAI",
+                  "country": "JPN",
+                  "year_birth": 1931,
+                  "team": "BIG S SENDAIIZUMI"
+                }
+              },
+              {
+                "rank": 2,
+                "time": "1:16.36",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kiyoshi FUJII",
+                  "country": "JPN",
+                  "year_birth": 1931,
+                  "team": "RED SHAKE"
+                }
+              }
+            ]
+          },
+          {
+            "age_group": "85-89",
+            "results": [
+              {
+                "rank": 1,
+                "time": "45.42",
+                "records": [
+                  "WR",
+                  "CR"
+                ],
+                "athlete_details": {
+                  "athlete": "Tony GOODWIN",
+                  "country": "AUS",
+                  "year_birth": 1937,
+                  "team": "Manly Masters Swimming Club"
+                }
+              },
+              {
+                "rank": 2,
+                "time": "50.85",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Hirofumi HOSOTANI",
+                  "country": "JPN",
+                  "year_birth": 1935,
+                  "team": "UP SIDE"
+                }
+              },
+              {
+                "rank": 3,
+                "time": "55.88",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Yoshikatsu OSHIKAWA",
+                  "country": "JPN",
+                  "year_birth": 1934,
+                  "team": "RN MIYAZAKI"
+                }
+              },
+              {
+                "rank": 4,
+                "time": "1:00.78",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Shigeru INOUE",
+                  "country": "JPN",
+                  "year_birth": 1936,
+                  "team": "HIROSHIMA SEIFU SHINTO"
+                }
+              },
+              {
+                "rank": 5,
+                "time": "1:08.78",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Lieh Yung CHI",
+                  "country": "HKG",
+                  "year_birth": 1934,
+                  "team": "Sword Fish Club"
+                }
+              },
+              {
+                "rank": 6,
+                "time": "1:13.97",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Iuliu Eugen Lehel FOLLERT",
+                  "country": "ROU",
+                  "year_birth": 1938,
+                  "team": "Tribeach Brasov"
+                }
+              },
+              {
+                "rank": "NA",
+                "time": "DNS",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kazuo HOSOYAMADA",
+                  "country": "JPN",
+                  "year_birth": 1938,
+                  "team": "RE-S AC"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "C": {
+        "answer": [
+          {
+            "age_group": "95-99",
+            "results": [
+              {
+                "rank": 1,
+                "time": "1:29.46",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kazuo YASUIKE",
+                  "country": "JPN",
+                  "year_birth": 1928,
+                  "team": "OISO MSC"
+                }
+              }
+            ]
+          },
+          {
+            "age_group": "90-94",
+            "results": [
+              {
+                "rank": 1,
+                "time": "1:09.12",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Yoichiro ARAI",
+                  "country": "JPN",
+                  "year_birth": 1931,
+                  "team": "BIG S SENDAIIZUMI"
+                }
+              },
+              {
+                "rank": 2,
+                "time": "1:16.36",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kiyoshi FUJII",
+                  "country": "JPN",
+                  "year_birth": 1931,
+                  "team": "RED SHAKE"
+                }
+              }
+            ]
+          },
+          {
+            "age_group": "85-89",
+            "results": [
+              {
+                "rank": 1,
+                "time": "45.42",
+                "records": [
+                  "WR",
+                  "CR"
+                ],
+                "athlete_details": {
+                  "athlete": "Tony GOODWIN",
+                  "country": "AUS",
+                  "year_birth": 1937,
+                  "team": "Manly Masters Swimming Club"
+                }
+              },
+              {
+                "rank": 2,
+                "time": "50.85",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Hirofumi HOSOTANI",
+                  "country": "JPN",
+                  "year_birth": 1935,
+                  "team": "UP SIDE"
+                }
+              },
+              {
+                "rank": 3,
+                "time": "55.88",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Yoshikatsu OSHIKAWA",
+                  "country": "JPN",
+                  "year_birth": 1934,
+                  "team": "RN MIYAZAKI"
+                }
+              },
+              {
+                "rank": 4,
+                "time": "1:00.78",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Shigeru INOUE",
+                  "country": "JPN",
+                  "year_birth": 1936,
+                  "team": "HIROSHIMA SEIFU SHINTO"
+                }
+              },
+              {
+                "rank": 5,
+                "time": "1:08.78",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Lieh Yung CHI",
+                  "country": "HKG",
+                  "year_birth": 1934,
+                  "team": "Sword Fish Club"
+                }
+              },
+              {
+                "rank": 6,
+                "time": "1:13.97",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Iuliu Eugen Lehel FOLLERT",
+                  "country": "ROU",
+                  "year_birth": 1938,
+                  "team": "Tribeach Brasov"
+                }
+              },
+              {
+                "rank": "NA",
+                "time": "DNS",
+                "records": null,
+                "athlete_details": {
+                  "athlete": "Kazuo HOSOYAMADA",
+                  "country": "JPN",
+                  "year_birth": 1938,
+                  "team": "RE-S AC"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "P1",
+    "field": "authors",
+    "pdf": "../../../../sources/extract-bench/dataset/academic/research/pdf+gold/[fan24] rag survey.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/academic/research/research-schema.json",
+    "answers": {
+      "A": {
+        "answer": [
+          {
+            "name": "Wenqi Fan",
+            "email": "wenqifan03@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Yujuan Ding",
+            "email": "dingyujuan385@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Liangbo Ning",
+            "email": "BigLemon1123@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Shijie Wang",
+            "email": "shijie.wang@connect.polyu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Hengyun Li",
+            "email": "neilhengyun.li@polyu.edu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "Baidu Inc, China"
+          },
+          {
+            "name": "Tat-Seng Chua",
+            "email": "dcscts@nus.edu.sg",
+            "affiliation": "National University of Singapore, Singapore"
+          },
+          {
+            "name": "Qing Li",
+            "email": "csqli@comp.polyu.edu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          }
+        ]
+      },
+      "B": {
+        "answer": [
+          {
+            "name": "Wenqi Fan",
+            "email": "wenqifan03@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Yujuan Ding",
+            "email": "dingyujuan385@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Liangbo Ning",
+            "email": "BigLemon1123@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Shijie Wang",
+            "email": "shijie.wang@connect.polyu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Hengyun Li",
+            "email": "neilhengyun.li@polyu.edu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "Baidu Inc, China"
+          },
+          {
+            "name": "Tat-Seng Chua",
+            "email": "dcscts@nus.edu.sg",
+            "affiliation": "National University of Singapore, Singapore"
+          },
+          {
+            "name": "Qing Li",
+            "email": "csqli@comp.polyu.edu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          }
+        ]
+      },
+      "C": {
+        "answer": [
+          {
+            "name": "Wenqi Fan",
+            "email": "wenqifan03@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Yujuan Ding",
+            "email": "dingyujuan385@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Liangbo Ning",
+            "email": "BigLemon1123@gmail.com",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Shijie Wang",
+            "email": "shijie.wang@connect.polyu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Hengyun Li",
+            "email": "neilhengyun.li@polyu.edu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          },
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "Baidu Inc, China"
+          },
+          {
+            "name": "Tat-Seng Chua",
+            "email": "dcscts@nus.edu.sg",
+            "affiliation": "National University of Singapore, Singapore"
+          },
+          {
+            "name": "Qing Li",
+            "email": "csqli@comp.polyu.edu.hk",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F1",
+    "field": "balance_sheet.total_assets",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+    "answers": {
+      "A": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ]
+      },
+      "B": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ]
+      },
+      "C": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "P2",
+    "field": "keywords",
+    "pdf": "../../../../sources/extract-bench/dataset/academic/research/pdf+gold/[fan24] rag survey.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/academic/research/research-schema.json",
+    "answers": {
+      "A": {
+        "answer": [
+          "Retrieval-Augmented Generation (RAG)",
+          "Large Language Model (LLM)",
+          "Pre-training",
+          "Fine-tuning",
+          "In-context Learning",
+          "Prompting"
+        ]
+      },
+      "B": {
+        "answer": [
+          "Retrieval-Augmented Generation (RAG)",
+          "Large Language Model (LLM)",
+          "Pre-training",
+          "Fine-tuning",
+          "In-context Learning",
+          "Prompting"
+        ]
+      },
+      "C": {
+        "answer": [
+          "Retrieval-Augmented Generation (RAG)",
+          "Large Language Model (LLM)",
+          "Pre-training",
+          "Fine-tuning",
+          "In-context Learning",
+          "Prompting"
+        ]
+      }
+    }
+  },
+  {
+    "id": "F2",
+    "field": "income_statement.basic_eps",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+    "answers": {
+      "A": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": 1.68,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": -0.93,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2025 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": 3.08,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": -3.09,
+            "metric_type": "actual"
+          }
+        ]
+      },
+      "B": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": 1.68,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": -0.93,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2025 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": 3.08,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": -3.09,
+            "metric_type": "actual"
+          }
+        ]
+      },
+      "C": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": 1.68,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2025 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": 3.08,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": -0.93,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1,
+            "value": -3.09,
+            "metric_type": "actual"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "F3",
+    "field": "balance_sheet.total_assets",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+    "answers": {
+      "A": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "$",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "$",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ]
+      },
+      "B": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ]
+      },
+      "C": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 25456
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 24188
+          }
+        ]
+      }
+    }
+  }
+]

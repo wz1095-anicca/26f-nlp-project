@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "65b5db0c63d92cf3b2384d02e105d2cad1d00bb6ba3b104d14e334c628b42c9f",
+  "seconds": 12.69,
+  "usage": {
+    "input_tokens": 24117,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The maturity date cannot be determined from PDF pp. 51–55. PDF p. 51, §2.19(c), refers to an initial Termination Date that may be extended under §2.21. The fragment does not give either date or establish when all outstanding principal and interest are due. The page footer identifies a 364-day credit agreement. PDF p. 54 mentions November 21, 2003 in connection with lender status under §2.20(a)(v), but does not establish it as the start date for the 364-day term."
+  },
+  "tool_actions": []
+}

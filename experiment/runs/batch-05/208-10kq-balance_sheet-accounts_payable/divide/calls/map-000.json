@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "020c23c689e22375e0f8a9e8ef049a03681e56bbf4c2997e17c9222bae0fdc16",
+  "seconds": 13.3,
+  "usage": {
+    "input_tokens": 24510,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5 (printed page 3), NIKE, Inc. Unaudited Condensed Consolidated Balance Sheets, reports Accounts payable under Current liabilities. In USD millions (scale 1000000), the consolidated actual balances were 3255 as of November 30, 2024 (FY2025 Q2) and 2851 as of May 31, 2024 (FY2024). Both entries have segment_type company and segment_name NA. PDF page 1 confirms the filing is for the quarter ended November 30, 2024. Fiscal period labels are inferred from the balance-sheet dates."
+  },
+  "tool_actions": []
+}

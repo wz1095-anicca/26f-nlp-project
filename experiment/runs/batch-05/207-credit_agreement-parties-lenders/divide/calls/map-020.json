@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f48ead49f4c6d6b5449646a11c2efd4415647c6ca89092dfd33f1e7a06f1fb22",
+  "seconds": 20.03,
+  "usage": {
+    "input_tokens": 24685,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 487,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 93, §8.11 identifies Schedule I as the list of lenders at execution. Schedule I is absent from this fragment. The signature blocks provide these initial-lender candidates, grouped by PDF page:\n- p. 94: CITIBANK, N.A. (signing individually and as Agent), JPMORGAN CHASE BANK (Syndication Agent), BANK OF AMERICA, N.A., BANK ONE, NA.\n- p. 95: DEUTSCHE BANK AG NEW YORK BRANCH, WACHOVIA BANK, NATIONAL ASSOCIATION, THE BANK OF TOKYO-MITSUBISHI, LTD.\n- p. 96: SUMITOMO MITSUI BANKING CORPORATION, BARCLAYS BANK PLC, CREDIT SUISSE FIRST BOSTON, acting through its CAYMAN ISLANDS BRANCH, MERRILL LYNCH BANK USA, MIZUHO CORPORATE BANK, LTD.\n- p. 97: MORGAN STANLEY BANK, WILLIAM STREET COMMITMENT CORPORATION (recourse only to its assets), BNP PARIBAS.\n- p. 98: CREDIT LYONNAIS NEW YORK BRANCH, THE ROYAL BANK OF SCOTLAND PLC, UBS LOAN FINANCE LLC.\n- p. 99: BAYERISCHE LANDESBANK, CAYMAN ISLAND BRANCH, PNC BANK, NATIONAL ASSOCIATION, STANDARD CHARTERED BANK.\n- p. 100: ABN AMRO BANK, N.V., BANCO BILBAO VIZCAYA ARGENTARIA, LLOYDS TSB BANK PLC.\n- p. 101: THE NORTHERN TRUST COMPANY, SOCIETE GENERALE, U.S. BANK NATIONAL ASSOCIATION, WESTPAC BANKING CORPORATION.\nTHE BOEING COMPANY appears in the borrower signature block on p. 94. Confirm the lender candidates against Schedule I when available. The fragment ends during the signature pages, so additional lenders may follow. Section 8.4 (p. 91) refers to successors and assigns, and §8.10(a) (p. 93) refers to actual or prospective assignees and participants under §2.20(f). No assignee is named in the fragment."
+  },
+  "tool_actions": []
+}

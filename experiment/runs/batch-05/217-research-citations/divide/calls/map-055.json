@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ba7c8cf8ce47fbd47f23ad9d38ffecd9611042fa62550abf62c89e257e8ac02b",
+  "seconds": 8.51,
+  "usage": {
+    "input_tokens": 23964,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 284,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment gives in-text citation numbers and some method names. Full bibliographic entries are absent.\nPDF p. 85: [997] prediction confidence as an early-exit criterion; [996] next-token probability distribution entropy as an early-exit criterion; [998] mixture-of-depths; [999] LLM inference memory footprint and deployment cost.\nPDF p. 86: [1000] survey of neural network quantization; [1001] LLM.int8(), activation outliers and mixed-precision decomposition; [1002] AWQ, salient weights and activation-aware scaling, also cited for group size 128; [1003] PB-LLM; [1004] SpQR; [1005] APTQ; [1006] OWQ; [1007] SmoothQuant, also cited for per-tensor quantization; [1008] ZeroQuant, also cited for group size 128; [1009] GPTQ; [1010] optimal brain quantization (OBQ).\nPDF p. 87: [1011] QLoRA; [1012] unnamed study on quantization-aware training for LLMs using data-free distillation. LoRA is mentioned with an internal cross-reference to Section 5.3.1 and no citation number in this fragment."
+  },
+  "tool_actions": []
+}

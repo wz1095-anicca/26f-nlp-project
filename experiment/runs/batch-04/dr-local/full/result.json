@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "figure": 16,
+      "description": "Maps points into the lowest-dimensional space while preserving their original distances as closely as possible."
+    },
+    {
+      "figure": 17,
+      "description": "Compares geodesic distance along a manifold with Euclidean distance along the straight line joining the same two points."
+    }
+  ],
+  "completed_calls": 1,
+  "max_input_units": 134023,
+  "usage": {
+    "input_tokens": 77812,
+    "cached_input_tokens": 13696,
+    "output_tokens": 85
+  }
+}

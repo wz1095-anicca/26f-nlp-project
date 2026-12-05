@@ -1,0 +1,31 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "744257549d8ad2cfbe20aac0de0e88f701ab6a4c0175c54d422222590f27d7ea",
+  "seconds": 13.58,
+  "usage": {
+    "input_tokens": 23680,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 197,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All three predictions match their corresponding gold entries on employer, job title, dates, and current-employment status. With no field-specific metric assigned, the descriptions were compared for meaning. CloudFlow Systems preserves the responsibilities and quantitative results. VentureSpace Digital preserves the technologies, responsibilities, and 85% test coverage, with minor wording changes. NexaTech Solutions omits 'active' from '2M+ daily active users,' making the stated usage metric less specific. That field mismatch makes the entire NexaTech pair a mismatch.",
+    "matched_items": [
+      "CloudFlow Systems",
+      "VentureSpace Digital"
+    ],
+    "missed_gold_items": [
+      "NexaTech Solutions"
+    ],
+    "spurious_pred_items": [
+      "NexaTech Solutions"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

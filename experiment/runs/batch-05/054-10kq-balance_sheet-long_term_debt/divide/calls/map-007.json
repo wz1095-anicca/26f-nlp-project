@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5087eaab20083197e2fafe13499266680e89ae8b40435d99cb93b64521015e45",
+  "seconds": 15.55,
+  "usage": {
+    "input_tokens": 24078,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 269,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report McKesson’s consolidated long-term debt carrying amount at September 30, 2024 or March 31, 2024. PDF p. 19 begins mid-sentence and describes extinguishment of an unspecified principal amount of 5.25% Notes due February 15, 2026. PDF p. 20 reports June 2023 issuances of USD 400 million principal for the 4.90% Notes due July 15, 2028 and USD 600 million principal for the 5.10% Notes due July 15, 2033, with net proceeds of USD 397 million and USD 592 million, respectively. These are issuance figures. The page also mentions 2029 Notes without an amount and reports extinguishment of USD 271 million tendered and USD 647 million remaining principal of the 2024 Notes. PDF p. 21 states that the USD 4.0 billion revolving facility had zero outstanding at both balance-sheet dates. Its maturity was extended to November 2029 on November 7, 2024. The commercial paper disclosure also indicates zero notes at both dates, although the sentence is cut off at the end of the fragment. Neither facility provides a consolidated long-term debt value."
+  },
+  "tool_actions": []
+}

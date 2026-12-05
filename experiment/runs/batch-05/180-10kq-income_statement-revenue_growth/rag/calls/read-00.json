@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0883d5a87c17ea41abbce972731e8190c90cf086bda7062a10959987edf92cbc",
+  "seconds": 3.18,
+  "usage": {
+    "input_tokens": 22583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "revenue growth revenue increased decreased net sales year over year guidance",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2656823885c127ec6a3632144f42dce3ae8331b53891e8624180e0230d69c235",
+  "seconds": 7.59,
+  "usage": {
+    "input_tokens": 23949,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 163,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 36 explicitly reports zero company-level commercial paper borrowings outstanding at December 31, 2024 (FY2025 Q2) and June 30, 2024 (FY2024). Both are actual USD balances with no scale specified for the zero amounts. The $10.3 billion figure is the program’s maximum aggregate maturity value. PDF p. 37 reports average daily borrowings of $4.5 billion and $3.9 billion for the three months ended December 31, 2024 and 2023, respectively, and $4.7 billion and $4.0 billion for the corresponding six-month periods. Those averages do not establish period-end balances or gross issuance. No gross issuance amount is stated in the fragment."
+  },
+  "tool_actions": []
+}

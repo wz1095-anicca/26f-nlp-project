@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "85c2029368f44bcac6146dbf8b0c7ee81817839b03ba4374f658a1c6a76ab7cf",
+  "seconds": 12.74,
+  "usage": {
+    "input_tokens": 23893,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 24 (printed page 23), McKesson Corporation, Other Fair Value Disclosures: Company-level actual long-term debt carrying values at amortized cost, including current maturities, were USD 5,744 million at September 30, 2024 and USD 5,629 million at March 31, 2024 (scale 1000000). Corresponding fair values were USD 5,808 million and USD 5,488 million. The fragment does not disclose current maturities separately or provide the balance-sheet amount due beyond one year, so the requested metric cannot be determined from these figures alone."
+  },
+  "tool_actions": []
+}

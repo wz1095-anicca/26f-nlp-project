@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "862cf44345f5e6cf06ca49a0509fcf9c42ce85a05b7b7bcc3371d282e4b150c7",
+  "seconds": 15.3,
+  "usage": {
+    "input_tokens": 24081,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 282,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 40 (printed p. 39) provides McKesson consolidated revenue and gross profit in USD millions. Implied actual cost of revenue (revenue minus gross profit, expressed as a positive expense): FY2025 Q2 90,403 (93,651 − 3,248); FY2024 Q2 74,146 (77,215 − 3,069); FY2025 H1 166,534 (172,934 − 6,400); FY2024 H1 145,607 (151,698 − 6,091). All four entries are company-level, segment_name NA, unit USD, scale 1000000. The periods ended September 30, 2024 and 2023. The fragment does not show the reported Cost of sales line totals, so verify any rounding or presentation sign against the consolidated statement if available. PDF p. 40 identifies U.S. Pharmaceutical antitrust settlement gains included in Cost of sales of 63 and 79 million for the respective quarters and 153 and 197 million for the respective half-years. PDF p. 41 identifies a 63 million inventory impairment charge included in Cost of sales for both FY2025 Q2 and H1. These are components already reflected in gross profit, not separate cost-of-revenue totals."
+  },
+  "tool_actions": []
+}

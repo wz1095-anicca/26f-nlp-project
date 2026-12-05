@@ -1,0 +1,71 @@
+{
+  "case": "084-research-publication_date",
+  "judge": "gpt-6.2-sol",
+  "field": "publication_date",
+  "gold_present": true,
+  "gold": "July 16, 2024",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.publication_date",
+      "normalized_path": "publication_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "July 16, 2024",
+      "extracted_value": "2024-07-16",
+      "reasoning": "Both strings represent July 16, 2024, and the prediction uses the accepted YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "5e509bc32bf49ec63acb8f9c1df5d9513a93dc44f203d7d3312fd08e43b8be74"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.publication_date",
+      "normalized_path": "publication_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "July 16, 2024",
+      "extracted_value": "2024-07-16",
+      "reasoning": "Both strings represent July 16, 2024, and the prediction uses the accepted YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "5e509bc32bf49ec63acb8f9c1df5d9513a93dc44f203d7d3312fd08e43b8be74"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.publication_date",
+      "normalized_path": "publication_date",
+      "metric_id": "string_semantic",
+      "score": 0.8,
+      "passed": true,
+      "reason": null,
+      "gold_value": "July 16, 2024",
+      "extracted_value": "2024-07",
+      "reasoning": "The prediction uses an allowed YYYY-MM format and preserves the correct year and month. It omits the publication day, July 16, so it is less precise than the reference.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "45ebb13b84b673021e77ea3b2ee971b3c1bf1b54e1637be8db1b6f95be0d043e"
+      ]
+    }
+  }
+}

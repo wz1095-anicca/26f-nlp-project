@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9c34bc02222ecdc7ec54268175b4d8aae001a3ba3dbb3ad8c5408cd8cbb4b492",
+  "seconds": 11.84,
+  "usage": {
+    "input_tokens": 25481,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 82,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 130–131 contain bibliography entries and do not identify the publication venue of the paper itself. EMNLP 2022 (p. 130, [693]), ICML 2022 (p. 130, [696]), IEEE Trans. Software Eng. (p. 131, [719]), and CoRR are listed for cited works."
+  },
+  "tool_actions": []
+}

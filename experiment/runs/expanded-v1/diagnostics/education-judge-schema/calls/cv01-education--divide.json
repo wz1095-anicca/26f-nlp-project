@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "22b60fa743392b03956a0fc51440cb9b07e2cde75882e75d4bff7e475de61aff",
+  "seconds": 6.67,
+  "usage": {
+    "input_tokens": 23732,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 224,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All three entries pass every applicable field criterion. Each predicted integer year equals the corresponding gold year after integer coercion. The institution names identify the same schools despite the omission of the location suffixes “Italy” and “Rome.” All qualification titles match. The PhD description preserves the dissertation title and both supervisors, including the posthumous designation, despite changes in wording and punctuation. The Laurea description matches exactly, and both diploma entries omit the optional description.",
+    "matched_items": [
+      "Dottorato di Ricerca (PhD) in Art History, 1978–1982",
+      "Laurea in Lettere (MA equivalent), 1973–1978",
+      "Liceo Classico Diploma, 1968–1973"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 3,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

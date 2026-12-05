@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "487a3fd3d36b592b38438fd13638dc9e0967ed59467c93044dd47ff2fda091b9",
+  "seconds": 4.37,
+  "usage": {
+    "input_tokens": 24065,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 36 reports company-level actual common-stock repurchases of approximately 2.4 million shares for the six months ended December 31, 2024 and 2.1 million shares for the six months ended December 31, 2023. Use unit 'shares', scale 1000000, and values 2.4 and 2.1. The fragment does not specify the fiscal-year labels or explicitly confirm that the repurchased shares were retired."
+  },
+  "tool_actions": []
+}

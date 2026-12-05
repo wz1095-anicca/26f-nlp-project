@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e3f000a39fa1a4818bacf7aa8fcc12bfb7093fe7fe9d8d2664b70ac616ef472d",
+  "seconds": 4.18,
+  "usage": {
+    "input_tokens": 24066,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Condensed Consolidated Statements of Operations Interest expense Three Months Ended September 30 Six Months Ended September 30 fiscal 2025",
+    "notes": "PDF page 43 identifies interest expense for the three and six months ended September 30, 2024 and 2023. The observed passage contains no line-item amounts. Locate the consolidated statement and confirm the fiscal-year labels."
+  },
+  "tool_actions": []
+}

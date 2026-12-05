@@ -1,0 +1,68 @@
+{
+  "case": "165-credit_agreement-parties-borrower",
+  "judge": "gpt-6.2-sol",
+  "field": "parties.borrower",
+  "gold_present": true,
+  "gold": "BKRF OCB, LLC",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_fuzzy",
+        "params": {
+          "threshold": 0.8
+        }
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.borrower",
+      "normalized_path": "borrower",
+      "metric_id": "string_fuzzy",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "bkrf ocb, llc",
+      "extracted_value": "bkrf ocb, llc",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.borrower",
+      "normalized_path": "borrower",
+      "metric_id": "string_fuzzy",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "bkrf ocb, llc",
+      "extracted_value": "bkrf ocb, llc",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.borrower",
+      "normalized_path": "borrower",
+      "metric_id": "string_fuzzy",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "bkrf ocb, llc",
+      "extracted_value": "bkrf ocb, llc",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

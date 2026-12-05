@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "72d5b6246eb411cc70704f71cb43b8c5032abd2a9fef4b7c83cf897480d9f546",
+  "seconds": 7.47,
+  "usage": {
+    "input_tokens": 23868,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 264,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from the fragment. No formal keyword list is shown. PDF p. 73: Multimodal Large Language Models (MLLMs), Large Vision Language Models (LVLMs, an alternate term for the bimodal models discussed), Cross-Modality Alignment, Vision-Language Pre-training, Visual Instruction Tuning, Image-Text Pairs. PDF p. 74: Visual Instruction Data, Multimodal Evaluation, Visual Perception, Visual Reasoning, Optical Character Recognition (OCR), Object Hallucination, Visual Question Answering (VQA), Closed-Ended Evaluation, Open-Ended Evaluation, Multimodal Benchmarks, Safety and Alignment. Named evaluation resources include POPE, HallusionBench, LVLM-eHub, Reform-Eval, MME, MMBench, SEED-Bench, and MM-Vet. PDF p. 75: Two-Stage MLLM Training, Connection Module Optimization, LLM Fine-Tuning, Multimodal Adaptation, and Preservation of Pre-trained LLM Capabilities. The benefit of fine-tuning the vision encoder remains unverified (p. 73). What makes effective visual instructions and how they elicit specific multimodal abilities remain open questions (p. 74)."
+  },
+  "tool_actions": []
+}

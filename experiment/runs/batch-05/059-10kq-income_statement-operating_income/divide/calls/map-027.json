@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7661fb4cbd40c89a631d0bf977273ce179d5405fc491479cd64753cacd1368ce",
+  "seconds": 6.18,
+  "usage": {
+    "input_tokens": 24142,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 207,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Reported operating income amounts are actuals for business segments, in USD millions (scale 1000000). PDF p. 67, Infrastructure Solutions Group (ISG): FY2025 Q2 1284, FY2024 Q2 1049, FY2025 H1 2020, FY2024 H1 1789. PDF p. 68, Client Solutions Group (CSG): FY2025 Q2 767, FY2024 Q2 969, FY2025 H1 1499, FY2024 H1 1861. The FY2025 periods ended August 2, 2024, and the prior-year comparison periods ended August 4, 2023. PDF p. 66 says consolidated operating income increased in FY2025 Q2 but gives no amount. PDF p. 67 refers to Note 16 for the reconciliation to consolidated operating income. The reconciliation and consolidated amounts are absent from this fragment."
+  },
+  "tool_actions": []
+}

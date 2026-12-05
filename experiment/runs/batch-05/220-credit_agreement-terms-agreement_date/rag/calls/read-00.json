@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a315d5703cf87142db20b876b57eb6dfe78d4ebdb93f02b74f25e9de8678a65d",
+  "seconds": 10.46,
+  "usage": {
+    "input_tokens": 20296,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 27,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Credit Agreement dated as of Effective Date conditions precedent becomes effective",
+    "notes": ""
+  },
+  "tool_actions": []
+}

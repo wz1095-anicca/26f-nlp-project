@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "reason": "Supervisor compression made no progress; all intermediate records retained.",
+  "completed_calls": 140,
+  "max_input_units": 10000,
+  "usage": {
+    "input_tokens": 3323064,
+    "cached_input_tokens": 2651648,
+    "output_tokens": 71656
+  }
+}

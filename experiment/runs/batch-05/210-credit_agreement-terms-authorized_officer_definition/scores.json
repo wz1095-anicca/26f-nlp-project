@@ -1,0 +1,71 @@
+{
+  "case": "210-credit_agreement-terms-authorized_officer_definition",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.authorized_officer_definition",
+  "gold_present": true,
+  "gold": "Authorized Representative means, with respect to any Person, the chief executive officer, the chief financial officer\nor any other appointed officer of such Person as may be designated from time to time by such Person in writing. Any document\nor certificate delivered under the Financing Documents that is signed by an Authorized Representative may be conclusively\npresumed by the Administrative Agent and Lenders to have been authorized by all necessary corporate, limited liability\ncompany or other action on the part of the relevant Person.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.authorized_officer_definition",
+      "normalized_path": "authorized_officer_definition",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Authorized Representative means, with respect to any Person, the chief executive officer, the chief financial officer\nor any other appointed officer of such Person as may be designated from time to time by such Person in writing. Any document\nor certificate delivered under the Financing Documents that is signed by an Authorized Representative may be conclusively\npresumed by the Administrative Agent and Lenders to have been authorized by all necessary corporate, limited liability\ncompany or other action on the part of the relevant Person.",
+      "extracted_value": "The Borrower’s chief executive officer, chief financial officer, or any other appointed officer whom the Borrower designates in writing from time to time.",
+      "reasoning": "The prediction captures every role and designation condition that applies to the Borrower: the chief executive officer, the chief financial officer, and any other appointed officer designated in writi...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a6b537f955f3f59c8209fd0899289b1378fc359c6f3a5159c126e539d3588030"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.authorized_officer_definition",
+      "normalized_path": "authorized_officer_definition",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Authorized Representative means, with respect to any Person, the chief executive officer, the chief financial officer\nor any other appointed officer of such Person as may be designated from time to time by such Person in writing. Any document\nor certificate delivered under the Financing Documents that is signed by an Authorized Representative may be conclusively\npresumed by the Administrative Agent and Lenders to have been authorized by all necessary corporate, limited liability\ncompany or other action on the part of the relevant Person.",
+      "extracted_value": "The Borrower’s chief executive officer, chief financial officer, or any other appointed officer the Borrower designates in writing from time to time.",
+      "reasoning": "The prediction captures every role authorized to act for the Borrower, including the requirement that any other appointed officer be designated in writing. The gold definition’s broader application to...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "8994affea967dcfed2446c47ebca2543453715242f447b982163c025bef61eae"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.authorized_officer_definition",
+      "normalized_path": "authorized_officer_definition",
+      "metric_id": "string_semantic",
+      "score": 0.92,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Authorized Representative means, with respect to any Person, the chief executive officer, the chief financial officer\nor any other appointed officer of such Person as may be designated from time to time by such Person in writing. Any document\nor certificate delivered under the Financing Documents that is signed by an Authorized Representative may be conclusively\npresumed by the Administrative Agent and Lenders to have been authorized by all necessary corporate, limited liability\ncompany or other action on the part of the relevant Person.",
+      "extracted_value": "Under § 1.01, the Borrower’s Authorized Representative is its chief executive officer, chief financial officer, or another appointed officer the Borrower designates in writing from time to time. The Administrative Agent and Lenders may conclusively presume that documents and certificates signed by an Authorized Representative and delivered under the Financing Documents were duly authorized. Richard Palmer executed this agreement for the Borrower as President. The supplied evidence establishes no separate Authorized Officer definition or general authority to make binding decisions.",
+      "reasoning": "The prediction accurately captures the eligible borrower officers, the written designation requirement, and the conclusive presumption of authorization. The gold definition applies to any Person, but ...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "446b60d422a4e0a066cd8acd9cf765c23b34e0d1ffa39c5df88793e6d3fe33cf"
+      ]
+    }
+  }
+}

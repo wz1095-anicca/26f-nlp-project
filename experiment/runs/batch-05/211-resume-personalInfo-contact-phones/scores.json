@@ -1,0 +1,124 @@
+{
+  "case": "211-resume-personalInfo-contact-phones",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.contact.phones",
+  "gold_present": true,
+  "gold": [
+    "(503) 555-0891"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "(503) 555-0891"
+      ],
+      "extracted_value": [
+        "(503) 555-0891"
+      ],
+      "reasoning": "The predicted phone number (503) 555-0891 exactly matches the sole gold item. Both arrays contain one item, so there are no missed or spurious items.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "(503) 555-0891"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "50f1b57460779e76f537de948a4e83a2c4230e70614ff68644d0d62f15ed0311"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "(503) 555-0891"
+      ],
+      "extracted_value": [
+        "(503) 555-0891"
+      ],
+      "reasoning": "The predicted phone number (503) 555-0891 exactly matches the sole gold item. Both arrays contain one item, so there are no missed or spurious items.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "(503) 555-0891"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "50f1b57460779e76f537de948a4e83a2c4230e70614ff68644d0d62f15ed0311"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "(503) 555-0891"
+      ],
+      "extracted_value": [
+        "(503) 555-0891"
+      ],
+      "reasoning": "The predicted phone number (503) 555-0891 exactly matches the sole gold item. Both arrays contain one item, so there are no missed or spurious items.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "(503) 555-0891"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "50f1b57460779e76f537de948a4e83a2c4230e70614ff68644d0d62f15ed0311"
+      ]
+    }
+  }
+}

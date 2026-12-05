@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "db36f0277e8771c0d18d47a4a8e4323ec70824255d1127a3ed7cf79a8a3be00a",
+  "seconds": 14.65,
+  "usage": {
+    "input_tokens": 24007,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 248,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson’s unaudited consolidated balance sheets (PDF p. 5, USD millions) do not separately disclose short-term marketable securities at September 30, 2024 (FY2025 Q2) or March 31, 2024 (FY2024). Both balances are undetermined, and the absence of a line item does not establish zero. Cash and cash equivalents were 2,509 and 4,583, respectively, including money market funds of 549 and 705 (Financial Note 9, PDF p. 23). The same note classifies growth-stage equity and debt investments of 175 and 240 in Other non-current assets and describes publicly traded investments as immaterial without quantifying them. PDF p. 50 mentions a short-term investment portfolio as a source of liquidity without giving a balance. U.S. government obligations deposited with a trustee were for debt service, and the 647 million cited is debt principal (PDF pp. 8, 20, 51). Investment gains and sale proceeds do not establish a reporting-date balance (PDF pp. 35, 38, 43, 48–50)."
+  },
+  "tool_actions": []
+}

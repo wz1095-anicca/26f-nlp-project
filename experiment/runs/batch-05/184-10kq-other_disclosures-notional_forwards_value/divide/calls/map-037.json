@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6d60fc0417f811d78a38d0430901f8329c15b70b1f95736d56f95c6d8a17223a",
+  "seconds": 3.99,
+  "usage": {
+    "input_tokens": 23694,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 62,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 72 discusses foreign currency exchange-rate exposure but provides no forward-contract notional amounts. PDF page 71 refers to “Quantitative and Qualitative Disclosures About Market Risk,” which is outside the supplied fragment. No metric entry can be extracted from these pages."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f0aed7e75bd8803640439409ae4ba50142e11610b36373a657bcd8248495d3e7",
+  "seconds": 13.54,
+  "usage": {
+    "input_tokens": 23875,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment identifies the party by the defined term “Borrower” but does not provide its legal name or state its repayment terms. PDF p. 77 refers to a solvency certificate from Borrower’s CFO or president. PDF p. 78 requires Borrower to obtain insurance and arrange payment of fees and expenses on the Tranche A Funding Date, including through application of Tranche A Loans. PDF p. 79 distinguishes Borrower from Project Company in the assignment provisions and names Project Company as debtor on the UCC financing statements. That UCC designation does not establish the Borrower’s identity."
+  },
+  "tool_actions": []
+}

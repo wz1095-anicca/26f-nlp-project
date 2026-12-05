@@ -1,0 +1,56 @@
+{
+  "case": "052-credit_agreement-terms-agreement_date",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.agreement_date",
+  "gold_present": true,
+  "gold": "2020-05-04",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.agreement_date",
+      "normalized_path": "agreement_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": "2020-05-04",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "no_submission",
+      "reason": "Reader requested another lookup after 8 queries.",
+      "submission": "no_submission",
+      "reader_status": "failed",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.agreement_date",
+      "normalized_path": "agreement_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": "2020-05-04",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

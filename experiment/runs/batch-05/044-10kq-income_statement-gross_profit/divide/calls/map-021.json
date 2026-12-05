@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a214ba5a15847b649d42daa92d80833ce08db5f9fdae7ce2844e2daa6cebfaa3",
+  "seconds": 15.41,
+  "usage": {
+    "input_tokens": 24152,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 249,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 48, Cisco Systems, Inc. MD&A, Gross Margin table. The AMOUNT columns report actual gross profit in USD millions (scale 1000000). Period order is FY2025 Q2 (three months ended January 25, 2025), FY2024 Q2 (three months ended January 27, 2024), FY2025 H1 (six months ended January 25, 2025), and FY2024 H1 (six months ended January 27, 2024). Consolidated Total (segment_type company, segment_name NA): 9,111; 8,217; 18,232; 17,774. Product: 6,521; 5,789; 13,109; 12,971. Services: 2,590; 2,428; 5,123; 4,803. Product and Services are reported gross profit breakdowns by offering; the fragment does not identify them as formal business segments. The geographic table on p. 48 reports services revenue only. The gross margin percentages on pp. 48–49 are distinct from the dollar amounts."
+  },
+  "tool_actions": []
+}

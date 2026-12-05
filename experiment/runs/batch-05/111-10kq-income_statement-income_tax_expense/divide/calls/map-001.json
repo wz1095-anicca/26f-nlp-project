@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b55953936736731861327126230cb350e4e4fbf2527a7608aea027f66a6d5464",
+  "seconds": 6.38,
+  "usage": {
+    "input_tokens": 24554,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 172,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The supplied fragment does not report ADP’s consolidated provision for income taxes. PDF p. 6 reports net earnings of 1,919.5 million and 1,737.8 million for the six months ended December 31, 2024 and 2023, respectively. Matched pretax earnings from another fragment would allow the provision to be derived. The same page reports deferred income tax cash-flow adjustments of 32.5 million and 22.5 million and cash paid for income taxes, net of refunds, of 583.5 million and 590.4 million. PDF p. 5 reports income taxes payable and deferred income tax balances. PDF p. 4 shows other comprehensive income or loss net of tax. None of these tax-related figures is the requested provision."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5735c34e3b372ee4303a9e25a780970451cb531ec741533c0bbd9e1369fbc489",
+  "seconds": 3.59,
+  "usage": {
+    "input_tokens": 20289,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "race distance event 50m 100m 200m meters metres",
+    "notes": ""
+  },
+  "tool_actions": []
+}

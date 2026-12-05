@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bc4cea46b71725d4db89b807f03567d57728ccf91425bbc7bca40ead3a1f458b",
+  "seconds": 2.65,
+  "usage": {
+    "input_tokens": 22588,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 25,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "notional value option contracts options notional amount",
+    "notes": ""
+  },
+  "tool_actions": []
+}

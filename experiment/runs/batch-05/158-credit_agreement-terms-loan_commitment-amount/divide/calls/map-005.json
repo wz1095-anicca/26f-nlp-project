@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f11fb862fc0fe53cd580df7cd0b25202d3cd7e043c47a582a00a3ffc544c6ca7",
+  "seconds": 5.08,
+  "usage": {
+    "input_tokens": 24007,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 14 uses Total Commitment as the denominator for each Lender’s Proportionate Share before the Commitments terminate. After termination, the denominator is the aggregate outstanding principal of all Lenders’ Loans. PDF p. 15 distinguishes Total Commitment from aggregate Term Loan principal in the Required Lenders definition and refers to Subparagraph 2.01(a) for Revolving Loan. PDF p. 16 refers to Subparagraph 2.03(a) for Term Loan and states that Term Loan Borrowing occurs on the Revolving Loan Maturity Date. The fragment gives no numeric commitment amount and does not establish whether Revolving Loans and Term Loans represent separate borrowing capacity."
+  },
+  "tool_actions": []
+}

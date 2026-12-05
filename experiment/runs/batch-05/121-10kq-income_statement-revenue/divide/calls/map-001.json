@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c1390daf15e1d159498b3b147d1e552a819a00d17a7208076ad36586c0388742",
+  "seconds": 5.79,
+  "usage": {
+    "input_tokens": 24141,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 183,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 7, Western Digital Corporation’s unaudited Condensed Consolidated Statements of Operations, reports actual company-level “Revenue, net” in dollars, in millions (unit USD, scale 1000000, segment_name NA). FY2025 Q2: 4285 (three months ended December 27, 2024). FY2024 Q2: 3032 (three months ended December 29, 2023). FY2025 H1: 8380 (six months ended December 27, 2024). FY2024 H1: 5782 (six months ended December 29, 2023). Fiscal labels are inferred from the reporting dates and the FY2024 year-end of June 28, 2024 stated on PDF page 4. This fragment gives no segment revenue or revenue guidance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8bc36be1e6d0d73455f4b99b3b23529781ce2dfa9f96234ce3cfd65a3eb2bc01",
+  "seconds": 11.87,
+  "usage": {
+    "input_tokens": 23853,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 95,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 25 mentions “Interest expense (income)” in NIKE’s EBIT definition. The definition is cut off, and the supplied fragment reports no interest expense amount. PDF p. 24 identifies the quarter ended November 30, 2024 as FY2025 Q2 and the comparative quarter as FY2024 Q2. PDF p. 23 reports supplier finance obligations in Accounts payable, which are not interest expense."
+  },
+  "tool_actions": []
+}

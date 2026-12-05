@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "281be61df68c63417c6b25dd5759be91d4636ab82039355a52bb7f0a146d896c",
+  "seconds": 4.05,
+  "usage": {
+    "input_tokens": 23644,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely FY2025 Q2. PDF p. 41 explicitly identifies the second quarter of fiscal 2025 and shows January 25, 2025 as the current period-end date. The same page also presents six-month results through January 25, 2025 (FY2025 H1), compared with six months ended January 27, 2024. The fragment lacks the report cover, so the formal reporting period is inferred from the quarter designation."
+  },
+  "tool_actions": []
+}

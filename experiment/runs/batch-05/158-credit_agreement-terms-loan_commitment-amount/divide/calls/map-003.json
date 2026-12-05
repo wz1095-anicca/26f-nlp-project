@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "12376057ce2cbc259a4681f2d9ea5e960262975448682dfe3bebcc40c6d1508d",
+  "seconds": 4.57,
+  "usage": {
+    "input_tokens": 23923,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 11 identifies Revolving Loan Borrowing and Term Loan Borrowing in the LIBO Rate definition. The Interest Period definition on the same page references Subparagraphs 2.01(b), 2.03(b), 2.04(c), and 2.04(b). PDF pages 9–12 state no facility commitment amounts or aggregate principal amount, so the total cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

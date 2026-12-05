@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "587c19201ca221b076d122c357c8d0107e57b70b3e7470c1024b95abec86ae6c",
+  "seconds": 11.28,
+  "usage": {
+    "input_tokens": 23934,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 55 states that an Erroneous Payment Deficiency Assignment transfers Advances and leaves each Lender’s Commitment available. PDF p. 56, Section 7.05, refers to Commitment amounts as a basis for allocating indemnification. Neither provision specifies a denomination. The loan commitment currency is undetermined from the supplied fragment (PDF pp. 54–57)."
+  },
+  "tool_actions": []
+}

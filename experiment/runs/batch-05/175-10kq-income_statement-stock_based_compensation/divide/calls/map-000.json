@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6dc5081d8241ce1a500becb98ac1d21374824aba87668ae23c953aa0222c4282",
+  "seconds": 5.41,
+  "usage": {
+    "input_tokens": 24468,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 168,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc.’s Form 10-Q covers the quarter ended January 25, 2025 (PDF p. 1). The unaudited Consolidated Statements of Operations are in USD millions, except per-share amounts, and compare the three- and six-month periods ended January 25, 2025 and January 27, 2024 (PDF p. 4). The fragment cuts off during operating expenses and provides no stock-based compensation amount. The index points to the six-month Consolidated Statements of Cash Flows on PDF p. 6, the three- and six-month Consolidated Statements of Equity on PDF p. 7, and the Notes to Consolidated Financial Statements starting on PDF p. 9. Those pages are outside the supplied fragment."
+  },
+  "tool_actions": []
+}

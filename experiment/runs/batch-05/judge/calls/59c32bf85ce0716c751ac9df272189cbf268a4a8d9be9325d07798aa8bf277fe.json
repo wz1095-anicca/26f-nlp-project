@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "59c32bf85ce0716c751ac9df272189cbf268a4a8d9be9325d07798aa8bf277fe",
+  "seconds": 12.84,
+  "usage": {
+    "input_tokens": 22815,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The two strings differ only in capitalization and identify the same financial institution, including the LLC suffix. The sole gold item matches the sole prediction.",
+    "matched_items": [
+      "WELLS FARGO SECURITIES, LLC"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

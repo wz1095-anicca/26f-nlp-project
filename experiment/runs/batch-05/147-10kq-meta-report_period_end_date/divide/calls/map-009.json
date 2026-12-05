@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f31c9480a12369acf821674dd0fee5710c82033125784fe2d5c23cf06a48acc6",
+  "seconds": 4.11,
+  "usage": {
+    "input_tokens": 23940,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely reporting period end: 2025-01-25. PDF page 33 lists January 25, 2025 as the latest quarter ended in the fiscal 2025 stock repurchase table and uses the same date for pending repurchase settlements. PDF page 32 also uses it as the exchange-rate measurement date. The fragment does not explicitly identify the overall report period end."
+  },
+  "tool_actions": []
+}

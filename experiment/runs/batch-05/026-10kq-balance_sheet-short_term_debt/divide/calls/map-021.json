@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "349a256b657f96f6f3c9fda2a102316627b7c5c48c381e424e2f0d3b1e435bfd",
+  "seconds": 13.34,
+  "usage": {
+    "input_tokens": 23926,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report consolidated short-term debt for December 27, 2024 or June 28, 2024. PDF p. 52 refers to Note 7 (Debt) in the quarterly Form 10-Q and the Form 10-K for the year ended June 28, 2024 for principal repayment terms. It identifies January 2027 as the revolving credit facility’s maturity and gives no short-term balance. PDF p. 53 reports combined Obligor Group current liabilities of $1,426 million and $3,758 million at those respective dates, with no debt breakout. PDF p. 54 identifies the $331 million payable within twelve months as a tax obligation and gives no short-term debt amount for the Flash Ventures lease guarantees."
+  },
+  "tool_actions": []
+}

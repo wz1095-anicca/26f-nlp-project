@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c10eb068fc01bc3e7b148b9872ca14613a30ddca2ebfa87911f10574bee07747",
+  "seconds": 5.19,
+  "usage": {
+    "input_tokens": 24447,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 19, McKesson Corporation Financial Note 7, reports $53 million at September 30, 2024 (FY2025 Q2, as identified on p. 18) and $50 million at March 31, 2024 (FY2024) under the balance-sheet caption “Current portion of long-term debt.” Both are consolidated actuals (segment_type company, segment_name NA, unit USD, scale 1000000). These are candidate short-term debt values. The fragment does not show the full balance sheet or establish whether separate short-term borrowings were outstanding."
+  },
+  "tool_actions": []
+}

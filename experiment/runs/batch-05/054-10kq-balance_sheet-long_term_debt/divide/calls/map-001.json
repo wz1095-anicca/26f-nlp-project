@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "44f8ee6534d0994b0040953975320ed3c254bfbedae65f116357fd025fc5888b",
+  "seconds": 5.4,
+  "usage": {
+    "input_tokens": 24949,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5, McKesson Corporation’s unaudited condensed consolidated balance sheets, reports Long-term debt of 5,691 at September 30, 2024 and 5,579 at March 31, 2024. These are actual company-level balances in USD millions (scale 1000000, segment_name NA). Exclude the separately reported current portion of long-term debt of 53 and 50, respectively. Pages 6–7 show that September 30, 2024 was both a three-month and six-month period end, with the six-month period beginning after March 31, 2024. This supports inferred canonical labels of FY2025 Q2 and FY2024, respectively, assuming fiscal years are named for their ending year."
+  },
+  "tool_actions": []
+}

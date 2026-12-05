@@ -1,0 +1,53 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b5fba06047bf6537f90fac5891680d7d8cff19b2d7e48630934684dbc2dab462",
+  "seconds": 16.72,
+  "usage": {
+    "input_tokens": 23486,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 333,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 and FY2024 predictions match every field in their respective gold items, including the values of 2216.4 and 2913.4 in USD millions. The extra FY2024 Q2 prediction of 1641.3 in USD millions has no corresponding gold period.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2216.4
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2913.4
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1641.3
+      }
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

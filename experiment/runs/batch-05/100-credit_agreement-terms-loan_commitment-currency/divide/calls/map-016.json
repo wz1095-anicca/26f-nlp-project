@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ae464f75c23a44a2fd01c7ac2eacde209bd0bbfef60f65874342af1531de6eb4",
+  "seconds": 4.63,
+  "usage": {
+    "input_tokens": 23603,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not state the currency of the loan commitment. PDF p. 45 mentions Revolving Commitments and the Revolving Commitment Fee without specifying a denomination. PDF p. 46 (§2.10(f)) ties interest payments to the currency of each Loan, and §2.11(a) refers to Alternative Currency Loans. PDF p. 47 (§2.11(a)) expressly denominates fallback ABR Loans in US Dollars and uses the US Dollar Equivalent for conversions. That provision establishes the fallback loan currency only. The commitment currency remains undetermined."
+  },
+  "tool_actions": []
+}

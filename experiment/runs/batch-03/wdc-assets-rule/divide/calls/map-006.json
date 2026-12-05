@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca532bc6045e1dae39ff528dcdf798db456707517e8b4d9808b5c83b409d134d",
+  "seconds": 4.94,
+  "usage": {
+    "input_tokens": 24226,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s consolidated balance-sheet total assets are unavailable in this fragment (PDF pp. 19–22). PDF p. 19 reports “Total assets at fair value” of $768 million as of December 27, 2024 and $424 million as of June 28, 2024. These amounts cover only financial instruments measured at recurring fair value and should be excluded from balance_sheet.total_assets. The currency is shown only as $. PDF p. 20 identifies those dates as the ends of FY2025 Q2 and FY2024 Q4, respectively."
+  },
+  "tool_actions": []
+}

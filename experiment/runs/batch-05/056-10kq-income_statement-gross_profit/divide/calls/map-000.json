@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0086ad9077c5351893aba3fd553a8a4d871011ea7b42d3e513957cc2c57f29c9",
+  "seconds": 7.52,
+  "usage": {
+    "input_tokens": 24608,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 266,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, Automatic Data Processing, Inc. and Subsidiaries, unaudited Statements of Consolidated Earnings, does not show a gross profit subtotal. Derived consolidated actual gross profit (total revenues minus total costs of revenues), in USD millions (scale 1000000, segment_type company, segment_name NA): three months ended Dec. 31, 2024 = 2305.9 (5048.4 − 2742.5), inferred FY2025 Q2; three months ended Dec. 31, 2023 = 2106.4 (4668.0 − 2561.6), inferred FY2024 Q2; six months ended Dec. 31, 2024 = 4504.9 (9881.1 − 5376.2), inferred FY2025 H1; six months ended Dec. 31, 2023 = 4103.4 (9180.3 − 5076.9), inferred FY2024 H1. Fiscal labels are inferred from the June 30, 2024 balance-sheet comparison date listed on PDF p. 2. PDF p. 3 states that reported PEO revenues are already net of direct pass-through costs."
+  },
+  "tool_actions": []
+}

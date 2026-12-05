@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "232faad5bfbf13c2ee033762f8048c0616ce9887cd4a21019667dbe372c1a66f",
+  "seconds": 5.1,
+  "usage": {
+    "input_tokens": 24578,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Employer Services' revenues\" \"Change\" \"December 31\" fiscal 2025 outlook revenue growth",
+    "notes": "PDF p. 27 reports consolidated YoY growth of 8% and 6% for the December 2024 and 2023 quarters and 8% and 7% for the corresponding six-month periods. The organic constant-currency row is separate. PDF p. 32 reports PEO Services total revenue YoY growth of 8% for the December 2024 quarter and 7% for the six months then ended. The 6% figures exclude zero-margin benefits pass-throughs. Check Employer Services growth, fiscal period labels, and any revenue growth guidance."
+  },
+  "tool_actions": []
+}

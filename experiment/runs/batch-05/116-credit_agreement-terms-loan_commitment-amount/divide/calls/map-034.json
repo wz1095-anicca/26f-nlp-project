@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ee7050edf063d0e67192c33e16ffe5ee7bbdd05c5358a56136827b026c62efb8",
+  "seconds": 11.38,
+  "usage": {
+    "input_tokens": 22230,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 95 references the Tranche A Funding Date but gives no commitment amount. The $5,000,000 on PDF page 96 (Section 5.25(n)) is the minimum construction budget contingency and the benchmark for calculating any equity contribution shortfall. The aggregate principal amount available across all facilities cannot be determined from PDF pages 94–97."
+  },
+  "tool_actions": []
+}

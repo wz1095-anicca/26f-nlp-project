@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0533469589ab20f152783adcaa6d1ce7c60376b0b9f2d0dc7909952a4a9426c3",
+  "seconds": 14.14,
+  "usage": {
+    "input_tokens": 24515,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 202,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3 (printed page 1), NIKE, Inc. Unaudited Condensed Consolidated Statements of Income, reports actual diluted earnings per common share of 0.78 for the three months ended November 30, 2024 (FY2025 Q2), 1.03 for the three months ended November 30, 2023 (FY2024 Q2), 1.48 for the six months ended November 30, 2024 (FY2025 H1), and 1.97 for the six months ended November 30, 2023 (FY2024 H1). All four figures are company-level (segment_name NA), in USD per share, with scale 1 because the statement excludes per-share data from its millions convention. Fiscal labels are inferred from the May 31 year-end context on PDF page 5. PDF page 1 confirms the current quarter ended November 30, 2024."
+  },
+  "tool_actions": []
+}

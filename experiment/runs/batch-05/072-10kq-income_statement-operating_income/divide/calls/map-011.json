@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5973dce983b053e381da03639b654bc31198fd8fbba6ac9a2bd53a5be94dc8aa",
+  "seconds": 13.17,
+  "usage": {
+    "input_tokens": 22382,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 143,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 33, Note 12, reports Western Digital’s consolidated income (loss) before taxes in USD millions: 741 and -259 for the three months ended Dec. 27, 2024 and Dec. 29, 2023, respectively, and 1,369 and -941 for the six months ended on those dates. These are pretax figures and should not be extracted as operating income or EBIT. PDF pp. 32–34 provide no operating income or EBIT figures and no period-matched interest figures to bridge pretax income to EBIT. The tax-related interest on p. 34 does not provide that bridge."
+  },
+  "tool_actions": []
+}

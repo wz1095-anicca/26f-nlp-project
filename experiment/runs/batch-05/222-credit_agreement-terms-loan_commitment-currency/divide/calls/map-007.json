@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d873c3a7e638b7d7c749080944d4c603a3d548c1ca5ac77a2164e24b8defed2f",
+  "seconds": 4.53,
+  "usage": {
+    "input_tokens": 23971,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 20, § 2.03(a), caps each Lender’s Term Loan principal at that Lender’s Commitment and aggregate Term Loan principal at the Total Commitment on the Revolving Loan Maturity Date. The fragment gives no commitment amount, currency name, symbol, or code. PDF pp. 19–21 mention LIBOR and Base Rate as interest-rate options without specifying a currency. No ISO 4217 code can be determined from this fragment."
+  },
+  "tool_actions": []
+}

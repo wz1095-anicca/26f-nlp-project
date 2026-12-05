@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6deb48b3d9fa3890c9c8e6cfcdc6ce10ca1c1b1cfd05f02b5988b1bf8ba420a4",
+  "seconds": 11.82,
+  "usage": {
+    "input_tokens": 24145,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is suggested by the dollar-denominated commitment amounts, but the fragment does not explicitly identify the currency or give an ISO code. PDF p. 51, §§2.19(b)–(c), states aggregate commitment thresholds of $2,500,000,000 and $3,000,000,000 and minimum increase increments of $50,000,000. The repeated page footer titles the agreement as a $2.5 billion facility (PDF pp. 47–51)."
+  },
+  "tool_actions": []
+}

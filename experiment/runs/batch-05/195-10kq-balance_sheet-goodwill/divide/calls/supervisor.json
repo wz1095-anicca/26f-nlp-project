@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4ef81ae48a08be77903fdbb8d736ed9599ba6a4a577138f27c7b30ad9063e195",
+  "seconds": 9.84,
+  "usage": {
+    "input_tokens": 23543,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 351,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 58719,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 36210,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "EMEA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 14298,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "APJC",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 8211,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 58660,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 36169,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "geographic_segment",
+        "segment_name": "EMEA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 14283,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "geographic_segment",
+        "segment_name": "APJC",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 8208,
+        "metric_type": "actual"
+      }
+    ]
+  },
+  "tool_actions": []
+}

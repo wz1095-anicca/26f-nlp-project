@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "57af0edd86fb7977a514304010e27c32e113d45d2959dfe269a91fbf6d9fe307",
+  "seconds": 14.09,
+  "usage": {
+    "input_tokens": 23402,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 162,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predicted items match their gold counterparts field for field. Company long-term debt was USD 17,811 million for FY2025 Q2 and USD 19,012 million for FY2024. The metric type, segment type, segment name, unit, and scale also match exactly for both periods.",
+    "matched_items": [
+      "FY2025 Q2 — USD 17,811 million",
+      "FY2024 — USD 19,012 million"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

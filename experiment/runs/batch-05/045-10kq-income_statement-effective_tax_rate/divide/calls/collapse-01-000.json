@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7445f02c1ea2f788a4aaac82734ecd149269175fccdbe8a4e09b7764e2d7e73f",
+  "seconds": 16.38,
+  "usage": {
+    "input_tokens": 24395,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 315,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. Form 10-Q. Reported consolidated effective tax rates: FY2025 Q2 15.9%, FY2024 Q2 16.7%, FY2025 H1 0.3%, FY2024 H1 17.5% (PDF pp. 37, 39, 44, 53). Q2 and H1 cover three and six months, respectively, ended January 25, 2025 or January 27, 2024 for the prior-year comparatives. All four entries use segment_type company, segment_name NA, metric_type actual, unit %, and scale 1. The period header on p. 37 is clipped. The headers and matching net income on p. 38 confirm the column order. Tax provision divided by pretax income on pp. 4 and 37 corroborates all four rates. On p. 39, −0.8 and −17.2 are year-over-year percentage-point changes. The 15% on p. 44 is the OECD Pillar Two minimum tax rate. The FY2025 H1 decline primarily reflected a $720 million tax benefit recorded in FY2025 Q1 following a U.S. Tax Court opinion and a larger U.S. federal research tax credit benefit (pp. 37, 53). The supplied evidence gives no separate Q1 or segment rate and no numerical guidance. Page 70 describes uncertainty about future rates. The reported values agree across sources."
+  },
+  "tool_actions": []
+}

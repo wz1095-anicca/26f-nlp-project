@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7565b04ced2a095daf7e241e2a590ab479dbd301ccaa6d85563eeeea3435ee48",
+  "seconds": 6.86,
+  "usage": {
+    "input_tokens": 24825,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 210,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No explicit keyword list appears on PDF pp. 67–69. Candidate keywords supported by the fragment: Large Language Models (LLMs), LLM Evaluation, Human Alignment, Tool Manipulation, Environment Interaction, Prompt Design, Language Generation, Knowledge Utilization, Complex Reasoning, Structured Data Generation, Information Retrieval. Page 67 covers truthfulness, bias, coreference resolution, toxicity, hallucination recognition, and environment interaction (ALFWorld, WebShop, ReAct). Page 68 compares simple and complex ChatGPT prompts and supervised results across translation, summarization, question answering, fact extraction, symbolic reasoning, math word problems, code synthesis, text-to-SQL, and recommendation. Page 69 covers search engine use and model API invocation (HotpotQA, Gorilla), plus evaluation of open-source and closed-source models. Page 69 refers to both four and five closed-source models; the five-model list includes Claude 2, which also appears in the page 67 table."
+  },
+  "tool_actions": []
+}

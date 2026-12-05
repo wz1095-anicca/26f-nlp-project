@@ -1,0 +1,37 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8e6b5af01ad2d1c859d73c127675b8c2a6f2e7cbfbb46728d368d954f02c4e11",
+  "seconds": 16.03,
+  "usage": {
+    "input_tokens": 23833,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 271,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The four shared periods agree on data_period, metric_type, segment_type, and segment_name. Each fails on unit, scale, and value. The gold entries specify unit \"NA\" and null for both scale and value, while the predictions specify \"shares\", a scale of 1000000, and numeric values. The three other predicted periods have no gold counterpart. No pair passes every field.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2",
+      "FY2024 Q2",
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2 (21 million shares)",
+      "FY2025 Q1 (40 million shares)",
+      "FY2025 H1 (61 million shares)",
+      "FY2024 Q4 (43 million shares)",
+      "FY2024 Q3 (26 million shares)",
+      "FY2024 Q2 (25 million shares)",
+      "FY2024 H1 (48 million shares)"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 7
+    }
+  },
+  "tool_actions": []
+}

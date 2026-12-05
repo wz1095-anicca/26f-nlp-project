@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2acba271827ccc6bba3083ed77dace7ac058a9baf0dc78b02b416212cf106ac7",
+  "seconds": 7.13,
+  "usage": {
+    "input_tokens": 24191,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 241,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s consolidated balance sheets (PDF p. 5) and Note 7 (PDF p. 19) agree on long-term debt of 5,691 at September 30, 2024 (FY2025 Q2) and 5,579 at March 31, 2024 (FY2024). Both are actual company-level balances in USD millions (scale 1000000, segment_name NA). PDF p. 9 establishes the April 1–March 31 fiscal year, and p. 15 confirms FY2025 Q2. Note 7 reconciles the balances to total debt of 5,744 and 5,629 less current portions of 53 and 50, respectively. PDF p. 24 (printed p. 23) reports those same total carrying amounts including current maturities, with separate fair values of 5,808 and 5,488. Exclude financing cash flows, individual note issuances and extinguishments, facility and hedge disclosures, the sale-related note receivable, lease liabilities, restructuring reserves, and litigation liabilities. No conflict between the reported noncurrent balances."
+  },
+  "tool_actions": []
+}

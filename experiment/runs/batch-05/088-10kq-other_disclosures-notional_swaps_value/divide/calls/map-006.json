@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "76e52bb09d0a3f79425172ac2f55b0bb619c024828a206841373f5a89395fcce",
+  "seconds": 5.13,
+  "usage": {
+    "input_tokens": 24277,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 18, Note 11 (Debt): During FY2025 Q1 (ended September 30, 2024), the company terminated benchmark interest-rate hedging derivative contracts with an aggregate notional amount of $1.0 billion in connection with a senior notes issuance. The $400.0 million executed during the quarter and $600.0 million executed on the issuance date are components of that total. The fragment describes these instruments as derivative contracts classified as cash flow hedges. It does not explicitly identify them as swaps or report a company-wide outstanding swap notional balance. PDF pp. 16–17 contain no swap notional disclosure."
+  },
+  "tool_actions": []
+}

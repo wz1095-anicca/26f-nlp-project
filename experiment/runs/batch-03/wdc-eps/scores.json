@@ -1,0 +1,347 @@
+{
+  "field": "income_statement.basic_eps",
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": 1.68
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": 3.08
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": -0.93
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": -3.09
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.basic_eps",
+      "normalized_path": "basic_eps",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 1.68
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 3.08
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -0.93
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -3.09
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 1.68,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -0.93,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 3.08,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -3.09,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "Each gold item has exactly one prediction with the same data period, EPS value, metric type, segment type, segment name, unit, and scale. All fields match exactly across all four pairs. Array order is...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 (1.68 USD)",
+          "FY2025 H1 (3.08 USD)",
+          "FY2024 Q2 (-0.93 USD)",
+          "FY2024 H1 (-3.09 USD)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    },
+    "rag": {
+      "path": "$.properties.basic_eps",
+      "normalized_path": "basic_eps",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 1.68
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 3.08
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -0.93
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -3.09
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 1.68,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -0.93,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 3.08,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -3.09,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "Each gold item has exactly one prediction with the same data period, EPS value, metric type, segment type, segment name, unit, and scale. All fields match exactly across all four pairs. Array order is...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 (1.68 USD)",
+          "FY2025 H1 (3.08 USD)",
+          "FY2024 Q2 (-0.93 USD)",
+          "FY2024 H1 (-3.09 USD)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    },
+    "divide": {
+      "path": "$.properties.basic_eps",
+      "normalized_path": "basic_eps",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 1.68
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 3.08
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -0.93
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -3.09
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 1.68,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 3.08,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -0.93,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": -3.09,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All four gold items have a one-to-one predicted match. Each pair agrees exactly on every field, including the signed EPS value. All gold items and predictions are accounted for.",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2, 1.68 USD",
+          "FY2025 H1, 3.08 USD",
+          "FY2024 Q2, -0.93 USD",
+          "FY2024 H1, -3.09 USD"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    }
+  }
+}

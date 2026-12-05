@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "77dba0b51eb367c5f52de3498023f17339fd3e9dcf343f32a73d131919bb1073",
+  "seconds": 15.02,
+  "usage": {
+    "input_tokens": 24115,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 250,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Dell Technologies Inc. reports actual consolidated Total net revenue on PDF p. 6 in USD millions (scale 1000000, segment_type company, segment_name NA). FY2025 Q2: 25,026 and FY2025 H1: 47,270 (three and six months ended August 2, 2024). FY2024 Q2: 22,934 and FY2024 H1: 43,856 (three and six months ended August 4, 2023). Fiscal labels are supported by pp. 11, 26, and 41. No segment revenue totals, quantified revenue guidance, or separately labeled non-GAAP or pro-forma revenue appear in the supplied evidence. Page 4 points to Note 16 on p. 44, which is outside the supplied excerpts. Exclude Products and Services components (p. 6), lease-specific income and future lease payments (pp. 21–22), hedge reclassifications (pp. 30, 39), deferred revenue and remaining performance obligations (pp. 5, 8, 35), and VMware related-party product revenue (p. 43)."
+  },
+  "tool_actions": []
+}

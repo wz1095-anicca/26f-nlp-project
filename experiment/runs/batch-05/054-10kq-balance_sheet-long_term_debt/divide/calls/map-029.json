@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d00871995c609fa16253db231fd13b708f65ca5b0a96acc636a1e5e6d85251a8",
+  "seconds": 3.51,
+  "usage": {
+    "input_tokens": 21158,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 57 (printed page 56) lists McKesson Corporation’s Condensed Consolidated Balance Sheets among the iXBRL statements but provides no long-term debt amount, currency, scale, or reporting period. PDF page 58 (printed page 57) gives November 7, 2024 as the signature date only."
+  },
+  "tool_actions": []
+}

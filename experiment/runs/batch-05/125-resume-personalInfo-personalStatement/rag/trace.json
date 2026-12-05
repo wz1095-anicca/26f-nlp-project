@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:2068; next_offset=2068]\n[PDF page 1]\nJennifer Walsh\n• Portland, OR | (503) 555-0891 |\n• j.walsh@emailexample.com\n@ linkedin.com/in/jenniferwalsh\nPROFESSIONAL SUMMARY\nDynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.\nCORE COMPETENCIES\nBrand Strategy & Development • Digital Marketing • Content Marketing • Social Media Management • Campaign Planning & Execution • Market Research & Analysis • Team Leadership • Budget Management • SEO/SEM • Email Marketing • Analytics & Reporting • Cross-functional Collaboration\nPROFESSIONAL EXPERIENCE\nMarketing Manager | Velocity Consumer Brands | Portland, OR\nApril 2020 - Present\nLead integrated marketing initiatives for three product lines generating $15M in annual revenue. Manage team of four marketing specialists and collaborate with sales, product, and creative departments to deliver cohesive brand messaging across all channels.\n• Developed and executed comprehensive digital marketing strategy that increased online sales by 42% year-over-year\n• Launched social media campaign reaching 3.2M impressions and growing follower base by 85% in six months\n• Managed annual marketing budget of $800K, consistently delivering projects 10% under budget\n• Implemented marketing automation platform reducing campaign deployment time by 50%\n• Spearheaded rebranding initiative that improved brand recognition scores by 28% in target demographics\n• Coordinated with external agencies and vendors to produce high-quality content and promotional materials\nDigital Marketing Specialist | Horizon Tech Solutions | Seattle, WA\nJune 2017 - March 2020\nExecuted multi-channel digital marketing campaigns for B2B technology company serving enterprise clients.\nCollaborated with sales team to generate qualified leads and support customer acquisition goals."
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 938,
+      "usage": {
+        "input_tokens": 21902,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.96
+    },
+    "read-01": {
+      "input_units": 3153,
+      "usage": {
+        "input_tokens": 22330,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 69,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.44
+    }
+  }
+}

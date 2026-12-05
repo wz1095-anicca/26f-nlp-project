@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1e5c29a04239f87cb696fbdea1293c652c294ee5cb26650677f6d825140b85dc",
+  "seconds": 11.38,
+  "usage": {
+    "input_tokens": 23998,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The repeated page title on PDF pp. 141–145 identifies a \"$2 Billion Revolving Credit Facility.\" The $ symbol suggests a dollar-denominated commitment, with USD a possible code. The agreement text in this fragment does not explicitly identify the commitment currency or distinguish among dollar currencies."
+  },
+  "tool_actions": []
+}

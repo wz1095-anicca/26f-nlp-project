@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7532971ba00b1024c05b5ae1787ad331562115ee5446e1c078bda62c3faa24c9",
+  "seconds": 3.85,
+  "usage": {
+    "input_tokens": 23942,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD. PDF page 24, §2.06(b), expresses reductions of the Total Commitment in increments of Five Million Dollars ($5,000,000). PDF page 25, §2.09(a), requires all payments under the agreement to be made in lawful money of the United States. The fragment does not give an explicit ISO code or a separate definition of the commitment currency."
+  },
+  "tool_actions": []
+}

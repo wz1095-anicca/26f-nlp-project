@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "683679d069333866f9dd1a721507eb752990a8b6339d8c3807842075b6d99051",
+  "seconds": 20.64,
+  "usage": {
+    "input_tokens": 23869,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 519,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains in-text citation numbers and some names, but no bibliography entries. Full titles, authors, and publication details cannot be determined from these pages.\nPDF page 60: [51, 52] define complex reasoning. [506] CSQA, [199] StrategyQA, and [567] ScienceQA are knowledge-reasoning datasets. [33] introduces chain-of-thought (CoT) prompting with manually created steps, [676] covers automatically generated steps, and [33, 56, 528] report knowledge-reasoning results. [226] reformulates knowledge reasoning as code generation. [33, 56, 677] are cited for the gap with human commonsense reasoning, and [429, 430] for decoding or ensemble strategies to improve reasoning chains. [51] also describes symbolic reasoning. [33, 432, 507] evaluate last-letter concatenation and coin flip. [593, 678] cover scratchpads, [679] a tutor strategy, and [436] code synthesis and execution for symbolic reasoning. [594] SVAMP, [198] GSM8k, and [362] MATH are math problem-solving datasets. [33] is also cited for CoT in math and in footnote 39 on the scope of symbolic reasoning.\nPDF page 61: [35, 218, 680] cover continued pre-training on mathematical corpora, and [526] introduces a multilingual math word problem benchmark. [600, 602, 681] concern automated theorem proving. [601] PISA and [602] miniF2F are evaluation datasets. [682–684] concern proof search with interactive theorem provers such as Lean, Metamath, and Isabelle. [685] covers converting informal statements into formal proofs, and [686] covers drafts and proof sketches. [33, 435] are cited for inconsistencies between reasoning and answers. [430, 444, 638] cover external guidance, [687–689] rechecking or refinement, and [690, 691] process-based feedback or supervision. [444] is Tree of Thoughts (ToT), [687] is Self-Refine, and [429] is self-consistency. [49, 594] concern sensitivity to small input changes. [49, 679, 692] concern numerical computation difficulties, and [359, 693] cover tuning on synthesized arithmetic problems. The final sentence is cut off."
+  },
+  "tool_actions": []
+}

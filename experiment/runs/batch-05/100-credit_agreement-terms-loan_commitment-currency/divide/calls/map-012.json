@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "287559f24f05ccc09a703dc7bce8df8697abc54c79a7bfcc481cc17490223466",
+  "seconds": 11.81,
+  "usage": {
+    "input_tokens": 23849,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 37, Section 1.05, uses US Dollars as the reference currency for calculating the equivalent value of Borrowings denominated in an Alternative Currency and Letters of Credit denominated in a non-US-dollar LC Currency. The fragment does not explicitly state the loan commitment currency, so USD is a possible answer but remains unconfirmed."
+  },
+  "tool_actions": []
+}

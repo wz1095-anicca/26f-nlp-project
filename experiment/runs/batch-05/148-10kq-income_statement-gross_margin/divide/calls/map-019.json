@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3a4ec3b3d9839a82773008e021282ea44e2fd0c3a575c2103f6017f4a175a552",
+  "seconds": 12.76,
+  "usage": {
+    "input_tokens": 24026,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 45 reports Cisco's consolidated total revenue in USD millions: FY2025 Q2 13,991, FY2024 Q2 12,791, FY2025 H1 27,832, and FY2024 H1 27,459. It also reports revenue by product and services and by geographic segment (Americas, EMEA, APJC). The percentages shown are revenue shares or revenue growth rates. The fragment supplies no gross margin, gross profit, or cost of revenue, so it supports no gross-margin entries."
+  },
+  "tool_actions": []
+}

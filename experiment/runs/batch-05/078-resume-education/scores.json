@@ -1,0 +1,202 @@
+{
+  "case": "078-resume-education",
+  "judge": "gpt-6.2-sol",
+  "field": "education",
+  "gold_present": true,
+  "gold": [
+    {
+      "institution": "Crestview State University",
+      "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+      "endDate": "2015-04-30T22:00:00.000Z",
+      "Location": "Crestview, OR",
+      "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "institution": "Crestview State University",
+          "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+          "endDate": "2015-04-30T22:00:00.000Z",
+          "Location": "Crestview, OR",
+          "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+        }
+      ],
+      "extracted_value": [
+        {
+          "endDate": "May 2015",
+          "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014.",
+          "institution": "Crestview State University",
+          "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing"
+        }
+      ],
+      "reasoning": "The institution and qualification title match exactly, and the description preserves all three Dean’s List terms. The prediction omits the required Location field, replaces the April 30, 2015 UTC time...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "institution": "Crestview State University",
+            "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+            "endDate": "2015-04-30T22:00:00.000Z",
+            "Location": "Crestview, OR",
+            "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "endDate": "May 2015",
+            "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014.",
+            "institution": "Crestview State University",
+            "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing"
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "d28149f662a54d9672133a44f8f801e404e3a117c15c3ffcf0a78c8568e73196"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "institution": "Crestview State University",
+          "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+          "endDate": "2015-04-30T22:00:00.000Z",
+          "Location": "Crestview, OR",
+          "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+        }
+      ],
+      "extracted_value": [
+        {
+          "institution": "Crestview State University",
+          "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+          "endDate": "May 2015",
+          "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014."
+        }
+      ],
+      "reasoning": "The institution and qualification title match exactly, and the description preserves all three Dean's List terms. The predicted item omits the Location field, gives only May 2015 for endDate where the...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "institution": "Crestview State University",
+            "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+            "endDate": "2015-04-30T22:00:00.000Z",
+            "Location": "Crestview, OR",
+            "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "institution": "Crestview State University",
+            "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+            "endDate": "May 2015",
+            "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014."
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "7c90eaf02d47e1cd367cfb5022e64615243b5361b8bd6a68f92936c5c58bb641"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "institution": "Crestview State University",
+          "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+          "endDate": "2015-04-30T22:00:00.000Z",
+          "Location": "Crestview, OR",
+          "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+        }
+      ],
+      "extracted_value": [
+        {
+          "institution": "Crestview State University",
+          "qualificationTitle": "Bachelor of Business Administration (BBA) in Marketing",
+          "endDate": "May 2015",
+          "description": "Crestview, OR. GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, and Fall 2014."
+        }
+      ],
+      "reasoning": "The institution matches exactly, and both qualification titles identify a BBA in Marketing. The predicted description preserves all three Dean's List terms and adds a GPA absent from the reference. Th...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "institution": "Crestview State University",
+            "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+            "endDate": "2015-04-30T22:00:00.000Z",
+            "Location": "Crestview, OR",
+            "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "institution": "Crestview State University",
+            "qualificationTitle": "Bachelor of Business Administration (BBA) in Marketing",
+            "endDate": "May 2015",
+            "description": "Crestview, OR. GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, and Fall 2014."
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "da4ef0c3ecd4b10e1cd238afcbc87fbc08c0f2e62740387fb67ce1799282b2de"
+      ]
+    }
+  }
+}

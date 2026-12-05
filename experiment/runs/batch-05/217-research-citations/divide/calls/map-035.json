@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "56a32625caf2c1594f1b8646458dd37af205c95f2b06d1f78f222e15618fd22b",
+  "seconds": 10.12,
+  "usage": {
+    "input_tokens": 23855,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 380,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 55–56 contain in-text citations only. Names below are labels used in the text. Full bibliographic entries are unavailable in this fragment.\nPDF p. 55: RAP [440], Tree of Thoughts [529], Reflexion [443] (also cited for code-interpreter error feedback), stable diffusion [534], TIP [439] (also cited for visual perception), [530] (cited for Minecraft experiences and skill libraries), Generative Agents [535], ChatCoT [441], React [442] (spelling as printed), AutoGPT [536], DEPS [537], [438] (skill libraries, cited with [530]), milvus [538], MemoryBank [539].\nPDF p. 56: [1] (next-token prediction), Penn Treebank [540], WikiText-103 [541], the Pile [166], [55] and [93] (empirical language-modeling results), LAMBADA [252], [30] (scaling law), [48] (conditional text generation), [626] (machine translation), [550] (text summarization), [559] (question answering), BLEU [627], ROUGE [628], [629] (GPT-4 translation evaluation), [630] (news summarization evaluation), [630–632] (concerns about automatic metrics), [152], [633], and [634] (LLMs as generation evaluators), [451] (structured data generation), [46], [635], and [636] (long text generation), [637] (code synthesis), APPS [376], HumanEval [105], MBPP [223], [86] (training on code data). The 37 after pass@k appears to be a footnote marker."
+  },
+  "tool_actions": []
+}

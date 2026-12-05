@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3ea6014eb7e8c2723fcd68ea92843e62642d3bf0c02e3ae03a1ff6828c86d395",
+  "seconds": 3.34,
+  "usage": {
+    "input_tokens": 23964,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"full-time employees\" \"total employees\" \"number of employees\" \"workforce\"",
+    "notes": "PDF p. 49 discusses headcount costs without a count. Employee-related passages on pp. 34–35 and 72 do not establish headcount."
+  },
+  "tool_actions": []
+}

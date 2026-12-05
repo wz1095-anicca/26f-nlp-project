@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bea4b043e2d4d3838b76fae676b337e34547f80a400343e144e2639eaa183850",
+  "seconds": 6.83,
+  "usage": {
+    "input_tokens": 23968,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 232,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 36 (printed p. 34) shows Converse actual total revenue, repeated in two breakdowns. Values in reporting order are FY2025 Q2 429, FY2024 Q2 519, FY2025 H1 930, and FY2024 H1 1,107. Segment type is business_segment and segment name is Converse. The cropped table shows dollar signs but omits the currency and scale header. Dollars in millions are inferred from the adjacent Corporate table. Reported YoY changes are −17% for Q2 and −16% for H1. Currency-neutral YoY changes are −18% for Q2 and −16% for H1. PDF p. 37 (printed p. 35) explicitly reports Corporate actual revenue in dollars in millions for the same periods, respectively −25, −3, −48, and −5. Corporate is a separate reporting line consisting primarily of centrally managed foreign currency hedge gains and losses. The fragment contains no consolidated company revenue total or revenue guidance. PDF p. 38 adds no relevant evidence."
+  },
+  "tool_actions": []
+}

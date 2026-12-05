@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e0d59aad59e8434b93bb2b52827b1557bc43055785ca12fcc22a6b31c3039b78",
+  "seconds": 14.42,
+  "usage": {
+    "input_tokens": 23874,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 206,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords: Large Language Models (LLMs), Instruction Tuning, Task Generalization, Instruction Dataset Construction, Instruction Formatting, Synthetic Instruction Data, Human Annotation, Instruction Scaling, Instruction Quality Improvement, Instruction Selection, and Chain-of-Thought (CoT) Reasoning. PDF p. 30 describes the importance of task descriptions for generalization and names PromptSource. PDF p. 31, Fig. 11, shows three sources for instruction-formatted instances: existing NLP task datasets, daily chat data, and synthetic data. Examples include InstructGPT, ShareGPT, and Self-Instruct. PDF pp. 31–32 discuss task diversity, diminishing returns from adding tasks, and the number of instances per task. PDF p. 32 covers demonstrations, CoT examples, and prompt-based quality improvement, and begins an instruction selection discussion that is cut off. Studies using small, high-quality datasets and studies scaling synthetic datasets both report benefits. The fragment gives no official keyword list."
+  },
+  "tool_actions": []
+}

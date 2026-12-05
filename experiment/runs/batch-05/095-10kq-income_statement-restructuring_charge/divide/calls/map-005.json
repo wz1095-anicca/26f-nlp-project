@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "efb86549ccb0527df65dd50aa0e6ac00897b11d87a08fc87586cbab60d66c452",
+  "seconds": 8.94,
+  "usage": {
+    "input_tokens": 24154,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 15, Note 6, “Restructuring and Other Charges”: Cisco announced the Fiscal 2025 Plan in FY2025 Q1 and estimated total pre-tax restructuring charges of up to USD 1 billion. This is company-level guidance for the plan (scale 1000000000, value \"up to 1\", segment_name \"NA\"). FY2025 Q1 is the announcement period. The fragment does not specify the reporting period for the estimated charges, so data_period is \"NA\". The note is cut off before any actual restructuring charge amounts are disclosed."
+  },
+  "tool_actions": []
+}

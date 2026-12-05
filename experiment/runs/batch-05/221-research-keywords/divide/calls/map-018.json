@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f068eb37edf470dba1e73102ea3bd6f9f861991597ac51025519463d48cd954f",
+  "seconds": 14.62,
+  "usage": {
+    "input_tokens": 23928,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 212,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 29–30 support these keywords. Page 29 covers large language models (LLMs), distributed multi-GPU training, 3D parallelism, data parallelism, pipeline parallelism, tensor parallelism, and model parallelism. The footnote describes model parallelism as a broader term that includes pipeline and tensor parallelism in some work. Page 30 covers sequence parallelism, Transformer attention, mixed precision training, FP32, FP16, BF16, LLM pre-training, training throughput, GPU memory optimization, ZeRO, fully sharded data parallel (FSDP), activation recomputation, CPU offloading, and predictable scaling. Page 30 also introduces LLM post-training, instruction tuning, alignment tuning, efficient tuning, quantization, supervised fine-tuning, multi-task prompted training, instruction-formatted instance construction, NLP dataset formatting, and generalization to unseen tasks. Alignment tuning, efficient tuning, and quantization are introduced without detailed treatment in this fragment."
+  },
+  "tool_actions": []
+}

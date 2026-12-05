@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "462946d58e6c47a34d73eb7712653557eb7e7c3b11a62e8564513d3baadd9ffc",
+  "seconds": 16.22,
+  "usage": {
+    "input_tokens": 24081,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 327,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s consolidated net cash used in financing activities was −2,408 for FY2025 H1 (six months ended September 30, 2024) and −1,752 for FY2024 H1 (six months ended September 30, 2023). Both are actual, with segment_type company, segment_name NA, unit USD, and scale 1000000. PDF p. 50 (printed p. 49) reports the exact totals and a year-over-year change of −656 million. PDF p. 51 confirms the totals rounded to $2.4 billion and $1.8 billion of cash used. No conflict between the exact and rounded figures.\nPDF p. 38 (printed p. 37) reports FY2025 H1 cash payments of $2.0 billion for open-market common stock repurchases and $162 million for dividends, rounded together to $2.2 billion. For FY2025 Q2, it reports approximately $496 million in net proceeds from issuing the 2029 Notes and $500 million in principal redeemed on the 2026 Notes. These components cover different periods. The September-quarter repurchase transaction amounts include $22 million in 2024 and $23 million in 2023 settled in October (PDF pp. 30, 51). Repurchase excise taxes of $16 million and $12 million for FY2025 H1 and FY2024 H1 were accrued, with cash payments unspecified (PDF pp. 30, 51–52)."
+  },
+  "tool_actions": []
+}

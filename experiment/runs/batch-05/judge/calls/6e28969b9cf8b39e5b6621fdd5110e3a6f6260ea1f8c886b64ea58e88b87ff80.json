@@ -1,0 +1,62 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6e28969b9cf8b39e5b6621fdd5110e3a6f6260ea1f8c886b64ea58e88b87ff80",
+  "seconds": 10.67,
+  "usage": {
+    "input_tokens": 23414,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 411,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each prediction agrees with the gold item for the same reporting period on all fields except value. The FY2025 Q2 prediction is USD 21.0 million below the reference, and the FY2024 prediction is USD 11.7 million below the reference. The schema provides no numeric tolerance for value, so exact numeric equality is used. Both pairs fail the value comparison.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4003.5
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3004.1
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3982.5
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2992.4
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

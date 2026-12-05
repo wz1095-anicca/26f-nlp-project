@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d057e86d237554d70474ce3bf613c0c8e363ffd1980931ecfe002671992c9a1d",
+  "seconds": 4.21,
+  "usage": {
+    "input_tokens": 22263,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 110 lists Total of Commitments as $2,500,000,000 and uses $ for each visible lender commitment. USD is a plausible inference from the U.S. addresses, but the fragment gives no ISO currency code or currency definition. Westpac's Australian address does not specify the currency of its commitment. PDF p. 109 contains no supplied text."
+  },
+  "tool_actions": []
+}

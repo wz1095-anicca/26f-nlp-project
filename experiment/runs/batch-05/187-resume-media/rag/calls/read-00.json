@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d7692d3096b32978154f82ab96418ec802a2fc3b9f4cd474c5b4b0d6add84ade",
+  "seconds": 2.77,
+  "usage": {
+    "input_tokens": 21902,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 33,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "media press coverage featured interviews appearances publications podcast television radio news newspaper magazine",
+    "notes": "No passages inspected yet."
+  },
+  "tool_actions": []
+}

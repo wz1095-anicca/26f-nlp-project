@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a80f24b3b7c927ad8711889ed55fba83c560c2a1e46bae91f37ed559d8c3c4e8",
+  "seconds": 12.25,
+  "usage": {
+    "input_tokens": 24567,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 92,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 17 shows the paper title “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models” followed by the running header “Conference’17, July 2017, Washington, DC, USA.” This appears to be placeholder text, particularly because the bibliography includes works dated 2024 (PDF pages 16–17). The fragment does not confirm the paper’s publication venue."
+  },
+  "tool_actions": []
+}

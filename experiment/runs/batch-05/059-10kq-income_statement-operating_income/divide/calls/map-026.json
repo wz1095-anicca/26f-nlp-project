@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "65a310813397064da70ed1ca2dc8e9770f0007535993aeaa04c3952e0749f5d0",
+  "seconds": 7.02,
+  "usage": {
+    "input_tokens": 24047,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 242,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 65 reports consolidated GAAP operating income of USD 1.3 billion for FY2025 Q2 (up 15% year over year) and USD 2.3 billion for FY2025 H1 (up 1%). These are rounded actuals. Using the same page's tables, operating income can be derived in USD millions (scale 1000000) by subtracting signed Interest and Other, Net from income before income taxes: FY2025 Q2 1342 (989 − (−353)), FY2024 Q2 1165 (714 − (−451)), FY2025 H1 2262 (1536 − (−726)), and FY2024 H1 2234 (1419 − (−815)). These are company-level actuals (segment_name NA). Page 65 also reports non-GAAP operating income of USD 2.0 billion for FY2025 Q2 and USD 3.5 billion for FY2025 H1. ISG operating income increased and CSG operating income decreased in both FY2025 periods, with no segment amounts in the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/ibm_credit_agreement_2019_07_18.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "terms.agreement_date",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/ibm_credit_agreement_2019_07_18.gold.json"
+}

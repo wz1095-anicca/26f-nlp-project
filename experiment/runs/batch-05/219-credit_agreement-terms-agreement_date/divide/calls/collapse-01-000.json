@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4a75f5c8a9bf2891a460145f0ca2796f7e3a5540de5ec76756ce3af65014200f",
+  "seconds": 14.94,
+  "usage": {
+    "input_tokens": 24302,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 233,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "2019-07-18 is the candidate agreement date. The cover and preamble say “dated as of July 18, 2019” (PDF pp. 2, 9), consistent with the summary (p. 1). The signature page says the parties executed and delivered the agreement as of the date first written above (p. 119). The defined Effective Date (p. 20) is the date the conditions precedent in §5.1 were satisfied or waived (pp. 76–77). The supplied evidence gives no calendar date for satisfaction or waiver. Section 4.3 confirms execution, delivery, and binding effect without a date (p. 72), and §11.22 identifies who is bound without specifying when (p. 114). The binding effective date therefore remains unconfirmed. The recurring 1/27/26 timestamp is Justia print metadata. The dates 2017-05-02 and 2020-07-16 refer to the separate Support Agreement’s effective date and the credit agreement’s Termination Date, respectively (p. 41)."
+  },
+  "tool_actions": []
+}

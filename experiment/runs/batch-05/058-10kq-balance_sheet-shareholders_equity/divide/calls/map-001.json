@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "94ddf139f04731b651817990bf0c8ef61c2dd6344be67a3c2ee89283dda39ffb",
+  "seconds": 16.55,
+  "usage": {
+    "input_tokens": 24949,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 318,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5 directly reports “Total McKesson Corporation stockholders’ deficit,” the equity attributable to McKesson shareholders, at −3,017 on September 30, 2024 (FY2025 Q2), and −1,971 on March 31, 2024 (FY2024). Both are actual company-level values with segment_name NA, unit USD, and scale 1000000. The fiscal labels are inferred from the March 31 year-end and six-month reporting sequence shown on pp. 5 and 7. The separate “Total deficit” row includes noncontrolling interests and is −2,642 and −1,599, respectively. Additional parent-equity balances can be derived by subtracting noncontrolling interests from total deficit: June 30, 2024 (FY2025 Q1), −1,755 (−1,381 − 374, p. 6); September 30, 2023 (FY2024 Q2), −1,828 (−1,464 − 364, pp. 6–7); June 30, 2023 (FY2024 Q1), −1,602 (−1,240 − 362, p. 6); and March 31, 2023 (FY2023), −1,857 (−1,490 − 367, p. 7). These additional amounts are derived from the statements of stockholders’ deficit and are in the same units."
+  },
+  "tool_actions": []
+}

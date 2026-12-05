@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d22ecb90b806db7781edcfbbec27e76b43029249a6567af600d094ea7525df3d",
+  "seconds": 11.33,
+  "usage": {
+    "input_tokens": 23842,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 51,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "PDF pp. 71–72, §4.01 ties effectiveness to closing conditions. Prior search did not locate the Closing Date definition or the agreement’s stated date."
+  },
+  "tool_actions": []
+}

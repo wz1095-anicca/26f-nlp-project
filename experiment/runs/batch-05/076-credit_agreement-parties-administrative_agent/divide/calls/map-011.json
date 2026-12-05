@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "58955b35a98c6a08f5cb1e037157228216f2604d9d4fdcfaba89f1e8b1d23870",
+  "seconds": 4.94,
+  "usage": {
+    "input_tokens": 24122,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment refers to the role as “Agent” but does not identify the financial institution. PDF p. 62, Inspection, provides that the Agent gives reasonable notice to the Borrower and may inspect its properties, books, and records. PDF p. 67, §10.2, authorizes the Agent to terminate commitments, accelerate amounts due, or exercise remedies after default with the Required Banks’ consent and requires it to act at their request. Under §10.3 on the same page, each Bank will endeavor to notify the Agent and Borrower promptly after a setoff."
+  },
+  "tool_actions": []
+}

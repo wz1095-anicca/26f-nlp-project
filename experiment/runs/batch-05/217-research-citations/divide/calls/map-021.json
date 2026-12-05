@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5c0c4d49db7260713c77c9d2011421ce8934be19e66eb171ad52507a45035ac5",
+  "seconds": 7.97,
+  "usage": {
+    "input_tokens": 24234,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 293,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains numbered in-text citations but no reference list, so full bibliographic entries cannot be recovered. PDF p. 34 cites [31] on following human instructions, [57] for LLaMA, [66] on weaknesses alleviated by instruction tuning, [69] for instruction tuning and generalization (also associated with Flan-PaLM and FLAN-T5), [78] for BLOOM, [94] for BLOOMZ-P3 and multilingual transfer, [95] and [334] on performance on seen and unseen tasks, [147] for Self-Instruct-52K, [180] for P3, [335] for WizardLM and WizardLM-70K, [354] for Med-PaLM, [355] for FLAN-T5 tuning for e-commerce recommendation, [356] for BenTsao, and [357], [358], and [359] for instruction tuning in law, finance, and arithmetic computation, respectively. PDF p. 35 cites [69] on scaling instruction counts, [147] for the self-instruct method, [336] on topic diversity, [341] for YuLan-Chat, and [360] for the MOSS project. ShareGPT, Vicuna, ChatGPT, AlpacaFarm, MMLU, and BBH3k appear without explicit citation numbers in this fragment."
+  },
+  "tool_actions": []
+}

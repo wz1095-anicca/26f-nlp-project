@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "06292f218620e8a1155e843c21a7a1b51525525f79d79688f5c81b611b99742e",
+  "seconds": 8.31,
+  "usage": {
+    "input_tokens": 24333,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 270,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 27 provides consolidated actual total revenues and total costs of revenues. Gross margin is calculated as (total revenues − total costs of revenues) / total revenues × 100. For the three months ended December 31, 2024, revenues of 5,048.4 and costs of 2,742.5 imply 45.68%. For the three months ended December 31, 2023, revenues of 4,668.0 and costs of 2,561.6 imply 45.12%. For the six months ended December 31, 2024, revenues of 9,881.1 and costs of 5,376.2 imply 45.59%. For the six months ended December 31, 2023, revenues of 9,180.3 and costs of 5,076.9 imply 44.70%. All four are company-level actuals in %, with segment_name NA and scale 1. The fragment gives period end dates and durations but does not explicitly confirm the fiscal-year labels. Gross margin is not directly reported, and the fragment contains no segment gross margin or gross-margin guidance. The zero-margin benefits pass-through discussion on pp. 27–28 describes a component of revenue and costs."
+  },
+  "tool_actions": []
+}

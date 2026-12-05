@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9292d6bb3fc568c8657b1617da41cc52192676d128c00af69ba8104411ca5fc8",
+  "seconds": 15.39,
+  "usage": {
+    "input_tokens": 23923,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 278,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 53–54, §§ 1.07 and 2.02(a): The Borrower must give irrevocable notice to the Administrative Agent by Loan Notice or by telephone, with immediate confirmation by delivery of a Loan Notice. The Administrative Agent must receive the Loan Notice by 1:00 p.m. Eastern time on the requested borrowing date for Base Rate Loans, 3 Business Days before for Dollar-denominated Eurocurrency Rate Loans, or 4 Business Days before for Alternative Currency Eurocurrency Rate Loans (5 for a Special Notice Currency). For a Eurocurrency Rate Loan with an Interest Period other than 1, 2, 3, or 6 months, the 1:00 p.m. Eastern deadline is 4 Business Days before for Dollars or 5 for Alternative Currencies (6 for a Special Notice Currency). PDF p. 55 lists the required Loan Notice contents, including the requested borrowing date, which must be a Business Day. PDF p. 51 gives a separate deadline for requesting approval of an additional currency: submit to the Administrative Agent by 1:00 p.m. Eastern time 10 Business Days before the desired Borrowing, unless the Administrative Agent agrees to another time or date in its sole discretion. The fragment does not specify a submission method for that separate currency request."
+  },
+  "tool_actions": []
+}

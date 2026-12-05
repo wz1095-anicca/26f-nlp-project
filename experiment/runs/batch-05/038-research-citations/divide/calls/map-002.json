@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "66a322bd89a793d8d9e430e98c95dffbd303319b3976a556526f2f044bbe30b1",
+  "seconds": 20.46,
+  "usage": {
+    "input_tokens": 24026,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 419,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains numbered in-text citations on PDF pages 4–6, but no bibliography. Work and model names below are partial identifiers as given in the text, not verified full titles. PDF page 4 explicitly identifies [5] Self-RAG, [25] BERT, [42] Contriever, [55] Atlas, [61] Dense Passage Retriever (DPR), [107] InstructGPT, [117] In-Context RALM, and [118] Spider. All citation numbers on page 4, deduplicated: [2, 5, 6, 10, 16, 25, 31, 42, 54, 55, 57, 61, 62, 72, 74, 82, 93, 96, 101, 107, 111, 117, 118, 122, 126, 135, 138, 139, 141, 164, 165, 168, 176, 182, 196, 197]. PDF page 5 explicitly identifies [22] de Jong et al. on mention-level retrieval, [39] Févry et al.'s Entities as Experts (EAE), [46] REALM, [55] Atlas, [74] RAG, and [156] Wang et al.'s Query2doc. It cites [47, 104, 180] collectively for kNN-LM and similar work without assigning individual names. All citation numbers on page 5, deduplicated: [4, 10, 22, 39, 46, 47, 55, 57, 61, 62, 74, 104, 156, 180]. PDF page 6 identifies [40] Gao et al.'s Hypothetical Document Embedding (HyDE) and cites [98] for query rewriting. The sentence about [98] is cut off."
+  },
+  "tool_actions": []
+}

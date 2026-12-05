@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7331d9b744d50abd15d0f38c5775dd8ddcbd5af22f3f5fb750eca41a517362bf",
+  "seconds": 5.11,
+  "usage": {
+    "input_tokens": 24245,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The footer identifies a 364-Day Credit Agreement (PDF pp. 77–81). The fragment provides neither a scheduled maturity date nor a start date for calculating one. PDF p. 77 refers to Section 2.5 and the applicable Bid Notes for agreed Bid Advance terms. PDF p. 79, §6.1(a), provides a 5-Business-Day cure period for missed principal or interest payments. PDF p. 81, §6.2(b), provides for acceleration upon default, including automatic acceleration upon entry of a bankruptcy order for relief. These provisions supply no scheduled maturity date. The 1/27/26 timestamp is in the footer."
+  },
+  "tool_actions": []
+}

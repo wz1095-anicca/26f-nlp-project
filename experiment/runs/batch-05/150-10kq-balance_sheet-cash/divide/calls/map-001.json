@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6c90614952966e4c7b3598ccd687da889805cd9b0eabd3639fa263ebc0cfa8cf",
+  "seconds": 14.36,
+  "usage": {
+    "input_tokens": 24579,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 237,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5, Automatic Data Processing, Inc. and Subsidiaries unaudited Consolidated Balance Sheets, reports cash and cash equivalents of 2,216.4 at December 31, 2024 and 2,913.4 at June 30, 2024. PDF p. 6 confirms 2,216.4 and supplies the December 31, 2023 comparative of 1,641.3 in the reconciliation to the Consolidated Balance Sheets. All three are consolidated company actuals (segment_type company, segment_name NA), reported in $ millions (USD, scale 1000000). Using June 30 as fiscal year-end, the implied period labels are FY2025 Q2, FY2024, and FY2024 Q2, respectively. Exclude restricted cash and restricted cash equivalents in client funds and the combined cash totals on p. 6. The 1.4 million pledged collateral disclosure on p. 5 is part of cash and cash equivalents at June 30, 2024 and does not change the reported balance. No conflict between sources."
+  },
+  "tool_actions": []
+}

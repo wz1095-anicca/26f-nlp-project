@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f775b794cf934cc8d17fc5b61708974b811f643e0a26be5daa4efca634c962ec",
+  "seconds": 13.81,
+  "usage": {
+    "input_tokens": 24586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6, Dell Technologies Inc. Condensed Consolidated Statements of Income: reported consolidated operating income was USD 1,342 million for the three months ended August 2, 2024, USD 1,165 million for the three months ended August 4, 2023, USD 2,262 million for the six months ended August 2, 2024, and USD 2,234 million for the six months ended August 4, 2023. All four are actuals with segment_type company, segment_name NA, unit USD, and scale 1000000. The three- and six-month columns correspond to Q2 and H1, respectively. The fragment does not explicitly identify the fiscal-year labels. No segment operating income or guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

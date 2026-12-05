@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a6b537f955f3f59c8209fd0899289b1378fc359c6f3a5159c126e539d3588030",
+  "seconds": 11.56,
+  "usage": {
+    "input_tokens": 22103,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction captures every role and designation condition that applies to the Borrower: the chief executive officer, the chief financial officer, and any other appointed officer designated in writing from time to time. The gold reference's broader application to other Persons and its presumption of authorization for signed documents fall outside the schema's request for borrower roles."
+  },
+  "tool_actions": []
+}

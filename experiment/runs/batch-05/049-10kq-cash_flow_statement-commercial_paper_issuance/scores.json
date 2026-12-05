@@ -1,0 +1,65 @@
+{
+  "case": "049-10kq-cash_flow_statement-commercial_paper_issuance",
+  "judge": "gpt-6.2-sol",
+  "field": "cash_flow_statement.commercial_paper_issuance",
+  "gold_present": true,
+  "gold": [],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.commercial_paper_issuance",
+      "normalized_path": "commercial_paper_issuance",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": "both_absent",
+      "gold_value": null,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.commercial_paper_issuance",
+      "normalized_path": "commercial_paper_issuance",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": "both_absent",
+      "gold_value": null,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.commercial_paper_issuance",
+      "normalized_path": "commercial_paper_issuance",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": "both_absent",
+      "gold_value": null,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

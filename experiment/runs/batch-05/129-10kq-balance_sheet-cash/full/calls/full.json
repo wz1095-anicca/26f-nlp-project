@@ -1,0 +1,89 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "89421e3a6e7ffb32b2583b2737c7ab0d9814b3b81fb2d1b71c7153f39e3d03c2",
+  "seconds": 18.2,
+  "usage": {
+    "input_tokens": 58916,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 417,
+    "reasoning_output_tokens": 80
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 373819,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "U.S.",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 284969,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 88850,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 501316,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "geographic_segment",
+        "segment_name": "U.S.",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 373031,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 128285,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 340192,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2023",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 441232,
+        "metric_type": "actual"
+      }
+    ]
+  },
+  "tool_actions": []
+}

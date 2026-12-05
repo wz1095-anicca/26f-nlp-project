@@ -1,0 +1,739 @@
+{
+  "case": "194-10kq-income_statement-revenue_growth",
+  "judge": "gpt-6.2-sol",
+  "field": "income_statement.revenue_growth",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 6,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 7,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Employer Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Employer Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "PEO Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 8,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "PEO Services",
+      "unit": "%",
+      "scale": 1,
+      "value": 7,
+      "comparison_type": "Yoy"
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.revenue_growth",
+      "normalized_path": "revenue_growth",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 6,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 6,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 7,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": null,
+          "value": 7,
+          "comparison_type": "Yoy"
+        }
+      ],
+      "reasoning": "Each gold item has one predicted counterpart with the same period, segment, revenue growth value, and all other fields except scale. All eight gold items specify scale 1, while all eight predictions s...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 8,
+        "spurious_pred": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Company FY2025 Q2, 8%",
+          "Company FY2025 H1, 8%",
+          "Company FY2024 Q2, 6%",
+          "Company FY2024 H1, 7%",
+          "Employer Services FY2025 Q2, 8%",
+          "Employer Services FY2025 H1, 8%",
+          "PEO Services FY2025 Q2, 8%",
+          "PEO Services FY2025 H1, 7%"
+        ],
+        "spurious_pred_items": [
+          "Company FY2025 Q2, 8%, scale null",
+          "Company FY2024 Q2, 6%, scale null",
+          "Company FY2025 H1, 8%, scale null",
+          "Company FY2024 H1, 7%, scale null",
+          "Employer Services FY2025 Q2, 8%, scale null",
+          "Employer Services FY2025 H1, 8%, scale null",
+          "PEO Services FY2025 Q2, 8%, scale null",
+          "PEO Services FY2025 H1, 7%, scale null"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e93ff60f5d36daf18f4b1353821532382bc4f45b68b2192fabd3a314bf0640a8"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.revenue_growth",
+      "normalized_path": "revenue_growth",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 6,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 6,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Other",
+          "unit": "%",
+          "scale": 1,
+          "value": "n/m",
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Other",
+          "unit": "%",
+          "scale": 1,
+          "value": "n/m",
+          "comparison_type": "Yoy"
+        }
+      ],
+      "reasoning": "All eight gold items have a distinct predicted item with identical values in every field. The four company records and both records for each of Employer Services and PEO Services match regardless of o...",
+      "array_breakdown": {
+        "matched": 8,
+        "missed_gold": 0,
+        "spurious_pred": 2,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889,
+        "matched_items": [
+          "Company FY2025 Q2, 8% YoY",
+          "Company FY2025 H1, 8% YoY",
+          "Company FY2024 Q2, 6% YoY",
+          "Company FY2024 H1, 7% YoY",
+          "Employer Services FY2025 Q2, 8% YoY",
+          "Employer Services FY2025 H1, 8% YoY",
+          "PEO Services FY2025 Q2, 8% YoY",
+          "PEO Services FY2025 H1, 7% YoY"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "Other FY2025 Q2, n/m YoY",
+          "Other FY2025 H1, n/m YoY"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "fd106216ee4e05b9adfa7f855d7f79e419d3adcb5e79f773f4a1194e4a2b9dba"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.revenue_growth",
+      "normalized_path": "revenue_growth",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 6,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": 1,
+          "value": 7,
+          "comparison_type": "Yoy"
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 6,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": null,
+          "value": 7,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Employer Services",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": null,
+          "value": 8,
+          "comparison_type": "Yoy"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "PEO Services",
+          "unit": "%",
+          "scale": null,
+          "value": 7,
+          "comparison_type": "Yoy"
+        }
+      ],
+      "reasoning": "All eight predictions agree with their corresponding gold items on every field except scale. Each prediction has scale null, while every gold item has scale 1. The schema supplies no rule that treats ...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 8,
+        "spurious_pred": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Company FY2025 Q2, 8% YoY, scale 1",
+          "Company FY2025 H1, 8% YoY, scale 1",
+          "Company FY2024 Q2, 6% YoY, scale 1",
+          "Company FY2024 H1, 7% YoY, scale 1",
+          "Employer Services FY2025 Q2, 8% YoY, scale 1",
+          "Employer Services FY2025 H1, 8% YoY, scale 1",
+          "PEO Services FY2025 Q2, 8% YoY, scale 1",
+          "PEO Services FY2025 H1, 7% YoY, scale 1"
+        ],
+        "spurious_pred_items": [
+          "Company FY2025 Q2, 8% YoY, scale null",
+          "Company FY2025 H1, 8% YoY, scale null",
+          "Company FY2024 Q2, 6% YoY, scale null",
+          "Company FY2024 H1, 7% YoY, scale null",
+          "Employer Services FY2025 Q2, 8% YoY, scale null",
+          "Employer Services FY2025 H1, 8% YoY, scale null",
+          "PEO Services FY2025 Q2, 8% YoY, scale null",
+          "PEO Services FY2025 H1, 7% YoY, scale null"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "4fcaa7d65d77c627b430d169b816b360a65d3515f7b067dab0f5272ae787bd53"
+      ]
+    }
+  }
+}

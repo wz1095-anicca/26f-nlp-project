@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cc3153017b39e6bb5467dfbc8e87885f20a5f3eac31a762e90e6101cfc92105e",
+  "seconds": 17.95,
+  "usage": {
+    "input_tokens": 24172,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 395,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation Form 10-Q. All revenue amounts below are actuals in USD millions (scale 1000000). Column order: FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. The three- and six-month periods ended Dec 27, 2024 and Dec 29, 2023, respectively for each fiscal year. Fiscal year-ends on PDF p. 12 and the Q2 designation on p. 20 support the labels.\nConsolidated Revenue, net (company, segment_name NA): 4285, 3032, 8380, 5782 (PDF p. 7, corroborated on pp. 14–15). The other excerpt covering p. 7 starts below the revenue rows.\nReportable business segments (PDF pp. 12, 14): HDD 2409, 1367, 4620, 2561. Flash 1876, 1665, 3760, 3221.\nGeographic segments (PDF p. 15): Asia 1995, 1699, 3832, 3250. Americas 1428, 804, 3118, 1466. Europe, Middle East and Africa 862, 529, 1430, 1066.\nEnd markets (PDF p. 15): Cloud 2346, 1071, 4554, 1943. Client 1168, 1122, 2377, 2269. Consumer 771, 839, 1449, 1570. The schema has no dedicated end-market type.\nNo revenue guidance or separately labeled non-GAAP or pro-forma revenue appears in the supplied evidence. Unis Venture percentages on PDF p. 27 are shares of consolidated revenue."
+  },
+  "tool_actions": []
+}

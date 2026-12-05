@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6b18db098bac0ff826991e64fb4a8942efe1aa05d650f81aff5545a06170b447",
+  "seconds": 12.05,
+  "usage": {
+    "input_tokens": 23843,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 447,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 88 cites [1001] for LLM.int8(), [1023] for 8-bit optimizers, [1009] for GPTQ (cited for both GPTQ-for-LLaMA and AutoGPTQ), and [1024, 1025] for retrieval-augmented generation (RAG). It also lists project URLs in footnotes: 49 bitsandbytes (https://github.com/TimDettmers/bitsandbytes), 50 GPTQ-for-LLaMA (https://github.com/qwopqwop200/GPTQ-for-LLaMa), 51 AutoGPTQ (https://github.com/PanQiWei/AutoGPTQ), 52 llama.cpp (https://github.com/ggerganov/llama.cpp), 53 Torch-Pruning (https://github.com/VainF/Torch-Pruning), and 54 LLM-Pruner (https://github.com/horseee/LLM-Pruner). PDF page 89 cites [1026] for lexical retrieval, [54] for dense semantic retrieval, [949] for lost in the middle, [1027] for reranking and joint optimization of generation and reranking, [1028, 1029] for information extraction or text compression, [1030] for self-checking and repeat retrieval, [662] for confidence-based retrieval decisions, [454] for the effect of retrieval performance on response quality, [1031] for proposition-level retrieval and training a proposition extractor, [796] for query expansion, [1032] for decomposing and expanding complex queries, [1033] for query rewriting, [1034] for prompt-based query rewriting with LLMs, [1035] for distilling query optimization into smaller models, and [1036] for relevance-based reranking. PDF page 90 cites [777] for prompt- or example-based document reranking with LLMs. Bracketed [54] is a bibliography reference distinct from project footnote 54. The fragment provides no full bibliography entries, so most cited works cannot be identified beyond their reference numbers and topics."
+  },
+  "tool_actions": []
+}

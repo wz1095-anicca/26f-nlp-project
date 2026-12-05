@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2c4854d4c66a2dbead5b7d8c83b869015c379b8a5eb3ef9ab3cd35922940549f",
+  "seconds": 14.4,
+  "usage": {
+    "input_tokens": 24517,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 224,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3 (printed p. 1) gives NIKE, Inc. consolidated gross profit and revenue in millions. Derived gross margins (gross profit ÷ revenue × 100, rounded to one decimal): FY2025 Q2, 43.6% (5,389 ÷ 12,354); FY2024 Q2, 44.6% (5,971 ÷ 13,388); FY2025 H1, 44.5% (10,646 ÷ 23,943); FY2024 H1, 44.4% (11,691 ÷ 26,327). The three- and six-month periods ended November 30, 2024 and 2023, respectively. PDF p. 1 confirms the current quarter end, and p. 5 shows the May 31 fiscal year-end comparison. All four are company-level actuals (segment_name NA, unit %, unscaled). The fragment does not explicitly report gross margin percentages or provide segment margins or guidance."
+  },
+  "tool_actions": []
+}

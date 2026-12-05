@@ -1,0 +1,42 @@
+{
+  "sw-groups": {
+    "A": "divide",
+    "B": "full",
+    "C": "rag"
+  },
+  "fa-all": {
+    "A": "full",
+    "B": "divide",
+    "C": "rag"
+  },
+  "dr-all": {
+    "A": "rag",
+    "B": "full",
+    "C": "divide"
+  },
+  "dr-local": {
+    "A": "full",
+    "B": "rag",
+    "C": "divide"
+  },
+  "fa-local": {
+    "A": "divide",
+    "B": "rag",
+    "C": "full"
+  },
+  "sw-distance": {
+    "A": "divide",
+    "B": "rag",
+    "C": "full"
+  },
+  "fa-spread": {
+    "A": "divide",
+    "B": "full",
+    "C": "rag"
+  },
+  "dr-spread": {
+    "A": "rag",
+    "B": "full",
+    "C": "divide"
+  }
+}

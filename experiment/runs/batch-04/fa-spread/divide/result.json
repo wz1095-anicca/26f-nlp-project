@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "figure": 1,
+      "description": "Pingpong scheduling overlaps one warpgroup’s softmax with the other’s GEMMs. Matching colors indicate the same iteration."
+    },
+    {
+      "figure": 9,
+      "description": "FP8 attention forward speed on an H100 GPU."
+    }
+  ],
+  "completed_calls": 9,
+  "max_input_units": 10000,
+  "usage": {
+    "input_tokens": 218545,
+    "cached_input_tokens": 151424,
+    "output_tokens": 406
+  }
+}

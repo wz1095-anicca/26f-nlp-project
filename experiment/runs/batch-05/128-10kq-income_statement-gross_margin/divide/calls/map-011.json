@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0fa35d6c2fa76cd6e30bdcd6c017168d4afbc863b80a809797b8ae1adbcc001c",
+  "seconds": 6.47,
+  "usage": {
+    "input_tokens": 24517,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 198,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No gross margin or gross profit is reported on PDF pp. 28–32, so gross margin cannot be calculated from this fragment. PDF p. 31 reports consolidated total revenue of 5,048.4 and 4,668.0 for the three months ended December 31, 2024 and 2023, respectively, and 9,881.1 and 9,180.3 for the six months ended on those dates. The table shows dollar signs but does not specify the currency code or scale in this fragment. The margins on p. 29 are EBIT and adjusted EBIT margins, and the Employer Services and PEO Services margins on p. 31 are earnings before income taxes divided by segment revenue. The zero-margin benefits pass-throughs on p. 32 are only one component of PEO Services revenue and are insufficient to determine PEO Services gross margin. Fiscal-year labels are not shown."
+  },
+  "tool_actions": []
+}

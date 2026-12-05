@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2ea368fedb44f78792e813995742e54b452cbcf8a818a22dda0487c0ffedd319",
+  "seconds": 13.02,
+  "usage": {
+    "input_tokens": 24468,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, Cisco Systems, Inc. unaudited Consolidated Balance Sheets, reports current assets ‘Accounts receivable, net’ of 5,669 at January 25, 2025 (FY2025 Q2) and 6,685 at July 27, 2024 (FY2024). Both are consolidated company actuals (segment_type company, segment_name NA), in USD millions (scale 1000000). These balances are net of allowances of 80 and 87 million, respectively. Financing receivables are presented separately on p. 3."
+  },
+  "tool_actions": []
+}

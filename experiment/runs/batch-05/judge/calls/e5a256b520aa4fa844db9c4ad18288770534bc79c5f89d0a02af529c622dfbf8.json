@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e5a256b520aa4fa844db9c4ad18288770534bc79c5f89d0a02af529c622dfbf8",
+  "seconds": 3.11,
+  "usage": {
+    "input_tokens": 21978,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 47,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "Both strings identify the same reporting entity. The corporate suffix “Inc.” does not change the entity’s identity."
+  },
+  "tool_actions": []
+}

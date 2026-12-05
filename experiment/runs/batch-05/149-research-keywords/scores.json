@@ -1,0 +1,105 @@
+{
+  "case": "149-research-keywords",
+  "judge": "gpt-6.2-sol",
+  "field": "keywords",
+  "gold_present": true,
+  "gold": [],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        "Large Vision-Language Models (VLMs)",
+        "Multimodal Learning",
+        "Vision-Language Model Architectures",
+        "Vision-Language Model Training",
+        "Multimodal Alignment",
+        "Benchmarks",
+        "Evaluation Metrics",
+        "Visual Hallucination",
+        "Model Safety",
+        "Model Fairness",
+        "Training Efficiency",
+        "Data Scarcity"
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        "Large Vision Language Models",
+        "Multimodal Learning",
+        "Vision-Language Model Architectures",
+        "Vision-Language Alignment",
+        "Benchmarks",
+        "Evaluation Metrics",
+        "Visual Hallucination",
+        "Model Safety"
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        "Large Vision-Language Models",
+        "Multimodal Learning",
+        "Vision-Language Architectures",
+        "Vision-Language Pretraining and Alignment",
+        "Preference Optimization",
+        "Multimodal Benchmarks and Evaluation",
+        "Visual Question Answering",
+        "Visual Reasoning",
+        "Video Understanding",
+        "Text-to-Image and Text-to-Video Generation",
+        "Embodied AI",
+        "World Models",
+        "Visual Hallucination",
+        "Multimodal Safety and Adversarial Robustness",
+        "Fairness and Bias",
+        "Parameter-Efficient Fine-Tuning",
+        "Synthetic Training Data"
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fa87c4de45c458e92848361f07faa8f18a63dca8d4e406a0aae2c79eea2b9be5",
+  "seconds": 5.92,
+  "usage": {
+    "input_tokens": 23667,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 174,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly in each of the four one-to-one pairs. Company-level actual EBIT matches for FY2025 Q2 (3,113), FY2024 Q2 (3,096), FY2025 H1 (5,471), and FY2024 H1 (7,372), all in USD millions. Every gold item and prediction is accounted for.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024 Q2",
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

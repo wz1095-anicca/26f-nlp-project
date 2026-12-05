@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "State of California",
+    "completed_calls": 1,
+    "max_input_units": 318213,
+    "usage": {
+      "input_tokens": 96553,
+      "cached_input_tokens": 19328,
+      "output_tokens": 11
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "State of California",
+    "completed_calls": 2,
+    "max_input_units": 9980,
+    "usage": {
+      "input_tokens": 45845,
+      "cached_input_tokens": 38656,
+      "output_tokens": 38
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "State of California",
+    "completed_calls": 36,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 858909,
+      "cached_input_tokens": 679168,
+      "output_tokens": 1368
+    }
+  }
+}

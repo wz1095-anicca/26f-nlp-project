@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "11b90727c0a5877f5dcad138ad42a8939b4d73758b60d2aedd16bd81b8e66f1d",
+  "seconds": 8.32,
+  "usage": {
+    "input_tokens": 23560,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 213,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment is undetermined (null). The supplied PDF excerpts (pp. 64–78, 82–95, 98–100, 102–104, 106–121) state neither a total nor facility-level amounts from which to calculate it. Conditional Incremental Increases are referenced on pp. 64–65, 83 and 109, with no amounts or evidence that any increase took effect. Lender and L/C Commitments are referenced on pp. 66–67 and 100 without amounts. The lender and participant registers are described on p. 115, but no entries are supplied. The dollar limits on pp. 84–91 are covenant caps. The cross-default provision on p. 94 excludes Loans and Reimbursement Obligations, the zero Credit Exposure on p. 110 is hypothetical, and the $5 million on p. 113 and $3,500 on p. 114 are an assignment minimum and processing fee, respectively."
+  },
+  "tool_actions": []
+}

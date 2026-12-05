@@ -1,0 +1,71 @@
+{
+  "case": "047-credit_agreement-terms-use_of_proceeds",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.use_of_proceeds",
+  "gold_present": true,
+  "gold": "Use the proceeds of the Advances solely for the Borrower’s general corporate purposes; provided, however, the proceeds of the Advances shall not be used by the Borrower (i) in connection with any acquisition by the Borrower of other businesses, whether through merger, consolidation, acquisition of assets, acquisition of stock or other ownership interests or otherwise; or (ii) in connection with or preparation for any case or proceeding contemplated by Section 10.1(j) hereof; and (y) not request any Borrowing, and not knowingly use, and use commercially reasonable efforts to procure that its Subsidiaries and its or their respective directors, officers, employees and agents shall not knowingly use, the proceeds of any Borrowing (A) in furtherance of a corrupt offer, payment, promise to pay, or authorization of the payment or giving of money, or anything else of value, to any Person in a manner which constitutes (1) a violation of the FCPA, (2) a violation of the Bribery Act, or (3) a material violation of any other AntiCorruption Laws, (B) for the purpose of funding, financing or facilitating any activities, business or transaction of or with any Sanctioned Person, or in any Sanctioned Country, except to the extent licensed by the Office of Foreign Assets Control of the U.S. Department of the Treasury or the U.S. Department of State or otherwise authorized under the U.S. law, or (C) in any manner that would result in the violation of any Sanctions applicable to any party hereto.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 0.7,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Use the proceeds of the Advances solely for the Borrower’s general corporate purposes; provided, however, the proceeds of the Advances shall not be used by the Borrower (i) in connection with any acquisition by the Borrower of other businesses, whether through merger, consolidation, acquisition of assets, acquisition of stock or other ownership interests or otherwise; or (ii) in connection with or preparation for any case or proceeding contemplated by Section 10.1(j) hereof; and (y) not request any Borrowing, and not knowingly use, and use commercially reasonable efforts to procure that its Subsidiaries and its or their respective directors, officers, employees and agents shall not knowingly use, the proceeds of any Borrowing (A) in furtherance of a corrupt offer, payment, promise to pay, or authorization of the payment or giving of money, or anything else of value, to any Person in a manner which constitutes (1) a violation of the FCPA, (2) a violation of the Bribery Act, or (3) a material violation of any other AntiCorruption Laws, (B) for the purpose of funding, financing or facilitating any activities, business or transaction of or with any Sanctioned Person, or in any Sanctioned Country, except to the extent licensed by the Office of Foreign Assets Control of the U.S. Department of the Treasury or the U.S. Department of State or otherwise authorized under the U.S. law, or (C) in any manner that would result in the violation of any Sanctions applicable to any party hereto.",
+      "extracted_value": "Solely for 3M Company's general corporate purposes. Proceeds may not be used in connection with acquiring other businesses or in connection with or preparation for any case or proceeding covered by Section 10.1(j). The agreement also prohibits using proceeds to purchase or carry margin stock or to extend credit to others for that purpose, and restricts uses involving corrupt payments or applicable Sanctions. Funding, financing, or facilitating activities, business, or transactions of or with a Sanctioned Person or in a Sanctioned Country is permitted only to the extent licensed by OFAC or the U.S. Department of State or otherwise authorized under U.S. law.",
+      "reasoning": "The prediction captures the general corporate purpose, the acquisition and Section 10.1(j) exclusions, and the restriction on sanctioned dealings with its licensing exception. It adds a margin-stock r...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3f6626e3096d8d93821976832bb4ac3c916b70cc6173de701e3eb4c6838e885b"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 0.87,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Use the proceeds of the Advances solely for the Borrower’s general corporate purposes; provided, however, the proceeds of the Advances shall not be used by the Borrower (i) in connection with any acquisition by the Borrower of other businesses, whether through merger, consolidation, acquisition of assets, acquisition of stock or other ownership interests or otherwise; or (ii) in connection with or preparation for any case or proceeding contemplated by Section 10.1(j) hereof; and (y) not request any Borrowing, and not knowingly use, and use commercially reasonable efforts to procure that its Subsidiaries and its or their respective directors, officers, employees and agents shall not knowingly use, the proceeds of any Borrowing (A) in furtherance of a corrupt offer, payment, promise to pay, or authorization of the payment or giving of money, or anything else of value, to any Person in a manner which constitutes (1) a violation of the FCPA, (2) a violation of the Bribery Act, or (3) a material violation of any other AntiCorruption Laws, (B) for the purpose of funding, financing or facilitating any activities, business or transaction of or with any Sanctioned Person, or in any Sanctioned Country, except to the extent licensed by the Office of Foreign Assets Control of the U.S. Department of the Treasury or the U.S. Department of State or otherwise authorized under the U.S. law, or (C) in any manner that would result in the violation of any Sanctions applicable to any party hereto.",
+      "extracted_value": "The proceeds of the Advances may be used solely for the Borrower’s general corporate purposes, excluding acquisitions of other businesses and any use in connection with or in preparation for a case or proceeding contemplated by Section 10.1(j). The agreement also prohibits requesting any Borrowing or knowingly using its proceeds to further corrupt offers or payments in violation of the FCPA or Bribery Act or in material violation of other Anti-Corruption Laws, to fund, finance, or facilitate activities, business, or transactions of or with a Sanctioned Person or in a Sanctioned Country unless licensed or otherwise authorized under U.S. law, or in any manner that would violate Sanctions applicable to any party to the agreement.",
+      "reasoning": "The prediction captures the general corporate purpose limitation, both express exclusions, and the core anti-corruption and sanctions restrictions. It omits the Borrower’s obligation to use commercial...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3c073cfb97402fba712bd57003b4efddfd1fe3a7d04a819cb39910dcb4e4b5de"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 0.72,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Use the proceeds of the Advances solely for the Borrower’s general corporate purposes; provided, however, the proceeds of the Advances shall not be used by the Borrower (i) in connection with any acquisition by the Borrower of other businesses, whether through merger, consolidation, acquisition of assets, acquisition of stock or other ownership interests or otherwise; or (ii) in connection with or preparation for any case or proceeding contemplated by Section 10.1(j) hereof; and (y) not request any Borrowing, and not knowingly use, and use commercially reasonable efforts to procure that its Subsidiaries and its or their respective directors, officers, employees and agents shall not knowingly use, the proceeds of any Borrowing (A) in furtherance of a corrupt offer, payment, promise to pay, or authorization of the payment or giving of money, or anything else of value, to any Person in a manner which constitutes (1) a violation of the FCPA, (2) a violation of the Bribery Act, or (3) a material violation of any other AntiCorruption Laws, (B) for the purpose of funding, financing or facilitating any activities, business or transaction of or with any Sanctioned Person, or in any Sanctioned Country, except to the extent licensed by the Office of Foreign Assets Control of the U.S. Department of the Treasury or the U.S. Department of State or otherwise authorized under the U.S. law, or (C) in any manner that would result in the violation of any Sanctions applicable to any party hereto.",
+      "extracted_value": "Solely for the Borrower’s general corporate purposes. Proceeds may not be used to acquire other businesses, in connection with or in preparation for a case or proceeding under Section 10.1(j), or to purchase or carry margin stock or extend credit to others for either purpose. The agreement also restricts Borrowings and uses of proceeds involving prohibited corrupt conduct, dealings with Sanctioned Persons or in Sanctioned Countries absent U.S. authorization, or violations of applicable Sanctions.",
+      "reasoning": "The prediction captures the general corporate purposes limitation, the acquisition and Section 10.1(j) restrictions, and the broad anti-corruption and sanctions restrictions, including the U.S. author...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "52946b898a2cce3cfcfa46e6ad1c9bc7ffd7abcdcab62e5cfc24e6b0a13d8a29"
+      ]
+    }
+  }
+}

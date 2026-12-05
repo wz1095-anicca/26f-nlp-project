@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3f898514a4939a30a3017eacac92a65b9e714e56d00f306567d3f9352196336c",
+  "seconds": 13.18,
+  "usage": {
+    "input_tokens": 22889,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 149,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each of the four financial institution names exactly matches one distinct prediction. All gold items are accounted for, and there are no spurious predictions.",
+    "matched_items": [
+      "CITIBANK, N.A.",
+      "JPMORGAN CHASE BANK, N.A.",
+      "BNP PARIBAS SECURITIES CORP.",
+      "DEUTSCHE BANK SECURITIES INC."
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

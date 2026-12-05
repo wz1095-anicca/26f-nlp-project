@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e991751cec5b07cd70989505bb2b522cf68b18d19fe5c1ee878339a651c2b68",
+  "seconds": 15.8,
+  "usage": {
+    "input_tokens": 24189,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 283,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "THOR Industries, Inc. and subsidiaries’ consolidated actual operating expenses are derivable from PDF p. 3 as SG&A plus intangible asset amortization, excluding cost of products sold, net interest expense, and other income. In USD thousands (scale 1000, pp. 2 and 7): FY2025 Q2 235,466 (206,222 + 29,244), FY2024 Q2 252,589 (220,125 + 32,464), FY2025 H1 505,485 (446,419 + 59,066), FY2024 H1 502,829 (438,021 + 64,808). The periods are the three and six months ended January 31, 2025 and 2024, with a July 31 fiscal year-end (pp. 7, 12–13). No explicit operating expense total appears in the supplied evidence. The p. 3 summaries differ on fragment coverage (map 0 supplies the expense lines, while map 1 sees only comprehensive income). MD&A corroborates quarterly SG&A on p. 30 and half-year SG&A on pp. 39–40. Segment disclosures provide individual expenses or changes only, with no segment operating expense totals. The partial Total row on p. 18 lacks a metric heading."
+  },
+  "tool_actions": []
+}

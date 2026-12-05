@@ -1,0 +1,49 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:732; next_offset=732]\n[PDF page 1]\nEvent No. 15\nMEN\n  50m\nFreestyle\nWR           40.72\nAge Group :90-94\nCR           42.32\nRank\nHT/LN\nName\nFed.\nYB\nTeam\nTime\n50m\n(R.T.)\n1\n1/4\nFusao TAKAHASHI\nJPN\n1933\nJUMP\n  44.01\n(  1.02)\n2\n1/5\nMitsunobu YOSHIZAWA\nJPN\n1932\nJSS TATEISHI\n  46.80\n(  1.02)\n3\n1/3\nKazuyuki FUKUDA\nJPN\n1932\nRYOGOKU KINGYO\n  55.77\n(  1.23)\n4\n1/2\nToshiyasu MINAMI\nJPN\n1933\nFUKUOKA MOON CLUB\n  59.63\n(  1.40)\n5\n1/7\nJose PENALOZA\nPER\n1932\nPERU MASTER - Swim\n  59.84\n(  1.38)\n6\n1/1\nItaru YANAGAWA\nJPN\n1930\nITOMAN NAGAZUMI\n1:03.28\n(  1.54)\n7\n1/6\nAdelson LEITE JULIAO\nBRA\n1933\nCIRCULO MILITAR DE FORTALEZA\n1:04.81\n( -----)\n1/8\nCarlos SALAZAR FLORES\nMEX\n1933\nCLUB BANCARIO DE GUADALAJARA\nDNS\n2023/08/08 09:35:49\nPage\n1\nSEIKO Swimming Results System\nResults Summary\n"
+    },
+    {
+      "tool": "read_page",
+      "argument": "2",
+      "returned": "[offset 733:1545; next_offset=1545]\n[PDF page 2]\nEvent No. 15\nMEN\n  50m\nFreestyle\nWR           33.94\nAge Group :85-89\nCR           37.67\nRank\nHT/LN\nName\nFed.\nYB\nTeam\nTime\n50m\n(R.T.)\n1\n2/9\nTohru FURUKAWA\nJPN\n1938\nKAMOIKE SS\n  33.74\nWR-CR\n(  0.84)\n2\n2/4\nHiroshi MATSUMOTO\nJPN\n1936\nTEAM FURINKAZAN\n  37.86\n(  0.95)\n3\n2/5\nShigeo OGASAWARA\nJPN\n1935\nEIAI CLUB\n  39.04\n(  0.90)\n4\n2/3\nWaroku HORIBE\nJPN\n1934\nFUKUOKA MOON CLUB\n  45.22\n(  0.81)\n5\n2/0\nHaruyoshi NAKAZONO\nJPN\n1937\nRN FUKUOKANISHIJIN\n  45.63\n(  1.06)\n6\n2/2\nTakanobu SOMA\nJPN\n1938\nKSC SENRI\n  46.57\n(  0.86)\n7\n2/1\nAnthony REBUCK\nAUS\n1937\nMalvern Marlins\n  53.18\n( -----)\n8\n2/8\nIuliu Eugen Lehel FOLLERT\nROU\n1938\nTribeach Brasov\n1:00.50\n( -----)\n2/6\nMasakazu MITSUHASHI\nJPN\n1938\nCFC SOGA\nDNS\n2/7\nManfred BUSCH\nGER\n1938\nBerliner TSC\nDNS\n2023/08/08 09:39:19\nPage\n1\nSEIKO Swimming Results System\nResults Summary\n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 955,
+      "usage": {
+        "input_tokens": 21921,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 35,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.5
+    },
+    "read-01": {
+      "input_units": 1843,
+      "usage": {
+        "input_tokens": 22353,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 58,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 4.34
+    },
+    "read-02": {
+      "input_units": 2793,
+      "usage": {
+        "input_tokens": 22844,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.35
+    }
+  }
+}

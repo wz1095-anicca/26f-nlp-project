@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6339460769e0fb0d8958a78de15d13faaa4d488ffed0ac74fb98bca341cacd63",
+  "seconds": 8.57,
+  "usage": {
+    "input_tokens": 22498,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 305,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson’s unaudited Condensed Consolidated Statements of Operations (PDF p. 3) and the reconciliation to income before income taxes (PDF p. 34, printed p. 33) agree on actual consolidated interest expense. Amounts are in USD millions (scale 1000000, segment_type company, segment_name NA), with parentheses preserved as negatives: FY2025 Q2 −78, FY2024 Q2 −61, FY2025 H1 −153, FY2024 H1 −108. Q2 and H1 are the three and six months ended September 30, respectively, in calendar 2024 for FY2025 and calendar 2023 for FY2024. PDF pp. 9 and 36 establish the April 1–March 31 fiscal year. PDF pp. 19–20 identify components already included in the totals: an unspecified immaterial debt extinguishment loss in FY2025 Q2 and H1, and a USD 9 million debt extinguishment gain in FY2024 H1. Exclude tax-related interest (PDF pp. 15–16), note fair value (p. 11), debt principal and financing cash flows (pp. 5, 8, 19–21, 38), and derivative notionals and OCI (pp. 21–23, 33). The supplied evidence contains no segment-level interest expense, guidance, or conflicting totals."
+  },
+  "tool_actions": []
+}

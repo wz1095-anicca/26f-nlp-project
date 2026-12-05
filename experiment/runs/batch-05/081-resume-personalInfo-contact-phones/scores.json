@@ -1,0 +1,107 @@
+{
+  "case": "081-resume-personalInfo-contact-phones",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.contact.phones",
+  "gold_present": true,
+  "gold": [
+    "123456789"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "123456789"
+      ],
+      "extracted_value": [
+        "123456789"
+      ],
+      "reasoning": "The predicted phone number \"123456789\" exactly matches the sole gold item. Both arrays contain one item, so there are no missed gold items or spurious predictions.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "123456789"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f07d8dfafae101d4ebcb67d13ec5c2808396ff584815406c7810da158c019a91"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "123456789"
+      ],
+      "extracted_value": [
+        "123456789"
+      ],
+      "reasoning": "The predicted phone number \"123456789\" exactly matches the sole gold item. Both arrays contain one item, so there are no missed gold items or spurious predictions.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "123456789"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f07d8dfafae101d4ebcb67d13ec5c2808396ff584815406c7810da158c019a91"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": [
+        "123456789"
+      ],
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

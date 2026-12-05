@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6a7f7531dddf8f6fb725b7b700150943c5d2420a29b1fed3c55eece2b3f3f49d",
+  "seconds": 5.17,
+  "usage": {
+    "input_tokens": 23956,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 157,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson consolidated, PDF p. 52 (printed p. 51): The working capital discussion identifies short-term borrowings and the current portion of long-term debt as separate components. The liquidity table compares September 30, 2024 (FY2025 H1) and March 31, 2024 (FY2024) in dollars in millions, but provides no balances for either debt component. The debt-to-capital ratios of 158.8% and 124.0% use total debt and do not establish short-term debt. PDF p. 53 identifies commercial paper issuances as a source of short-term borrowings but gives no outstanding balance. No numeric short-term debt value is extractable from this fragment."
+  },
+  "tool_actions": []
+}

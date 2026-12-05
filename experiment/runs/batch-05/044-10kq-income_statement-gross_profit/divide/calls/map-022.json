@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b25c27291a3564f7c07dc0632e08646a12f1623e2569959cd724f496e0874216",
+  "seconds": 9.36,
+  "usage": {
+    "input_tokens": 24133,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 315,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 50, Cisco Systems, Inc., ‘Gross Margin by Segment’: the dollar amounts labeled gross margin are gross profit. All are actuals in USD millions (scale 1000000). In column order FY2025 Q2 (three months ended January 25, 2025), FY2024 Q2 (three months ended January 27, 2024), FY2025 H1 (six months ended January 25, 2025), and FY2024 H1 (six months ended January 27, 2024), the consolidated company totals (segment_name NA) are 9,111 / 8,217 / 18,232 / 17,774. Geographic segment amounts in the same order are Americas 5,545 / 4,932 / 11,285 / 10,901; EMEA 2,750 / 2,373 / 5,272 / 4,919; and APJC 1,320 / 1,226 / 2,648 / 2,554. The segment subtotal is 9,614 / 8,532 / 19,204 / 18,373, before unallocated corporate items of −503 / −315 / −972 / −599. Use the reported figures because amounts may differ when summed due to rounding. PDF p. 49 reports a 0.7 percentage-point increase in services gross margin for the six-month comparison but gives no services gross profit amount."
+  },
+  "tool_actions": []
+}

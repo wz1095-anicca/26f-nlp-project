@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c89e203f10998abb3982a916cee08ef24e9f93f9653241eaf7b800c2b1a0dae9",
+  "seconds": 19.31,
+  "usage": {
+    "input_tokens": 23303,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 250,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for both records. FY2025 Q2 reports USD 150 million and FY2024 reports USD 1,750 million in actual company-level short-term debt. No gold records were missed, and there are no spurious predictions.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 150
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1750
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

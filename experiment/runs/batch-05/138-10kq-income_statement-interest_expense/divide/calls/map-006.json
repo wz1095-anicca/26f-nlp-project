@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e173e38f7cf6d628c60f62fa4eff634c9760f4f08b437307c95641d903286a76",
+  "seconds": 12.94,
+  "usage": {
+    "input_tokens": 24451,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No income statement interest expense amount is reported on PDF pp. 17–19. PDF p. 19, Note 7 (Debt and Financing Activities), reports debt balances, coupon rates, and interest payment schedules. The $500 million amounts for the 4.25% notes issued and the 5.25% notes redeemed are principal amounts. The redemption discussion is cut off at the end of the fragment. PDF p. 18 identifies the quarter ended September 30, 2024 as FY2025 Q2, so the six months ended on that date are FY2025 H1."
+  },
+  "tool_actions": []
+}

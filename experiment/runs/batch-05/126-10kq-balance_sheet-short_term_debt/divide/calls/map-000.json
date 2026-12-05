@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9a63f725bcd3f4983d1355de69b6fa53f60d3d0006e38b2c0aa2ce9ca35eb3eb",
+  "seconds": 5.54,
+  "usage": {
+    "input_tokens": 24518,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 172,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5 (printed page 3), NIKE, Inc. unaudited condensed consolidated balance sheets, reports actual company-level amounts in USD millions. At November 30, 2024 (FY2025 Q2, inferred), current portion of long-term debt was 1,000 and notes payable was 49, yielding short-term debt of 1,049. At May 31, 2024 (FY2024, inferred), the amounts were 1,000 and 6, yielding short-term debt of 1,006. These totals are calculated from the two reported current-liability lines. Current operating lease liabilities are reported separately (481 and 477, respectively) and are excluded. PDF page 1 confirms the quarter ended November 30, 2024."
+  },
+  "tool_actions": []
+}

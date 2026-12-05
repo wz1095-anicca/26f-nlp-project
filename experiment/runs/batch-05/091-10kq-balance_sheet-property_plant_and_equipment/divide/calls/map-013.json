@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2728d6f180250b2a87f29266b63683ca482f6688d0459e96d08f59640d5edc22",
+  "seconds": 11.62,
+  "usage": {
+    "input_tokens": 23977,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No net PP&E amount is reported on PDF pages 37–39. Page 37 identifies December 27, 2024 and June 28, 2024 as consolidated balance sheet dates. Page 39 identifies June 28, 2024 as the FY2024 year-end. The $93 million on page 38 is for patent licenses classified as Other non-current assets."
+  },
+  "tool_actions": []
+}

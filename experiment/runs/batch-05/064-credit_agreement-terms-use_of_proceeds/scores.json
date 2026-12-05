@@ -1,0 +1,60 @@
+{
+  "case": "064-credit_agreement-terms-use_of_proceeds",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.use_of_proceeds",
+  "gold_present": true,
+  "gold": "The proceeds of the Revolving Loans will be used solely for, and\nLetters of Credit will be issued only to support, working capital needs and other general corporate purposes\nof the Company and its Subsidiaries, including, without limitation, the financing of Acquisitions.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 0.9,
+      "passed": true,
+      "reason": null,
+      "gold_value": "The proceeds of the Revolving Loans will be used solely for, and\nLetters of Credit will be issued only to support, working capital needs and other general corporate purposes\nof the Company and its Subsidiaries, including, without limitation, the financing of Acquisitions.",
+      "extracted_value": "Revolving Loan proceeds may be used solely for the working capital needs and other general corporate purposes of Trimble Inc. and its Subsidiaries, including, without limitation, financing Acquisitions.",
+      "reasoning": "The prediction captures all permitted uses of Revolving Loan proceeds, including acquisition financing, and preserves the restriction to those uses. It omits the gold reference's separate requirement ...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "ce1390c0e9374cb966bfa375bc6e67e6c0ab74230c73c5d5edb3a03d9534f433"
+      ]
+    },
+    "rag": {
+      "status": "no_submission",
+      "reason": "Reader requested another lookup after 8 queries.",
+      "submission": "no_submission",
+      "reader_status": "failed",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 0.7,
+      "passed": true,
+      "reason": null,
+      "gold_value": "The proceeds of the Revolving Loans will be used solely for, and\nLetters of Credit will be issued only to support, working capital needs and other general corporate purposes\nof the Company and its Subsidiaries, including, without limitation, the financing of Acquisitions.",
+      "extracted_value": "Revolving Loan proceeds may be used solely for the working capital needs and other general corporate purposes of the Company and its Subsidiaries, including financing Acquisitions. Subject to the agreement’s borrowing conditions, an ABR Revolving Borrowing may also be used to reimburse a US Dollar-denominated Letter of Credit disbursement of at least US$1,000,000.",
+      "reasoning": "The prediction correctly captures the exclusive permitted purposes for Revolving Loan proceeds, including financing Acquisitions. It omits the requirement that Letters of Credit be issued only to supp...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0fb6dd170145c408f56e5b13f5583570b07d2fe43e152b49382d149f64bb9e56"
+      ]
+    }
+  }
+}

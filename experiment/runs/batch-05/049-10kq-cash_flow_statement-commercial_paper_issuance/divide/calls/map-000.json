@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "67972f378120d249d86a5b741a55447fab84342ae0643e1f60ac4fa77cbc67a6",
+  "seconds": 4.42,
+  "usage": {
+    "input_tokens": 24467,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 117,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 1 identifies Cisco Systems, Inc.’s Form 10-Q for the quarter ended January 25, 2025. The index on PDF p. 2 lists the Consolidated Statements of Cash Flows on p. 6, covering the six months ended January 25, 2025 and January 27, 2024 (FY2025 H1 and FY2024 H1). The supplied fragment ends on p. 4, so the commercial paper issuance amounts and cash flow statement scale are unverified."
+  },
+  "tool_actions": []
+}

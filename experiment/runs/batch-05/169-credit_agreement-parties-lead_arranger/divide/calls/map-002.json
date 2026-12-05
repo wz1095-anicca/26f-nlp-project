@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "81b9b568fe283f1bb9f1a2dece1215b01dabf9937e6077478ec483e75bd84248",
+  "seconds": 3.31,
+  "usage": {
+    "input_tokens": 22221,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 56,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 13 (agreement page 3) defines “Arranger” as Wells Fargo Securities, LLC, in its capacity as sole lead arranger and sole bookrunner. Extracted value: [\"Wells Fargo Securities, LLC\"]."
+  },
+  "tool_actions": []
+}

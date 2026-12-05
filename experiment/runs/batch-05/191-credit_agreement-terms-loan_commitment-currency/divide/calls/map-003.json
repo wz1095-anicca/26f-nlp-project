@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9c6f9f7f39048fd239873bd4d03c3df33f2a68314e2fea11f4bf721eaf6b0fca",
+  "seconds": 11.87,
+  "usage": {
+    "input_tokens": 24100,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 89,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 22 defines Outstandings using the “Equivalent in Dollars,” which suggests USD as the measurement currency. The fragment does not explicitly state the currency of the loan commitment. PDF p. 20 refers to Advances denominated in Euros, p. 22 refers to “any Committed Currency,” and p. 24 defines Sterling. These references do not establish the denomination of the commitment."
+  },
+  "tool_actions": []
+}

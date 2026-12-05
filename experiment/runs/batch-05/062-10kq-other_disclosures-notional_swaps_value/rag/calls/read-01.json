@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5f24d5f08d105b5d76aced1a56e1aa941c71f6f677e8ff3694c6f3923a1d285f",
+  "seconds": 11.18,
+  "usage": {
+    "input_tokens": 24011,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 53,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"interest rate swaps\" \"swap\"",
+    "notes": "PDF p. 21 discusses foreign exchange forward contracts, which do not establish swap notional value. Check whether the filing separately discloses swaps."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7ac8881b35557bc5ac290df94cef5a7d16ad85e7e2122af36f0e0ae92e31d890",
+  "seconds": 12.96,
+  "usage": {
+    "input_tokens": 24092,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 175,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 8, Cisco Systems, Inc. unaudited Consolidated Statements of Equity (in millions), reports actual consolidated net income of 2,634 for the three months ended January 27, 2024 (FY2024 Q2) and 6,272 for the six months ended January 27, 2024 (FY2024 H1). Each amount appears in both Retained Earnings and Total Equity and should be extracted once. Both entries use unit USD, scale 1000000, metric_type actual, segment_type company, and segment_name NA. PDF p. 9 confirms the fiscal-quarter and half-year mapping and identifies January 25, 2025 as the FY2025 reporting date. The supplied p. 7 excerpt contains no FY2025 net income amount."
+  },
+  "tool_actions": []
+}

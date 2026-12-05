@@ -1,0 +1,53 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "87cb3aa24b4898d2b222850dd44f52c54656170a0a3f47fa6e568de29f2f5c73",
+  "seconds": 8.83,
+  "usage": {
+    "input_tokens": 23460,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 330,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 H1 and FY2024 H1 predictions match their gold items in every field, including the values of 1443 and 2751 in millions of USD. The FY2025 Q2 gold item, which has unit \"NA\" and null scale and value, has no corresponding prediction. Both predictions were matched.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1443
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2751
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      }
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9770c900c69ff6b3fc1169d6abaea0f7de535f8dbb3e80711584c923c174388f",
+  "seconds": 4.15,
+  "usage": {
+    "input_tokens": 24897,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"IN WITNESS WHEREOF\" \"THE WALT DISNEY COMPANY\"",
+    "notes": "PDF p. 45 §3.01(b) ties execution authority to board or committee resolutions and requires Secretary or Assistant Secretary certification of signers. PDF p. 49 titles concern financial reporting. Prior search returned lender signature blocks on pp. 79–102. Locate the Borrower’s signature block for the title of its executing officer."
+  },
+  "tool_actions": []
+}

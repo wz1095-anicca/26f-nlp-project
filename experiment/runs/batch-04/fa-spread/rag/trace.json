@@ -1,0 +1,228 @@
+{
+  "lookups": [
+    {
+      "tool": "search",
+      "argument": "Figure 1: Figure 9:",
+      "hits": [
+        {
+          "id": 33,
+          "cosine": 0.31932276487350464,
+          "pages": [
+            18
+          ]
+        },
+        {
+          "id": 36,
+          "cosine": 0.312571257352829,
+          "pages": [
+            20
+          ]
+        },
+        {
+          "id": 8,
+          "cosine": 0.3123687505722046,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": 11,
+          "cosine": 0.3002110421657562,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "id": 7,
+          "cosine": 0.2792356610298157,
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "returned": "[offset 58876:60382; next_offset=60382]\n[PDF page 18]\nm\nblocks Q1, . . . , Q𝑇𝑟of size 𝐵𝑟× 𝑑each, and divide K, V in to 𝑇𝑐=\nl\n𝑁\n𝐵𝑐\nm\nblocks K1, . . . , K𝑇𝑐\nand V1, . . . , V𝑇𝑐, of size 𝐵𝑐× 𝑑each.\n3: Divide dO into 𝑇𝑟blocks dO𝑖, . . . , dO𝑇𝑟of size 𝐵𝑟× 𝑑each, and divide 𝐿into 𝑇𝑟blocks 𝐿𝑖, . . . , 𝐿𝑇𝑟of size 𝐵𝑟\neach.\n4: Initialize pipeline object to manage barrier synchronization with 𝑠-stage circular SMEM buffer.\n5: if in producer warpgroup then\n6:\nDeallocate predetermined number of registers.\n7:\nIssue load K 𝑗and V𝑗from HBM to shared memory.\n8:\nUpon completion, commit to notify consumer of the load of K 𝑗and V𝑗.\n9:\nfor 1 ≤𝑖≤𝑇𝑟do\n10:\nWait for the (𝑖% 𝑠)th stage of the buffer to be consumed.\n11:\nIssue loads of Q𝑖, dO𝑖from HBM to shared memory at the (𝑖% 𝑠)th stage of the buffer.\n12:\nUpon completion, commit to notify consumers of the loads of Q𝑖, dO𝑖.\n13:\nend for\n14: else if in consumer warpgroups then\n15:\nReallocate predetermined number of registers as function of number of consumer warps.\n16:\nOn-chip, Initialize dK𝑗= (0)𝐵𝑐×𝑑, dV 𝑗= (0)𝐵𝑐×𝑑.\n17:\nWait for K 𝑗and V𝑗to be loaded in shared memory.\n18:\nfor 1 ≤𝑖≤𝑇𝑟do\n19:\nWait for Q𝑖to be loaded in shared memory.\n20:\nLoad 𝐿𝑖, 𝐷𝑖from HBM to on-chip SRAM.\n21:\nOn chip, compute S( 𝑗)\n𝑖\n= Q𝑖K𝑇\n𝑗∈R𝐵𝑟×𝐵𝑐(SS-GEMM). Commit.\n22:\nWait for dO𝑖to be loaded in shared memory.\n23:\nOn chip, compute dP( 𝑗)\n𝑖\n= dO𝑖V⊤\n𝑗∈R𝐵𝑟×𝐵𝑐(SS-GEMM). Commit.\n24:\nOn chip, wait for S( 𝑗)\n𝑖\n, then compute P( 𝑗)\n𝑖\n= exp(S𝑖𝑗−𝐿𝑖) ∈R𝐵𝑟×𝐵𝑐.\n25:\nOn chip, wait for dP( 𝑗)\n𝑖\n, then compute dS( 𝑗)\n𝑖\n= P( 𝑗)\n𝑖\n◦(dP( 𝑗)\n𝑖\n−𝐷𝑖) ∈R𝐵𝑟×𝐵𝑐.\n26:\nOn\n[offset 63050:64711; next_offset=64711]\n[PDF page 20]\n2-stage pipelining algorithm due to the reasons below:\nFigure 8: 3-Stage Pipelining\nAlgorithm 4 FlashAttention 3-stage pipelining consumer warpgroup forward pass\nRequire: Matrices Q, K, V ∈R𝑁×𝑑in HBM, block sizes 𝐵𝑐, 𝐵𝑟. Each warpgroup reads 1 block Qi of size 𝐵𝑟× 𝑑,\n𝑇𝑐=\nl\n𝑁\n𝐵𝑐\nm\nblocks K1, . . . , K𝑇𝑐and V1, . . . , V𝑇𝑐of size 𝐵𝑐× 𝑑. Each warpgroup writes 1 output block O𝑖of size\n𝐵𝑟× 𝑑, and 1 logsumexp block 𝐿𝑖of size 𝐵𝑟.\n1: Initialization. Load Q𝑖from HBM to on-chip SRAM. Initialize O𝑖, ℓ𝑖, 𝑚𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜.\n2: Wait for the producer warpgroup loading K0 from HBM to on-chip SRAM.\n3: Compute S = Q𝑖K𝑇\n0 using WGMMA. Commit and wait.\n4: Compute 𝑚𝑖, ˜P𝑖, ℓ𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜based on S.\n5: Wait for the producer warpgroup loading K1 from HBM to on-chip SRAM.\n6: Compute S = Q𝑖K𝑇\n1 using WGMMA. Commit and wait.\n7: for 2 ≤𝑗< 𝑇𝑐−2 do\n8:\nWait for the producer warpgroup loading K 𝑗from HBM to on-chip SRAM.\n9:\nCompute S_𝑛𝑒𝑥𝑡= Q𝑖K𝑇\n𝑗using WGMMA. Commit but do not wait.\n10:\nWait for the producer warpgroup loading V𝑗−2 from HBM to on-chip SRAM.\n11:\nRescale O𝑖based on 𝑠𝑐𝑎𝑙𝑒_𝑜.\n12:\nCompute O𝑖= O𝑖+ ˜P𝑖V𝑗−2 using WGMMA. Commit but do not wait.\n13:\nCompute 𝑚𝑖, ˜P𝑖_𝑛𝑒𝑥𝑡, ℓ𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜based on S.\n14:\nWait for all previous WGMMAs.\n15:\nCopy S_𝑛𝑒𝑥𝑡to S.\n16:\nCopy ˜P𝑖_𝑛𝑒𝑥𝑡to ˜P𝑖.\n17: end for\n18: Wait for the producer warpgroup loading V𝑇𝑐−2 from HBM to on-chip SRAM.\n19: Rescale O𝑖based on 𝑠𝑐𝑎𝑙𝑒_𝑜.\n20: Compute O𝑖= O𝑖+ ˜P𝑖V𝑇𝑐−2 using WGMMA. Commit and wait.\n21: Compute 𝑚𝑖, ˜P𝑖, ℓ𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜based on S.\n22: Wait for the producer warpgroup loading V𝑇𝑐−1 from HBM to on-chip SRAM.\n23: Rescale O𝑖based on 𝑠𝑐𝑎𝑙𝑒_𝑜.\n24: Compute O𝑖= O𝑖+ ˜P𝑖V𝑇𝑐−1 using WGMMA. Commit and wait.\n25: Epilogue.\n[offset 15580:17236; next_offset=17236]\n[PDF page 5]\nof the buffer.\n9:\nUpon completion, commit to notify consumers of the loads of K 𝑗, V𝑗.\n10:\nend for\n11: else\n12:\nReallocate predetermined number of registers as function of number of consumer warps.\n13:\nOn-chip, initialize O𝑖= (0) ∈R𝐵𝑟×𝑑and ℓ𝑖, 𝑚𝑖= (0), (−∞) ∈R𝐵𝑟.\n14:\nWait for Q𝑖to be loaded in shared memory.\n15:\nfor 0 ≤𝑗< 𝑇𝑐do\n16:\nWait for K 𝑗to be loaded in shared memory.\n17:\nCompute S( 𝑗)\n𝑖\n= Q𝑖K𝑇\n𝑗(SS-GEMM). Commit and wait.\n18:\nStore 𝑚old\n𝑖\n= 𝑚𝑖and compute 𝑚𝑖= max(𝑚old\n𝑖\n, rowmax(S( 𝑗)\n𝑖\n)).\n19:\nCompute eP( 𝑗)\n𝑖\n= exp(S( 𝑗)\n𝑖\n−𝑚𝑖) and ℓ𝑖= exp(𝑚old\n𝑖\n−𝑚𝑖)ℓ𝑖+ rowsum(eP( 𝑗)\n𝑖\n).\n20:\nWait for V𝑗to be loaded in shared memory.\n21:\nCompute O𝑖= diag(exp(𝑚old\n𝑖\n−𝑚𝑖))−1O𝑖+ eP( 𝑗)\n𝑖\nV𝑗(RS-GEMM). Commit and wait.\n22:\nRelease the ( 𝑗% 𝑠)th stage of the buffer for the producer.\n23:\nend for\n24:\nCompute O𝑖= diag(ℓ𝑖)−1O𝑖and 𝐿𝑖= 𝑚𝑖+ log(ℓ𝑖).\n25:\nWrite O𝑖and 𝐿𝑖to HBM as the 𝑖th block of O and 𝐿.\n26: end if\nFor our implementation of Algorithm 1 on Hopper, we use setmaxnreg for (de)allocations, TMA for loads of Q𝑖\nand {K 𝑗, V𝑗}0≤𝑗<𝑇𝑐, and WGMMA to execute the GEMMs in the consumer mainloop, with the SS or RS prefix\nindicating whether the first operand is sourced from shared memory or register file. For interpreting the execution\nflow of Algorithm 1, note that issuing TMA loads does not stall on the completion of other loads due to asynchrony.\nMoreover, in the producer mainloop, no waits will be issued for the first 𝑠iterations as the buffer gets filled.\nPingpong scheduling\nThe asynchronous nature of WGMMA and TMA, along with warp-specialization, opens\nup the opportunity to overlap the softmax computation of one warpgroup with the GEMM of another\n[offset 20942:22627; next_offset=22627]\n[PDF page 7]\nℓ𝑖based on Scur, and rescale O𝑖.\n7: for 1 ≤𝑗< 𝑇𝑐−1 do\n8:\nWait for K 𝑗to be loaded in shared memory.\n9:\nCompute Snext = Q𝑖K𝑇\n𝑗using WGMMA. Commit but do not wait.\n10:\nWait for V𝑗−1 to be loaded in shared memory.\n11:\nCompute O𝑖= O𝑖+ ˜PcurV𝑗−1 using WGMMA. Commit but do not wait.\n12:\nWait for the WGMMA Q𝑖K𝑇\n𝑗.\n13:\nCompute 𝑚𝑖, ˜Pnext and ℓ𝑖based on Snext.\n14:\nWait for the WGMMA ˜PcurV𝑗−1 and then rescale O𝑖\n15:\nRelease the ( 𝑗% 𝑠)th, resp. ( 𝑗−1 % 𝑠)th stage of the buffer for K, resp. V.\n16:\nCopy Snext to Scur.\n17: end for\n18: Wait for V𝑇𝑐−1 to be loaded in shared memory.\n19: Compute O𝑖= O𝑖+ ˜PlastV𝑇𝑐−1 using WGMMA. Commit and wait.\n20: Epilogue: Rescale O𝑖based on 𝑚𝑖. Compute 𝐿𝑖based on 𝑚𝑖and ℓ𝑖. Write O𝑖and 𝐿𝑖to HBM as the 𝑖-th block\nof O and 𝐿.\nAlgorithm 2 functions as a replacement for the consumer path of Algorithm 1 to comprise the complete\nFlashAttention-3 algorithm for FP16 precision. At a high-level, we use WGMMA as a metonym for asynchronous\nGEMM. Within the mainloop (lines 8 to 16), the second WGMMA operation of iteration 𝑗(line 11) is overlapped\nwith softmax operations from iteration 𝑗+ 1 (line 13).\nWhile the pipelined structure illustrated above offers theoretical performance gains, there are several practical\naspects to consider:\nCompiler reordering\nThe pseudocode represents an idealized execution order but the compiler (NVCC) often\nrearranges instructions for optimization. This can disrupt the carefully crafted WGMMA and non-WGMMA\noperation pipelining sequence, potentially leading to unexpected behavior or diminished performance gains. An\nanalysis of the SASS code shows that the compiler generates overlapped code as expected (Section B.2).\nRegist\n[offset 13667:15339; next_offset=15339]\n[PDF page 4]\n3\nFlashAttention-3: Algorithm\nIn this section, we describe the FlashAttention-3 algorithm. For simplicity, we focus on the forward pass, with\nthe backward pass algorithm described in Appendix B.1. We first indicate how to integrate warp-specialization with\na circular SMEM buffer into the base algorithm of FlashAttention-2. We then explain how to exploit asynchrony\nof WGMMA to define an overlapped GEMM-softmax 2-stage pipeline. Finally, we describe the modifications needed\nfor FP8, both in terms of layout conformance and accuracy via block quantization and incoherent processing.\n3.1\nProducer-Consumer asynchrony through warp-specialization and pingpong schedul-\ning\nWarp-specialization\nAs with FlashAttention-2, the forward pass of FlashAttention-3 is embarrassingly\nparallel in the batch size, number of heads, and query sequence length. Thus, it will suffice to give a CTA-level\nview of the algorithm, which operates on a tile Q𝑖of the query matrix to compute the corresponding tile O𝑖of the\noutput. To simplify the description, we first give the warp-specialization scheme with a circular SMEM buffer that\ndoes not have in addition the GEMM-softmax overlapping. Let 𝑑be the head dimension, 𝑁the sequence length,\nand fix a query block size 𝐵𝑟to divide Q into 𝑇𝑟= ⌈𝑁\n𝐵𝑟⌉blocks Q1, .., Q𝑇𝑟.\n4\n\n[PDF page 5]\nAlgorithm 1 FlashAttention-3 forward pass without intra-consumer overlapping – CTA view\nRequire: Matrices Q𝑖∈R𝐵𝑟×𝑑and K, V ∈R𝑁×𝑑in HBM, key block size 𝐵𝑐with 𝑇𝑐= ⌈𝑁\n𝐵𝑐⌉.\n1: Initialize pipeline object to manage barrier synchronization with 𝑠-stage circular SMEM buffer.\n2: if in producer warpgroup then\n3:\nDeallocate predetermined number of registers.\n4:\nIssue load Q𝑖from "
+    },
+    {
+      "tool": "search",
+      "argument": "\"Figure 9\"",
+      "hits": [
+        {
+          "id": 30,
+          "cosine": 0.2598041892051697,
+          "pages": [
+            17
+          ]
+        },
+        {
+          "id": 13,
+          "cosine": 0.2557438611984253,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "id": 19,
+          "cosine": 0.25260472297668457,
+          "pages": [
+            10,
+            11
+          ]
+        },
+        {
+          "id": 12,
+          "cosine": 0.24672448635101318,
+          "pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "id": 18,
+          "cosine": 0.24070873856544495,
+          "pages": [
+            10
+          ]
+        }
+      ],
+      "returned": "[offset 53068:54728; next_offset=54728]\n[PDF page 17]\nand distributed attention\nEver since attention became popular with the Transformer\narchitecture [59], there has been a large body of work on approximating attention to scale it to longer sequences.\nThese approximation methods can generally be categorized into two classes: sparse and low-rank. Sparse attention\nonly computes some entries of the attention matrix (softmax(QK𝑇)) and assumes that other entries are zero.\nDifferent methods have different ways of choosing which entries should be zero, either with a fixed pattern [12],\nwith a sliding window [6], or with a dynamic pattern through hashing [28] or routing [47]. The low-rank approach\ninstead assumes that the attention matrix has a low-rank structure, and apply a pointwise nonlinearity to the query\nand key [27] with random projection [13, 44, 61]. One can also combine the sparse and low-rank approximation for\nbetter quality [10, 63]. However, these approximation methods typically do not offer the same model quality as\nstandard attention [56], and so most large-scale models do not employ these techniques.\nThere are other variants of attention aimed at reducing the size of the KV cache to improve inference efficiency.\nMulti-query attention [51] and grouped query attention [3] tie different heads of K and V, and multiple query heads\ninteract with the same key and value head. Multi-head latent attention [19] parameterizes the K and V as low-rank\nprojections of a shared matrix to further reduce the KV cache size. However, all of these approaches do not change\nthe core computation softmax(QK𝑇)V during training and simply change how Q, K, V are obtained. As a result,\nany efficiency or ac\n[offset 24329:25990; next_offset=25990]\n[PDF page 8]\na5} T2 {a6, a7} T3 {a4, a5} T3 {a6, a7}\nFigure 4: FP8 operand A register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7.\nFirst, we note that the input tensors Q, K, and V are typically given as contiguous in the head dimension, while\nto satisfy the k-major constraint on FP8 WGMMA for the second GEMM we need V, or rather the tiles of V\nloaded into SMEM, to be contiguous in the sequence length dimension. Since the TMA load itself cannot change\nthe contiguous dimension, we then need to either (1) transpose V in GMEM as a pre-processing step, or (2) do an\nin-kernel transpose of tiles of V after loading them into SMEM. To implement option (1), we can either (1a) fuse the\ntranspose to the epilogue of a preceding step such as the rotary embedding, or (1b) call a standalone pre-processing\ntranspose kernel7 to exchange the strides of the sequence length and head dimensions. However, (1a) is difficult to\nintegrate into a standard library, and (1b) is too wasteful in a memory-bound situation such as inference.\nInstead, for FP8 FlashAttention-3 we opt for option (2). For the in-kernel transpose, we take advantage of\nthe LDSM (ldmatrix) and STSM (stmatrix) instructions, which involve a warp of threads collectively loading\nSMEM to RMEM and storing RMEM to SMEM at a granularity of 128 bytes.8 The LDSM/STSM instructions are\nboth register efficient, allowing us to execute them in the producer warpgroup, and capable of transposing layouts\nwhen doing memory copy. Moreover, after the first iteration we can arrange for the transpose of the next V tile to\nbe executed in the shadow of the two WGMMAs that involve the preceding V and current K tile.\nS\n[offset 34683:36272; next_offset=36272]\n[PDF page 10]\nattention against a reference implementation in FP64. To\nsimulate outlier features and activations in LLMs [20, 54], we generate the entries of Q, K, V with the following\n10\n\n[PDF page 11]\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n68\n76\n88\n92\n95\nOOM\n198\n238\n264\n279\n287\n291\n266\n348\n395\n417\n432\n433\n272\n363\n422\n453\n472\n474\nAttention backward speed, head dim 64 (H100 80GB SXM5)\nStandard attention\nFlashAttention-2\ncuDNN\nFlashAttention-3\n(a) Backward, without causal mask, head dim 64\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n104\n131\n159\n174\n181\nOOM\n214\n260\n291\n310\n318\n322\n305\n408\n465\n499\n518\n516\n316\n424\n501\n542\n559\n561\nAttention backward speed, head dim 128 (H100 80GB SXM5)\nStandard attention\nFlashAttention-2\ncuDNN\nFlashAttention-3\n(b) Backward, without causal mask, head dim 128\nFigure 6: Attention backward speed (FP16/BF16) on H100 GPU\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n529\n664\n766\n854\n897\n903\n686\n878\n1001\n1087\n1122\n1139\n510\n744\n931\n966\n1151\n1171\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(a) Forward, without causal mask, head dim 256\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n299\n425\n520\n591\n628\n663\n304\n449\n768\n1015\n1056\n1099\n329\n521\n703\n856\n960\n1024\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(b) Forward, with causal mask, head dim 256\nFigure 7: Attention forward speed (FP8) on H100 GPU\nTable 2: Pipelining ablation measurements\nConfiguration\nTime\nTFLOPs/s\nFlashAttention-3\n3.538 ms\n661\nNo GEMM-Softmax\n[offset 22750:24328; next_offset=24328]\n[PDF page 7]\nadditional registers to store intermediate results and maintain context between stages. Specifically,\nan extra Snext must be kept in registers, leading to extra register usage of size 𝐵𝑟× 𝐵𝑐× sizeof(float) per threadblock.\nThis increased register demand may conflict with using larger block sizes (another common optimization), which is\nalso register-hungry. In practice, trade-offs should be made based on profiling results.\n3-stage pipelining\nExtending the 2-stage algorithm described above, we propose a 3-stage variant that would\nfurther overlap the second WGMMA with softmax. While this approach offers the potential for even higher Tensor\nCore utilization, it requires even more registers due to an additional stage in the pipeline, making the trade-off\nbetween tile size and pipeline depth more difficult to balance. A detailed description of the 3-stage algorithm and\nits evaluation results can be found in Appendix B.3.\n3.3\nLow-precision with FP8\nEfficiency: layout transformations. Computing the forward pass of FlashAttention-3 in FP8 precision poses\nadditional challenges not encountered for FP16 in terms of layout conformance.\n7\n\n[PDF page 8]\nT0 {d0, d1} T1 {d0, d1}\nT0 {d4, d5} T1 {d4, d5}\nT2 {d0, d1} T3 {d0, d1}\nT2 {d4, d5} T3 {d4, d5}\nT0 {d2, d3} T1 {d2, d3}\nT0 {d6, d7} T1 {d6, d7}\nT2 {d2, d3} T3 {d2, d3}\nT2 {d6, d7} T3 {d6, d7}\nFigure 3: FP32 accumulator register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7.\nT0 {a0, a1} T0 {a2, a3} T1 {a0, a1} T1 {a2, a3} T2 {a0, a1} T2 {a2, a3} T3 {a0, a1} T3 {a2, a3}\nT0 {a4, a5} T0 {a6, a7} T1 {a4, a5} T1 {a6, a7} T2 {a4,\n[offset 33115:34682; next_offset=34682]\n[PDF page 10]\nTriton\ncuDNN\nFlashAttention-3\n(b) Forward, with causal mask, head dim 64\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n74\n100\n119\n133\n139\nOOM\n309\n350\n362\n368\n370\n370\n323\n372\n389\n389\n392\n395\n497\n574\n617\n609\n600\n595\n467\n565\n625\n638\n646\n648\nAttention forward speed, head dim 128 (H100 80GB SXM5)\nStandard attention\nFlashAttention-2\nTriton\ncuDNN\nFlashAttention-3\n(c) Forward, without causal mask, head dim 128\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n26\n31\n34\n35\n35\nOOM\n191\n260\n298\n319\n333\n335\n146\n273\n323\n353\n369\n378\n315\n410\n484\n518\n529\n539\n292\n423\n521\n579\n602\n616\nAttention forward speed, head dim 128 (H100 80GB SXM5)\nStandard attention\nFlashAttention-2\nTriton\ncuDNN\nFlashAttention-3\n(d) Forward, with causal mask, head dim 128\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n275\n313\n321\n323\n324\n326\n470\n546\n580\n581\n580\n581\n482\n627\n707\n736\n746\n756\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nFlashAttention-2\ncuDNN\nFlashAttention-3\n(e) Forward, without causal mask, head dim 256\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n200\n400\n600\nSpeed (TFLOPs/s)\n208\n251\n278\n293\n297\n298\n308\n391\n450\n483\n497\n509\n286\n427\n537\n612\n628\n642\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nFlashAttention-2\ncuDNN\nFlashAttention-3\n(f) Forward, with causal mask, head dim 256\nFigure 5: Attention forward speed (FP16/BF16) on H100 GPU\n4.3\nNumerical Error Validation\nAs there has been interest in the numerical error [21] of FlashAttention, we compare FlashAttention-2,\nFlashAttention-3, and a standard implementation of"
+    },
+    {
+      "tool": "read_page",
+      "argument": "21",
+      "returned": "[offset 65149:66221; next_offset=66221]\n[PDF page 21]\nRegister pressure.\nThis algorithm requires more registers compared to the 2-stage pipelining algorithm. In theory,\nit needs to store an extra ˜P𝑖and 𝑠𝑐𝑎𝑙𝑒_𝑜, which is of size 𝐵𝑟× 𝐵𝑐× sizeof(input_data_type) + 𝐵𝑟× sizeof(float).\nAs a result, a smaller block size needs to be chosen.\nC\nAddition Details on Experiments and Benchmarking\nC.1\nSystem and libraries\nWe benchmark the speed on an H100 80GB SXM5 (700W). We generally use the latest versions of the libraries, at\nthe time of writing (May 2024). Specifically, we use:\n• CUDA 12.3\n• cuDNN 9.1.1.17\n• CUTLASS 3.5\n• FlashAttention 2.5.8\n• Triton nightly 3.0.0.post20240424212437\n• PyTorch 2.3.0\nTo reduce variability, we fix the GPU clock speed to 1830MHz (clock speed used to calculate the 989 TFLOPS\nFP16 theoretical max throughput). We repeat the benchmarks 100 times and take the average timing.\nC.2\nFP8 Attention Full Results\nWe use following sequence lengths: 512, 1024, 2048, 4224, 8448, 16896. When sequence length ≥4k, we make it also\ndivisible by 132 (number of SMs in H100 SXM5) to avoid wave quantization.\n21\n"
+    },
+    {
+      "tool": "read_page",
+      "argument": "22",
+      "returned": "[offset 66222:67896; next_offset=67896]\n[PDF page 22]\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n392\n444\n473\n499\n506\n511\n344\n398\n447\n413\n431\n438\n240\n396\n462\n568\n596\n613\nAttention forward speed, head dim 64 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(a) Forward, without causal mask, head dim 64\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n234\n325\n393\n440\n459\n481\n194\n258\n317\n324\n464\n483\n164\n244\n369\n475\n533\n572\nAttention forward speed, head dim 64 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(b) Forward, with causal mask, head dim 64\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n408\n502\n563\n605\n630\n635\n617\n751\n886\n864\n971\n1003\n348\n596\n733\n918\n974\n1008\nAttention forward speed, head dim 128 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(c) Forward, without causal mask, head dim 128\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n241\n340\n413\n464\n483\n510\n253\n384\n528\n719\n883\n922\n241\n367\n553\n716\n815\n881\nAttention forward speed, head dim 128 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(d) Forward, with causal mask, head dim 128\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n529\n664\n766\n854\n897\n903\n686\n878\n1001\n1087\n1122\n1139\n510\n744\n931\n966\n1151\n1171\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(e) Forward, without causal mask, head dim 256\n512\n1k\n2k\n4k\n8k\n16k\nSequence length\n400\n800\n1200\nSpeed (TFLOPs/s)\n299\n425\n520\n591\n628\n663\n304\n449\n768\n1015\n1056\n1099\n329\n521\n703\n856\n960\n1024\nAttention forward speed, head dim 256 (H100 80GB SXM5)\nTriton\ncuDNN\nFlashAttention-3\n(f) Forward, with causal mask, head dim 256\nFigure 9: Attention forward speed (FP8) on H100 GPU\n22\n"
+    },
+    {
+      "tool": "search",
+      "argument": "Figure 1:",
+      "hits": [
+        {
+          "id": 30,
+          "cosine": 0.2956434488296509,
+          "pages": [
+            17
+          ]
+        },
+        {
+          "id": 36,
+          "cosine": 0.2843654453754425,
+          "pages": [
+            20
+          ]
+        },
+        {
+          "id": 33,
+          "cosine": 0.28387677669525146,
+          "pages": [
+            18
+          ]
+        },
+        {
+          "id": 8,
+          "cosine": 0.2765556573867798,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": 7,
+          "cosine": 0.27377018332481384,
+          "pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "returned": "[offset 53068:54732; next_offset=54732]\n[PDF page 17]\nand distributed attention\nEver since attention became popular with the Transformer\narchitecture [59], there has been a large body of work on approximating attention to scale it to longer sequences.\nThese approximation methods can generally be categorized into two classes: sparse and low-rank. Sparse attention\nonly computes some entries of the attention matrix (softmax(QK𝑇)) and assumes that other entries are zero.\nDifferent methods have different ways of choosing which entries should be zero, either with a fixed pattern [12],\nwith a sliding window [6], or with a dynamic pattern through hashing [28] or routing [47]. The low-rank approach\ninstead assumes that the attention matrix has a low-rank structure, and apply a pointwise nonlinearity to the query\nand key [27] with random projection [13, 44, 61]. One can also combine the sparse and low-rank approximation for\nbetter quality [10, 63]. However, these approximation methods typically do not offer the same model quality as\nstandard attention [56], and so most large-scale models do not employ these techniques.\nThere are other variants of attention aimed at reducing the size of the KV cache to improve inference efficiency.\nMulti-query attention [51] and grouped query attention [3] tie different heads of K and V, and multiple query heads\ninteract with the same key and value head. Multi-head latent attention [19] parameterizes the K and V as low-rank\nprojections of a shared matrix to further reduce the KV cache size. However, all of these approaches do not change\nthe core computation softmax(QK𝑇)V during training and simply change how Q, K, V are obtained. As a result,\nany efficiency or accura\n[offset 63050:64711; next_offset=64711]\n[PDF page 20]\n2-stage pipelining algorithm due to the reasons below:\nFigure 8: 3-Stage Pipelining\nAlgorithm 4 FlashAttention 3-stage pipelining consumer warpgroup forward pass\nRequire: Matrices Q, K, V ∈R𝑁×𝑑in HBM, block sizes 𝐵𝑐, 𝐵𝑟. Each warpgroup reads 1 block Qi of size 𝐵𝑟× 𝑑,\n𝑇𝑐=\nl\n𝑁\n𝐵𝑐\nm\nblocks K1, . . . , K𝑇𝑐and V1, . . . , V𝑇𝑐of size 𝐵𝑐× 𝑑. Each warpgroup writes 1 output block O𝑖of size\n𝐵𝑟× 𝑑, and 1 logsumexp block 𝐿𝑖of size 𝐵𝑟.\n1: Initialization. Load Q𝑖from HBM to on-chip SRAM. Initialize O𝑖, ℓ𝑖, 𝑚𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜.\n2: Wait for the producer warpgroup loading K0 from HBM to on-chip SRAM.\n3: Compute S = Q𝑖K𝑇\n0 using WGMMA. Commit and wait.\n4: Compute 𝑚𝑖, ˜P𝑖, ℓ𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜based on S.\n5: Wait for the producer warpgroup loading K1 from HBM to on-chip SRAM.\n6: Compute S = Q𝑖K𝑇\n1 using WGMMA. Commit and wait.\n7: for 2 ≤𝑗< 𝑇𝑐−2 do\n8:\nWait for the producer warpgroup loading K 𝑗from HBM to on-chip SRAM.\n9:\nCompute S_𝑛𝑒𝑥𝑡= Q𝑖K𝑇\n𝑗using WGMMA. Commit but do not wait.\n10:\nWait for the producer warpgroup loading V𝑗−2 from HBM to on-chip SRAM.\n11:\nRescale O𝑖based on 𝑠𝑐𝑎𝑙𝑒_𝑜.\n12:\nCompute O𝑖= O𝑖+ ˜P𝑖V𝑗−2 using WGMMA. Commit but do not wait.\n13:\nCompute 𝑚𝑖, ˜P𝑖_𝑛𝑒𝑥𝑡, ℓ𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜based on S.\n14:\nWait for all previous WGMMAs.\n15:\nCopy S_𝑛𝑒𝑥𝑡to S.\n16:\nCopy ˜P𝑖_𝑛𝑒𝑥𝑡to ˜P𝑖.\n17: end for\n18: Wait for the producer warpgroup loading V𝑇𝑐−2 from HBM to on-chip SRAM.\n19: Rescale O𝑖based on 𝑠𝑐𝑎𝑙𝑒_𝑜.\n20: Compute O𝑖= O𝑖+ ˜P𝑖V𝑇𝑐−2 using WGMMA. Commit and wait.\n21: Compute 𝑚𝑖, ˜P𝑖, ℓ𝑖, 𝑠𝑐𝑎𝑙𝑒_𝑜based on S.\n22: Wait for the producer warpgroup loading V𝑇𝑐−1 from HBM to on-chip SRAM.\n23: Rescale O𝑖based on 𝑠𝑐𝑎𝑙𝑒_𝑜.\n24: Compute O𝑖= O𝑖+ ˜P𝑖V𝑇𝑐−1 using WGMMA. Commit and wait.\n25: Epilogue.\n[offset 58876:60382; next_offset=60382]\n[PDF page 18]\nm\nblocks Q1, . . . , Q𝑇𝑟of size 𝐵𝑟× 𝑑each, and divide K, V in to 𝑇𝑐=\nl\n𝑁\n𝐵𝑐\nm\nblocks K1, . . . , K𝑇𝑐\nand V1, . . . , V𝑇𝑐, of size 𝐵𝑐× 𝑑each.\n3: Divide dO into 𝑇𝑟blocks dO𝑖, . . . , dO𝑇𝑟of size 𝐵𝑟× 𝑑each, and divide 𝐿into 𝑇𝑟blocks 𝐿𝑖, . . . , 𝐿𝑇𝑟of size 𝐵𝑟\neach.\n4: Initialize pipeline object to manage barrier synchronization with 𝑠-stage circular SMEM buffer.\n5: if in producer warpgroup then\n6:\nDeallocate predetermined number of registers.\n7:\nIssue load K 𝑗and V𝑗from HBM to shared memory.\n8:\nUpon completion, commit to notify consumer of the load of K 𝑗and V𝑗.\n9:\nfor 1 ≤𝑖≤𝑇𝑟do\n10:\nWait for the (𝑖% 𝑠)th stage of the buffer to be consumed.\n11:\nIssue loads of Q𝑖, dO𝑖from HBM to shared memory at the (𝑖% 𝑠)th stage of the buffer.\n12:\nUpon completion, commit to notify consumers of the loads of Q𝑖, dO𝑖.\n13:\nend for\n14: else if in consumer warpgroups then\n15:\nReallocate predetermined number of registers as function of number of consumer warps.\n16:\nOn-chip, Initialize dK𝑗= (0)𝐵𝑐×𝑑, dV 𝑗= (0)𝐵𝑐×𝑑.\n17:\nWait for K 𝑗and V𝑗to be loaded in shared memory.\n18:\nfor 1 ≤𝑖≤𝑇𝑟do\n19:\nWait for Q𝑖to be loaded in shared memory.\n20:\nLoad 𝐿𝑖, 𝐷𝑖from HBM to on-chip SRAM.\n21:\nOn chip, compute S( 𝑗)\n𝑖\n= Q𝑖K𝑇\n𝑗∈R𝐵𝑟×𝐵𝑐(SS-GEMM). Commit.\n22:\nWait for dO𝑖to be loaded in shared memory.\n23:\nOn chip, compute dP( 𝑗)\n𝑖\n= dO𝑖V⊤\n𝑗∈R𝐵𝑟×𝐵𝑐(SS-GEMM). Commit.\n24:\nOn chip, wait for S( 𝑗)\n𝑖\n, then compute P( 𝑗)\n𝑖\n= exp(S𝑖𝑗−𝐿𝑖) ∈R𝐵𝑟×𝐵𝑐.\n25:\nOn chip, wait for dP( 𝑗)\n𝑖\n, then compute dS( 𝑗)\n𝑖\n= P( 𝑗)\n𝑖\n◦(dP( 𝑗)\n𝑖\n−𝐷𝑖) ∈R𝐵𝑟×𝐵𝑐.\n26:\nOn\n[offset 15580:17236; next_offset=17236]\n[PDF page 5]\nof the buffer.\n9:\nUpon completion, commit to notify consumers of the loads of K 𝑗, V𝑗.\n10:\nend for\n11: else\n12:\nReallocate predetermined number of registers as function of number of consumer warps.\n13:\nOn-chip, initialize O𝑖= (0) ∈R𝐵𝑟×𝑑and ℓ𝑖, 𝑚𝑖= (0), (−∞) ∈R𝐵𝑟.\n14:\nWait for Q𝑖to be loaded in shared memory.\n15:\nfor 0 ≤𝑗< 𝑇𝑐do\n16:\nWait for K 𝑗to be loaded in shared memory.\n17:\nCompute S( 𝑗)\n𝑖\n= Q𝑖K𝑇\n𝑗(SS-GEMM). Commit and wait.\n18:\nStore 𝑚old\n𝑖\n= 𝑚𝑖and compute 𝑚𝑖= max(𝑚old\n𝑖\n, rowmax(S( 𝑗)\n𝑖\n)).\n19:\nCompute eP( 𝑗)\n𝑖\n= exp(S( 𝑗)\n𝑖\n−𝑚𝑖) and ℓ𝑖= exp(𝑚old\n𝑖\n−𝑚𝑖)ℓ𝑖+ rowsum(eP( 𝑗)\n𝑖\n).\n20:\nWait for V𝑗to be loaded in shared memory.\n21:\nCompute O𝑖= diag(exp(𝑚old\n𝑖\n−𝑚𝑖))−1O𝑖+ eP( 𝑗)\n𝑖\nV𝑗(RS-GEMM). Commit and wait.\n22:\nRelease the ( 𝑗% 𝑠)th stage of the buffer for the producer.\n23:\nend for\n24:\nCompute O𝑖= diag(ℓ𝑖)−1O𝑖and 𝐿𝑖= 𝑚𝑖+ log(ℓ𝑖).\n25:\nWrite O𝑖and 𝐿𝑖to HBM as the 𝑖th block of O and 𝐿.\n26: end if\nFor our implementation of Algorithm 1 on Hopper, we use setmaxnreg for (de)allocations, TMA for loads of Q𝑖\nand {K 𝑗, V𝑗}0≤𝑗<𝑇𝑐, and WGMMA to execute the GEMMs in the consumer mainloop, with the SS or RS prefix\nindicating whether the first operand is sourced from shared memory or register file. For interpreting the execution\nflow of Algorithm 1, note that issuing TMA loads does not stall on the completion of other loads due to asynchrony.\nMoreover, in the producer mainloop, no waits will be issued for the first 𝑠iterations as the buffer gets filled.\nPingpong scheduling\nThe asynchronous nature of WGMMA and TMA, along with warp-specialization, opens\nup the opportunity to overlap the softmax computation of one warpgroup with the GEMM of another\n[offset 13667:15319; next_offset=15319]\n[PDF page 4]\n3\nFlashAttention-3: Algorithm\nIn this section, we describe the FlashAttention-3 algorithm. For simplicity, we focus on the forward pass, with\nthe backward pass algorithm described in Appendix B.1. We first indicate how to integrate warp-specialization with\na circular SMEM buffer into the base algorithm of FlashAttention-2. We then explain how to exploit asynchrony\nof WGMMA to define an overlapped GEMM-softmax 2-stage pipeline. Finally, we describe the modifications needed\nfor FP8, both in terms of layout conformance and accuracy via block quantization and incoherent processing.\n3.1\nProducer-Consumer asynchrony through warp-specialization and pingpong schedul-\ning\nWarp-specialization\nAs with FlashAttention-2, the forward pass of FlashAttention-3 is embarrassingly\nparallel in the batch size, number of heads, and query sequence length. Thus, it will suffice to give a CTA-level\nview of the algorithm, which operates on a tile Q𝑖of the query matrix to compute the corresponding tile O𝑖of the\noutput. To simplify the description, we first give the warp-specialization scheme with a circular SMEM buffer that\ndoes not have in addition the GEMM-softmax overlapping. Let 𝑑be the head dimension, 𝑁the sequence length,\nand fix a query block size 𝐵𝑟to divide Q into 𝑇𝑟= ⌈𝑁\n𝐵𝑟⌉blocks Q1, .., Q𝑇𝑟.\n4\n\n[PDF page 5]\nAlgorithm 1 FlashAttention-3 forward pass without intra-consumer overlapping – CTA view\nRequire: Matrices Q𝑖∈R𝐵𝑟×𝑑and K, V ∈R𝑁×𝑑in HBM, key block size 𝐵𝑐with 𝑇𝑐= ⌈𝑁\n𝐵𝑐⌉.\n1: Initialize pipeline object to manage barrier synchronization with 𝑠-stage circular SMEM buffer.\n2: if in producer warpgroup then\n3:\nDeallocate predetermined number of registers.\n4"
+    },
+    {
+      "tool": "read_offset",
+      "argument": "17236",
+      "returned": "[offset 17236:25651; next_offset=25651]\n[PDF page 5]\n warpgroup.\nTo motivate this, notice that non-matmul operations have much lower throughput than matmul operations on\nmodern hardware accelerators. As an example, the H100 SXM5 GPU has 989 TFLOPS of FP16 matmul but only\n3.9 TFLOPS of special functions such as exponential5 (necessary for softmax). For the attention forward pass in\nFP16 with head dimension 128, there are 512x more matmul FLOPS compared to exponential operations, but\nthe exponential has 256x lower throughput, so exponential can take 50% of the cycle compared to matmul. The\nsituation is even worse with FP8, where the matmul throughput doubles but the exponential throughput stays the\nsame.\nSince the exponential is performed by a separate hardware unit (the multi-function unit), ideally we’d want\nthe exponential calculation to be scheduled when the Tensor Cores are performing the matmul. To do so, we use\nsynchronization barriers (bar.sync instructions) to force the GEMMs (GEMM1 – PV of one iteration, and GEMM0\n– QK⊤of the next iteration) of warpgroup 1 to be scheduled before the GEMMs of warpgroup 2. As a result, the\nsoftmax of warpgroup 1 will be scheduled while warpgroup 2 is performing its GEMMs. Then the roles swap, with\nwarpgroup 2 doing softmax while warpgroup 1 doing GEMMs (hence, “pingpong” scheduling). This is illustrated\n5The CUDA programming guide specifies that 16 operations of special functions can be performed per streaming multiprocessor (SM)\nper clock cycle. We multiply 16 by 132 SMs and 1830 MHz clock speed to get 3.9 TFLOPS of special functions.\n5\n\n[PDF page 6]\nin Fig. 1. Though in practice the pingpong scheduling is not as clean as depicted in the figure, we generally find this\nto improve performance (e.g., from 570 TFLOPS to 620-640 TFLOPS for FP16 forward with head dimension 128\nand sequence length 8192).\nFigure 1: Pingpong scheduling for 2 warpgroups to overlap softmax and GEMMs: the softmax of one warpgroup should be\nscheduled when the GEMMs of another warpgroup are running. The same color denotes the same iteration.\nAttention variants\nFor multi-query attention [51] and grouped query attention [3], we follow the approach in\nFlashAttention-2 and adjust the tensor indexing to avoid duplicating K and V in HBM.\n3.2\nIntra-warpgroup overlapping GEMMs and softmax\nEven within one warpgroup, we can overlap some instructions in the softmax with some instructions in the GEMMs.\nWe describe one technique to do so.\nIn the attention algorithm, operations within the inner loop (main loop) have sequential dependencies that\nimpede parallelization within a single iteration. For example, (local) softmax (lines 18 to 19) relies on the output\nS( 𝑗)\n𝑖\nof the first GEMM, while the second GEMM takes its result eP( 𝑗)\n𝑖\nas an operand. Indeed, the wait statements\nin lines 17 and 21 of Algorithm 1 serialize the execution of softmax and GEMMs. However, we can break these\ndependencies by pipelining across iterations through additional buffers in registers. Pursuing this idea, we propose\nthe following two-stage6 GEMM-softmax pipelining algorithm:\nFigure 2: 2-stage WGMMA-softmax pipelining\n6Note that the number of stages of the overlapping scheme is bounded by, but need not equal, the number 𝑠of stages in the circular\nSMEM buffer.\n6\n\n[PDF page 7]\nAlgorithm 2 FlashAttention-3 consumer warpgroup forward pass\nRequire: Matrices Q𝑖∈R𝐵𝑟×𝑑and K, V ∈R𝑁×𝑑in HBM, key block size 𝐵𝑐with 𝑇𝑐= ⌈𝑁\n𝐵𝑐⌉.\n1: Reallocate predetermined number of registers as function of number of consumer warps.\n2: On-chip, initialize O𝑖= (0) ∈R𝐵𝑟×𝑑and ℓ𝑖, 𝑚𝑖= (0), (−∞) ∈R𝐵𝑟.\n3: Wait for Q𝑖and K0 to be loaded in shared memory.\n4: Compute Scur = Q𝑖K𝑇\n0 using WGMMA. Commit and wait.\n5: Release the 0th stage of the buffer for K.\n6: Compute 𝑚𝑖, ˜Pcur and ℓ𝑖based on Scur, and rescale O𝑖.\n7: for 1 ≤𝑗< 𝑇𝑐−1 do\n8:\nWait for K 𝑗to be loaded in shared memory.\n9:\nCompute Snext = Q𝑖K𝑇\n𝑗using WGMMA. Commit but do not wait.\n10:\nWait for V𝑗−1 to be loaded in shared memory.\n11:\nCompute O𝑖= O𝑖+ ˜PcurV𝑗−1 using WGMMA. Commit but do not wait.\n12:\nWait for the WGMMA Q𝑖K𝑇\n𝑗.\n13:\nCompute 𝑚𝑖, ˜Pnext and ℓ𝑖based on Snext.\n14:\nWait for the WGMMA ˜PcurV𝑗−1 and then rescale O𝑖\n15:\nRelease the ( 𝑗% 𝑠)th, resp. ( 𝑗−1 % 𝑠)th stage of the buffer for K, resp. V.\n16:\nCopy Snext to Scur.\n17: end for\n18: Wait for V𝑇𝑐−1 to be loaded in shared memory.\n19: Compute O𝑖= O𝑖+ ˜PlastV𝑇𝑐−1 using WGMMA. Commit and wait.\n20: Epilogue: Rescale O𝑖based on 𝑚𝑖. Compute 𝐿𝑖based on 𝑚𝑖and ℓ𝑖. Write O𝑖and 𝐿𝑖to HBM as the 𝑖-th block\nof O and 𝐿.\nAlgorithm 2 functions as a replacement for the consumer path of Algorithm 1 to comprise the complete\nFlashAttention-3 algorithm for FP16 precision. At a high-level, we use WGMMA as a metonym for asynchronous\nGEMM. Within the mainloop (lines 8 to 16), the second WGMMA operation of iteration 𝑗(line 11) is overlapped\nwith softmax operations from iteration 𝑗+ 1 (line 13).\nWhile the pipelined structure illustrated above offers theoretical performance gains, there are several practical\naspects to consider:\nCompiler reordering\nThe pseudocode represents an idealized execution order but the compiler (NVCC) often\nrearranges instructions for optimization. This can disrupt the carefully crafted WGMMA and non-WGMMA\noperation pipelining sequence, potentially leading to unexpected behavior or diminished performance gains. An\nanalysis of the SASS code shows that the compiler generates overlapped code as expected (Section B.2).\nRegister pressure\nTo maintain optimal performance, register spilling should be minimized. However, the 2-stage\npipeline requires additional registers to store intermediate results and maintain context between stages. Specifically,\nan extra Snext must be kept in registers, leading to extra register usage of size 𝐵𝑟× 𝐵𝑐× sizeof(float) per threadblock.\nThis increased register demand may conflict with using larger block sizes (another common optimization), which is\nalso register-hungry. In practice, trade-offs should be made based on profiling results.\n3-stage pipelining\nExtending the 2-stage algorithm described above, we propose a 3-stage variant that would\nfurther overlap the second WGMMA with softmax. While this approach offers the potential for even higher Tensor\nCore utilization, it requires even more registers due to an additional stage in the pipeline, making the trade-off\nbetween tile size and pipeline depth more difficult to balance. A detailed description of the 3-stage algorithm and\nits evaluation results can be found in Appendix B.3.\n3.3\nLow-precision with FP8\nEfficiency: layout transformations. Computing the forward pass of FlashAttention-3 in FP8 precision poses\nadditional challenges not encountered for FP16 in terms of layout conformance.\n7\n\n[PDF page 8]\nT0 {d0, d1} T1 {d0, d1}\nT0 {d4, d5} T1 {d4, d5}\nT2 {d0, d1} T3 {d0, d1}\nT2 {d4, d5} T3 {d4, d5}\nT0 {d2, d3} T1 {d2, d3}\nT0 {d6, d7} T1 {d6, d7}\nT2 {d2, d3} T3 {d2, d3}\nT2 {d6, d7} T3 {d6, d7}\nFigure 3: FP32 accumulator register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7.\nT0 {a0, a1} T0 {a2, a3} T1 {a0, a1} T1 {a2, a3} T2 {a0, a1} T2 {a2, a3} T3 {a0, a1} T3 {a2, a3}\nT0 {a4, a5} T0 {a6, a7} T1 {a4, a5} T1 {a6, a7} T2 {a4, a5} T2 {a6, a7} T3 {a4, a5} T3 {a6, a7}\nFigure 4: FP8 operand A register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7.\nFirst, we note that the input tensors Q, K, and V are typically given as contiguous in the head dimension, while\nto satisfy the k-major constraint on FP8 WGMMA for the second GEMM we need V, or rather the tiles of V\nloaded into SMEM, to be contiguous in the sequence length dimension. Since the TMA load itself cannot change\nthe contiguous dimension, we then need to either (1) transpose V in GMEM as a pre-processing step, or (2) do an\nin-kernel transpose of tiles of V after loading them into SMEM. To implement option (1), we can either (1a) fuse the\ntranspose to the epilogue of a preceding step such as the rotary embedding, or (1b) call a standalone pre-processing\ntranspose kernel7 to exchange the strides of the sequence length and head dimensions. However, (1a) is difficult to\nintegrate into a standard library, and (1b) is too wasteful in a memory-bound situation such as inference.\nInstead, for FP8 FlashAttention-3 we opt for option (2). For the in-kernel transpose, we take advantage of\nthe LDSM (ldmatrix) and STSM (stmatrix) instructions, which involve a warp of threads collectively loading\nSMEM to RMEM and storing RMEM to SMEM at a granularity of 128 bytes.8 The LDSM/STSM in"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 1245,
+      "usage": {
+        "input_tokens": 21971,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.59
+    },
+    "read-01": {
+      "input_units": 9750,
+      "usage": {
+        "input_tokens": 23999,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 50,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.19
+    },
+    "read-02": {
+      "input_units": 9760,
+      "usage": {
+        "input_tokens": 24657,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 48,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.65
+    },
+    "read-03": {
+      "input_units": 2534,
+      "usage": {
+        "input_tokens": 22379,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 68,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.37
+    },
+    "read-04": {
+      "input_units": 4343,
+      "usage": {
+        "input_tokens": 23142,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.26
+    },
+    "read-05": {
+      "input_units": 9811,
+      "usage": {
+        "input_tokens": 25388,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 68,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.39
+    },
+    "read-06": {
+      "input_units": 9988,
+      "usage": {
+        "input_tokens": 24612,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 85,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 4.05
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dbc85a1fd5a4991c62a357542a20651512b7622c88844a79be5106a9fd38080d",
+  "seconds": 9.52,
+  "usage": {
+    "input_tokens": 52369,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 348,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "name": "Wenqi Fan",
+        "email": "wenqifan03@gmail.com",
+        "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+      },
+      {
+        "name": "Yujuan Ding",
+        "email": "dingyujuan385@gmail.com",
+        "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+      },
+      {
+        "name": "Liangbo Ning",
+        "email": "BigLemon1123@gmail.com",
+        "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+      },
+      {
+        "name": "Shijie Wang",
+        "email": "shijie.wang@connect.polyu.hk",
+        "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+      },
+      {
+        "name": "Hengyun Li",
+        "email": "neilhengyun.li@polyu.edu.hk",
+        "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+      },
+      {
+        "name": "Dawei Yin",
+        "email": "yindawei@acm.org",
+        "affiliation": "Baidu Inc, China"
+      },
+      {
+        "name": "Tat-Seng Chua",
+        "email": "dcscts@nus.edu.sg",
+        "affiliation": "National University of Singapore, Singapore"
+      },
+      {
+        "name": "Qing Li",
+        "email": "csqli@comp.polyu.edu.hk",
+        "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+      }
+    ]
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "48d2c407b8781dd8062d13d0f9ab8983ee7d135919ea4619ceeb165ccb840799",
+  "seconds": 12.16,
+  "usage": {
+    "input_tokens": 24579,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 9 lists Note 6, Earnings Per Share, on printed page 12. The note itself is outside this fragment. No basic EPS values are reported on PDF pages 5–10. PDF pages 6–8 report consolidated net income for the three- and six-month periods ended November 30, 2024 and 2023. The per-share figures on PDF pages 7–8 are dividends. The fragment provides period-end share counts but no weighted-average basic share counts, so it does not establish basic EPS."
+  },
+  "tool_actions": []
+}

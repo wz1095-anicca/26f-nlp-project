@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "97f45878e1870bcc40777eb5068d520eca8dd36fe5d24dab8615b0977cf6dad4",
+  "seconds": 4.95,
+  "usage": {
+    "input_tokens": 24064,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The repeated Justia page header on PDF pages 197–204 identifies the agreement as a \"$2 Billion Revolving Credit Facility.\" USD is a possible answer, but the $ symbol alone is ambiguous and the supplied agreement text does not expressly identify the commitment currency. No conflicting currency appears in the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,71 @@
+{
+  "case": "125-resume-personalInfo-personalStatement",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.personalStatement",
+  "gold_present": true,
+  "gold": "Dynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.personalStatement",
+      "normalized_path": "personalStatement",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Dynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.",
+      "extracted_value": "Dynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.",
+      "reasoning": "The predicted string matches the gold string exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "92077c2dfa5b2cdfe3aef0e8085581b750192fe7ea98899f81cb2320ddf1c86b"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.personalStatement",
+      "normalized_path": "personalStatement",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Dynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.",
+      "extracted_value": "Dynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.",
+      "reasoning": "The predicted string matches the gold string exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "92077c2dfa5b2cdfe3aef0e8085581b750192fe7ea98899f81cb2320ddf1c86b"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.personalStatement",
+      "normalized_path": "personalStatement",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Dynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.",
+      "extracted_value": "Dynamic marketing professional with 7+ years of experience driving brand growth and customer engagement across digital and traditional channels. Proven track record of developing successful campaigns that increase revenue by 30%+ and building high-performing teams. Skilled in strategic planning, content creation, social media management, and data-driven decision making.",
+      "reasoning": "The predicted string matches the gold string exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "92077c2dfa5b2cdfe3aef0e8085581b750192fe7ea98899f81cb2320ddf1c86b"
+      ]
+    }
+  }
+}

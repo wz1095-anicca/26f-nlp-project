@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "79bfbadaba1fd08ab9f0b8eefa2d44289b2d4eb0c24acd61420787ac96856ac1",
+  "seconds": 11.28,
+  "usage": {
+    "input_tokens": 22595,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 58,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction preserves the full meaning of the abstract. The added hyphen is a formatting correction, and the omitted trailing 1 appears to be a footnote marker."
+  },
+  "tool_actions": []
+}

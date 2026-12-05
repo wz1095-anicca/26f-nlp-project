@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "89ec9a15196db221d341ee7033a2ed315c0120d6b4f01e225f8206d704e6b2e4",
+  "seconds": 5.41,
+  "usage": {
+    "input_tokens": 23938,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 149,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 37 reports company-level capital expenditures in USD millions (scale 1000000). Actuals are FY2025 H1 (six months ended December 31, 2024) 98.2, FY2024 H1 (six months ended December 31, 2023) 94.0, and FY2024 211.7. FY2025 guidance is \"180–200\". Use segment_type \"company\" and segment_name \"NA\". The narrative reports positive expenditure amounts. This fragment gives no cash-flow statement line, standalone quarterly amount, or breakdown by asset type. PDF p. 38 mentions capital expenditures without an amount."
+  },
+  "tool_actions": []
+}

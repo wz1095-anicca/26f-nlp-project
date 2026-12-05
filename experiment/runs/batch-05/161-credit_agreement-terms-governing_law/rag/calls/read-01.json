@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "40583f6bf20f35f756f32f35ba1e35a55dd9fd69a0906783c179eb550a973fb2",
+  "seconds": 3.52,
+  "usage": {
+    "input_tokens": 23837,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 37,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "469350",
+    "notes": "PDF page 111 begins the Governing Law clause. Read its continuation to identify the jurisdiction."
+  },
+  "tool_actions": []
+}

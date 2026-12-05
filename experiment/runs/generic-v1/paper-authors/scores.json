@@ -1,0 +1,307 @@
+{
+  "field": "authors",
+  "gold": [
+    {
+      "name": "Le Cun",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "B. Boser",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "J. S. Denker",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "D. Henderson",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "R. E. Howard",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "W. Hubbard",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "L. D. Jackel",
+      "affiliation": "AT&T Bell Laboratories"
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.8571428571428571,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Le Cun",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "B. Boser",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "J. S. Denker",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "D. Henderson",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "R. E. Howard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "W. Hubbard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "L. D. Jackel",
+          "affiliation": "AT&T Bell Laboratories"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Y. Le Cun",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "B. Boser",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "J. S. Denker",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "D. Henderson",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "R. E. Howard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "W. Hubbard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "L. D. Jackel",
+          "affiliation": "AT&T Bell Laboratories"
+        }
+      ],
+      "reasoning": "Six authors match exactly on both name and affiliation. The prediction 'Y. Le Cun' adds an initial to the gold name 'Le Cun'. With no field-specific rule allowing that variation, the name differs and ...",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.8571428571428571,
+        "recall": 0.8571428571428571,
+        "f1": 0.8571428571428571,
+        "matched_items": [
+          {
+            "name": "B. Boser",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "J. S. Denker",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "D. Henderson",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "R. E. Howard",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "W. Hubbard",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "L. D. Jackel",
+            "affiliation": "AT&T Bell Laboratories"
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Le Cun",
+            "affiliation": "AT&T Bell Laboratories"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Y. Le Cun",
+            "affiliation": "AT&T Bell Laboratories"
+          }
+        ]
+      }
+    },
+    "rag": {
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.8571428571428571,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Le Cun",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "B. Boser",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "J. S. Denker",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "D. Henderson",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "R. E. Howard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "W. Hubbard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "L. D. Jackel",
+          "affiliation": "AT&T Bell Laboratories"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Y. Le Cun",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "B. Boser",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "J. S. Denker",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "D. Henderson",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "R. E. Howard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "W. Hubbard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "L. D. Jackel",
+          "affiliation": "AT&T Bell Laboratories"
+        }
+      ],
+      "reasoning": "Six authors match exactly on both name and affiliation. The prediction 'Y. Le Cun' adds an initial to the gold name 'Le Cun'. With no field-specific rule allowing that variation, the name differs and ...",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.8571428571428571,
+        "recall": 0.8571428571428571,
+        "f1": 0.8571428571428571,
+        "matched_items": [
+          {
+            "name": "B. Boser",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "J. S. Denker",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "D. Henderson",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "R. E. Howard",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "W. Hubbard",
+            "affiliation": "AT&T Bell Laboratories"
+          },
+          {
+            "name": "L. D. Jackel",
+            "affiliation": "AT&T Bell Laboratories"
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Le Cun",
+            "affiliation": "AT&T Bell Laboratories"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Y. Le Cun",
+            "affiliation": "AT&T Bell Laboratories"
+          }
+        ]
+      }
+    },
+    "divide": {
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": [
+        {
+          "name": "Le Cun",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "B. Boser",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "J. S. Denker",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "D. Henderson",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "R. E. Howard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "W. Hubbard",
+          "affiliation": "AT&T Bell Laboratories"
+        },
+        {
+          "name": "L. D. Jackel",
+          "affiliation": "AT&T Bell Laboratories"
+        }
+      ],
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null
+    }
+  }
+}

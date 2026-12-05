@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1c68a2bf1d1c3a76dbe568fb9f0b23563e43385111ac7ee9fe5d35c13f2da381",
+  "seconds": 8.92,
+  "usage": {
+    "input_tokens": 23959,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 27, §2.10(c), says any Term Loan Note is dated the Revolving Loan Maturity Date. §2.11(a) says Term Loan Borrowing proceeds repay the Revolving Loans. The fragment gives no calendar date or relative formula for the Revolving Loan Maturity Date or for final repayment of Term Loan principal and interest. Under §2.09(b) (PDF pages 25–26), payments due on a non-Business Day are made on the next Business Day, with the extension included in interest or fee calculations, as applicable. The maturity date cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

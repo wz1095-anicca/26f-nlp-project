@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fc346dfbacf65b46c49c10dec30815214f8923df1c8c54d93e97b02a37184e67",
+  "seconds": 8.34,
+  "usage": {
+    "input_tokens": 24005,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 309,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson’s unaudited consolidated balance sheets (PDF p. 5) report actual cash and cash equivalents of USD 2,509 million at September 30, 2024 (FY2025 Q2) and USD 4,583 million at March 31, 2024 (FY2024). The April 1–March 31 fiscal year is confirmed on PDF pp. 9 and 36. These are partial answers: p. 5 shows no separate short-term investments line or combined total, and the liquidity discussion mentions a short-term investment portfolio without giving its balance (PDF p. 50). Its omission from the balance sheet does not establish a zero balance. The cash flow statement (PDF p. 8) shows ending cash and equivalents of 2,509 and 2,524 after excluding restricted cash of 2 and zero, respectively. The fragment omits headers and scale, but p. 9 suggests the columns correspond to FY2025 Q2 and FY2024 Q2, respectively. Money market funds of USD 549 million and USD 705 million at the two balance-sheet dates are already included in cash and equivalents (PDF p. 23). The USD 14 million in disposal-group cash (PDF pp. 11–12) covers only Rexall Health and Well.ca, and growth-stage investments of USD 175 million and USD 240 million are classified as non-current (PDF p. 23)."
+  },
+  "tool_actions": []
+}

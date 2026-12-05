@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0a4abdb1732138865856d36fbb54053b3a598d1e0a65f5354534cb569efe9b9a",
+  "seconds": 12.64,
+  "usage": {
+    "input_tokens": 24580,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No balance-sheet accounts receivable balance is reported on PDF pages 4–7. PDF page 6, Cisco Systems, Inc.’s consolidated statements of cash flows (in millions), reports accounts receivable changes of 969 for FY2025 H1 (six months ended January 25, 2025) and 941 for FY2024 H1 (six months ended January 27, 2024). Both are operating cash flow adjustments net of acquisition and divestiture effects. Exclude them from the balance-sheet extraction."
+  },
+  "tool_actions": []
+}

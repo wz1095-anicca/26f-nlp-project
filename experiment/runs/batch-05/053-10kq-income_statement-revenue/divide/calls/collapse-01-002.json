@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "10bc4950df9e19bf0f114fe46a161de9247130a55f2016ce5c30ab0717146bde",
+  "seconds": 17.3,
+  "usage": {
+    "input_tokens": 23200,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 368,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Actual net revenue in USD millions (scale 1000000), ordered FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. FY2025 periods ended Aug 2, 2024, and FY2024 comparative periods ended Aug 4, 2023 (H1 dates also confirmed on PDF p. 73). Reportable business segment totals: Infrastructure Solutions Group (ISG), 11646 / 8461 / 20873 / 16054 (PDF p. 67), and Client Solutions Group (CSG), 12414 / 12942 / 24381 / 24925 (p. 68). Component breakdowns in the same order: ISG Servers and networking 7672 / 4274 / 13138 / 8111 and Storage 3974 / 4187 / 7735 / 7943 (p. 67), and CSG Commercial 10556 / 10554 / 20710 / 20416 and Consumer 1858 / 2388 / 3671 / 4509 (p. 68). Consolidated revenue is absent from the supplied evidence. Page 67 refers to Note 16 for reconciliation to consolidated net revenue. Geographic commentary is directional only. DFS lease revenue is discussed without amounts (p. 69). The combined Obligor Group reported FY2025 H1 net revenue of 3906, including 37 from Non-Obligor Subsidiaries, in USD millions (p. 76). This reporting group falls outside the schema's company and segment levels. Zero gross revenue on p. 80 applies only to a June 2024 Ascotec order. No revenue guidance appears."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e3c3322b12f0eaaaaad302b72fe5de1571e6369e6fc228d64312ccc766f3bb20",
+  "seconds": 4.12,
+  "usage": {
+    "input_tokens": 23990,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"RESEARCH INTERESTS\" \"LANGUAGES\"",
+    "notes": "Page 1 describes art history specializations in prose. Pages 5–7 show experience sections and a partial language proficiency list. Check for explicit research-interest and language headings and their full entries."
+  },
+  "tool_actions": []
+}

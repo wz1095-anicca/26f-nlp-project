@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cd884c0e334b36f28607e58e7412e0cf7bae214e19e07705eecf9079580c5b41",
+  "seconds": 5.32,
+  "usage": {
+    "input_tokens": 23638,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 152,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for each of the four reporting periods. The different array order has no effect on the one-to-one matches.",
+    "matched_items": [
+      "FY2025 Q2 (3.47%)",
+      "FY2025 H1 (3.7%)",
+      "FY2024 Q2 (3.97%)",
+      "FY2024 H1 (4.02%)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2fce4680054493d812c712f844ecfad3ab178cad2309dc9b870db42191754540",
+  "seconds": 10.64,
+  "usage": {
+    "input_tokens": 23676,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 299,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All six other fields agree for each corresponding period: FY2025 Q2 (0.9), FY2025 H1 (2.4), FY2024 Q2 (1.1), and FY2024 H1 (2.1). Every prediction uses 'shares' while every gold item specifies 'USD'. These units are distinct, so all four pairs fail the all-fields requirement. The description refers to a share count, which may explain the predicted unit, but the supplied gold unit governs the comparison.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2, 0.9 million USD",
+      "FY2025 H1, 2.4 million USD",
+      "FY2024 Q2, 1.1 million USD",
+      "FY2024 H1, 2.1 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2, 0.9 million shares",
+      "FY2024 Q2, 1.1 million shares",
+      "FY2025 H1, 2.4 million shares",
+      "FY2024 H1, 2.1 million shares"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

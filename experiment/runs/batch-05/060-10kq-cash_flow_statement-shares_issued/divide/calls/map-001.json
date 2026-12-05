@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "80f71dce842551d5dd46c4e79f6d29f6c25f7f5f335a77af0c8ba604fecccb9b",
+  "seconds": 7.62,
+  "usage": {
+    "input_tokens": 24575,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 266,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6 (printed page 4): NIKE, Inc.'s consolidated cash flow statement for the six months ended November 30, 2024 and 2023 reports proceeds from exercise of stock options and other stock issuances of USD 345 million and USD 327 million, respectively. The statement does not disclose the number of new shares issued. PDF pages 7–8 (printed pages 5–6): The consolidated equity statements show 4 million Class B shares from stock option exercises and 3 million Class B shares issued to employees net of shares withheld for taxes in each six-month period. These rows sum to 7 million shares per period on a net basis. The August 31 to November 30 tables on PDF page 7 show 1 million and 2 million shares from option exercises and 3 million net employee shares in each respective period, implying 4 million and 5 million shares on the same basis. PDF page 8 also shows a 7 million share Class A-to-Class B conversion in the 2023 six-month period with no change in total shares. Gross issuance is unavailable from the fragment. The May 31 opening balances support FY2025 H1 and FY2024 H1 for the six-month periods."
+  },
+  "tool_actions": []
+}

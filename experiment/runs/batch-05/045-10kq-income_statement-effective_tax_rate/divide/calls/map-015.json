@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "84b16dbad585340ba10c6c48ddbbe2b4086e9dbc068a138ae03f8a44f1235410",
+  "seconds": 5.89,
+  "usage": {
+    "input_tokens": 24242,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 190,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 37 reports Cisco Systems, Inc.’s consolidated actual effective tax rates: FY2025 Q2 15.9%, FY2024 Q2 16.7%, FY2025 H1 0.3%, and FY2024 H1 17.5%. Use unit %, scale 1, segment_type company, segment_name NA, and metric_type actual for all four. The tax table header is clipped, but the column order is corroborated by the complete period headers and matching net income figures on p. 38. The periods ended January 25, 2025 and January 27, 2024, respectively. Page 37 also reports a $720 million tax benefit recorded in FY2025 Q1 that reduced the tax provision. No separate Q1 effective tax rate, segment tax rate, or numerical tax-rate guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

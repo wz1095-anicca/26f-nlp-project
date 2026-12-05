@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3574727592fbb222ba191304a3b461f58a46758fd5259f1984dd2f3330458db7",
+  "seconds": 7.12,
+  "usage": {
+    "input_tokens": 23943,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 221,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "XPEL, Inc.’s April 6, 2023 Credit Agreement expressly states an aggregate Closing Date Commitment of $125,000,000 (125000000 USD) on PDF p. 18 (agreement p. 8), matching the cover (PDF p. 1). The Closing Date is the agreement date (PDF p. 17). The Credit Facility is revolving (PDF p. 21), and Letters of Credit use the same Commitments (PDF p. 46), with a sublimit equal to the lesser of $5,000,000 and aggregate Commitments (PDF p. 29). Section 5.13 permits optional post-closing increases (PDF pp. 63–64), subject to a $50,000,000 cap reduced by prior increases (PDF p. 27). The supplied evidence confirms no such increases and gives no conflicting Closing Date amount. Schedule 1.1 is referenced for lender allocations but is absent from the supplied excerpts (PDF pp. 10, 18)."
+  },
+  "tool_actions": []
+}

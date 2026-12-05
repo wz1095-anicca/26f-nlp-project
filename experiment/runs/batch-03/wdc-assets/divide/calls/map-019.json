@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ee37da7382406ee3fe10c9bc944eafd5769530687bbfea8b63edc11ecf642626",
+  "seconds": 12.23,
+  "usage": {
+    "input_tokens": 23928,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 48–51 do not report consolidated total assets. Page 48 mentions cash and cash equivalents as of December 27, 2024 and June 28, 2024, but the fragment provides no balances. Page 49 reports cash flows and working capital metrics, page 50 discusses off-balance-sheet arrangements, and page 51 shows cash requirements in millions. The page 51 scale applies to that table and does not establish the scale for total assets."
+  },
+  "tool_actions": []
+}

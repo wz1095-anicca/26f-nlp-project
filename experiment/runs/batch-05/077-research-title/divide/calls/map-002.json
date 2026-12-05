@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "094daac302c842b0847f654bb1a10a96405477ba6f4e2b6a085723d8fe49713c",
+  "seconds": 13.33,
+  "usage": {
+    "input_tokens": 24118,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The full paper title does not appear on PDF pages 6–8. Page 7 calls the paper a review. The fragment discusses dimensionality reduction methods, including PCA, SVD, nonlinear PCA, and Sparse PCA. The numbered headings on pages 7–8 are subsection titles."
+  },
+  "tool_actions": []
+}

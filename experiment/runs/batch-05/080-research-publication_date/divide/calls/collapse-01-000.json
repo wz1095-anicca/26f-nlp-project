@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "17ad4e1e3704477841e10387058506c41f593b185bf2b09d2f1d4c9130a31ad3",
+  "seconds": 13.81,
+  "usage": {
+    "input_tokens": 24296,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 193,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The survey’s initial arXiv release was 2023-03-31 (PDF p. 98, Coda). The first draft was completed 2023-03-13 (p. 98). The PDF identifies arXiv:2303.18223v16 and dates that major update to 2025-03-11 (pp. 1, 99). Page 98 calls the 2023-11-23 revision the latest, but p. 99 lists later updates on 2024-09-25, 2024-10-12, and 2025-03-11. No separate formal publication date is stated. Model and reference dates (pp. 8–11, 101–118) and the 2025-01-25 DeepSeek-R1 access date (p. 93) are indirect timing clues for the version shown."
+  },
+  "tool_actions": []
+}

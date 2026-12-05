@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b50a1bca9c4747ed567723c97abc86e9f218415e472de8174724305d3a588862",
+  "seconds": 15.03,
+  "usage": {
+    "input_tokens": 24144,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 254,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. does not report total current assets on PDF pp. 55–56. All amounts below are actual company-level figures in USD millions (scale 1000000). PDF p. 55 reports net accounts receivable of 5,669 at January 25, 2025 (FY2025 Q2) and 6,685 at July 27, 2024 (FY2024). PDF p. 56 reports inventories of 2,927 at January 25, 2025, 3,373 at July 27, 2024, and 3,644 at July 29, 2023 (FY2023). Inventory deposits and prepayments were 1,003, 973, and 1,109 at those dates, respectively, with no current/noncurrent split shown. Total net financing receivables were 6,314 at January 25, 2025 and 6,714 at July 27, 2024, also with no current/noncurrent split shown. Inventory purchase commitments, including amounts due within one year, are commitments and should be excluded from current assets. These figures do not establish the requested total."
+  },
+  "tool_actions": []
+}

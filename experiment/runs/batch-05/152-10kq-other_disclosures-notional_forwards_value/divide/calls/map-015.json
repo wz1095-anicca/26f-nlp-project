@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f7c823b7135b681f075852e9717808a4d7911568e0729e8ac92d8415accfa131",
+  "seconds": 11.69,
+  "usage": {
+    "input_tokens": 24239,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 32 (printed page 31), footnote (3), reports a USD 2 million gain on cash flow hedges from foreign currency forwards for the six months ended September 30, 2024. This is a hedge gain, so it cannot populate the notional forwards value field. No forward contract notional is disclosed in the supplied fragment (PDF pages 31–33)."
+  },
+  "tool_actions": []
+}

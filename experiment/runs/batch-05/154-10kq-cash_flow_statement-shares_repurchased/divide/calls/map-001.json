@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0939ac3b44f91e6294763fe50f4e29348cd206168cc1e78f9b65904ab522107c",
+  "seconds": 6.25,
+  "usage": {
+    "input_tokens": 24895,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 196,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "THOR Industries, Inc. consolidated actuals. PDF p. 5 reports purchases of 16,200 treasury shares (unit: shares, scale: 1) for both FY2025 Q2 and FY2025 H1, ended January 31, 2025. PDF p. 6 shows a dash in the treasury share count for FY2024 Q2, indicating zero treasury share purchases. The FY2024 H1 equity table is cut off before the purchase row, so its share count is unavailable in this fragment. PDF p. 4 reports cash outflows for purchases of treasury shares of (1,725) for FY2025 H1 and (30,037) for FY2024 H1. Those figures are monetary amounts. The equity tables record the purchases as treasury stock and do not establish retirement, so the requested count of common shares both repurchased and retired is unconfirmed."
+  },
+  "tool_actions": []
+}

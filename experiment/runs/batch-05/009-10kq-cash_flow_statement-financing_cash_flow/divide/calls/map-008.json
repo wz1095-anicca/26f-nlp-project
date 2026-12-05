@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cd5962452307658449431093c60a12a18976ecc01da889136da7c158cf583369",
+  "seconds": 7.47,
+  "usage": {
+    "input_tokens": 25061,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 223,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 20–25 contain no cash flow statement or reported net cash provided by or used in financing activities. PDF p. 20 shows equity activity for the three months ended December 31, 2023: treasury stock acquired (252.0), dividends declared (576.7), and issuances relating to stock compensation plans 6.9. The December 2024 quarter is clipped. PDF p. 21 shows the same equity line items for the six months ended December 31, 2024 and 2023, respectively: treasury stock acquired (731.4) and (599.5), dividends declared (1,206.1) and (1,098.7), and issuances relating to stock compensation plans 143.9 and 88.6. These are equity movements and do not establish cash paid, cash proceeds, or net financing cash flow. PDF p. 25 begins an MD&A convention that tabular dollars are presented in millions. The financing cash flow value and its reporting scale remain unverified."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4a43a73e29dc47226060922d49fe36030454ca85057195d54e69665c5f418b09",
+  "seconds": 6.99,
+  "usage": {
+    "input_tokens": 25320,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 243,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 128–130 contain bibliography entries and provide no explicit document-level keyword list. Candidate tags inferred from cited titles: p. 128, Large Language Models, Structured Knowledge Grounding, Parametric Knowledge, Retrieval-Augmented Generation, Retrieval-Augmented Pretraining, Few-Shot Learning, Knowledge Base Question Answering, External Knowledge, and Automated Feedback. P. 129, Active Retrieval-Augmented Generation (ref. [662] spans pp. 128–129), Hallucination Detection, Object Hallucination in Vision-Language Models, Open-Domain Question Answering, Web Grounding, Knowledge Editing, Knowledge Neurons, Transformer Feed-Forward Layers, Chain-of-Thought Prompting, Scratchpads, Arithmetic and Symbolic Induction, Mathematical Reasoning, and Automated Theorem Proving. P. 130, Curriculum Learning for Formal Mathematics (ref. [684] spans pp. 129–130) and Autoformalization. Ref. [686] is cut off before its title. Refs. [662] and [666] print the same identifier, abs/2305.06983, for different titles."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "42e791665469cefe01e86eadd47c1848e49a353de194f94edb2916306f1041b3",
+  "seconds": 4.76,
+  "usage": {
+    "input_tokens": 24002,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No net PP&E balance appears on PDF pages 53–55. PDF page 54 reports cash used to acquire property and equipment of $427 million for the six months ended January 25, 2025 and $304 million for the six months ended January 27, 2024. These are cash flow amounts. The cash and investments table on that page uses balance sheet dates of January 25, 2025 (FY2025 Q2, confirmed on PDF page 55) and July 27, 2024, but includes no PP&E line."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c11ca6dcf57aa5a03b284724eff1a3754a6b07a4b97e51d636e5b4d87761d495",
+  "seconds": 7.2,
+  "usage": {
+    "input_tokens": 21911,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 38,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "credit agreement dated as of effective date becomes effective conditions precedent closing date",
+    "notes": "Seek the agreement date and any separate effectiveness provision."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5471f8aef6644ca417922b9f8d758258addc5b9b96aab940aef306807988d5af",
+  "seconds": 2.85,
+  "usage": {
+    "input_tokens": 22575,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "consolidated statements of income net income net loss attributable fiscal year ended",
+    "notes": ""
+  },
+  "tool_actions": []
+}

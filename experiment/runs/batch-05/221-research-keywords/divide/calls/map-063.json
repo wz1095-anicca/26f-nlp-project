@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "12ee5663c69830a235ebf09ad614fc4e8c57278490b19de13132e84aca2bc044",
+  "seconds": 7.48,
+  "usage": {
+    "input_tokens": 23917,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 251,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment presents a survey of Large Language Models (LLMs) but supplies no explicit keyword list. Candidate keywords from PDF pp. 96–97: Large Language Models, Long-Context Modeling, Decoder-Only Transformers, Model Architectures. PDF p. 97 covers Model Training (Data-Centric Pre-Training, Data Cleaning, Data Mixtures, Data Curriculum, Predictable Scaling, Proxy Model Training, Continual Pre-Training, Fine-Tuning, Catastrophic Forgetting, Knowledge Editing); Model Utilization (Prompting, In-Context Learning, Chain-of-Thought Prompting, Planning and Tool Use, Inference Cost, Retrieval-Augmented Generation); Safety and Alignment (Hallucinations, Misuse, RLHF, Red Teaming, Privacy, Federated Learning); and Application and Ecosystem (Search Engines, Recommender Systems, Autonomous AI Agents, LLM Applications). Artificial General Intelligence (AGI) and AI Safety appear on PDF p. 98. The text distinguishes support for inputs up to 200K tokens from effective use of long context, which remains a challenge for LLMs and can limit retrieval augmentation (pp. 96–97)."
+  },
+  "tool_actions": []
+}

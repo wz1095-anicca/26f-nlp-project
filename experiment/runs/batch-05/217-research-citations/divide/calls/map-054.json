@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8b09852b862ff26f02844c68c1cb14a40538ecbeef4a382062061ebcda7b7bf4",
+  "seconds": 7.68,
+  "usage": {
+    "input_tokens": 22642,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 283,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 83: Footnote 47 links to the NVIDIA A100 product page (https://www.nvidia.com/en-us/data-center/a100/). PDF p. 84: [983] is the source of Tables 19 and 20 on prefill and decoding computation, data transfer, and arithmetic intensity. [985] is Flash-Decoding. [304] is cited for both PagedAttention and vLLM continuous batching. FlashAttention is mentioned with an internal cross-reference to Section 9.3.3. PDF p. 85: [986] is DeepSpeed-MII (Dynamic SplitFuse). [987] and [988] are cited for speculative decoding, [989] for a learning-based variant combining several small models, and [990] for a stage-wise variant. [991] is FrugalGPT, [992] is a cascade inference method for reasoning tasks, and [429] is cited for self-consistency. [993] is cited for non-autoregressive decoding, [994] for semi-autoregressive decoding, and [995] for Medusa. [996] and [997] are early-exit works, with [996] associated with entropy and [997] with prediction confidence. The fragment supplies citation identifiers and some method or project names, but no full bibliographic entries."
+  },
+  "tool_actions": []
+}

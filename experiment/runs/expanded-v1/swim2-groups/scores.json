@@ -1,0 +1,936 @@
+{
+  "field": "age_groups",
+  "gold": [
+    {
+      "age_group": "95-99",
+      "results": [
+        {
+          "rank": 1,
+          "athlete_details": {
+            "athlete": "Kazuo YASUIKE",
+            "country": "JPN",
+            "year_birth": 1928,
+            "team": "OISO MSC"
+          },
+          "time": "1:12.15"
+        }
+      ]
+    },
+    {
+      "age_group": "90-94",
+      "results": [
+        {
+          "rank": 1,
+          "athlete_details": {
+            "athlete": "Fritz ILGEN",
+            "country": "GER",
+            "year_birth": 1933,
+            "team": "TSV Lindau"
+          },
+          "time": "51.78"
+        },
+        {
+          "rank": 2,
+          "athlete_details": {
+            "athlete": "Fusao TAKAHASHI",
+            "country": "JPN",
+            "year_birth": 1933,
+            "team": "JUMP"
+          },
+          "time": "55.97"
+        },
+        {
+          "rank": 3,
+          "athlete_details": {
+            "athlete": "Chen-I LIN",
+            "country": "TPE",
+            "year_birth": 1933,
+            "team": "Chinese Taipei Master Swim"
+          },
+          "time": "1:05.93"
+        },
+        {
+          "rank": 4,
+          "athlete_details": {
+            "athlete": "Adelson LEITE JULIAO",
+            "country": "BRA",
+            "year_birth": 1933,
+            "team": "CIRCULO MILITAR DE FORTALEZA"
+          },
+          "time": "1:15.23"
+        },
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Itaru YANAGAWA",
+            "country": "JPN",
+            "year_birth": 1930,
+            "team": "ITOMAN NAGAZUMI"
+          },
+          "time": "DSQ"
+        },
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Carlos SALAZAR FLORES",
+            "country": "MEX",
+            "year_birth": 1933,
+            "team": "CLUB BANCARIO DE GUADALAJARRA"
+          },
+          "time": "DNS"
+        },
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Takashi MASAMURA",
+            "country": "JPN",
+            "year_birth": 1931,
+            "team": "TAC"
+          },
+          "time": "DNS"
+        }
+      ]
+    },
+    {
+      "age_group": "85-89",
+      "results": [
+        {
+          "rank": 1,
+          "athlete_details": {
+            "athlete": "Tatsuro ONO",
+            "country": "JPN",
+            "year_birth": 1937,
+            "team": "JAPAN SS"
+          },
+          "time": "56.14"
+        },
+        {
+          "rank": 2,
+          "athlete_details": {
+            "athlete": "Yoshinobu OKADA",
+            "country": "JPN",
+            "year_birth": 1937,
+            "team": "PAL OTA"
+          },
+          "time": "1:02.01"
+        }
+      ]
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.age_groups",
+      "normalized_path": "age_groups",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "age_group": "95-99",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Kazuo YASUIKE",
+                "country": "JPN",
+                "year_birth": 1928,
+                "team": "OISO MSC"
+              },
+              "time": "1:12.15"
+            }
+          ]
+        },
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Fritz ILGEN",
+                "country": "GER",
+                "year_birth": 1933,
+                "team": "TSV Lindau"
+              },
+              "time": "51.78"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Fusao TAKAHASHI",
+                "country": "JPN",
+                "year_birth": 1933,
+                "team": "JUMP"
+              },
+              "time": "55.97"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              },
+              "time": "1:05.93"
+            },
+            {
+              "rank": 4,
+              "athlete_details": {
+                "athlete": "Adelson LEITE JULIAO",
+                "country": "BRA",
+                "year_birth": 1933,
+                "team": "CIRCULO MILITAR DE FORTALEZA"
+              },
+              "time": "1:15.23"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Itaru YANAGAWA",
+                "country": "JPN",
+                "year_birth": 1930,
+                "team": "ITOMAN NAGAZUMI"
+              },
+              "time": "DSQ"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Carlos SALAZAR FLORES",
+                "country": "MEX",
+                "year_birth": 1933,
+                "team": "CLUB BANCARIO DE GUADALAJARRA"
+              },
+              "time": "DNS"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Takashi MASAMURA",
+                "country": "JPN",
+                "year_birth": 1931,
+                "team": "TAC"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Tatsuro ONO",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "JAPAN SS"
+              },
+              "time": "56.14"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Yoshinobu OKADA",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "PAL OTA"
+              },
+              "time": "1:02.01"
+            }
+          ]
+        }
+      ],
+      "extracted_value": [
+        {
+          "age_group": "95-99",
+          "results": [
+            {
+              "rank": 1,
+              "time": "1:12.15",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kazuo YASUIKE",
+                "country": "JPN",
+                "year_birth": 1928,
+                "team": "OISO MSC"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": 1,
+              "time": "51.78",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Fritz ILGEN",
+                "country": "GER",
+                "year_birth": 1933,
+                "team": "TSV Lindau"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "55.97",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Fusao TAKAHASHI",
+                "country": "JPN",
+                "year_birth": 1933,
+                "team": "JUMP"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "1:05.93",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              }
+            },
+            {
+              "rank": 4,
+              "time": "1:15.23",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Adelson LEITE JULIAO",
+                "country": "BRA",
+                "year_birth": 1933,
+                "team": "CIRCULO MILITAR DE FORTALEZA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DQ",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Itaru YANAGAWA",
+                "country": "JPN",
+                "year_birth": 1930,
+                "team": "ITOMAN NAGAZUMI"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Carlos SALAZAR FLORES",
+                "country": "MEX",
+                "year_birth": 1933,
+                "team": "CLUB BANCARIO DE GUADALAJARA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Takashi MASAMURA",
+                "country": "JPN",
+                "year_birth": 1931,
+                "team": "TAC"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "time": "56.14",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Tatsuro ONO",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "JAPAN SS"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "1:02.01",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Yoshinobu OKADA",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "PAL OTA"
+              }
+            }
+          ]
+        }
+      ],
+      "reasoning": "The 95-99 and 85-89 groups match on every reference field. In the 90-94 group, six of seven results match on every reference field. Itaru YANAGAWA's predicted time is \"DQ\" and the gold value is \"DSQ\"....",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "95-99",
+          "85-89"
+        ],
+        "missed_gold_items": [
+          "90-94"
+        ],
+        "spurious_pred_items": [
+          "90-94"
+        ]
+      }
+    },
+    "rag": {
+      "path": "$.properties.age_groups",
+      "normalized_path": "age_groups",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "age_group": "95-99",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Kazuo YASUIKE",
+                "country": "JPN",
+                "year_birth": 1928,
+                "team": "OISO MSC"
+              },
+              "time": "1:12.15"
+            }
+          ]
+        },
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Fritz ILGEN",
+                "country": "GER",
+                "year_birth": 1933,
+                "team": "TSV Lindau"
+              },
+              "time": "51.78"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Fusao TAKAHASHI",
+                "country": "JPN",
+                "year_birth": 1933,
+                "team": "JUMP"
+              },
+              "time": "55.97"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              },
+              "time": "1:05.93"
+            },
+            {
+              "rank": 4,
+              "athlete_details": {
+                "athlete": "Adelson LEITE JULIAO",
+                "country": "BRA",
+                "year_birth": 1933,
+                "team": "CIRCULO MILITAR DE FORTALEZA"
+              },
+              "time": "1:15.23"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Itaru YANAGAWA",
+                "country": "JPN",
+                "year_birth": 1930,
+                "team": "ITOMAN NAGAZUMI"
+              },
+              "time": "DSQ"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Carlos SALAZAR FLORES",
+                "country": "MEX",
+                "year_birth": 1933,
+                "team": "CLUB BANCARIO DE GUADALAJARRA"
+              },
+              "time": "DNS"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Takashi MASAMURA",
+                "country": "JPN",
+                "year_birth": 1931,
+                "team": "TAC"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Tatsuro ONO",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "JAPAN SS"
+              },
+              "time": "56.14"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Yoshinobu OKADA",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "PAL OTA"
+              },
+              "time": "1:02.01"
+            }
+          ]
+        }
+      ],
+      "extracted_value": [
+        {
+          "age_group": "95-99",
+          "results": [
+            {
+              "rank": 1,
+              "time": "1:12.15",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kazuo YASUIKE",
+                "country": "JPN",
+                "year_birth": 1928,
+                "team": "OISO MSC"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": 1,
+              "time": "51.78",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Fritz ILGEN",
+                "country": "GER",
+                "year_birth": 1933,
+                "team": "TSV Lindau"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "55.97",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Fusao TAKAHASHI",
+                "country": "JPN",
+                "year_birth": 1933,
+                "team": "JUMP"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "1:05.93",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              }
+            },
+            {
+              "rank": 4,
+              "time": "1:15.23",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Adelson LEITE JULIAO",
+                "country": "BRA",
+                "year_birth": 1933,
+                "team": "CIRCULO MILITAR DE FORTALEZA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DQ",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Itaru YANAGAWA",
+                "country": "JPN",
+                "year_birth": 1930,
+                "team": "ITOMAN NAGAZUMI"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Carlos SALAZAR FLORES",
+                "country": "MEX",
+                "year_birth": 1933,
+                "team": "CLUB BANCARIO DE GUADALAJARA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Takashi MASAMURA",
+                "country": "JPN",
+                "year_birth": 1931,
+                "team": "TAC"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "time": "56.14",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Tatsuro ONO",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "JAPAN SS"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "1:02.01",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Yoshinobu OKADA",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "PAL OTA"
+              }
+            }
+          ]
+        }
+      ],
+      "reasoning": "The 95-99 and 85-89 groups match on every reference field. In the 90-94 group, six of seven results match on every reference field. Itaru YANAGAWA's predicted time is \"DQ\" and the gold value is \"DSQ\"....",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "95-99",
+          "85-89"
+        ],
+        "missed_gold_items": [
+          "90-94"
+        ],
+        "spurious_pred_items": [
+          "90-94"
+        ]
+      }
+    },
+    "divide": {
+      "path": "$.properties.age_groups",
+      "normalized_path": "age_groups",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "age_group": "95-99",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Kazuo YASUIKE",
+                "country": "JPN",
+                "year_birth": 1928,
+                "team": "OISO MSC"
+              },
+              "time": "1:12.15"
+            }
+          ]
+        },
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Fritz ILGEN",
+                "country": "GER",
+                "year_birth": 1933,
+                "team": "TSV Lindau"
+              },
+              "time": "51.78"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Fusao TAKAHASHI",
+                "country": "JPN",
+                "year_birth": 1933,
+                "team": "JUMP"
+              },
+              "time": "55.97"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              },
+              "time": "1:05.93"
+            },
+            {
+              "rank": 4,
+              "athlete_details": {
+                "athlete": "Adelson LEITE JULIAO",
+                "country": "BRA",
+                "year_birth": 1933,
+                "team": "CIRCULO MILITAR DE FORTALEZA"
+              },
+              "time": "1:15.23"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Itaru YANAGAWA",
+                "country": "JPN",
+                "year_birth": 1930,
+                "team": "ITOMAN NAGAZUMI"
+              },
+              "time": "DSQ"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Carlos SALAZAR FLORES",
+                "country": "MEX",
+                "year_birth": 1933,
+                "team": "CLUB BANCARIO DE GUADALAJARRA"
+              },
+              "time": "DNS"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Takashi MASAMURA",
+                "country": "JPN",
+                "year_birth": 1931,
+                "team": "TAC"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Tatsuro ONO",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "JAPAN SS"
+              },
+              "time": "56.14"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Yoshinobu OKADA",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "PAL OTA"
+              },
+              "time": "1:02.01"
+            }
+          ]
+        }
+      ],
+      "extracted_value": [
+        {
+          "age_group": "95-99",
+          "results": [
+            {
+              "rank": 1,
+              "time": "1:12.15",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kazuo YASUIKE",
+                "country": "JPN",
+                "year_birth": 1928,
+                "team": "OISO MSC"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": 1,
+              "time": "51.78",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Fritz ILGEN",
+                "country": "GER",
+                "year_birth": 1933,
+                "team": "TSV Lindau"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "55.97",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Fusao TAKAHASHI",
+                "country": "JPN",
+                "year_birth": 1933,
+                "team": "JUMP"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "1:05.93",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              }
+            },
+            {
+              "rank": 4,
+              "time": "1:15.23",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Adelson LEITE JULIAO",
+                "country": "BRA",
+                "year_birth": 1933,
+                "team": "CIRCULO MILITAR DE FORTALEZA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DQ",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Itaru YANAGAWA",
+                "country": "JPN",
+                "year_birth": 1930,
+                "team": "ITOMAN NAGAZUMI"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Carlos SALAZAR FLORES",
+                "country": "MEX",
+                "year_birth": 1933,
+                "team": "CLUB BANCARIO DE GUADALAJARA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Takashi MASAMURA",
+                "country": "JPN",
+                "year_birth": 1931,
+                "team": "TAC"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "time": "56.14",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Tatsuro ONO",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "JAPAN SS"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "1:02.01",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Yoshinobu OKADA",
+                "country": "JPN",
+                "year_birth": 1937,
+                "team": "PAL OTA"
+              }
+            }
+          ]
+        }
+      ],
+      "reasoning": "The 95-99 and 85-89 groups match on every reference field. In the 90-94 group, six of seven results match on every reference field. Itaru YANAGAWA's predicted time is \"DQ\" and the gold value is \"DSQ\"....",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "95-99",
+          "85-89"
+        ],
+        "missed_gold_items": [
+          "90-94"
+        ],
+        "spurious_pred_items": [
+          "90-94"
+        ]
+      }
+    }
+  }
+}

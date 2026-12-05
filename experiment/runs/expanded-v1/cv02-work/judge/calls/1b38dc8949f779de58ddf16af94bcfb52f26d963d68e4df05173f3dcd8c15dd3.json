@@ -1,0 +1,49 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aa752e65be7bffc55bacb97ffe81daef6b6bfa2b06a3bb30a4e6b0ce029f6a2c",
+  "seconds": 13.38,
+  "usage": {
+    "input_tokens": 24633,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 556,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Zero pairs pass every field. With no field-specific configuration permitting abbreviated employer names, all seven corresponding predictions fail the employer comparison because they omit the school, laboratory, or institute specified in the gold employer field. In five predictions, the missing unit appears in the description, which does not satisfy the employer field. The 2011–2015 KAIST prediction also gives Assistant Professor where the gold gives Associate Professor. Six corresponding predictions agree on job title, dates, and current status, but each still fails the employer comparison. The nine additional predictions have no counterpart in the gold array.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "KAIST, School of Mechanical Engineering | Professor | 2020–present",
+      "KAIST, School of Mechanical Engineering | Associate Professor | 2015–2020",
+      "KAIST, School of Mechanical Engineering | Associate Professor | 2011–2015",
+      "Massachusetts Institute of Technology, CSAIL | Postdoctoral Research Associate | 2009–2011",
+      "Stanford University, CHARM Lab | Visiting Professor | Summer 2019",
+      "ETH Zurich, Multi-Scale Robotics Lab | Visiting Researcher | 2017",
+      "Carnegie Mellon University, Robotics Institute | Visiting Scholar | 2014"
+    ],
+    "spurious_pred_items": [
+      "KAIST | Professor | 2020–present",
+      "KAIST | Associate Professor | 2015–2020",
+      "KAIST | Assistant Professor | 2011–2015",
+      "Massachusetts Institute of Technology | Postdoctoral Research Associate | 2009–2011",
+      "Stanford University | Visiting Professor | Summer 2019",
+      "ETH Zurich | Visiting Researcher | 2017",
+      "Carnegie Mellon University | Visiting Scholar | 2014",
+      "KAIST | Teaching entry with no job title | 2011–present",
+      "ICRA | Tutorial Organizer | 2019",
+      "ICRA | Tutorial Organizer | 2022",
+      "International Summer School on Soft Robotics | Instructor | 2018",
+      "International Summer School on Soft Robotics | Instructor | 2021",
+      "International Summer School on Soft Robotics | Instructor | 2023",
+      "Center for Intelligent Soft Robotics | Principal Investigator and Director of Center",
+      "SoftRobot Inc. | Co-founder and Technical Advisor",
+      "Consultant | Multiple robotics companies"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 7,
+      "spurious_pred": 16
+    }
+  },
+  "tool_actions": []
+}

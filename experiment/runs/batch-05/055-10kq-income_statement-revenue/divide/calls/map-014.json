@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "54b6caa2faad2fa58248c2578a7d027970f96e8a25ae15f0d2f5a528fd31f11b",
+  "seconds": 15.73,
+  "usage": {
+    "input_tokens": 24181,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 322,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "All amounts are actual and in USD millions (scale 1000000). Use period order FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. The tables show three and six months ended November 30, 2024 and 2023, and the headings on PDF pp. 35–36 confirm the fiscal mapping. PDF p. 34 (printed p. 32) reports Asia Pacific & Latin America (geographic_segment) total revenues of 1744, 1805, 3206, and 3377. The same totals appear twice under product and sales-channel breakdowns. PDF p. 35 (printed p. 33) reports Global Brand Divisions revenues of 13, 12, 27, and 25. Treat as a business_segment for this schema. The filing describes these as licensing and miscellaneous revenues outside the geographic operating segments. PDF p. 36 shows Converse (business_segment) component revenues in the same period order: Footwear 364, 442, 800, 964; Apparel 26, 30, 43, 50; Equipment 6, 7, 18, 18; Other 33, 40, 69, 75. These sum to 429, 519, 930, and 1107 from the displayed rounded amounts. The fragment ends before a reported Converse total, so verify against the continuation before extracting. No consolidated revenue or guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

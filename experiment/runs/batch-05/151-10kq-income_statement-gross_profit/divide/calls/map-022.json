@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1afdd278abe37103999924765ba39bbd64e31b1c4fd61309c5aa3b6e5a13d33b",
+  "seconds": 15.49,
+  "usage": {
+    "input_tokens": 24258,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 265,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 57 reports consolidated GAAP gross profit under the dollar-denominated row “Gross margin” (USD millions, scale 1000000, actual, segment_type company, segment_name NA). FY2025 Q2, three months ended August 2, 2024: 5311. FY2024 Q2, three months ended August 4, 2023: 5387. FY2025 H1, six months ended August 2, 2024: 10117. FY2024 H1, six months ended August 4, 2023: 10405. PDF p. 56 identifies the six-month periods as the first halves of Fiscal 2025 and Fiscal 2024. PDF p. 57 also gives GAAP gross profit by product and services in the same period order: Product 2875, 2933, 5236, 5594; Services 2436, 2454, 4881, 4811. These categories sum to the consolidated figures, but this fragment does not establish that they are reportable business segments. The separately labeled non-GAAP gross margin values are 5464, 5536, 10411, and 10700."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "054dfde3399b3fb3c9a31cbf1c3f531903e523833421aa645969430f39b5018d",
+  "seconds": 5.06,
+  "usage": {
+    "input_tokens": 23837,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 151,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No interest expense amount is reported in this fragment (PDF pp. 35–37). PDF p. 36 (printed p. 35) states that McKesson evaluates segment operating profit (loss) before interest expense and income taxes. It also establishes an April 1–March 31 fiscal year, so the three and six months ended September 30, 2024 correspond to FY2025 Q2 and FY2025 H1, respectively, and the six months ended September 30, 2023 correspond to FY2024 H1. The MD&A index on PDF p. 36 lists Overview of Consolidated Results at printed p. 39, outside this fragment."
+  },
+  "tool_actions": []
+}

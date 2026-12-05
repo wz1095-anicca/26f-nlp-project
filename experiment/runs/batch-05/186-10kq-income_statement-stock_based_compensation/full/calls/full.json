@@ -1,0 +1,71 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cf36f06af27d854812c461494ba0b9a9b6761afd25a0aba7cc1031fc49a50717",
+  "seconds": 7.32,
+  "usage": {
+    "input_tokens": 59032,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 253,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 77,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 72,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 161,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 149,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 84,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 77,
+        "metric_type": "actual"
+      }
+    ]
+  },
+  "tool_actions": []
+}

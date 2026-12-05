@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "db8d97aaa04aee44acf1aafa5d1b8b11bcdf3029fa52929031213ea598f1ab69",
+  "seconds": 3.88,
+  "usage": {
+    "input_tokens": 24151,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Termination Date\" means earlier of 364-day date \"Term Loan Conversion Option\" exercised",
+    "notes": "PDF p. 21 defines Maturity Date as the Termination Date, or its one-year anniversary if the Term Loan Conversion Option is exercised. PDF p. 27 requires repayment of converted Term Loans on the Maturity Date. Need the stated Termination Date and any evidence of exercise."
+  },
+  "tool_actions": []
+}

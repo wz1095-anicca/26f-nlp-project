@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7a76571b52c78ea4b25bb877864292dfd927c89ec8ccb97d598e39323456a391",
+  "seconds": 11.76,
+  "usage": {
+    "input_tokens": 24171,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 95,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "37",
+    "notes": "PDF pp. 156 and 164 give July 18, 2019 as the as-of date. PDF p. 76 §5.1 makes effectiveness conditional, and p. 114 §11.22 gives no date. Definitions are alphabetical and reach Required Lenders on p. 34. Check nearby pages for the Termination Date definition and any express link to effectiveness."
+  },
+  "tool_actions": []
+}

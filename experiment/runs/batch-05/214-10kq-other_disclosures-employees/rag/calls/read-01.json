@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e10190c3cb74047a323fa015dc673e418a4cccdad0aa6322890458b9153b6bec",
+  "seconds": 4.44,
+  "usage": {
+    "input_tokens": 24758,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 43,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"employees\"",
+    "notes": "PDF pp. 7 and 14 show employee share issuances and stock compensation, with no headcount in those excerpts."
+  },
+  "tool_actions": []
+}

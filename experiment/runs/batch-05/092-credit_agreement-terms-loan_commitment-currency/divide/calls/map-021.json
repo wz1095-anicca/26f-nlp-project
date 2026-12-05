@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "19727a436a20ed093b9c47a6cf4e951d87ef5d1e65f127c78feb372cb1be18c8",
+  "seconds": 4.81,
+  "usage": {
+    "input_tokens": 23971,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency is undetermined from PDF pp. 50–53. Section 6.01(a) (PDF p. 51) discusses payments on Advances, and the default remedies (PDF p. 52) refer to terminating lenders’ obligations to make Advances. Neither specifies a currency. The $500,000,000 thresholds apply to cross-default on other Debt expressly excluding Debt under this Agreement (§6.01(e), PDF p. 51) and to judgments or similar process (§6.01(g), PDF p. 52). These thresholds do not establish the commitment currency."
+  },
+  "tool_actions": []
+}

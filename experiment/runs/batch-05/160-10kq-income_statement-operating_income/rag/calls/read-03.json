@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f811c3960b3775fa28c1e3b31d7ee42f9ec6942bc04f32e4bf2509fab216844b",
+  "seconds": 11.38,
+  "usage": {
+    "input_tokens": 24395,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "3",
+    "notes": "Pages 33–34 provide Adjusted EBIT, which retains interest related to the client funds extended investment strategy. Check page 3 for reported operating income or the inputs for unadjusted EBIT, along with units and reporting periods."
+  },
+  "tool_actions": []
+}

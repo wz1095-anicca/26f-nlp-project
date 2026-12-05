@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "44dda8d3822512cdceb2b36701a2cf1060a9039e67d7ea50ad31ca39aa9ed9a7",
+  "seconds": 12.2,
+  "usage": {
+    "input_tokens": 23926,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency is undetermined from this fragment. Section 2.15(a) (PDF pp. 56–57) generally requires principal and interest payments in the currency of the applicable Loan or LC Disbursement and requires all other payments in US Dollars (USD). Section 2.15(d) (PDF p. 57) distinguishes USD from other currencies for interbank compensation. Section 2.15(f) (PDF p. 58) mentions the Commitments without specifying their denomination."
+  },
+  "tool_actions": []
+}

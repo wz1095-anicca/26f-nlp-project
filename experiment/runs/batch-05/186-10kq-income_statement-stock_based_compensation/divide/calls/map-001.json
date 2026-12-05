@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1fca352044aad92ee7f1bcaca0ebedcc00d26fa663d695c48531be6a05ed9d12",
+  "seconds": 4.52,
+  "usage": {
+    "input_tokens": 24127,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7 shows Western Digital Corporation’s unaudited condensed consolidated statements of operations in millions, except per-share amounts. Columns cover the three and six months ended December 27, 2024 and December 29, 2023. The visible rows do not separately disclose stock-based compensation, and the fragment cuts off within interest and other expense. PDF p. 6 shows accrued compensation, a balance-sheet liability distinct from stock-based compensation expense. No extractable stock-based compensation value appears in this fragment."
+  },
+  "tool_actions": []
+}

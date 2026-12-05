@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e3920f29f897d88fa5dd4dc488251a66465f5d04ff62102cb5814fa0c945bdb",
+  "seconds": 14.14,
+  "usage": {
+    "input_tokens": 24241,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 199,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from the supplied fragment: Large Language Models (LLMs), Instruction Tuning, Model Scaling, Task Generalization, Instruction Following, Cross-Lingual Transfer, Domain Specialization, Instruction Datasets, Multi-Task Learning, Synthetic Instructions, Instruction Complexity, Topic Diversity, Difficulty Balancing, Dataset Scaling, Lexical Diversity, LLaMA, Chat Evaluation, Question Answering (QA). PDF pp. 33–34 discuss model scale, generalization to unseen tasks, multilingual transfer, and domain adaptation. PDF pp. 34–35 describe LLaMA 7B and 13B experiments using FLAN-T5, ShareGPT, and Self-Instruct-52K, with AlpacaFarm, MMLU, and BBH3k as evaluation benchmarks. Table 10 names all four instruction improvement strategies. The fragment ends during the discussion of dataset scaling, and no author-supplied keyword list appears."
+  },
+  "tool_actions": []
+}

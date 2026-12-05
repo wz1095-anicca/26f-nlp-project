@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "642bfbf70238eef40b6ddb3996c4bf2711431c275c692fa1167fc0fc208e8bd0",
+  "seconds": 2.64,
+  "usage": {
+    "input_tokens": 22580,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"effective tax rate\"",
+    "notes": ""
+  },
+  "tool_actions": []
+}

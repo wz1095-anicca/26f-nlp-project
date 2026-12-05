@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2562fd15d1695ca97715367e86ef792fbbd031c6cc3935f4520a10be390c1a6e",
+  "seconds": 4.33,
+  "usage": {
+    "input_tokens": 24257,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 109,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated total assets amount appears on PDF pages 16–18. Page 16 reports net intangible assets of $1,739.1 and $1,336.0, a component of total assets. The fragment omits that table’s column headers and scale. Page 17 covers future amortization and short-term financing. Page 18 labels its debt comparison columns December 31, 2024 and June 30, 2024. Those dates are useful for locating the corresponding balance sheet."
+  },
+  "tool_actions": []
+}

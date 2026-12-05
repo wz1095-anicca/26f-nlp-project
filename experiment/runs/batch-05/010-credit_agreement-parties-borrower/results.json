@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "Amazon.com, Inc.",
+    "completed_calls": 1,
+    "max_input_units": 357368,
+    "usage": {
+      "input_tokens": 104142,
+      "cached_input_tokens": 19328,
+      "output_tokens": 13
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "AMAZON.COM, INC.",
+    "completed_calls": 2,
+    "max_input_units": 9676,
+    "usage": {
+      "input_tokens": 46120,
+      "cached_input_tokens": 38656,
+      "output_tokens": 51
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Amazon.com, Inc.",
+    "completed_calls": 43,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 1021214,
+      "cached_input_tokens": 814464,
+      "output_tokens": 5320
+    }
+  }
+}

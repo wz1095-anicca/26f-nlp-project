@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1ab84a494d35576b412b973aaf5a2cb78b07da185ca04ea254549788e795b343",
+  "seconds": 12.55,
+  "usage": {
+    "input_tokens": 23910,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 51, §8.04(a)(ii)–(iii), identifies separate Revolving Loan Maturity Date and Term Loan Maturity Date terms. Postponing, delaying, or extending either maturity requires written approval from all Lenders, except for Revolving Loan Maturity Date extensions under §2.02. The same approval requirement applies to postponing scheduled principal or interest payments. The fragment supplies neither maturity date nor a calculation rule, and it does not establish which maturity is later. No YYYY-MM-DD value can be determined."
+  },
+  "tool_actions": []
+}

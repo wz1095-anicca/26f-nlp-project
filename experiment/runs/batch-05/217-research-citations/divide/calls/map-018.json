@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6bc3925e1ddd13db029eaa135a33c355cbaecc7c861676a53583db52c31bbc92",
+  "seconds": 17.16,
+  "usage": {
+    "input_tokens": 23920,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 369,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 29 cites [75] (Megatron-LM, also cited in footnote 24 on the scope of model parallelism), [321] (GPipe, also cited for pipeline bubbles), and [322] (PipeDream). PDF pp. 29–30 cite [324], [325], and [326] for Colossal-AI's higher-dimensional tensor parallelism and [327] for sequence parallelism. PDF p. 30 also cites [23] (BERT), [323] (FP16 training), [64] and [78] (FP16 accuracy loss, with [78] also identified as BLOOM and cited for BF16 accuracy), [74] (DeepSpeed), [203] (Colossal-AI), [328] (Alpa), [77] and [329] (cited jointly in the discussion of ZeRO, FSDP, and activation recomputation), [46] (GPT-4), and [330] (PyTorch FSDP). The instruction-tuning section on p. 30 cites [67] for instruction tuning, [66] for supervised fine-tuning and InstructGPT, [28] for multi-task prompted training, [28], [67], and [69] for generalization to unseen tasks, [94] for multilingual generalization, [331] for an instruction-tuning survey, [181], [332], and [333] for early multi-task dataset collection, [28], [66], [67], and [88] for adding human-written task descriptions, and [180] for PromptSource. The visible portion of p. 31 contains no citation markers. The fragment supplies citation numbers and some work names, but no full bibliography entries."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,71 @@
+{
+  "case": "141-10kq-meta-company",
+  "judge": "gpt-6.2-sol",
+  "field": "meta.company",
+  "gold_present": true,
+  "gold": "Dell Technologies",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.company",
+      "normalized_path": "company",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Dell Technologies",
+      "extracted_value": "Dell Technologies Inc.",
+      "reasoning": "Both strings identify the same reporting entity. The corporate suffix “Inc.” does not change the entity’s identity.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e5a256b520aa4fa844db9c4ad18288770534bc79c5f89d0a02af529c622dfbf8"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.company",
+      "normalized_path": "company",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Dell Technologies",
+      "extracted_value": "Dell Technologies Inc.",
+      "reasoning": "Both strings identify the same reporting entity. The corporate suffix “Inc.” does not change the entity’s identity.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e5a256b520aa4fa844db9c4ad18288770534bc79c5f89d0a02af529c622dfbf8"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.company",
+      "normalized_path": "company",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Dell Technologies",
+      "extracted_value": "Dell Technologies Inc.",
+      "reasoning": "Both strings identify the same reporting entity. The corporate suffix “Inc.” does not change the entity’s identity.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e5a256b520aa4fa844db9c4ad18288770534bc79c5f89d0a02af529c622dfbf8"
+      ]
+    }
+  }
+}

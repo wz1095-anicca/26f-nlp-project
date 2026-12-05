@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "46d8cb455799ae39ce3f25faf847c8aadfb5d6faa128d23ae5cc0d0fb093b3e6",
+  "seconds": 11.7,
+  "usage": {
+    "input_tokens": 24122,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 19 distinguishes amounts denominated in Dollars from amounts denominated in Foreign Currency. PDF pages 20–21 describe Advances denominated in Dollars and Sterling, and page 20 also references Advances denominated in Euro and Yen. These provisions concern Advances and interest rates. The fragment does not specify the currency of the loan commitment, so no ISO 4217 code is confirmed."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,310 @@
+{
+  "lookups": [
+    {
+      "tool": "search",
+      "argument": "Figure 1: Figure 17:",
+      "hits": [
+        {
+          "id": 31,
+          "cosine": 0.30986374616622925,
+          "pages": [
+            16,
+            17
+          ]
+        },
+        {
+          "id": 17,
+          "cosine": 0.30354341864585876,
+          "pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "id": 9,
+          "cosine": 0.2934073209762573,
+          "pages": [
+            5
+          ]
+        },
+        {
+          "id": 38,
+          "cosine": 0.28405898809432983,
+          "pages": [
+            19,
+            20
+          ]
+        },
+        {
+          "id": 10,
+          "cosine": 0.28324368596076965,
+          "pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "returned": "[offset 53398:54746; next_offset=54746]\n[PDF page 16]\nk\nN\n\n\n\nx\nx x\n, where  ( , )\nk x y  is a Parzen \nwindow (it is also required to be a Mercer kernel). If we now estimate Renyi’s quadratic entropy as the sample \naverage of the Parzen estimator, we get  \n\n1\n2\n1\n2\n2\n1\n1\n1\n1\n1\nˆ\n( )\n(\n)\n(\n,\n)\nN\nN\nN\nn\nn\nn\nn\nn\nn\nE p\np\nk\nN\nN\n\n\n\n\n\n\n\nx\nx\nx\nx\n, which in the light of our \nprevious  discussion  on  Kernel  PCA  can  be  rewritten  in  terms  of  the  Gram  matrix  of  the  Φ  vectors \n\n\n2\n1\n( )\nt\nE p\nG\nN\n\nΦ\nx\n1\n1 (being 1 a  vector  of  ones  with  dimension  N ).  The  eigendecomposition  of  the  Gram \nmatrix yields  \n\n2\n2\n2\n1\n1\n1\n( )\n,\nN\nt\nt\nN\nN\nN\nn\nn\nn\nE p\nW\nW\nN\nN\n\n\n\n\n\n\nx\n1\n1\n1 w\n, this means that for maximizing the information \ncarried by the feature vectors is not enough choosing the eigenvectors with the  m  largest eigenvalues, but the \neigenvectors  with  the  m  largest  contributions  to  the  entropy, \n2\n,\nn\nn\n\n1 w\n.  This  is  the  method  called  Kernel \nEntropy Component Analysis [Jenssen2010] which can be seen to be an information‐theoretic generalization of the \nPCA. \n \n\n[PDF page 17]\n‐ 17 ‐ \n2.9 Robust PCA \nThere are many situations in which the input vectors x  are contaminated by outliers. If this is the case, the \noutliers  may  dominate  the  estimation  of  the  mean  and  covariance  of  the  input  data  resulting  in  very  poor \nperformance of the PCA\n[offset 29716:31372; next_offset=31372]\n[PDF page 8]\nis  \n\n\n1\n1\n1\n2\n2\nTr\nlog\nnPCA\nX\nJ\n\n\n\n\n\n where \n2\nt\nWW\nI\n\n\n\n. \nsvPCA \nobjective \nfunction \nis \n2\n0\n2\n1\nm\nN\nsvPCA\nnPCA\ni\ni\nJ\nJ\n\n\n\n\nw\n.  \n\n[PDF page 9]\n‐ 9 ‐ \n2.2.5 Localized PCA and Subspace segmentation \nAs we have explained above, given a set of data samples in \nM\n\n, the standard technique for finding the single \nbest (in the sense of least‐square error) subspace of a given dimension is the Principal Component Analysis (PCA). \nHowever, in practice, a single linear model has severe limitations for modelling real data. Because the data can be \nheterogeneous and contain multiple subsets each of which is best fitted with a different linear model. Suppose \nthat we have a high dimensional dataset, that can be conveniently decomposed into different small datasets or \nclusters, which can be approximated well by different linear subspaces of small dimension by means of a principal \ncomponent analysis. This situation is presented in Fig. 4. Note from Fig. 4 that the dataset composed by the red \nand blue points can be decomposed in two sets, one formed by the red and the other by the blue ones and each of \nthis groups can effectively be approximated using a two dimensional linear subspaces.  \n \nFigure 4. Mixed dataset composed by the red and blue points that can be decomposed in two smaller datasets, \nwhich can effectively be described using two dimensional linear subspaces. \nThe term Localized PCA has been used several times through literature to refer to different algorithms. Here we \nwill refer to the most successful ones. [Fukunaga1971] proposed an extension of the K‐means algorithm which we \nwill  refer  to  as  Cluster‐PCA.  In \n[offset 16079:17551; next_offset=17551]\n[PDF page 5]\nis the \nsame,  ˆ\nW\n\nx\nχ . In Figure 2, we show a graphical representation of a PCA transformation in only two dimensions \n(\n2\n\nx\n). As can be seen from Figure 2, the variance of the data in the original data space is best captured in the \nrotated space given by vectors \nt\nW\n\nχ\nx .  \n \nFigure 2. Graphical representation of a PCA transformation in only two dimensions. \n1\n is  the  first  principal  component  and  it  goes  in  the  direction  of  most  variance, \n2\n is  the  second  principal \ncomponent, it is orthogonal to the first and it goes in the second direction with most variance (in \n2\n there is not \nmuch choice, but in the general case, \nM\n\n, there is). Observe that without loss of generality the data is centred \nabout the origin of the output space. \nWe can rewrite the objective function as \n\n\n\n\n2\n2\n2\nt\nt\nPCA\nF\nJ\nE\nW\nE\nWW\nX\nWW X\n\n\n\n\n\n\nx\nχ\nx\nx\n. Note that \nthe  class  membership  matrix  (U  in  vector  quantization)  has  been  substituted  in  this  case  by \nt\nW X ,  which  in \ngeneral can take any positive or negative value. It, thus, has lost its membership meaning and simply constitutes \nthe weights of the linear combination of the column vectors of W  that better approximate each input  x . Finally, \nPCA objective function can also be written as \n\n\nTr\nt\nPCA\nX\nJ\nW\nW\n\n\n [He2011], where \n1\n(\n)(\n)t\nX\ni\ni\ni\nN\n\n\n\n\nx\nx x\nx\n \nis the covariance matrix of the observed data. The PCA formulation has also been extended\n[offset 64959:66613; next_offset=66613]\n[PDF page 19]\nProjection pursuit \n\n[PDF page 20]\n‐ 20 ‐ \n[Friedman1974, Friedman1987] is an exploratory data analysis algorithm looking for projection directions of \nmaximum kurtosis (as in our first ICA algorithm) while Exploratory Projection Pursuit [Girolami1997] uses the \nmaximum negentropy to look for the projection directions. Non‐Gaussian Component Analysis [Theis2011], \ninstead of looking for a single direction like in projection pursuit, looks for an entire linear subspace where \nthe projected data is as non‐Gaussian as possible. \n \nFigure 13. a) Sample distribution in which the first PCA component maximizes the explained variance but \nprojections onto this direction are normally distributed (b). ICA first component is also shown on the sample \ndata, data projection onto this direction clearly shows a non‐Gaussian distribution. \n \nMaximum‐likelihood (ML): Let us assume that we know the a priori distribution of each of the components \nˆχ .  Then,  we  could  find  the  matrix W simply  by  maximizing  the  likelihood  of  all  the  observations \n\n1\nˆ\nˆ\n( )\ndet\n( )\ndet\n(\n)\ni\nm\ni\ni\nl\np\nW p\nW\np\n\n\n\n\n\nx\nχ\nx\nx\nχ\n\n\n. Taking logarithms and the expected value over all input \nvectors  we  obtain  \n1\nˆ\nlog det\n(\n))\ni\nm\ni\ni\nL\nW\nE\np\n\n\n\n\n\n\n\n\n\n\n\nX\n which  is  the  objective  function  to  maximize  with \nrespect to W (the Bell‐Sejnowski and the natural gradient algorithms [Hyvarinen2001] are typical algorithms \nfor performing this optimization). If the distribution of the features is not known a priori, it can be shown \n[Hyvarinen2001]  that  “reasonable”  errors  in  the  estimation  of  the \ni\np distributions  result  into  local\n[offset 17552:19208; next_offset=19208]\n[PDF page 5]\nto complex‐valued \ninput vectors [Li2011], the method is called non‐circular PCA. \nThe matrix projection of the input vectors onto a lower dimensional space (\nt\nW\n\nχ\nx ) is a wide‐spread technique \nin  dimensionality  reduction  as  will  be  shown  in  this  article.  The  elements  involved  in  this  projection  have  an \ninteresting interpretation as explained in the following example. Let us assume that we are analyzing scientific \narticles related to a specific domain. Each article will be represented by a vector  x  of word frequencies, i.e., we \nchoose  a  set  of  M  words  representative  of  our  scientific  area,  and  we  annotate  how  many  times  each  word \nappears  in  each  article.  Each  vector  x  is  then  orthogonally  projected  onto  the  new  subspace  defined  by  the \n\n[PDF page 6]\n‐ 6 ‐ \nvectors \ni\nw . Each vector \ni\nw  has dimension  M and it can be understood as a “topic” (i.e., a topic is characterized \nby the relative frequencies of the  M  different words; two different topics will differ in the relative frequencies of \nthe  M  words).  The  projection  of x onto  each \ni\nw  gives  an  idea  of  how  important  is  topic \ni\nw  to  represent  the \narticle  x .  Important  topics  have  large  projection  values  and,  therefore,  large  values  in  the  corresponding \ncomponent of χ  (see Fig. 3). \n \n \nFigure 3. Projection of the vector  x  onto the subspace spanned by the vectors \ni\nw  (rows of \nt\nW ). The components \nof x  represent the frequency of each word in a given scientific article. The vectors \ni\nw  represent the word \ncomposition of a given topic. Each component of the projected vector χ  represe"
+    },
+    {
+      "tool": "search",
+      "argument": "\"Figure 17.\"",
+      "hits": [
+        {
+          "id": 47,
+          "cosine": 0.27552738785743713,
+          "pages": [
+            23,
+            24
+          ]
+        },
+        {
+          "id": 10,
+          "cosine": 0.2732684910297394,
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": 19,
+          "cosine": 0.2716321647167206,
+          "pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "id": 26,
+          "cosine": 0.2708794176578522,
+          "pages": [
+            13,
+            14
+          ]
+        },
+        {
+          "id": 58,
+          "cosine": 0.26646888256073,
+          "pages": [
+            29,
+            30
+          ]
+        }
+      ],
+      "returned": "[offset 79599:81224; next_offset=81224]\n[PDF page 23]\n\n\n\nw\nw\nw\n.  This  is  called  the  Tucker  model \n[Tucker1966]. \n\n[PDF page 24]\n‐ 24 ‐ \n \nFigure 15. Tensor decomposition as the sum of a series of outer vector products. The figure corresponds to the \nmore general Tucker model, which is simplified to PARAFAC or NTF. \n \n3.3 Generalized SVD \nAccording to the SVD decomposition,  X\nWDU\n\n, the columns of W  are the eigenvectors of the matrix \nt\nXX , \nwhile  the  rows  of U  are  the  eigenvectors  of  the  matrix \nt\nX X .    Eigenvectors  are  orthogonal  and  therefore \nt\nW W\nI\n\n and \nt\nUU\nI\n\n. After performing the dimensionality reduction, the approximation  ˆ\nm\nm\nm\nX\nW D U\n\n is the \nmatrix minimizing the representation error \n\n\n2\nˆ\nˆ\nˆ\n(\n)(\n)t\nX\nX\ntrace\nX\nX\nX\nX\n\n\n\n\n\n. \nGeneralized  SVD  [Paige1981]  performs  a  similar  decomposition  but  relaxes,  or  modifies,  the  orthogonality \nconditions according to two constrain matrices, \nW\nC  and \nU\nC , such that \nt\nW\nW C W\nI\n\n and \nt\nU\nUC U\nI\n\n [Abdi2007]. \nAfter \nthe \ndimensionality \nreduction, \nthe \napproximation \nmatrix \nis \nthe \none \nminimizing \n\n\nˆ\nˆ\n(\n)\n(\n)t\nW\nU\ntrace C\nX\nX C\nX\nX\n\n\n\n. \nGeneralized SVD is a very versatile tool since under the appropriate choices of the constrain matrices it can be \nparticularized to correspondence analysis (a generalization of factor analysis for categorical variables, \nW\nC is the \nrelative frequency of the rows of the data matrix,  X , and \nU\nC  is the relative frequencies of its rows), discriminant \nanalysis (a technique relating a set of continuous variables to a categorical variable), and canonical correlation \nanalysis  (a  technique  analyzing  two\n[offset 17552:19196; next_offset=19196]\n[PDF page 5]\nto complex‐valued \ninput vectors [Li2011], the method is called non‐circular PCA. \nThe matrix projection of the input vectors onto a lower dimensional space (\nt\nW\n\nχ\nx ) is a wide‐spread technique \nin  dimensionality  reduction  as  will  be  shown  in  this  article.  The  elements  involved  in  this  projection  have  an \ninteresting interpretation as explained in the following example. Let us assume that we are analyzing scientific \narticles related to a specific domain. Each article will be represented by a vector  x  of word frequencies, i.e., we \nchoose  a  set  of  M  words  representative  of  our  scientific  area,  and  we  annotate  how  many  times  each  word \nappears  in  each  article.  Each  vector  x  is  then  orthogonally  projected  onto  the  new  subspace  defined  by  the \n\n[PDF page 6]\n‐ 6 ‐ \nvectors \ni\nw . Each vector \ni\nw  has dimension  M and it can be understood as a “topic” (i.e., a topic is characterized \nby the relative frequencies of the  M  different words; two different topics will differ in the relative frequencies of \nthe  M  words).  The  projection  of x onto  each \ni\nw  gives  an  idea  of  how  important  is  topic \ni\nw  to  represent  the \narticle  x .  Important  topics  have  large  projection  values  and,  therefore,  large  values  in  the  corresponding \ncomponent of χ  (see Fig. 3). \n \n \nFigure 3. Projection of the vector  x  onto the subspace spanned by the vectors \ni\nw  (rows of \nt\nW ). The components \nof x  represent the frequency of each word in a given scientific article. The vectors \ni\nw  represent the word \ncomposition of a given topic. Each component of the projected vecto\n[offset 33335:34976; next_offset=34976]\n[PDF page 9]\ntype in Fig. 5. \n \n\n[PDF page 10]\n‐ 10 ‐ \n \n \n \n   \n \nFigure 5. Dataset that lie in a curved structure (left) and transformed dataset (right) \nIn Fig. 5 we show a dataset following a curved structured and therefore this dataset will not be conveniently \ndescribed using the PCA method. Note that in the case of the data shown in Fig. 5, it will be needed at least three \nprincipal components to describe the data precisely. In Fig. 5 we show the same dataset after transforming it. Note \nthat this data does no longer follow a curved a structured and in this case, it follows a linear one. Therefore, the \ndata shown on the right of Fig. 5 can be conveniently described using PCA approach and using only one principal \ncomponent. \nBefore  introducing  principal  curves,  surfaces  and  manifolds  in  depth,  let  us  review  PCA  from  a  different \nperspective. Given a set of observations of the input vectors  x  with zero average (if the original data is not zero‐\naverage, we can simply subtract the average from all data points), we can look for the line passing through the \norigin  and  with  direction \n1\nw  (whose  equation  is \n1\n( )\n\n\n\nf\nw\n)  that  better  fits  this  dataset,  i.e.,  that  minimizes \n\n\n2\ninf\n( )\nline\nJ\nE\n\n\n\n\nx\nf\n. The infimum in the previous objective function implies that for each observation \nn\nx  \nwe have to look for the point in the line (defined by its parameter \nn\n) that is closest to it. The point  (\n)\nn\n\nf\n is the \northogonal projection of the observation onto the line. It can be proved that the solution of this problem is the \ndirection with the largest data variance, that is, the same solution\n[offset 45122:46764; next_offset=46764]\n[PDF page 13]\n\n\n\n\n\nx\nx\n, that is, class representatives corresponding to labels close to each other in the manifold \n\n[PDF page 14]\n‐ 14 ‐ \nshould  have  smaller  differences.  For  a  review  on  SOM  and  its  relationships  to  Non‐Linear  PCA  and  Manifold \nlearning see [Yin2008]. \nNeural Gas networks [Martinetz1991, Martinetz1993, Fritzke1995] is an approach similar to the standard SOM, \nonly that the neighborhood topology is automatically learnt from the data. Edges appear and disappear following \nan aging strategy. This automatic topology learning allows adapting to complex manifolds with locally different \nintrinsic dimensionality [Pettis1979, Kegl2002, Costa2004] (see Fig. 9).  \n \nFigure 9. Example of Neural Gas network. Note that the network has been able to learn the 2D topology present \nat the left points, and the 1D topology of the right points. \n \n2.6 Elastic maps, nets, principal graphs and principal trees \nElastic  maps  and  nets  [Gorban2004,  Gorban2007]  are  half‐way  between  SOMs  and  GTM.  Like  these  two \nmethods, the elastic map can be thought of as a net of nodes in a low‐dimensional space. For each node, there is a \nmapping between the low‐dimensional node and the high‐dimensional space (like in SOM), i.e., for each node in \nthe net  there is a corresponding vector in the input space \n\nx . If an input vector \nn\nx  is assigned to a node \nn\n, \nthen  its  representative  is  ˆ\nn\nn\n\n\nx\nx\n (as  in  SOM).  The  goal  function  combines  similarity  to  the  input  data  with \nregularity \nand \nsimilarity \nwithin \nthe \nnet: \n\n\n'\n' 1\n' 1\n2\n(\n,\n')\n2\n2\n'\n(\n,\n')\n1\n,\n' 1\n( ,\n')\nK\nK\nn\ng\nN\nK\nK\nEN\nn\ng\nn\nJ\ng\n\n\n\n[offset 98139:99774; next_offset=99774]\n[PDF page 29]\nby  stacking  all  weight  vectors  as  columns  of  a  matrix  β ,  then \n2\nLLE\nF\nJ\nX\nX\n\n\nβ\n.  The \noptimization is constrained so that the sum of \nn\nβ  is 1 for all n . Once the weights have been determined, we look \nfor lower dimension points, \nn\nχ , such that \n2\n'\n'\n'\nn\nnn\nn\nn\nn\n\n\n\n\nχ\nχ\n, that is the new points have to be reconstructed \nfrom  its  neighbors  in  the  same  way  (with  the  same  weights)  as  the  observations  they  represent.  This  latest \nproblem is solved by solving an eigenvalue problem and also keeping the smallest eigenvalues. See Fig. 19 for a \ncomparison of the results of LLE, Hessian LLE and ISOMAP in a particular case. \n \n \nFigure 18. Schematic representation of the transformations involved in LTSA. \n \n\n[PDF page 30]\n‐ 30 ‐ \n \nFigure 19. Comparison of the results of LLE, Hessian LLE and ISOMAP for the Swiss roll input data. \n \nLatent  Tangent  Space  Alignment  (LTSA)  [Zhang2004,  Zhang2012]  is  another  technique  locally  learning  the \nmanifold structure. As in LLE, we look for the local neighbors of a point. However, we now compute the local \ncoordinates, \nnχ , of all the input points in the PCA subspace associated to this neighborhood. Next, we need to \nalign all local coordinates. For each input point we compute the reconstruction error from its coordinates in the \ndifferent neighborhoods where it participated \n2\n'\n'\n'\n(\n)\nn\nLTSA\nn\nn\nn\nn\nn\nJ\nc\nL\n\n\n\n\nχ\nχ\n (\n'nc  is a vector and \n'n\nL  is a matrix, \nboth to be determined for all neighborhoods; we may think of them as translation and shape parameters that \nproperly locate the different neighborhoods in a common geometrical"
+    },
+    {
+      "tool": "read_page",
+      "argument": "28",
+      "returned": "[offset 94671:97729; next_offset=97729]\n[PDF page 28]\n‐ 28 ‐ \nFig.16. Distances in the original space are mapped onto the lowest dimensional space trying to find projection \npoints that keep the set of distances as faithful as possible. \n \nFigure 17. Geodesic versus Euclidean distance. The geodesic distance between two points is the length of the \npath belonging to a given manifold that joins the two points, while the Euclidean distance is the length of the linear \npath joining the two points. \nLaplacian eigenmaps [Belkin2001, Belkin2002] start from an adjacency graph similar to that of Isomap for the \ncomputation of the geodesic distances. The neighbor similarity graph G  is calculated as was done in GNMF. Then, \nthe generalized eigenvalues and eigenvectors of the Laplacian of the graph G  are computed, i.e., we solve the \nproblem (\n)\nD\nG\nD\n\n\n\nw\nw .  Finally,  we  keep  the  eigenvectors  of  the  m  smallest  eigenvalues  discarding  the \nsmallest one which is always 0. The dimensionality reduction is performed by \n1\n2\n(\n,\n,...,\n)\nn\nn\nn\nmn\n\nχ\nw\nw\nw\n, i.e., by \nkeeping the  n ‐th component of the  m  eigenvectors. The interesting property of the Laplacian eigenmap is that \nthe cost function, which measures the distance among the projected features, can be expressed in terms of the \nGraph  Laplacian: \n2\n1\n2\n,\nt\nLE\nij\ni\nj\ni\nj\ni j\nJ\nG\nL\n\n\n\n\nχ\nχ\nχ\nχ .  So  the  goal  is  to  minimize \nLE\nJ\n subject  to \n1\nt\ni\ni\nD\n\nχ\nχ\n \n[Zhang2009]. Finally, it is worth mentioning that Laplacian Eigenmaps and Principal Component Analysis (and their \nkernel versions) have been found to be particular cases of a more general problem called Least Squares Weighted \nKernel Reduced Ranked Regression (LS‐WKRRR) [Delatorre2012] (in fact, this framework also generalizes Canonical \nCorrelation Analysis, Linear Discriminant Analysis and Spectral Clustering, techniques that are out of the scope of \nthis  review).  The  objective  function  is  to  minimize \n2\n(\n)\nLS WKRRR\nF\nt\nJ\nW\nBA\nW\n\n\n\n\nχ\nχ\nx\nx\n subject  to \nrank(\n)\nt\nBA\nm\n\n. Wχ  is a diagonal weight  matrix for the feature points, Wx  is a diagonal weight matrix for the \ninput  data  points, x  is  a  matrix  of  the  expanded  dimensionality  (kernel  algorithms)  of  the  input  data.  The \nobjective  function  is  minimized  with  respect  to  the  A and  B matrices  (they  are  considered  to  be  regression \nmatrices  and  decoupling  the  transformation \nt\nBA  in  two  matrices  allows  the  generalization  of  techniques  like \nCanonical Correlation Analysis). The rank constraint is set to promote robustness of the solution towards a rank \ndeficient x  matrix. \nHessian eigenmaps [Donoho2003] work with the Hessian of the graph instead of its Laplacian. By doing so, they \nextend ISOMAP and Laplacian eigenmaps, and they remove the need to map the input data onto a convex subset \nof \nm\n. \nLocally linear embedding (LLE) [Roweis2000, Saul2003] is another technique used to learn manifolds close to the \ndata and project them onto it. For each observation \nn\nx  we look for the K‐nearest neighbors (noted as \n'n\nx ) and \n"
+    },
+    {
+      "tool": "read_page",
+      "argument": "4",
+      "returned": "[offset 11174:15332; next_offset=15332]\n[PDF page 4]\n‐ 4 ‐ \ndensity function of the input data. This idea has been further pursued by Mixture Models [Bailey1994] that are a \ngeneralization of vector quantization in which, instead of looking only for the means of the Gaussians associated to \neach class, we also allow each class to have a different covariance matrix \n\n, and different a priori probability \n\n.  The  algorithm  looks  for  estimates  of  all  these  parameters  by  Expectation‐Maximization,  and  at  the  end \nproduces for each input observation \nn\nx , the label   of the Gaussian that has the maximum likelihood of having \ngenerated that observation. \nWe  can  extend  this  concept  and,  instead  of  making  a  hard  class  assignment,  we  can  make  a  fuzzy  class \nassignment  by  allowing  0\n( )\n1\nu\n\n\nx\n and  requiring \n1\n( )\n1\nI\nu\n\n\n\nx\n for  all  x .  This  is  another  famous  vector \nquantization algorithm called fuzzy K‐means [Bezdek1981, Bezdek1984]. \nThe K‐means algorithm is based on a quadratic objective function, which is known to be strongly affected by \noutliers. This drawback  can be alleviated by taking the  1l  norm of the approximation errors and modifying the \nproblem  to \n2\n1\nK medians\nJ\nX\nWU\n\n\n\n subject  to \nt\nU U\nI\n\n and \n\n\n0,1\nij\nu \n [Arora1998,  Batmanghelich2012]. \n[Iglesias2007] proposed a different approach to find data representatives less affected by outliers which we may \ncall  robust  Vector  Quantization, \n\n\n2\n1\n( )\nK\nRVQ\nJ\nE\nu\n\n\n\n\n\n\n\n\n\n\n\n\nx\nx\nx\n where \n\nx\n\n is  a  function  less  sensitive  to \noutliers than \n\nx\nx\n\n\n, for instance [Iglesias2007] proposes \n\nx\nx\n\n\n with  about 0.5. \nSome authors [Girolami2002, Dhillon2004, Yu2012] have proposed to use a non‐linear embedding of the input \nvectors \n\nΦ x  into a higher dimensional space (dimensionality expansion, instead of reduction), and then perform \nthe vector quantization in this higher dimensional space (this kind of algorithms are called Kernel algorithms and \nare  further  explained  below  with  Kernel  PCA).  The  reason  for  performing  this  non‐linear  mapping  is  that  the \ntopological spherical balls induced by the distance \n2\n( )\n(\n)\n\n\nΦ x\nΦ x\n in the higher‐dimensional space, correspond \nto non‐spherical neighborhoods in the original input space, thus allowing for a richer family of distance functions. \nAlthough vector quantization has all the ingredients to be considered a dimensionality reduction (mapping from \nthe  high  dimensional  space  to  the  low  dimensional  space  by  assigning  a  class  label  ,  and  back  to  high \ndimensional  space  through  an  approximation),  this  algorithm  has  a  serious  drawback.  The  problem  is  that  the \ndistances in the feature space  (  runs from 1 to  K ) do not correspond to distances in the original space. For \nexample, if \nn\nx  is assigned label 0, \n1\nn\nx\n label 1, and \n2\nn\nx\n label 2, it does not mean that \nn\nx  is closer to \n1\nn\nx\n than to \n2\nn\nx\n in the input  M  dimensional space. Labels are arbitrary and do not allow to conclude anything about the \nrelative organization of the input data other than knowing that all vectors assigned to the same label are closer to \nthe representative of that label than to the representative of any other label (this fact creates a Voronoi partition \nof the input space) [Gray1984,Gersho1992]. \nThe algorithms presented from now on do not suffer from this problem. Moreover, the problem can be further \nattenuated by imposing a neighborhood structure on the feature space. This is done by Self‐Organizing Maps and \nGenerative Topographic Mappings, which are presented below. \n \n2.2 PCA \nPrincipal Component Analysis (PCA) is by far one of the most popular algorithms for dimensionality reduction \n[Pearson1901, Wold1987, Dunteman1989, Jollife2002]. Given a set of observations x , with dimension  M (they lie \nin \nM\n\n), PCA is the standard technique for finding the single best (in the sense of least‐square error) subspace of a \ngiven dimension,  m . Without loss of generality, we may assume the data is zero‐mean and the subspace to fit is a \nlinear subspace (passing through the origin). \n"
+    },
+    {
+      "tool": "search",
+      "argument": "\"Figure 1.\" OR \"Fig. 1.\" OR \"Fig.1.\"",
+      "hits": [
+        {
+          "id": 19,
+          "cosine": 0.32756155729293823,
+          "pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "id": 17,
+          "cosine": 0.320659875869751,
+          "pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "id": 46,
+          "cosine": 0.29818040132522583,
+          "pages": [
+            23
+          ]
+        },
+        {
+          "id": 12,
+          "cosine": 0.28623783588409424,
+          "pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "id": 55,
+          "cosine": 0.27786242961883545,
+          "pages": [
+            27,
+            28
+          ]
+        }
+      ],
+      "returned": "[offset 33335:34966; next_offset=34966]\n[PDF page 9]\ntype in Fig. 5. \n \n\n[PDF page 10]\n‐ 10 ‐ \n \n \n \n   \n \nFigure 5. Dataset that lie in a curved structure (left) and transformed dataset (right) \nIn Fig. 5 we show a dataset following a curved structured and therefore this dataset will not be conveniently \ndescribed using the PCA method. Note that in the case of the data shown in Fig. 5, it will be needed at least three \nprincipal components to describe the data precisely. In Fig. 5 we show the same dataset after transforming it. Note \nthat this data does no longer follow a curved a structured and in this case, it follows a linear one. Therefore, the \ndata shown on the right of Fig. 5 can be conveniently described using PCA approach and using only one principal \ncomponent. \nBefore  introducing  principal  curves,  surfaces  and  manifolds  in  depth,  let  us  review  PCA  from  a  different \nperspective. Given a set of observations of the input vectors  x  with zero average (if the original data is not zero‐\naverage, we can simply subtract the average from all data points), we can look for the line passing through the \norigin  and  with  direction \n1\nw  (whose  equation  is \n1\n( )\n\n\n\nf\nw\n)  that  better  fits  this  dataset,  i.e.,  that  minimizes \n\n\n2\ninf\n( )\nline\nJ\nE\n\n\n\n\nx\nf\n. The infimum in the previous objective function implies that for each observation \nn\nx  \nwe have to look for the point in the line (defined by its parameter \nn\n) that is closest to it. The point  (\n)\nn\n\nf\n is the \northogonal projection of the observation onto the line. It can be proved that the solution of this problem is the \ndirection with the largest data variance, that is, the sam\n[offset 29716:31348; next_offset=31348]\n[PDF page 8]\nis  \n\n\n1\n1\n1\n2\n2\nTr\nlog\nnPCA\nX\nJ\n\n\n\n\n\n where \n2\nt\nWW\nI\n\n\n\n. \nsvPCA \nobjective \nfunction \nis \n2\n0\n2\n1\nm\nN\nsvPCA\nnPCA\ni\ni\nJ\nJ\n\n\n\n\nw\n.  \n\n[PDF page 9]\n‐ 9 ‐ \n2.2.5 Localized PCA and Subspace segmentation \nAs we have explained above, given a set of data samples in \nM\n\n, the standard technique for finding the single \nbest (in the sense of least‐square error) subspace of a given dimension is the Principal Component Analysis (PCA). \nHowever, in practice, a single linear model has severe limitations for modelling real data. Because the data can be \nheterogeneous and contain multiple subsets each of which is best fitted with a different linear model. Suppose \nthat we have a high dimensional dataset, that can be conveniently decomposed into different small datasets or \nclusters, which can be approximated well by different linear subspaces of small dimension by means of a principal \ncomponent analysis. This situation is presented in Fig. 4. Note from Fig. 4 that the dataset composed by the red \nand blue points can be decomposed in two sets, one formed by the red and the other by the blue ones and each of \nthis groups can effectively be approximated using a two dimensional linear subspaces.  \n \nFigure 4. Mixed dataset composed by the red and blue points that can be decomposed in two smaller datasets, \nwhich can effectively be described using two dimensional linear subspaces. \nThe term Localized PCA has been used several times through literature to refer to different algorithms. Here we \nwill refer to the most successful ones. [Fukunaga1971] proposed an extension of the K‐means algorithm which we \nwill  refer  t\n[offset 78399:79598; next_offset=79598]\n[PDF page 23]\nThe length of each vector depends on the dimension it is \nassociated to (see Fig. 15). If there are \nj\nN  elements in the  j ‐th dimension (\ndrugs\nN\n, \ngenes\nN\n and \ntime\nN\n entries in \nour  example),  the  length  of  the  vectors \nj\ni\nw  is \nj\nN .  The  approximation  after  dimensionality  reduction  is \n1\n1\nˆ\nm\nd\nj\ni\nj\ni\nX\n\n\nw . For a three‐way table, the  pqr  element of the tensor is given by \n1\n2\n3\n1\nˆ\nm\npqr\nip\niq\nir\ni\nX\n\nw w w\n, where \n1\nip\nw  represents the  p ‐th component of the vector \n1\ni\nw  (analogously with \n2\niq\nw  and \n3\nir\nw ). \nNTF is a particular case of a family of algorithms decomposing tensors. PARAFAC [Harshman1970, Bro1997] may \nbe  one  of  the  first  algorithms  doing  so  and  can  be  regarded  as  a  generalization  of  SVD  to  tensors.  The  SVD \napproximation  ˆ\nm\nm\nm\nX\nW D U\n\n can be rewritten as \n1\n1\nˆ\nm\nm\nt\ni\ni\ni\ni\ni\ni\ni\ni\nX\nd\nd\n\n\n\n\n\n\n\nw u\nw\nu . PARAFAC model is minimizing \nthe approximation error \n2\n1\n2\n1\n...\nm\nd\nPARAFAC\ni\ni\ni\ni\ni\nF\nJ\nX\nd\n\n\n\n\n\n\n\nw\nw\nw\n. We can enrich the model to consider more \nouter  products  as  in   \n2\n1\n1 2\n1\n2\n1\n2\n2\n1\n2\nker\n...\n1\n1\n1\n...\n...\nd\nd\nd\nd\nm\nm\nm\nd\nTuc\ni i\ni\ni\ni\ni\ni\ni\ni\nF\nJ\nX\nd\n\n\n\n\n\n\n[offset 21022:22654; next_offset=22654]\n[PDF page 6]\nfact, \n1\nw  is  the  direction  in  which  the  data  has  the  largest  variability, \n2\nw  is  the  direction  with \nlargest variability once the variability along \n1\nw  has been removed, \n3\nw  is the direction with largest variability once \nthe variability along \n1\nw  and \n2\nw  has been removed, etc. Thanks to the orthogonality of the \ni\nw  vectors, and the \nsubsequent  decorrelation  of  the  feature  vectors,  the  total  variance  explained  by  PCA  decomposition  can  be \nconveniently measured as the sum of the variances of each feature, \n\n2\n1\n1\nVar\nm\nm\nPCA\ni\ni\ni\ni\n\n\n\n\n\n\n\n\n\n. \n\n[PDF page 7]\n‐ 7 ‐ \n2.2.1 Incremental, stream or online PCA \nLet  us  assume  that  we  have  observed  a  number  of  input  vectors  x  and  we  have  already  performed  their \ndimensionality reduction with PCA. Let us assume that we are given new observations and we want to refine our \ndirections \ni\nw  to accommodate the new vectors. In the standard PCA approach we would have to re‐estimate the \ncovariance matrix of x  (now using all the vectors, old and new), and to recompute its eigenvalue decomposition. \nIncremental methods (such as Incremental PCA [Artac2002]) provide clever ways of updating our estimates of the \nbest directions \ni\nw  based on the old estimates of the best directions and the new data available. In this way, we \ncan efficiently process new data as they arrive. For this reason, incremental methods are also known as stream \nmethods or online methods. This idea can be applied to many of the methods discussed in this review and will not \nbe further commented. \n2.2.2 Relationship of PCA and SVD \nAnother appr\n[offset 93183:94807; next_offset=94807]\n[PDF page 27]\ngoal function is called the stress function and it is defined between 0 and 1) (see Fig. 16). \nClassical MDS solves the problem in a single step involving the computation of the eigenvalues of a Gram matrix \ninvolving  the  distances  in  the  original  space.  In  fact,  it  can  be  proved  that  classical  MDS  is  equivalent  to  PCA \n[Williams2002]. Sammon projection uses a gradient descent algorithm and can be shown [Williams2002] to be \nequivalent to Kernel PCA. Metric MDS modifies the \n1 2\nn n\nD\n distances by an increasing, monotonic nonlinear function \n1 2\n(\n)\nn n\nf D\n. This modification can be part of the algorithm itself (some proposals are [Bengio2004] \n1 2\n1 2\n(\n)\nn n\nn n\nf D\nD\n\n \nand \n\n\n1 2\n1 2\n1\n2\n1\n2\n(\n)\nn n\nn n\nn\nn\nf D\nD\nD\nD\nD\n\n\n\n\n\n\n\n where \n1n\nD  and \n2\nn\nD\n denote  the  average  distance  of  observations \n1n  \nand \n2n  to the rest of observations, and  D is the average distance between all observations) or as part of the data \ncollection process (e.g. distances have not been directly observed but are asked to a number of human observers). \nIf the distances \n1 2\nn n\nD\n are measured as geodesic distances (the geodesic distance between two points in a manifold \nis  the  one  measured  along  the  manifold  itself;  in  practical  terms  it  is  computed  as  the  shortest  path  in  a \nneighborhood graph connecting each observation to its K‐nearest neighbors, see Fig. 17), then the MDS method is \ncalled Isomap [Tenenbaum2000]. \n \n\n[PDF page 28]\n‐ 28 ‐ \nFig.16. Distances in the original space are mapped onto the lowest dimensional space trying to find projection \npoints that keep"
+    },
+    {
+      "tool": "read_page",
+      "argument": "5",
+      "returned": "[offset 15333:18361; next_offset=18361]\n[PDF page 5]\n‐ 5 ‐ \nThis  algorithm  is  based  on  the  search  of  orthogonal  directions  explaining  as  much  variance  of  the  data  as \npossible. In terms of dimensionality reduction it can be formulated [Hyvarinen2001] as the problem of finding the \nm orthonormal  directions \ni\nw  minimizing  the  representation  error \n2\n1\n,\nm\nPCA\ni\ni\ni\nJ\nE\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx\nw x w\n.  In  this \nobjective function, the reduced vectors are  the  projections \n\n\n1,\n,...,\n,\nt\nm\n\nχ\nw x\nw\nx\n. This can  be much more \ncompactly written as \nt\nW\n\nχ\nx , where W  is a  M\nm\n\n matrix whose columns are the orthonormal directions \ni\nw  \n(or equivalently \nt\nW W\nI\n\n). The approximation to the original vectors is given by \n1\nˆ\n,\nm\ni\ni\ni\n\nx\nw x w , or what is the \nsame,  ˆ\nW\n\nx\nχ . In Figure 2, we show a graphical representation of a PCA transformation in only two dimensions \n(\n2\n\nx\n). As can be seen from Figure 2, the variance of the data in the original data space is best captured in the \nrotated space given by vectors \nt\nW\n\nχ\nx .  \n \nFigure 2. Graphical representation of a PCA transformation in only two dimensions. \n1\n is  the  first  principal  component  and  it  goes  in  the  direction  of  most  variance, \n2\n is  the  second  principal \ncomponent, it is orthogonal to the first and it goes in the second direction with most variance (in \n2\n there is not \nmuch choice, but in the general case, \nM\n\n, there is). Observe that without loss of generality the data is centred \nabout the origin of the output space. \nWe can rewrite the objective function as \n\n\n\n\n2\n2\n2\nt\nt\nPCA\nF\nJ\nE\nW\nE\nWW\nX\nWW X\n\n\n\n\n\n\nx\nχ\nx\nx\n. Note that \nthe  class  membership  matrix  (U  in  vector  quantization)  has  been  substituted  in  this  case  by \nt\nW X ,  which  in \ngeneral can take any positive or negative value. It, thus, has lost its membership meaning and simply constitutes \nthe weights of the linear combination of the column vectors of W  that better approximate each input  x . Finally, \nPCA objective function can also be written as \n\n\nTr\nt\nPCA\nX\nJ\nW\nW\n\n\n [He2011], where \n1\n(\n)(\n)t\nX\ni\ni\ni\nN\n\n\n\n\nx\nx x\nx\n \nis the covariance matrix of the observed data. The PCA formulation has also been extended to complex‐valued \ninput vectors [Li2011], the method is called non‐circular PCA. \nThe matrix projection of the input vectors onto a lower dimensional space (\nt\nW\n\nχ\nx ) is a wide‐spread technique \nin  dimensionality  reduction  as  will  be  shown  in  this  article.  The  elements  involved  in  this  projection  have  an \ninteresting interpretation as explained in the following example. Let us assume that we are analyzing scientific \narticles related to a specific domain. Each article will be represented by a vector  x  of word frequencies, i.e., we \nchoose  a  set  of  M  words  representative  of  our  scientific  area,  and  we  annotate  how  many  times  each  word \nappears  in  each  article.  Each  vector  x  is  then  orthogonally  projected  onto  the  new  subspace  defined  by  the \n"
+    },
+    {
+      "tool": "search",
+      "argument": "Figure 1.",
+      "hits": [
+        {
+          "id": 17,
+          "cosine": 0.3652561604976654,
+          "pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "id": 19,
+          "cosine": 0.3479355275630951,
+          "pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "id": 10,
+          "cosine": 0.3305424749851227,
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "id": 31,
+          "cosine": 0.3295803666114807,
+          "pages": [
+            16,
+            17
+          ]
+        },
+        {
+          "id": 9,
+          "cosine": 0.32602226734161377,
+          "pages": [
+            5
+          ]
+        }
+      ],
+      "returned": "[offset 29716:31350; next_offset=31350]\n[PDF page 8]\nis  \n\n\n1\n1\n1\n2\n2\nTr\nlog\nnPCA\nX\nJ\n\n\n\n\n\n where \n2\nt\nWW\nI\n\n\n\n. \nsvPCA \nobjective \nfunction \nis \n2\n0\n2\n1\nm\nN\nsvPCA\nnPCA\ni\ni\nJ\nJ\n\n\n\n\nw\n.  \n\n[PDF page 9]\n‐ 9 ‐ \n2.2.5 Localized PCA and Subspace segmentation \nAs we have explained above, given a set of data samples in \nM\n\n, the standard technique for finding the single \nbest (in the sense of least‐square error) subspace of a given dimension is the Principal Component Analysis (PCA). \nHowever, in practice, a single linear model has severe limitations for modelling real data. Because the data can be \nheterogeneous and contain multiple subsets each of which is best fitted with a different linear model. Suppose \nthat we have a high dimensional dataset, that can be conveniently decomposed into different small datasets or \nclusters, which can be approximated well by different linear subspaces of small dimension by means of a principal \ncomponent analysis. This situation is presented in Fig. 4. Note from Fig. 4 that the dataset composed by the red \nand blue points can be decomposed in two sets, one formed by the red and the other by the blue ones and each of \nthis groups can effectively be approximated using a two dimensional linear subspaces.  \n \nFigure 4. Mixed dataset composed by the red and blue points that can be decomposed in two smaller datasets, \nwhich can effectively be described using two dimensional linear subspaces. \nThe term Localized PCA has been used several times through literature to refer to different algorithms. Here we \nwill refer to the most successful ones. [Fukunaga1971] proposed an extension of the K‐means algorithm which we \nwill  refer  to \n[offset 33335:34968; next_offset=34968]\n[PDF page 9]\ntype in Fig. 5. \n \n\n[PDF page 10]\n‐ 10 ‐ \n \n \n \n   \n \nFigure 5. Dataset that lie in a curved structure (left) and transformed dataset (right) \nIn Fig. 5 we show a dataset following a curved structured and therefore this dataset will not be conveniently \ndescribed using the PCA method. Note that in the case of the data shown in Fig. 5, it will be needed at least three \nprincipal components to describe the data precisely. In Fig. 5 we show the same dataset after transforming it. Note \nthat this data does no longer follow a curved a structured and in this case, it follows a linear one. Therefore, the \ndata shown on the right of Fig. 5 can be conveniently described using PCA approach and using only one principal \ncomponent. \nBefore  introducing  principal  curves,  surfaces  and  manifolds  in  depth,  let  us  review  PCA  from  a  different \nperspective. Given a set of observations of the input vectors  x  with zero average (if the original data is not zero‐\naverage, we can simply subtract the average from all data points), we can look for the line passing through the \norigin  and  with  direction \n1\nw  (whose  equation  is \n1\n( )\n\n\n\nf\nw\n)  that  better  fits  this  dataset,  i.e.,  that  minimizes \n\n\n2\ninf\n( )\nline\nJ\nE\n\n\n\n\nx\nf\n. The infimum in the previous objective function implies that for each observation \nn\nx  \nwe have to look for the point in the line (defined by its parameter \nn\n) that is closest to it. The point  (\n)\nn\n\nf\n is the \northogonal projection of the observation onto the line. It can be proved that the solution of this problem is the \ndirection with the largest data variance, that is, the same \n[offset 17552:19186; next_offset=19186]\n[PDF page 5]\nto complex‐valued \ninput vectors [Li2011], the method is called non‐circular PCA. \nThe matrix projection of the input vectors onto a lower dimensional space (\nt\nW\n\nχ\nx ) is a wide‐spread technique \nin  dimensionality  reduction  as  will  be  shown  in  this  article.  The  elements  involved  in  this  projection  have  an \ninteresting interpretation as explained in the following example. Let us assume that we are analyzing scientific \narticles related to a specific domain. Each article will be represented by a vector  x  of word frequencies, i.e., we \nchoose  a  set  of  M  words  representative  of  our  scientific  area,  and  we  annotate  how  many  times  each  word \nappears  in  each  article.  Each  vector  x  is  then  orthogonally  projected  onto  the  new  subspace  defined  by  the \n\n[PDF page 6]\n‐ 6 ‐ \nvectors \ni\nw . Each vector \ni\nw  has dimension  M and it can be understood as a “topic” (i.e., a topic is characterized \nby the relative frequencies of the  M  different words; two different topics will differ in the relative frequencies of \nthe  M  words).  The  projection  of x onto  each \ni\nw  gives  an  idea  of  how  important  is  topic \ni\nw  to  represent  the \narticle  x .  Important  topics  have  large  projection  values  and,  therefore,  large  values  in  the  corresponding \ncomponent of χ  (see Fig. 3). \n \n \nFigure 3. Projection of the vector  x  onto the subspace spanned by the vectors \ni\nw  (rows of \nt\nW ). The components \nof x  represent the frequency of each word in a given scientific article. The vectors \ni\nw  represent the word \ncomposition of a given topic. Each component of the proje\n[offset 53398:54746; next_offset=54746]\n[PDF page 16]\nk\nN\n\n\n\nx\nx x\n, where  ( , )\nk x y  is a Parzen \nwindow (it is also required to be a Mercer kernel). If we now estimate Renyi’s quadratic entropy as the sample \naverage of the Parzen estimator, we get  \n\n1\n2\n1\n2\n2\n1\n1\n1\n1\n1\nˆ\n( )\n(\n)\n(\n,\n)\nN\nN\nN\nn\nn\nn\nn\nn\nn\nE p\np\nk\nN\nN\n\n\n\n\n\n\n\nx\nx\nx\nx\n, which in the light of our \nprevious  discussion  on  Kernel  PCA  can  be  rewritten  in  terms  of  the  Gram  matrix  of  the  Φ  vectors \n\n\n2\n1\n( )\nt\nE p\nG\nN\n\nΦ\nx\n1\n1 (being 1 a  vector  of  ones  with  dimension  N ).  The  eigendecomposition  of  the  Gram \nmatrix yields  \n\n2\n2\n2\n1\n1\n1\n( )\n,\nN\nt\nt\nN\nN\nN\nn\nn\nn\nE p\nW\nW\nN\nN\n\n\n\n\n\n\nx\n1\n1\n1 w\n, this means that for maximizing the information \ncarried by the feature vectors is not enough choosing the eigenvectors with the  m  largest eigenvalues, but the \neigenvectors  with  the  m  largest  contributions  to  the  entropy, \n2\n,\nn\nn\n\n1 w\n.  This  is  the  method  called  Kernel \nEntropy Component Analysis [Jenssen2010] which can be seen to be an information‐theoretic generalization of the \nPCA. \n \n\n[PDF page 17]\n‐ 17 ‐ \n2.9 Robust PCA \nThere are many situations in which the input vectors x  are contaminated by outliers. If this is the case, the \noutliers  may  dominate  the  estimation  of  the  mean  and  covariance  of  the  input  data  resulting  in  very  poor \nperformance of the PCA\n[offset 16079:17551; next_offset=17551]\n[PDF page 5]\nis the \nsame,  ˆ\nW\n\nx\nχ . In Figure 2, we show a graphical representation of a PCA transformation in only two dimensions \n(\n2\n\nx\n). As can be seen from Figure 2, the variance of the data in the original data space is best captured in the \nrotated space given by vectors \nt\nW\n\nχ\nx .  \n \nFigure 2. Graphical representation of a PCA transformation in only two dimensions. \n1\n is  the  first  principal  component  and  it  goes  in  the  direction  of  most  variance, \n2\n is  the  second  principal \ncomponent, it is orthogonal to the first and it goes in the second direction with most variance (in \n2\n there is not \nmuch choice, but in the general case, \nM\n\n, there is). Observe that without loss of generality the data is centred \nabout the origin of the output space. \nWe can rewrite the objective function as \n\n\n\n\n2\n2\n2\nt\nt\nPCA\nF\nJ\nE\nW\nE\nWW\nX\nWW X\n\n\n\n\n\n\nx\nχ\nx\nx\n. Note that \nthe  class  membership  matrix  (U  in  vector  quantization)  has  been  substituted  in  this  case  by \nt\nW X ,  which  in \ngeneral can take any positive or negative value. It, thus, has lost its membership meaning and simply constitutes \nthe weights of the linear combination of the column vectors of W  that better approximate each input  x . Finally, \nPCA objective function can also be written as \n\n\nTr\nt\nPCA\nX\nJ\nW\nW\n\n\n [He2011], where \n1\n(\n)(\n)t\nX\ni\ni\ni\nN\n\n\n\n\nx\nx x\nx\n \nis the covariance matrix of the observed data. The PCA formulation has also been extended"
+    },
+    {
+      "tool": "read_page",
+      "argument": "3",
+      "returned": "[offset 8440:11173; next_offset=11173]\n[PDF page 3]\n‐ 3 ‐ \nthe observations assigned to that class. If a vector \nn\nx  has been assigned to the \nn\n‐th class, then its approximation \nafter the dimensionality reduction is simply  ˆ\nn\nn\n\n\nx\nx\n (see Fig. 1).  \n \nFigure 1.Example of the use of a vector quantization. Black circles represent the input data, \nn\nx ; red squares \nrepresent class representatives, \n\nx . \n The  goal  is  thus  to  find  the  representatives \n\nx  and  class  assignments \n( )\nux  (\n( )\nux  is  equal  to  1  if  the \nobservation  x  is  assigned  to  the  ‐th  class,  and  is  0  otherwise)  such  that \n2\n1\n( )\nK\nVQ\nJ\nE\nu\n\n\n\n\n\n\n\n\n\n\n\nx x\nx\n is \nminimized. This problem is known as vector quantization or K‐means [Hartigan1979]. The optimization of this goal \nfunction is a combinatorial problem although there are heuristics to cut down its cost [Gray1984,Gersho1992]. An \nalternative  formulation  of  the  K‐means  objective  function  is \n2\nVQ\nF\nJ\nX\nWU\n\n\n subject  to \nt\nU U\nI\n\n and \n\n\n0,1\nij\nu \n(i.e.,  that  each  input  vector  is  assigned  to  one  and  only  one  class)  [Batmanghelich2012].  In  this \nexpression, W  is  a  M\nm\n\n matrix  with  all  representatives  as  column  vectors, U  is  a  m\nN\n\n matrix  whose  ij‐th \nentry is 1 if the j‐th input vector is assigned to the i‐th class, and \n2\nF\n\n denotes the Frobenius norm of a matrix. \nThis intuitive goal function can be put in a probabilistic framework. Let us assume we have a generative model of \nhow the data is produced. Let us assume that the observed data are noisy versions of  K  vectors \n\nx  which are \nequally likely a priori. Let us assume that the observation noise is normally distributed with a spherical covariance \nmatrix \n2I\n\n\n. \nThe \nlikelihood \nof \nobserving \nn\nx\n having \nproduced \n\nx\n is \n\n\n2\n2\n2\n2\n1\n2\n1\n(\n|\n,\n)\nexp\n2\nn\nM\nn\nl\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx\nx\nx\nx\n.  With  our  previous  definition  of \n( )\nux  we  can  express  it  as \n\n\n2\n1\n2\n2\n(\n)\n2\n1\n2\n1\n(\n|\n,\n)\nexp\n2\nK\nn\nn\nM\nu\nn\nl\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nx\nx\nx\nx\nx\n.  The  log  likelihood  of  observing  the  whole  dataset \nn\nx  \n(\n1,2,...,\nn\nN\n\n) after removing all constants is \n2\n1\n1\n(\n|\n)\n(\n)\nN\nK\nn\nn\nn\nL\nu\n\n\n\n\n\n\n\n\n\nx\nx\nx\nx\nX\n. We, thus, see that the goal \nfunction of vector quantization \nVQ\nJ\n produces the maximum likelihood estimates of the underlying \n\nx  vectors. \nUnder  this  generative  model,  the  probability  density  function  of  the  observations  is  the  convolution  of  a \nGaussian function and a set of delta functions located at the \n\nx  vectors, i.e., a set of Gaussians located at the \n\nx  \nvectors. The vector quantization then is an attempt to find the centers of the Gaussians forming the probability \n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 1247,
+      "usage": {
+        "input_tokens": 21969,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 39,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.18
+    },
+    "read-01": {
+      "input_units": 9475,
+      "usage": {
+        "input_tokens": 25559,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.45
+    },
+    "read-02": {
+      "input_units": 9954,
+      "usage": {
+        "input_tokens": 24057,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 54,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.53
+    },
+    "read-03": {
+      "input_units": 4519,
+      "usage": {
+        "input_tokens": 23341,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 72,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.62
+    },
+    "read-04": {
+      "input_units": 8826,
+      "usage": {
+        "input_tokens": 25166,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 76,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.38
+    },
+    "read-05": {
+      "input_units": 9531,
+      "usage": {
+        "input_tokens": 25684,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 66,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.81
+    },
+    "read-06": {
+      "input_units": 4562,
+      "usage": {
+        "input_tokens": 23417,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 70,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.0
+    },
+    "read-07": {
+      "input_units": 9522,
+      "usage": {
+        "input_tokens": 25562,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 81,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.78
+    },
+    "read-08": {
+      "input_units": 4294,
+      "usage": {
+        "input_tokens": 23478,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 89,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 4.15
+    }
+  }
+}

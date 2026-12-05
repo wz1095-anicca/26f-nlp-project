@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f9d327008f8b64baff34260535c435c12b01b285f876f1e9798be77d7cb828bb",
+  "seconds": 14.55,
+  "usage": {
+    "input_tokens": 23653,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 220,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "For each reporting period, every field except value agrees. All four predictions preserve the gold magnitudes but reverse their signs. No rule permits ignoring the sign, so each pair fails the all-fields match requirement.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2, 387 million USD",
+      "FY2025 H1, 730 million USD",
+      "FY2024 Q2, 352 million USD",
+      "FY2024 H1, 757 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2, -387 million USD",
+      "FY2025 H1, -730 million USD",
+      "FY2024 Q2, -352 million USD",
+      "FY2024 H1, -757 million USD"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

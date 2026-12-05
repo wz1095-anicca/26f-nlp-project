@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3e326f888a80653303a69b2058ef62becf073a1f4e6978b8147a73ee87988654",
+  "seconds": 3.14,
+  "usage": {
+    "input_tokens": 22465,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 43,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "sectionTitle": "Languages",
+        "content": "English (Native), French (Fluent), German (Intermediate)"
+      }
+    ]
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "edbd82f2649b4a32be4c621ed9b83e624d70c5b4ccd3e2fd3c8da1571964f56f",
+  "seconds": 14.9,
+  "usage": {
+    "input_tokens": 23413,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 258,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predictions match their corresponding gold items in every field. FY2025 Q2 matches at 34,681 million USD and FY2024 matches at 36,862 million USD. Both pairs also agree on metric type (actual), segment type (company), and segment name (NA).",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 34681
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 36862
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

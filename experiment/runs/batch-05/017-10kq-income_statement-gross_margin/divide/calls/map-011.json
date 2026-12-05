@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "08d214dfb5081bac97b375bb112e5a07ef246a5b5d833e067fd1abd1a1f95814",
+  "seconds": 6.84,
+  "usage": {
+    "input_tokens": 24336,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 30 reports consolidated NIKE, Inc. revenues in USD millions: FY2025 Q2 12,354, FY2024 Q2 13,388, FY2025 H1 23,943, and FY2024 H1 26,327. These are potential denominators for gross margin. PDF pp. 28–30 do not report gross profit, cost of revenue, or gross margin, so no gross margin values can be extracted or calculated from this fragment. The percentage row on p. 30 is explicitly labeled EBIT margin."
+  },
+  "tool_actions": []
+}

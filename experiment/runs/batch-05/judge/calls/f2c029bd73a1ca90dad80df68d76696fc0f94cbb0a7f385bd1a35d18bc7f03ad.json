@@ -1,0 +1,71 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f2c029bd73a1ca90dad80df68d76696fc0f94cbb0a7f385bd1a35d18bc7f03ad",
+  "seconds": 11.68,
+  "usage": {
+    "input_tokens": 21857,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 485,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 prediction matches the gold item's period, metric type, segment type, and segment name. It differs on three fields: the predicted unit is USD while the gold unit is NA, and the predicted scale of 1000000 and value of 2305.9 both differ from the gold nulls. The other three predictions also differ from the gold item on data_period. No prediction passes every field check.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2305.9
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2106.4
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4504.9
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4103.4
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 1,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0f9fcfc4a0a109cbb60028f7e6788811b73a5e914cc8b574ce94e984e00a469a",
+  "seconds": 7.21,
+  "usage": {
+    "input_tokens": 23545,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 256,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both half-year predictions agree with the corresponding gold items on every field except value. FY2025 H1 reports −98.2 instead of 98.2, and FY2024 H1 reports −94.1 instead of 94.1. The schema provides no rule allowing sign normalization, so both pairs fail. The full-year FY2024 actual and FY2025 guidance have no corresponding gold items.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 H1 company actual, USD 98.2 million",
+      "FY2024 H1 company actual, USD 94.1 million"
+    ],
+    "spurious_pred_items": [
+      "FY2025 H1 company actual, USD −98.2 million",
+      "FY2024 H1 company actual, USD −94.1 million",
+      "FY2024 company actual, USD 211.7 million",
+      "FY2025 company guidance, USD 180–200 million"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

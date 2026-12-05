@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c5353f59f5f1ee342d9cf132ed4432df4489f6a732deeefca269635a84695d83",
+  "seconds": 6.75,
+  "usage": {
+    "input_tokens": 24944,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 211,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited condensed consolidated statements of stockholders’ deficit report company-level actual share-based compensation in USD millions (scale 1000000). PDF p. 6: 63 for the three months ended September 30, 2024 (FY2025 Q2) and 48 for the three months ended September 30, 2023 (FY2024 Q2). PDF p. 7: 119 for the six months ended September 30, 2024 (FY2025 H1) and 91 for the six months ended September 30, 2023 (FY2024 H1). Fiscal period labels are inferred from the March 31 opening balances and September 30 period ends on p. 7. The amounts appear in the share-based compensation row under additional paid-in capital and total deficit. The supplied fragment does not independently itemize the expense in an income statement or in the visible cash-flow rows on p. 8."
+  },
+  "tool_actions": []
+}

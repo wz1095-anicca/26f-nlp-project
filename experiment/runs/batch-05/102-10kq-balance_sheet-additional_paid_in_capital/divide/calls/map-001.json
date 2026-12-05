@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d9ecc1b788ace5bd8b8ddc17be05ce287b3f188f803e2cbb7094ea61140a192a",
+  "seconds": 15.27,
+  "usage": {
+    "input_tokens": 24570,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 262,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "NIKE, Inc. reports consolidated additional paid-in capital as “Capital in excess of stated value.” PDF p. 5 (printed p. 3) shows 13,778 and 13,409 on the balance sheet. The column headers are outside the fragment, but the shareholders’ equity statement on PDF p. 7 (printed p. 5) confirms 13,778 at November 30, 2024 and 13,409 at May 31, 2024, in USD millions (scale 1000000). The dates correspond to inferred labels FY2025 Q2 and FY2024, respectively, assuming May 31 is fiscal year-end. PDF p. 7 also reports balances of 13,557 at August 31, 2024, 12,590 at August 31, 2023, and 12,871 at November 30, 2023. PDF p. 8 (printed p. 6) confirms 12,871 at November 30, 2023 and reports 12,412 at May 31, 2023. These additional dates appear in the equity rollforwards. All balances are company-level actuals. No conflicting amounts appear."
+  },
+  "tool_actions": []
+}

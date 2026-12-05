@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2d2c43d0fdc679252341e2be0a12dc83e74b0de9fa532689554a8f42fa323f0c",
+  "seconds": 14.04,
+  "usage": {
+    "input_tokens": 24143,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 220,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 reports Cisco’s consolidated gross margin percentage as 65.1% for FY2025 Q2 (three months ended Jan. 25, 2025), 64.2% for FY2024 Q2 (three months ended Jan. 27, 2024), 65.5% for FY2025 H1 (six months ended Jan. 25, 2025), and 64.7% for FY2024 H1 (six months ended Jan. 27, 2024). All four entries are actual, with segment_type company, segment_name NA, unit %, and scale null. PDF p. 40 confirms the Q2 fiscal period labels and the 0.9 percentage-point increase in total gross margin. It also reports a 1.0 percentage-point increase in product gross margin without giving the product margin level. PDF p. 41 confirms the 0.8 percentage-point increase in total gross margin for H1. No conflicts or guidance in this fragment."
+  },
+  "tool_actions": []
+}

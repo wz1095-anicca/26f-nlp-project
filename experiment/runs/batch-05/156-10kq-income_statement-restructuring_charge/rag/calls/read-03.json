@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ab6f12a5014142b8754706d796f648908eea104e995adaadaf4f7a9c79fd429f",
+  "seconds": 4.58,
+  "usage": {
+    "input_tokens": 24129,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"restructuring charges\" \"severance costs\" \"facility closure\" \"Selling, General and Administrative Expenses\"",
+    "notes": "PDF p. 3 reports SG&A without a separate restructuring line. Prior broad matches on pp. 22–23 and 47–50 did not quantify a restructuring charge. Check operating expense commentary for an embedded charge."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,236 @@
+{
+  "full": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "full": {
+        "input": "full/requests/full.json",
+        "output": "full/calls/full.json",
+        "input_units": 13408,
+        "source": "All pages in document.json"
+      }
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "read-00": {
+        "input": "rag/requests/read-00.json",
+        "output": "rag/calls/read-00.json",
+        "input_units": 1124,
+        "reader_notes_from": null,
+        "visible_lookups": [],
+        "executed_lookup": {
+          "index_in_trace": 0,
+          "tool": "read_page",
+          "argument": "1",
+          "returned_offsets": [
+            [
+              "0",
+              "1584"
+            ]
+          ]
+        }
+      },
+      "read-01": {
+        "input": "rag/requests/read-01.json",
+        "output": "rag/calls/read-01.json",
+        "input_units": 2858,
+        "reader_notes_from": "read-00",
+        "visible_lookups": [
+          0
+        ],
+        "executed_lookup": {
+          "index_in_trace": 1,
+          "tool": "read_page",
+          "argument": "7",
+          "returned_offsets": [
+            [
+              "11653",
+              "12655"
+            ]
+          ]
+        }
+      },
+      "read-02": {
+        "input": "rag/requests/read-02.json",
+        "output": "rag/calls/read-02.json",
+        "input_units": 4053,
+        "reader_notes_from": "read-01",
+        "visible_lookups": [
+          0,
+          1
+        ],
+        "executed_lookup": {
+          "index_in_trace": 2,
+          "tool": "read_page",
+          "argument": "6",
+          "returned_offsets": [
+            [
+              "9788",
+              "11652"
+            ]
+          ]
+        }
+      },
+      "read-03": {
+        "input": "rag/requests/read-03.json",
+        "output": "rag/calls/read-03.json",
+        "input_units": 6013,
+        "reader_notes_from": "read-02",
+        "visible_lookups": [
+          0,
+          1,
+          2
+        ],
+        "executed_lookup": {
+          "index_in_trace": 3,
+          "tool": "search",
+          "argument": "section headings professional service peer review conference presentations media public engagement languages professional societies curatorial research teaching",
+          "returned_offsets": [
+            [
+              "12226",
+              "12654"
+            ],
+            [
+              "10020",
+              "11640"
+            ],
+            [
+              "7740",
+              "9350"
+            ],
+            [
+              "0",
+              "1613"
+            ],
+            [
+              "5612",
+              "7222"
+            ]
+          ]
+        }
+      },
+      "read-04": {
+        "input": "rag/requests/read-04.json",
+        "output": "rag/calls/read-04.json",
+        "input_units": 8786,
+        "reader_notes_from": "read-03",
+        "visible_lookups": [
+          3
+        ],
+        "executed_lookup": {
+          "index_in_trace": 4,
+          "tool": "read_page",
+          "argument": "5",
+          "returned_offsets": [
+            [
+              "7904",
+              "9787"
+            ]
+          ]
+        }
+      },
+      "read-05": {
+        "input": "rag/requests/read-05.json",
+        "output": "rag/calls/read-05.json",
+        "input_units": 3680,
+        "reader_notes_from": "read-04",
+        "visible_lookups": [
+          4
+        ],
+        "executed_lookup": {
+          "index_in_trace": 5,
+          "tool": "read_page",
+          "argument": "7",
+          "returned_offsets": [
+            [
+              "11653",
+              "12655"
+            ]
+          ]
+        }
+      },
+      "read-06": {
+        "input": "rag/requests/read-06.json",
+        "output": "rag/calls/read-06.json",
+        "input_units": 4921,
+        "reader_notes_from": "read-05",
+        "visible_lookups": [
+          4,
+          5
+        ],
+        "executed_lookup": {
+          "index_in_trace": 6,
+          "tool": "read_page",
+          "argument": "2",
+          "returned_offsets": [
+            [
+              "1585",
+              "3377"
+            ]
+          ]
+        }
+      },
+      "read-07": {
+        "input": "rag/requests/read-07.json",
+        "output": "rag/calls/read-07.json",
+        "input_units": 7243,
+        "reader_notes_from": "read-06",
+        "visible_lookups": [
+          4,
+          5,
+          6
+        ]
+      }
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "map-000": {
+        "input": "divide/requests/map-000.json",
+        "output": "divide/calls/map-000.json",
+        "input_units": 9998,
+        "source": {
+          "id": 0,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": 0,
+          "end": 9194
+        }
+      },
+      "map-001": {
+        "input": "divide/requests/map-001.json",
+        "output": "divide/calls/map-001.json",
+        "input_units": 4389,
+        "source": {
+          "id": 1,
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "start": 9044,
+          "end": 12655
+        }
+      },
+      "supervisor": {
+        "input": "divide/requests/supervisor.json",
+        "output": "divide/calls/supervisor.json",
+        "input_units": 5636,
+        "sources": [
+          "map-000",
+          "map-001"
+        ]
+      }
+    }
+  }
+}

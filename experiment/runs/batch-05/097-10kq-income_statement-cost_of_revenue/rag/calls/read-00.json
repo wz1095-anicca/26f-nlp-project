@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "75806366152270bbcbe5f27482fa34227b723673228600e0e21f897f2bae4c62",
+  "seconds": 10.78,
+  "usage": {
+    "input_tokens": 22581,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "cost of revenue cost of sales cost of goods sold consolidated statements of operations",
+    "notes": ""
+  },
+  "tool_actions": []
+}

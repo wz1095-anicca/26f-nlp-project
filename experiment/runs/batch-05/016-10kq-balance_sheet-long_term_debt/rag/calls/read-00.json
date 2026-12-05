@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e887c0a2f3064a74fefa4021e7a3c9d798a5b3e8e7fef269be39fe6743e3b0a0",
+  "seconds": 10.66,
+  "usage": {
+    "input_tokens": 22585,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 24,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "long-term debt consolidated balance sheets current portion",
+    "notes": ""
+  },
+  "tool_actions": []
+}

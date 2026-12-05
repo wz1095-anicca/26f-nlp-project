@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1eccbd93127b7bdb278ada238154042565af66d32e49a4f857ab31255e3888ce",
+  "seconds": 8.62,
+  "usage": {
+    "input_tokens": 22661,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 315,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords by PDF page. Page 86: LLM quantization, post-training quantization (PTQ), calibration data, hyperparameter search, efficient GPU kernels, hardware-friendly group partitioning. Page 87: large language models (LLMs), model compression, quantization-aware training (QAT), QLoRA, LoRA, parameter-efficient fine-tuning, low-rank adapters, INT8/INT4/INT3 weight quantization, activation quantization, activation outliers, key-value cache quantization, data-free distillation, mixed-precision decomposition, fine-grained quantization, activation-aware scaling, inference latency, memory footprint, LLaMA. Pages 87–88: model distillation, knowledge distillation, teacher–student models, white-box and black-box distillation, model pruning, structured pruning, unstructured pruning. Page 88, Table 21: bitsandbytes, LLaMA 7B and 13B, FLAN-v2, Alpaca-52K, ShareGPT, AlpacaFarm, MMLU, BBH. The table reports generally close benchmark performance at 8-bit and 4-bit weight precision compared with 16-bit, with lower memory usage. Page 87 reports promising 4-bit QAT results for weights and key-value cache, while 4-bit activation quantization remains unresolved. No explicit author keyword list appears in the fragment. The method discussed at the start of page 86 is unnamed in the supplied text."
+  },
+  "tool_actions": []
+}

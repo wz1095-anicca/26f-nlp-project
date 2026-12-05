@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "47c1dad8f6086d4407d68e8ddc13da9bbc4bde1bb72f2651d821fbff093d22ba",
+  "seconds": 11.22,
+  "usage": {
+    "input_tokens": 23986,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 57,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Use of Proceeds\"",
+    "notes": "Prior search found loan mechanics and collateral provisions on PDF pp. 38, 43, 62, 69, and 97. None specifies permitted uses of loan proceeds."
+  },
+  "tool_actions": []
+}

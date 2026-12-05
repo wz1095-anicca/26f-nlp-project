@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f2355645dd538cec7c615c876cc890908f3f85ac754c8671ae9c71edbbac761c",
+  "seconds": 11.33,
+  "usage": {
+    "input_tokens": 24151,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 73,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 67, Section 10.2, confirms that Commitments exist and may terminate upon default, but gives no amount. The fragment does not state the aggregate commitment or provide individual amounts to sum. The $300 million on p. 65 and $500 million on p. 66 are default thresholds."
+  },
+  "tool_actions": []
+}

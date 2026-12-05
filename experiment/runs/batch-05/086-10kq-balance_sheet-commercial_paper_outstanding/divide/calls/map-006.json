@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "31ce5dc5ae29b0e41e8bc089b29b430c4beeac3ddb1404d9600842896c7160ac",
+  "seconds": 15.26,
+  "usage": {
+    "input_tokens": 22646,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 17, Note 10 (Short-term Financing), explicitly states that the company had no commercial paper borrowings outstanding at December 31, 2024 (FY2025 Q2) or June 30, 2024 (FY2024). Both are company-level actuals of 0 USD. Use scale null because the statement specifies no scale. The field name refers to period-end balances, while the description refers to issuance. The fragment gives no actual issuance totals. The $10.3 billion figure is program capacity, and the $4.5 billion, $3.9 billion, $4.7 billion, and $4.0 billion figures are average daily borrowings."
+  },
+  "tool_actions": []
+}

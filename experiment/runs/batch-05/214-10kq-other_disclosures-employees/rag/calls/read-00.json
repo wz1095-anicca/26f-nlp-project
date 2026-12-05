@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6bb9e7705acfca30496a1e2583280f33a1447d84ddbfd3488cec2ad809d15be4",
+  "seconds": 10.65,
+  "usage": {
+    "input_tokens": 22577,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "employees total headcount workforce full-time employed as of",
+    "notes": ""
+  },
+  "tool_actions": []
+}

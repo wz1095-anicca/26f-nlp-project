@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7be1b879d50f35a5051b8e5ed9f46c324b4920e27f477fdb8d939cbc29394701",
+  "seconds": 6.14,
+  "usage": {
+    "input_tokens": 23653,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 205,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each of the four gold items has exactly one prediction with identical values in all seven fields. The EPS values match exactly for FY2025 Q2 (2.35), FY2025 H1 (4.69), FY2024 Q2 (2.13), and FY2024 H1 (4.2). Array order is ignored, so all four items match.",
+    "matched_items": [
+      "FY2025 Q2 — 2.35 USD",
+      "FY2025 H1 — 4.69 USD",
+      "FY2024 Q2 — 2.13 USD",
+      "FY2024 H1 — 4.2 USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

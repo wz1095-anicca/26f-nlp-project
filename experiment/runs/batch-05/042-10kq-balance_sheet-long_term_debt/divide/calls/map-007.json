@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "79d54c9b146057ec7cf038b31cb1a7142841502ad98c29192f735415356e28dc",
+  "seconds": 12.45,
+  "usage": {
+    "input_tokens": 24254,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 141,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 18 reports two actual company-level values in the “Total long-term debt” row: $2,982.0 in the first column and $2,991.3 in the second. The fragment omits the table headers, so the reporting dates, canonical fiscal periods, and scale are unconfirmed. The adjacent disclosure reports a separate fair value of the Notes of $3,688.6 million as of December 31, 2024. That provides context for the likely USD millions scale and first-column date, but does not establish either table header. Pages 19–20 do not identify the debt table’s comparative date."
+  },
+  "tool_actions": []
+}

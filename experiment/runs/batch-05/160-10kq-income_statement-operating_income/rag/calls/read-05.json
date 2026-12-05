@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "38c3ee4111c8c0d52608fbeb9b4451a3fc12bf209b16026d3032ee168306ceb4",
+  "seconds": 3.14,
+  "usage": {
+    "input_tokens": 24198,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 49,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "29",
+    "notes": "PDF p. 29 labels earnings before income taxes as EBIT. Read the full table to verify the unadjusted values and distinguish them from Adjusted EBIT."
+  },
+  "tool_actions": []
+}

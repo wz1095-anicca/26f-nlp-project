@@ -1,0 +1,38 @@
+{
+  "pdf": "Resume-Med.pdf",
+  "pdf_sha256": "b51e5058e878159a7ac3f2e8bf0645d6bb00afef07b6ebbce55a2d5f780188ba",
+  "request": {
+    "field": "other",
+    "answer_schema": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "content": {
+            "type": "string",
+            "description": "The content or description for this miscellaneous section"
+          },
+          "sectionTitle": {
+            "type": "string",
+            "description": "Miscellaneous sections"
+          }
+        }
+      },
+      "description": "Catch-all for miscellaneous sections not captured elsewhere."
+    }
+  },
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "encoder": "2bd46a25019aeea091fd42d1f0fd4801675cf699",
+  "budget": 10000,
+  "unit": "Unicode characters",
+  "tokenizer_sha256": null,
+  "map_overlap_chars": 150,
+  "max_rag_queries": 8,
+  "source_sha256": {
+    "study.py": "3f86ee4958ad774837d85d27958b5421d28cdc5d25e04e49988537f72e9f4a33",
+    "reading.py": "8b5315476dbc96f7d6e79589f1cdee90572a3e014ab838d58257d828e80c7a60",
+    "passages.py": "aadf28dd7542d0dbf6747d1335b07e56e175724457f76bafb82b1de313790604",
+    "headless.py": "028ba85df4155d98aa49d3bf353becdac725efd5b33b4892d98c950247f9510c"
+  }
+}

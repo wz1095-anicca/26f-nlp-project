@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e0be513e38d94d3cd1de301e7f2134aa6c4ca7fb5a781dfbf3d2a9825d8e97cf",
+  "seconds": 10.72,
+  "usage": {
+    "input_tokens": 21921,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "loan commitment aggregate principal amount currency commitment",
+    "notes": ""
+  },
+  "tool_actions": []
+}

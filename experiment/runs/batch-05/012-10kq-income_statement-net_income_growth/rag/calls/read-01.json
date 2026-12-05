@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "05808b0242a32d1ba1ba13dce84d76ee4a3979243c04275379b010ff188fd29c",
+  "seconds": 4.22,
+  "usage": {
+    "input_tokens": 24045,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Net income (loss) attributable to THOR Industries, Inc. three and six months ended January 31 2025 2024",
+    "notes": "PDF pp. 31–32 and 40 show YoY comparisons for the three and six months ended January 31, 2025, but the cited decreases of 123.2% and 103.5% are for pretax income. Look for consolidated net income and any reported percentage changes."
+  },
+  "tool_actions": []
+}

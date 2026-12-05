@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5c14cb01e9a28bcdc5461bead4dfbd3834d3252cef1a5ba69d6b87a7a0deb45a",
+  "seconds": 12.66,
+  "usage": {
+    "input_tokens": 24511,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5 (printed page 3) shows NIKE, Inc.’s consolidated balance sheets as of November 30, 2024 and May 31, 2024. The visible current liabilities include notes payable of USD 49 million and USD 6 million, respectively, but the fragment does not identify either amount as commercial paper. No commercial paper outstanding balance or issuance amount is reported in the supplied fragment. PDF pages 1 and 3 establish the quarter and six months ended November 30, 2024. PDF page 2 lists the cash flow statement and financial statement notes on printed pages 4 and 7, respectively, beyond the supplied fragment."
+  },
+  "tool_actions": []
+}

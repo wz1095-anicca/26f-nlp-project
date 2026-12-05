@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "038fafd69ed7439d6bfdc1e4c983bcf9bacb372dede6a5e25def55abf9a3981d",
+  "seconds": 4.61,
+  "usage": {
+    "input_tokens": 23986,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 1, footnote 1, identifies KDD 2024 as the intended venue for the survey and describes this PDF as the long version. Page 1 also identifies this version as arXiv:2405.06211v3, dated 17 Jun 2024. PDF p. 2 has a conflicting running header, “Conference’17, July 2017, Washington, DC, USA,” which appears to be placeholder text. The fragment does not confirm that publication at KDD 2024 had already occurred."
+  },
+  "tool_actions": []
+}

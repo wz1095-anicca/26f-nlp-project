@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a20b215e50a052974a825705706609f85f6d21f3400cf312327a192f14b25d31",
+  "seconds": 6.79,
+  "usage": {
+    "input_tokens": 24236,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 20, Note 15 reports cash dividends declared of $628.8 ($1.54 per share) for the three months ended December 31, 2024, shown as a reduction in retained earnings. The fragment does not show the payment date, the amount still unpaid at quarter-end, or a balance-sheet dividends payable line. The $628.8 therefore cannot establish the requested balance. The comparative December 2023 equity table is truncated before any dividend row. PDF pp. 18–19 provide no dividends payable evidence."
+  },
+  "tool_actions": []
+}

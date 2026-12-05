@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aebf53f2f56136ce7d233e81daf497c2e73d8f90a0f1175fda035bcebb472bd3",
+  "seconds": 6.26,
+  "usage": {
+    "input_tokens": 24025,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 209,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from PDF pp. 10–12. The fragment contains no explicit author keyword list. Core topics (pp. 10–11): Retrieval-Augmented Generation (RAG), Retrieval-Augmented Large Language Models (RA-LLMs), Information Retrieval, Language Generation. Methods (p. 10): Training-Free RAG, Prompt Augmentation, Chain-of-Thought Retrieval, Retrieval-Guided Token Generation, Speculative Decoding. Training and retrieval (p. 11): Independent Training, Sequential Training, Retriever-First Training, LLM-First Training, Joint Training, Sparse Retrieval, Dense Retrieval, Maximum Inner Product Search. Application categories (pp. 11–12, Figure 6): NLP Applications, Downstream Tasks, Domain-Specific Applications, QA Systems, Chatbots, Fact Verification, Recommendations, Software Engineering, AI for Science, Finance. The page 12 figure excerpt ends after PMINet, so the visible application examples may be incomplete."
+  },
+  "tool_actions": []
+}

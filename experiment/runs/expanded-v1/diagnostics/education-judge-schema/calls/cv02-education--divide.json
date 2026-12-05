@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b2a13ac802390f19ae0c66bc08f9bed27ad1a9c45b6f4c4ed88192fc19b38c60",
+  "seconds": 6.96,
+  "usage": {
+    "input_tokens": 23728,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 229,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All three pairs match. The institutions and degree titles match, and the start and end years are exactly equal. The descriptions preserve all reference facts: the MIT PhD thesis title, advisor, and award; the Seoul National University master's thesis topic; and the bachelor's summa cum laude and valedictorian honors. Punctuation and wording changes preserve meaning. The added award year and scholarship details do not contradict the reference, so the descriptions pass the semantic criterion.",
+    "matched_items": [
+      "Massachusetts Institute of Technology (MIT), PhD in Mechanical Engineering, 2005–2009",
+      "Seoul National University, Master of Science in Mechanical Engineering, 2003–2005",
+      "Seoul National University, Bachelor of Science in Mechanical Engineering, 1999–2003"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 3,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

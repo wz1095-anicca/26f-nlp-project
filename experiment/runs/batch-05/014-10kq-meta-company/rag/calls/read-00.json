@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e1e447c3ef9a938b8e92f98383c9bd9c5674991c429c83f13cea988f9f1c895b",
+  "seconds": 10.16,
+  "usage": {
+    "input_tokens": 21898,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "Inspect the cover page for the reporting entity or registrant name."
+  },
+  "tool_actions": []
+}

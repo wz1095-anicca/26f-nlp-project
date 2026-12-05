@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5e0bcf6e0c27bcca74fbe90275dc912efd5d5695ff6e170a4a92de56ae17bcc2",
+  "seconds": 13.84,
+  "usage": {
+    "input_tokens": 24002,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 176,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 8 reports McKesson Corporation’s consolidated actual “Net cash used in financing activities” of -2,408 in the left column and -1,752 in the right column. The fragment omits the cash flow statement’s column headings and scale. Dollar signs appear on the ending cash line, and USD is inferred from the U.S. reporting context on PDF p. 9. Page 9 identifies interim reporting dates of September 30, 2024 and 2023 and a fiscal year running April 1 through March 31. If the cash flow columns cover the six months ended on those dates in that order, the values map to FY2025 H1 and FY2024 H1, respectively. Confirm the periods and scale from the statement heading. Both entries are company-level (segment_name NA)."
+  },
+  "tool_actions": []
+}

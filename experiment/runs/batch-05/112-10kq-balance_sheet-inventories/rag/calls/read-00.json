@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2bd711b1a70b7572becab288f1611c519b8464221d6a6046edbd06314b2f219b",
+  "seconds": 9.99,
+  "usage": {
+    "input_tokens": 22579,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "inventories consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

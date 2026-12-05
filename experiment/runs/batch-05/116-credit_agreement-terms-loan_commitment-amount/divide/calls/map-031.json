@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e53a83f82f2d36288f73c68ae4d1484eb0a4712f55055f1b0e7ee90614278027",
+  "seconds": 11.67,
+  "usage": {
+    "input_tokens": 23826,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 72,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 89, Section 5.10(g), references a Permitted Working Capital Facility in a reporting covenant. It gives no commitment amount and does not establish whether that facility is included in the aggregate commitment. PDF pages 87–89 provide no aggregate borrowing commitment or facility-level amounts from which to calculate it."
+  },
+  "tool_actions": []
+}

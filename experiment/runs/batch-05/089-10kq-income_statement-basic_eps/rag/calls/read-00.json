@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a7ad15ccbdc8a5eb0e47bcdc56a23e16356590aa2e9e68a7643b191b61851852",
+  "seconds": 10.82,
+  "usage": {
+    "input_tokens": 22580,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 35,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "basic earnings per share basic EPS consolidated income statement",
+    "notes": "Locate reported basic EPS, reporting periods, and currency."
+  },
+  "tool_actions": []
+}

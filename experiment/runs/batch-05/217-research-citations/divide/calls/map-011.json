@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b01f9b94072213cbc492c6b28f0fc08042f2303f26ef413c30965b9a9d160343",
+  "seconds": 17.88,
+  "usage": {
+    "input_tokens": 23951,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 376,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 18 cites [55, 56, 112] for classifier training with curated data, [135, 229–231] for classifier training with synthesized data, [64, 112] for filtering bias, BLOOM [78] and Gopher [64] for heuristic filtering, [232] for perplexity-based data selection, [233] for prompt-based selection, [234] for the effects of duplicate data, [235] for sentence-level de-duplication, [57, 64, 78, 236] for document-level de-duplication, and [56] for training/evaluation overlap. PDF page 19 cites [56, 237] for benefits of de-duplication, [167] for rule-based PII removal, [238] for privacy risks from duplicate PII, [239] for conditional random fields in sequence labeling, ELMo [21], the original BPE compression algorithm (1994) [240], BPE adapted to NLP tokenization [241], WordPiece for Google voice search [242] and neural machine translation (2016) [243], BERT (2018) [23], Unigram tokenization [244], OPT [90], GPT-3 [55], GPT-2 [26], and BLOOM [78] for the benefits of corpus-specific tokenizers. Footnote 22 links to the HuggingFace NLP course on tokenizers at https://huggingface.co/learn/nlp-course/chapter6. BART, LLaMA, T5, and mBART are named as examples without numbered citations at those mentions. PDF page 20 cites the SentencePiece library [245]. The fragment does not include the bibliography, so full citation titles and author details cannot be recovered here."
+  },
+  "tool_actions": []
+}

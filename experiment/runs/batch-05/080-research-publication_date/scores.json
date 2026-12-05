@@ -1,0 +1,71 @@
+{
+  "case": "080-research-publication_date",
+  "judge": "gpt-6.2-sol",
+  "field": "publication_date",
+  "gold_present": true,
+  "gold": "11 March 2025",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.publication_date",
+      "normalized_path": "publication_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": "11 March 2025",
+      "extracted_value": "2023-03-31",
+      "reasoning": "The gold date normalizes to 2025-03-11. The prediction, 2023-03-31, differs in both year and day.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e415c81051f9777abb9f21d29e5fc2c03ba257d9b7c0d5eba4453bf5ea8d4e7d"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.publication_date",
+      "normalized_path": "publication_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "11 March 2025",
+      "extracted_value": "2025-03-11",
+      "reasoning": "Both strings represent March 11, 2025, and the prediction uses the requested YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "2877e48d2200de8db9041726cca9157f38a94a42a482b989795dd132e698460f"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.publication_date",
+      "normalized_path": "publication_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": "11 March 2025",
+      "extracted_value": "2023-03-31",
+      "reasoning": "The gold date normalizes to 2025-03-11. The prediction, 2023-03-31, differs in both year and day.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e415c81051f9777abb9f21d29e5fc2c03ba257d9b7c0d5eba4453bf5ea8d4e7d"
+      ]
+    }
+  }
+}

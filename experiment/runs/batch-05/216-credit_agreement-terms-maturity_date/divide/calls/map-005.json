@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d3f6d37a1fec0021e61d2230d1cb9453bafd59407d1def4312ee4e4732b4256d",
+  "seconds": 13.36,
+  "usage": {
+    "input_tokens": 22420,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35 defines the Maturity Date as the later of 2016-09-05 and any extended maturity date determined under Section 2.12. If the resulting date is not a Business Day, maturity falls on the immediately preceding Business Day. The fragment does not establish whether an extension occurred or whether the Business Day adjustment applies, so the final date remains unconfirmed. PDF p. 31 identifies the Maturity Date as an Interest Payment Date for all Loans, and PDF p. 32 states that no Interest Period may extend beyond it."
+  },
+  "tool_actions": []
+}

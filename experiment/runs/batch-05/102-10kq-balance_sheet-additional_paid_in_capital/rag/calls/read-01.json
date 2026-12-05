@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "790afaab673a2870f557ccd728b18ee9f70260cf0e9ad93af74cfc5dab9cd3e3",
+  "seconds": 11.11,
+  "usage": {
+    "input_tokens": 24126,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 46,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "3",
+    "notes": "Search did not locate the equity line. PDF page 6 contains cash flows. Inspect page 3 for the consolidated balance sheets and reporting dates."
+  },
+  "tool_actions": []
+}

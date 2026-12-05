@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a0368de23f5bc8056260c0b9eb1d0483ea9037afb23e26ecd12ac60482e49800",
+  "seconds": 7.15,
+  "usage": {
+    "input_tokens": 24461,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 216,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 2 has an explicit RESEARCH AREAS heading with eight entries. Preserve this grouping for the skills field: {\"RESEARCH AREAS\":[\"Italian Renaissance and Baroque painting (15th-17th centuries)\",\"Caravaggio and Caravaggism\",\"Artistic patronage and collecting practices\",\"Cultural exchange between Italy and Northern Europe\",\"Gender and art in early modern Italy\",\"Conservation and technical art history\",\"Reception history and historiography of Italian art\",\"Sacred and profane imagery in Counter-Reformation Rome\"]}. Pages 1–5 contain no explicit Skills heading. Other evidence includes exhibition curation (p. 1), scholarly writing and editing (pp. 2–4), research grant leadership as PI (p. 4), and undergraduate and graduate teaching and doctoral supervision (p. 5). These are described through experience and accomplishments. Page 5 ends mid-entry under GRADUATE SUPERVISION, so later skills categories may be outside the fragment."
+  },
+  "tool_actions": []
+}

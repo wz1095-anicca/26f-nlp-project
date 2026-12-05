@@ -1,0 +1,71 @@
+{
+  "case": "029-resume-media",
+  "judge": "gpt-6.2-sol",
+  "field": "media",
+  "gold_present": true,
+  "gold": [],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        "Campaign featured in Marketing Innovation Magazine as industry best practice, 2021"
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        "Campaign featured in Marketing Innovation Magazine as an industry best practice in 2021 (PDF page 3)."
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        "Marketing Innovation Magazine featured the campaign as an industry best practice in 2021."
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

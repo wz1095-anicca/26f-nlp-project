@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8ea9bf780489187d120b994148a704960be9babc81156c52a7b2b8c94e8f17d7",
+  "seconds": 3.55,
+  "usage": {
+    "input_tokens": 23956,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 79,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is the likely loan commitment currency. The running title on PDF pages 36–40 describes a “$2 Billion Revolving Credit Facility.” PDF page 39 defines Outstanding Amount as the Dollar Equivalent of aggregate outstanding loan principal and distinguishes Dollars from Alternative Currencies in the Overnight Rate definition. The fragment contains no operative commitment clause or explicit ISO currency code."
+  },
+  "tool_actions": []
+}

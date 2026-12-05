@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0b86b073ceecf658f64065eb036f4c96818b32d72749a0d741c9beedb09e0dcb",
+  "seconds": 14.53,
+  "usage": {
+    "input_tokens": 24742,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 238,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Consolidated actual net income (loss), in USD millions (scale 1000000). PDF p. 41: 594 for the three months ended December 27, 2024 (FY2025 Q2 inferred), and -287 for the three months ended December 29, 2023 (FY2024 Q2 inferred). PDF p. 42: 1087 for the six months ended December 27, 2024 (FY2025 H1 inferred), and -972 for the six months ended December 29, 2023 (FY2024 H1 inferred). The p. 42 row label is clipped, but its position after income tax expense and before preferred shareholder deductions confirms the net income (loss) row. Fiscal year numbers are inferred from the dates and the 'Second Quarter and First Half Overview' heading. All four entries have segment_type company and segment_name NA. The tables separately report net income (loss) attributable to common shareholders. PDF p. 43 reports segment and geographic data but provides no net income for those categories. No net income guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

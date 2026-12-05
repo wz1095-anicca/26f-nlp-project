@@ -1,0 +1,31 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "64eed5dfa1f150175cabd73ed30196ba606f1d5ced265a76cbc7525f550215a0",
+  "seconds": 6.18,
+  "usage": {
+    "input_tokens": 23471,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 204,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Every candidate pair fails on data_period. FY2025 Q2 shares the value 37959 with FY2025 H1 and FY2024 Q2, but differs from the first in reporting period and from the second in fiscal year. FY2024 shares the value 38110 with FY2024 H2, but specifies a full year rather than a half year. No rule permits treating these period labels as equivalent.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 H1 (37959)",
+      "FY2024 Q2 (37959)",
+      "FY2024 H2 (38110)"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2 (37959)",
+      "FY2024 (38110)"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

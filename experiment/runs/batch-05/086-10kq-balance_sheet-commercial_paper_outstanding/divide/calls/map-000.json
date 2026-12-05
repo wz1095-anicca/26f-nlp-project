@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a390cbcda68c0dd28a693858f5d38c627294ac064262c8b5c51bff6c5a98d41d",
+  "seconds": 5.11,
+  "usage": {
+    "input_tokens": 22979,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 158,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No commercial paper balance or issuance amount appears in the supplied fragment. PDF p. 1 identifies Automatic Data Processing, Inc.’s Form 10-Q for the quarter ended December 31, 2024. The table of contents on PDF p. 2 lists consolidated balance sheets as of December 31, 2024 and June 30, 2024 on p. 5, cash flows for the six months ended December 31, 2024 and 2023 on p. 6, and financial statement notes beginning on p. 7. Those pages are outside the supplied fragment. The field name refers to a point-in-time amount outstanding, while the description refers to issuance during a period. Neither amount is established here."
+  },
+  "tool_actions": []
+}

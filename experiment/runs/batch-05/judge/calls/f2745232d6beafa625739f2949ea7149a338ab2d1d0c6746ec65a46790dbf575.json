@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f2745232d6beafa625739f2949ea7149a338ab2d1d0c6746ec65a46790dbf575",
+  "seconds": 5.38,
+  "usage": {
+    "input_tokens": 22729,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed, and no predictions were spurious.",
+    "matched_items": [
+      "v.hammond@lawfirm-example.com"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

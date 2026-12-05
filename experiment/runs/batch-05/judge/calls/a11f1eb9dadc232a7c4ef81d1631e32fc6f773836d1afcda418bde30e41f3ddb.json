@@ -1,0 +1,61 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a11f1eb9dadc232a7c4ef81d1631e32fc6f773836d1afcda418bde30e41f3ddb",
+  "seconds": 22.88,
+  "usage": {
+    "input_tokens": 27903,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 652,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly in each of the 36 one-to-one pairs. Each of the four reporting periods has nine matches: the company total, five business segments, and three geographic segments. The arrays were evaluated without regard to order.",
+    "matched_items": [
+      "FY2025 Q2 | Company (NA) | 4285",
+      "FY2025 Q2 | HDD | 2409",
+      "FY2025 Q2 | Flash | 1876",
+      "FY2025 Q2 | Cloud | 2346",
+      "FY2025 Q2 | Client | 1168",
+      "FY2025 Q2 | Consumer | 771",
+      "FY2025 Q2 | Asia | 1995",
+      "FY2025 Q2 | Americas | 1428",
+      "FY2025 Q2 | Europe, Middle East and Africa | 862",
+      "FY2025 H1 | Company (NA) | 8380",
+      "FY2025 H1 | HDD | 4620",
+      "FY2025 H1 | Flash | 3760",
+      "FY2025 H1 | Cloud | 4554",
+      "FY2025 H1 | Client | 2377",
+      "FY2025 H1 | Consumer | 1449",
+      "FY2025 H1 | Asia | 3832",
+      "FY2025 H1 | Americas | 3118",
+      "FY2025 H1 | Europe, Middle East and Africa | 1430",
+      "FY2024 Q2 | Company (NA) | 3032",
+      "FY2024 Q2 | HDD | 1367",
+      "FY2024 Q2 | Flash | 1665",
+      "FY2024 Q2 | Cloud | 1071",
+      "FY2024 Q2 | Client | 1122",
+      "FY2024 Q2 | Consumer | 839",
+      "FY2024 Q2 | Asia | 1699",
+      "FY2024 Q2 | Americas | 804",
+      "FY2024 Q2 | Europe, Middle East and Africa | 529",
+      "FY2024 H1 | Company (NA) | 5782",
+      "FY2024 H1 | HDD | 2561",
+      "FY2024 H1 | Flash | 3221",
+      "FY2024 H1 | Cloud | 1943",
+      "FY2024 H1 | Client | 2269",
+      "FY2024 H1 | Consumer | 1570",
+      "FY2024 H1 | Asia | 3250",
+      "FY2024 H1 | Americas | 1466",
+      "FY2024 H1 | Europe, Middle East and Africa | 1066"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 36,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

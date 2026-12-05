@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6da89192ec2c936d75bec8c73146f0429bc9cdbeb082743560c75866a8e5274f",
+  "seconds": 12.34,
+  "usage": {
+    "input_tokens": 23907,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 109,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 46 refers to THOR’s on-hand cash and cash equivalents without giving a balance. PDF p. 47 reports operating, investing, and financing cash flows for the six months ended January 31, 2025 (FY2025 H1) and January 31, 2024 (FY2024 H1), without beginning or ending cash balances. No balance_sheet.cash value or applicable unit and scale can be confirmed from PDF pp. 46–49."
+  },
+  "tool_actions": []
+}

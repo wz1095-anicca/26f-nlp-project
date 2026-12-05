@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3719a8f6937942d76359e98e4b27299f2e151a81635c04dda20ccd52b1b78e45",
+  "seconds": 10.7,
+  "usage": {
+    "input_tokens": 22584,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 31,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "consolidated balance sheets accounts receivable notes receivable total receivables",
+    "notes": ""
+  },
+  "tool_actions": []
+}

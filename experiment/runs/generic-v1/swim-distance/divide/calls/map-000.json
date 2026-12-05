@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c92f13b5d6afd827323893697f6f059a956f868aa01dc3c12f91fb8283ac030a",
+  "seconds": 3.21,
+  "usage": {
+    "input_tokens": 22667,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 47,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "event_details.length is 50m. Both PDF pages 1 and 2 list Event No. 15 as Men's 50m Freestyle. Both footers display 'Page 1.'"
+  },
+  "tool_actions": []
+}

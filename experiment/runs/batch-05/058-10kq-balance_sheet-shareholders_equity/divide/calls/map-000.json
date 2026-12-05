@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1bc3b9640d8dc7ca90f15ee25d06b8aa002d59f7d89ff26379fcef31027d76be",
+  "seconds": 13.31,
+  "usage": {
+    "input_tokens": 24439,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 163,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s Form 10-Q covers the quarter ended September 30, 2024 (PDF p. 1). The table of contents (PDF p. 2) lists Condensed Consolidated Balance Sheets as of September 30, 2024 and March 31, 2024 on p. 5, Condensed Consolidated Statements of Stockholders’ Deficit starting on p. 6, and Note 11, Stockholders’ Deficit, on p. 28. These pages are outside the supplied fragment. The company-level metric should use the balance-sheet amount attributable to McKesson shareholders and exclude noncontrolling interests. No equity amount, applicable unit or scale, or explicit fiscal period label is shown for the target metric."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2ada02c24251ad375db85e2ea2949783e7b854523e57f655c39f0e4191ebbe20",
+  "seconds": 12.41,
+  "usage": {
+    "input_tokens": 22453,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 125,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "date": "July 2011",
+        "category": "Honor",
+        "description": "Distinction (Merit: 72%) in MSc Corporate Finance",
+        "organization": "Riverside School of Business"
+      },
+      {
+        "date": "June 2010",
+        "category": "Honor",
+        "description": "First Class Honours (GPA: 3.9/4.0) in BSc Economics and Accounting",
+        "organization": "Harborview University"
+      }
+    ]
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "figure": 1,
+      "description": "Pingpong scheduling for two warpgroups, where one warpgroup runs softmax while the other runs GEMMs. Matching colors indicate the same iteration."
+    },
+    {
+      "figure": 2,
+      "description": "Two-stage WGMMA–softmax pipelining."
+    }
+  ],
+  "completed_calls": 9,
+  "max_input_units": 10000,
+  "usage": {
+    "input_tokens": 216971,
+    "cached_input_tokens": 166528,
+    "output_tokens": 468
+  }
+}

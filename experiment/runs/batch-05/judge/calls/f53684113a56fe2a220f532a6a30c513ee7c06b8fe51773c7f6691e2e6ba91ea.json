@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f53684113a56fe2a220f532a6a30c513ee7c06b8fe51773c7f6691e2e6ba91ea",
+  "seconds": 12.12,
+  "usage": {
+    "input_tokens": 21176,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The predicted phone number \"987123456\" exactly matches the sole gold item. There are no unmatched gold items or spurious predictions.",
+    "matched_items": [
+      "987123456"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

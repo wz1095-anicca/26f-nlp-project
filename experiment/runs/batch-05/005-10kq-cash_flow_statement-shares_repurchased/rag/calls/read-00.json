@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e5a7f34494f839237c3728de9cd8f2d08974fa0c0ef6cf11149b8402a74d2b54",
+  "seconds": 3.18,
+  "usage": {
+    "input_tokens": 22588,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "common shares repurchased and retired",
+    "notes": ""
+  },
+  "tool_actions": []
+}

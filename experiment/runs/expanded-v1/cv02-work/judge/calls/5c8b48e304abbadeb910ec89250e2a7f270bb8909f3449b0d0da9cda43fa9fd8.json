@@ -1,0 +1,58 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "50919156deaccf8112475ac7017a651ace0a0e05e7dbbf16941f481f1a1c075d",
+  "seconds": 15.66,
+  "usage": {
+    "input_tokens": 25283,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 674,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "No field-specific metric or tolerance is assigned, so the evaluation uses exact equality for the values in the five gold fields. Each of the seven closest predictions omits the school, laboratory, or institute from the employer field. Where the unit appears in description, it does not satisfy the employer field. Six of these predictions agree on jobTitle, startDate, endDate, and isCurrent. The 2011–2015 KAIST prediction also changes the title from Associate Professor to Assistant Professor. The other 18 predictions have no corresponding gold entry.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "KAIST, School of Mechanical Engineering — Professor, 2020–present",
+      "KAIST, School of Mechanical Engineering — Associate Professor, 2015–2020",
+      "KAIST, School of Mechanical Engineering — Associate Professor, 2011–2015",
+      "Massachusetts Institute of Technology, Computer Science and Artificial Intelligence Laboratory (CSAIL) — Postdoctoral Research Associate, 2009–2011",
+      "Stanford University, CHARM Lab — Visiting Professor, Summer 2019",
+      "ETH Zurich, Multi-Scale Robotics Lab — Visiting Researcher, 2017",
+      "Carnegie Mellon University, Robotics Institute — Visiting Scholar, 2014"
+    ],
+    "spurious_pred_items": [
+      "KAIST — Professor, 2020–present",
+      "KAIST — Associate Professor, 2015–2020",
+      "KAIST — Assistant Professor, 2011–2015",
+      "Massachusetts Institute of Technology — Postdoctoral Research Associate, 2009–2011",
+      "Stanford University — Visiting Professor, Summer 2019",
+      "ETH Zurich — Visiting Researcher, 2017",
+      "Carnegie Mellon University — Visiting Scholar, 2014",
+      "Center for Intelligent Soft Robotics — Director of Center",
+      "KAIST — Robotics Teaching",
+      "IEEE International Conference on Robotics and Automation (ICRA) — Tutorial Organizer",
+      "International Summer School on Soft Robotics — Instructor",
+      "IEEE Transactions on Robotics — Associate Editor",
+      "Soft Robotics — Associate Editor",
+      "International Journal of Robotics Research — Editorial Board Member",
+      "IEEE Robotics & Automation Magazine — Guest Editor",
+      "IEEE International Conference on Soft Robotics (RoboSoft) — Program Chair",
+      "IEEE International Conference on Robotics and Automation (ICRA) — Area Chair",
+      "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) — Area Chair",
+      "Robotics: Science and Systems (RSS) — Workshop Co-organizer",
+      "Korean Robotics Society — General Chair",
+      "Korean Robotics Society — Vice President",
+      "IEEE Robotics and Automation Society — Member, Technical Committee on Soft Robotics",
+      "IEEE Robotics and Automation Society — Member, Technical Committee on Human-Robot Interaction",
+      "SoftRobot Inc. — Co-founder and Technical Advisor",
+      "Multiple robotics companies in Korea and internationally — Consultant"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 7,
+      "spurious_pred": 25
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d5a8125bd7edc24d8bcadea62d6738445876a460f0bcf0dc7643c00a97cb4273",
+  "seconds": 4.22,
+  "usage": {
+    "input_tokens": 22900,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 94,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Responsible Officer\" means \"authorized\" officer Borrower execute",
+    "notes": "PDF p. 45, §3.01(b)(i)–(iii): board or committee resolutions authorize execution and delivery of the Agreement and related documents. The Secretary or Assistant Secretary certifies the executing officer’s name and signature. A Responsible Officer certifies specified closing conditions. The clause gives no title for the executing officer."
+  },
+  "tool_actions": []
+}

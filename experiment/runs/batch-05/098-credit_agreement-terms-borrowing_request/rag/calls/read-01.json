@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cc4b9342d4809ede5b2362f7fd6dc0207859b01472ddea723beaa782c24b960a",
+  "seconds": 12.58,
+  "usage": {
+    "input_tokens": 24363,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "85357",
+    "notes": "PDF p. 26 §2.02(a): Borrower gives notice to Designated Agent by 11 a.m. NYC time, same Business Day for Base Rate, third Business Day before for EURIBOR, TIBOR and Term SOFR, fifth RFR Business Day before for SONIA and, if applicable under §2.08, Daily Simple SOFR. Text resumes at offset 85451 with 'in writing, in substantially the form of Exhibit A'; inspect intervening text for submission method."
+  },
+  "tool_actions": []
+}

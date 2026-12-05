@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0fb6dd170145c408f56e5b13f5583570b07d2fe43e152b49382d149f64bb9e56",
+  "seconds": 11.46,
+  "usage": {
+    "input_tokens": 20482,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.7,
+    "reasoning": "The prediction correctly captures the exclusive permitted purposes for Revolving Loan proceeds, including financing Acquisitions. It omits the requirement that Letters of Credit be issued only to support those same purposes and adds a specific ABR reimbursement provision and US$1,000,000 threshold that the reference does not establish."
+  },
+  "tool_actions": []
+}

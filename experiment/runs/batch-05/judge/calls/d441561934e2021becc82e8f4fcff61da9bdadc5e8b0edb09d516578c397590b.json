@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d441561934e2021becc82e8f4fcff61da9bdadc5e8b0edb09d516578c397590b",
+  "seconds": 14.59,
+  "usage": {
+    "input_tokens": 23667,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 164,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold item has exactly one predicted counterpart with identical values in all seven fields. The array is evaluated without regard to order, so all four items match.",
+    "matched_items": [
+      "FY2025 Q2 — 12,354 million USD",
+      "FY2025 H1 — 23,943 million USD",
+      "FY2024 Q2 — 13,388 million USD",
+      "FY2024 H1 — 26,327 million USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

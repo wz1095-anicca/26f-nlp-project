@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a4fa558f14dfaae04c4ea877cd6a3a39e41320a90758e642bf63002abc8ee0ea",
+  "seconds": 6.23,
+  "usage": {
+    "input_tokens": 24024,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 190,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report McKesson’s consolidated short-term debt balance. PDF p. 51 (printed p. 50) reports that commercial paper borrowings and repayments were each $6.9 billion for the six months ended September 30, 2024 (FY2025 H1) and each $2.0 billion for the six months ended September 30, 2023 (FY2024 H1). These cash flows do not establish the period-end balance. The same page reports that McKesson repurchased $271 million of the $918 million principal of notes due March 15, 2024, in June 2023 and deposited U.S. government obligations with the trustee to fund payment of the remaining $647 million principal and interest. The fragment does not establish how the remaining notes were reflected on the September 30, 2023 balance sheet."
+  },
+  "tool_actions": []
+}

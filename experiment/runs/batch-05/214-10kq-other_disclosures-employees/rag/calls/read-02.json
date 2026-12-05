@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca8a5c1b21e5ccd67b0ff5df119cd0833fed74e5a0f4a5c419728d8ec72c4f80",
+  "seconds": 3.64,
+  "usage": {
+    "input_tokens": 24307,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 55,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "headcount workforce total number of employees full-time part-time employed",
+    "notes": "PDF pp. 7–8 and 14 disclose employee share issuances and stock compensation. The prior search did not establish headcount."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "93abee09824670ef7febd53165bb20a23cfcb00d0ceb69b135cb437585363a4e",
+  "seconds": 11.54,
+  "usage": {
+    "input_tokens": 24029,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 73,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "17",
+    "notes": "PDF pp. 21 and 23 require full term principal and accrued interest at term maturity. PDF p. 20 permits conversion at revolving maturity and conditional extensions. Definitions are alphabetical and end by p. 18. Check p. 17 for Term Loan Maturity Date."
+  },
+  "tool_actions": []
+}

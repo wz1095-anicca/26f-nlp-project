@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bda6e25cc7ba039ee521165a248ec72c642ce08b002f6cb5480ef146ca36327f",
+  "seconds": 4.17,
+  "usage": {
+    "input_tokens": 24387,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 31–32 contain derivative gains and losses, fair values, and netting and collateral disclosures. Neither page reports an options-specific notional value. The partial table on p. 30 has no visible metric label identifying its figures as options notional values."
+  },
+  "tool_actions": []
+}

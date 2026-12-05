@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8a6ba46aadb92bbe4345dcdcad881a22e7b578c52de359f47aa9aad133c2c3eb",
+  "seconds": 13.51,
+  "usage": {
+    "input_tokens": 23979,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 205,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 37–39 contain no reported operating income (EBIT) values or guidance. PDF p. 38, Note 16, reports Western Digital’s consolidated MRT litigation expense of USD 291 million for FY2024 (year ended June 28, 2024). For the three and six months ended December 27, 2024 (FY2025 Q2 and H1, respectively), MRT-related operating expense was USD 0 million and USD 3 million, and license amortization in cost of revenue was USD 10 million and USD 19 million. These figures are expense components and are insufficient to derive EBIT. Post-judgment interest of USD 4 million and USD 6 million, respectively, was recorded in Other income (expense), net. The SPEX verdict and judgment had no accrued liability as of December 27, 2024. PDF p. 39 identifies HDD and Flash products without reporting segment operating income."
+  },
+  "tool_actions": []
+}

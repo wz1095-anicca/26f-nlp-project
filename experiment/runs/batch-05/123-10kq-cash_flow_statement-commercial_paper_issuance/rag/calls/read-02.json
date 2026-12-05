@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7fb87cd8eb886bb6ef43a99a3b942dedad78f66822c8ee8073a83c8178ad8a96",
+  "seconds": 3.64,
+  "usage": {
+    "input_tokens": 23201,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 71,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "commercial paper issuance proceeds issued commercial paper",
+    "notes": "PDF p. 8 reports FY2025 H1 and FY2024 H1 aggregate debt proceeds of 4,933 and 4,655 million, respectively, with no separate commercial paper line. Check the debt notes for issuance amounts."
+  },
+  "tool_actions": []
+}

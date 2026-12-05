@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "61f3d122bfc176dfc42a4cce08932d73315ea525ce455a9194579486b01fefb6",
+  "seconds": 10.23,
+  "usage": {
+    "input_tokens": 22586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 36,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"commercial paper\" \"issuance\" \"outstanding\"",
+    "notes": "Locate reported commercial paper amounts and reporting periods."
+  },
+  "tool_actions": []
+}

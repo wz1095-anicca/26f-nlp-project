@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ab02ea35cd2c035b6618fde7a323f9bb2960e5a38ad98fd5df9a18aa494ba95e",
+  "seconds": 6.75,
+  "usage": {
+    "input_tokens": 24331,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 226,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 27, consolidated Total Revenues table. The reported YoY Growth row gives company-level actuals of 8% for the three months ended December 31, 2024, 6% for the three months ended December 31, 2023, 8% for the six months ended December 31, 2024, and 7% for the six months ended December 31, 2023. Use comparison_type Yoy for all four, unit %, scale null, segment_type company, and segment_name NA. The fragment does not establish the fiscal calendar. If a June fiscal year-end is confirmed elsewhere, the corresponding periods are FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1. The separate Organic Constant Currency row gives 8%, 6%, 7%, and 6% in the same order. Use the reported row for the requested metric because the schema has no field for the adjusted basis. No guidance or segment revenue growth appears in this fragment."
+  },
+  "tool_actions": []
+}

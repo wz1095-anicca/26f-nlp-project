@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f8aa93cf82c8af33a3cfef7692e0e5b171fdb84765533318933f44321315edee",
+  "seconds": 17.67,
+  "usage": {
+    "input_tokens": 24199,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 391,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The supplied excerpts do not report Cisco Systems, Inc.’s consolidated total current assets or provide enough line items to calculate them. The balance-sheet dates to look for are January 25, 2025 (FY2025 Q2) and July 27, 2024 (FY2024). January 27, 2024 is the FY2024 Q2 operating comparison date (PDF pp. 37, 39–41, 52). Actual consolidated figures in USD millions (scale 1000000), in FY2025 Q2 / FY2024 order: cash and cash equivalents 8,556 / 7,508 (p. 54), net accounts receivable 5,669 / 6,685 (p. 55), and inventories 2,927 / 3,373 (pp. 41, 56). FY2023 inventories were 3,644 at July 29, 2023 (p. 56). The cash and investments subtotal of 16,853 / 17,854 includes available-for-sale debt investments of 7,958 / 9,865 and marketable equity securities of 339 / 481 without a current/noncurrent split (pp. 41, 54, 60). Inventory deposits and prepayments of 1,003 / 973 (FY2023: 1,109) and net financing receivables of 6,314 / 6,714 also lack that split (p. 56). Page 60 rounds financing receivables to USD 6.3 / 6.7 billion. Exclude investment gains and losses (pp. 36, 53), inventory provisions and purchase commitment amounts (pp. 42–43, 56), and the ‘Current’ deferred revenue row and short-term performance obligations (p. 58)."
+  },
+  "tool_actions": []
+}

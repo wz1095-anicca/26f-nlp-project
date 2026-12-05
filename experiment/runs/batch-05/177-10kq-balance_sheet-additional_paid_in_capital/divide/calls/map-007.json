@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "763b358cc0fc5ded882ace30ddd1968cea4e00689d62bfde40e41975f1cde070",
+  "seconds": 4.9,
+  "usage": {
+    "input_tokens": 24252,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 135,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 20, Note 15 (Stockholders’ Equity), reports company-level actual additional paid-in capital in the column labeled “Capital in Excess of Par Value”: $2,528.6 at September 30, 2024 and $2,619.6 at December 31, 2024. The quarter’s increase consists of $70.2 in stock-based compensation expense and $20.8 in issuances relating to stock compensation plans. The table excerpt shows dollar signs but omits a scale declaration and does not explicitly identify the currency code or fiscal quarter labels. The fragment ends before any further comparative balances."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "999344d6d6ba81b62df5fc183f820cd562476e799d2ab5a16c604633656f35fb",
+  "seconds": 14.47,
+  "usage": {
+    "input_tokens": 24143,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 241,
+    "reasoning_output_tokens": 27
+  },
+  "values": {
+    "notes": "PDF p. 39 reports Cisco’s consolidated actual operating income as a percentage of revenue: FY2025 Q2 (three months ended January 25, 2025) 22.3%; FY2024 Q2 (three months ended January 27, 2024) 24.2%; FY2025 H1 (six months ended January 25, 2025) 19.7%; FY2024 H1 (six months ended January 27, 2024) 26.8%. Corresponding revenue was $13,991 million, $12,791 million, $27,832 million, and $27,459 million. The fragment does not report exact operating income amounts, and the rounded percentages cannot establish them. PDF pp. 40–41 confirm year-over-year operating margin declines of 1.9 percentage points for Q2 and 7.1 percentage points for H1. No segment operating income or operating income guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

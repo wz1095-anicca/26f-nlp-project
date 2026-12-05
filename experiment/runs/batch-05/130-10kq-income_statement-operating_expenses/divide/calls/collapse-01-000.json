@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8898b035538a120166548bd50b3da952309a8fc543942de4ecfc30d1bc2c15d6",
+  "seconds": 7.17,
+  "usage": {
+    "input_tokens": 24073,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 250,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s Form 10-Q directly reports actual consolidated Total operating expenses on PDF p. 7 in the unaudited Condensed Consolidated Statements of Operations. All four values are in USD millions (scale 1000000), with segment_type company and segment_name NA. In statement column order: FY2025 Q2 (three months ended Dec. 27, 2024) 664; FY2024 Q2 (three months ended Dec. 29, 2023) 702; FY2025 H1 (six months ended Dec. 27, 2024) 1473; FY2024 H1 (six months ended Dec. 29, 2023) 1397. Fiscal labels follow from the period lengths and fiscal year-end dates on PDF pp. 4 and 12. PDF pp. 20–21 explicitly identify Dec. 27, 2024 as the end of FY2025 Q2. The overlapping fragment that starts partway through PDF p. 7 omits the expense row but does not conflict with it. No segment operating expense totals, guidance, or conflicting values appear in the supplied evidence."
+  },
+  "tool_actions": []
+}

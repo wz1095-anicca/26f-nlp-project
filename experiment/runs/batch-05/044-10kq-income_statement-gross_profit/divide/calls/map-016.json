@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "323da2cd19d9a0efed18370e273ada134cd99a1385732f5928ab6c27eba527bd",
+  "seconds": 15.01,
+  "usage": {
+    "input_tokens": 24146,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 264,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 gives Cisco's consolidated actual revenue in $ millions and rounded gross margin percentages. Period | revenue | gross margin | approximate gross profit in $ millions (revenue × gross margin): FY2025 Q2 | 13,991 | 65.1% | 9,108 (ended Jan. 25, 2025); FY2024 Q2 | 12,791 | 64.2% | 8,212 (ended Jan. 27, 2024); FY2025 H1 | 27,832 | 65.5% | 18,230 (ended Jan. 25, 2025); FY2024 H1 | 27,459 | 64.7% | 17,766 (ended Jan. 27, 2024). The fragment does not report gross profit or cost of goods sold directly. Use the estimates only as partial evidence and prefer exact reported amounts if available elsewhere. PDF p. 40 confirms the quarter labels and a 0.9 percentage-point increase in consolidated gross margin. PDF p. 41 confirms the six-month comparison and a 0.8 percentage-point increase. No segment gross profit amounts or guidance appear in this fragment."
+  },
+  "tool_actions": []
+}

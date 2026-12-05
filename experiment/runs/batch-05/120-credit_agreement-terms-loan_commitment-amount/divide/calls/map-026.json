@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "823b3aa1ae5b166dc04f4524880c741d33403c522fa2b5d1a594c5bc60e649fd",
+  "seconds": 12.3,
+  "usage": {
+    "input_tokens": 23897,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment cannot be determined from this fragment. PDF page 62, Section 8.07(a), specifies a $5,000,000 minimum for individual lender assignments, subject to exceptions, with $500,000 increments above that amount. PDF page 63, Section 8.07(c), states that the Register records each lender’s Commitment and outstanding Advances separately, but provides no balances or aggregate total."
+  },
+  "tool_actions": []
+}

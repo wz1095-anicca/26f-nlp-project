@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4c4199689a804ac86b13131d191da1317d4dfd21245600deb5769c755b473bfc",
+  "seconds": 4.2,
+  "usage": {
+    "input_tokens": 26072,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The full paper title is absent from PDF pages 22–25. The text discusses dimensionality reduction. Visible section headings are “3.2 Principal Tensor Analysis and Non-negative Tensor Factorization” (p. 23), “3.3 Generalized SVD” (p. 24), and “3.4 Sparse representations and overcomplete dictionaries” (p. 24, continuing on p. 25)."
+  },
+  "tool_actions": []
+}

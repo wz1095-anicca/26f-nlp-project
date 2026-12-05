@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5e2b4a811b062b5b7b862853e282c7fc1a988c84acbabeb9bf9385d670cb5bfc",
+  "seconds": 16.9,
+  "usage": {
+    "input_tokens": 24511,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 337,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 29 reports actual consolidated EBIT. In column order (three months ended December 31, 2024 and 2023, then six months ended December 31, 2024 and 2023), the values are 1,261.3, 1,143.8, 2,497.5, and 2,236.6. The separate Adjusted EBIT row reports 1,272.0, 1,147.1, 2,504.5, and 2,240.4 in the same order. Use the unadjusted EBIT row for the requested metric. PDF p. 31 labels the identical consolidated figures Earnings before Income Taxes and gives the following breakdown in the same order: Employer Services 1,183.0, 1,061.9, 2,347.3, 2,070.4; PEO Services 251.7, 255.0, 477.3, 477.9; Other −173.4, −173.1, −327.1, −311.7. Employer Services and PEO Services are reportable business segments. Other reconciles the segment figures to the consolidated total, and its status as a reportable segment is unconfirmed. The fragment shows a $ symbol but does not explicitly identify the currency code, monetary scale, or fiscal-year labels. If the fiscal year ends June 30, the four columns map to FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "73246662954c8ddd70c9c9e1f5c8a28ed02806d704dd5aace275fe278f3b9508",
+  "seconds": 3.8,
+  "usage": {
+    "input_tokens": 22607,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 shows arXiv:2407.08608v2 for “FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision.” The base identifier is arXiv:2407.08608, and the displayed version is v2. No DOI appears in the supplied fragment."
+  },
+  "tool_actions": []
+}

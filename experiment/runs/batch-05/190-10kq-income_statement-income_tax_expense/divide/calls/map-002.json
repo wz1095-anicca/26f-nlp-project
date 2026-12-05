@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cad12a676a5c353053cc3a3e068c06b53ebf3cf504d220cc51090f5914beb02b",
+  "seconds": 12.23,
+  "usage": {
+    "input_tokens": 23999,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report McKesson’s consolidated provision for income taxes. PDF p. 8 shows (145) and (76) on the cash flow statement’s “Taxes” line under changes in assets and liabilities. Those amounts are working-capital adjustments. PDF p. 9 establishes that the three and six months ended September 30, 2024 correspond to FY2025 Q2 and FY2025 H1, and the comparable 2023 periods correspond to FY2024 Q2 and FY2024 H1. PDF p. 10 discusses ASU 2023-09 income tax disclosure requirements without reporting a provision amount."
+  },
+  "tool_actions": []
+}

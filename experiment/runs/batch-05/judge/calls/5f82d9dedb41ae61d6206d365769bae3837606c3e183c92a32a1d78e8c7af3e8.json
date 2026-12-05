@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5f82d9dedb41ae61d6206d365769bae3837606c3e183c92a32a1d78e8c7af3e8",
+  "seconds": 11.6,
+  "usage": {
+    "input_tokens": 22096,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction preserves all permitted uses and their conditions. The schema supplies the context that these are uses of borrowed funds, so omitting the introductory reference to Credit Extensions does not change the meaning."
+  },
+  "tool_actions": []
+}

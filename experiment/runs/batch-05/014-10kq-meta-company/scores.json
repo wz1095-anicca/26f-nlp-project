@@ -1,0 +1,71 @@
+{
+  "case": "014-10kq-meta-company",
+  "judge": "gpt-6.2-sol",
+  "field": "meta.company",
+  "gold_present": true,
+  "gold": "Thor Industries",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.company",
+      "normalized_path": "company",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Thor Industries",
+      "extracted_value": "THOR INDUSTRIES, INC.",
+      "reasoning": "Both names identify the same reporting entity. Capitalization, punctuation, and the corporate suffix “Inc.” do not change the entity’s identity.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "2277bdf85aa96bbeee358a9713a41dfcde25d47d7da2726edd4c7e8829f1151c"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.company",
+      "normalized_path": "company",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Thor Industries",
+      "extracted_value": "THOR INDUSTRIES, INC.",
+      "reasoning": "Both names identify the same reporting entity. Capitalization, punctuation, and the corporate suffix “Inc.” do not change the entity’s identity.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "2277bdf85aa96bbeee358a9713a41dfcde25d47d7da2726edd4c7e8829f1151c"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.company",
+      "normalized_path": "company",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Thor Industries",
+      "extracted_value": "THOR INDUSTRIES, INC.",
+      "reasoning": "Both names identify the same reporting entity. Capitalization, punctuation, and the corporate suffix “Inc.” do not change the entity’s identity.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "2277bdf85aa96bbeee358a9713a41dfcde25d47d7da2726edd4c7e8829f1151c"
+      ]
+    }
+  }
+}

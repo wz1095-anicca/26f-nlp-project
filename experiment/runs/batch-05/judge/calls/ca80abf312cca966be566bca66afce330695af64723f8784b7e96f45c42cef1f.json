@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca80abf312cca966be566bca66afce330695af64723f8784b7e96f45c42cef1f",
+  "seconds": 7.13,
+  "usage": {
+    "input_tokens": 23760,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 245,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each prediction has a clear counterpart with the same employer, job title, and current-employment status. Whitestone also preserves the null end date. The descriptions preserve the substantive details but change punctuation. Every pair differs in at least one date field: the predictions give only a month and year, while the gold values specify exact UTC timestamps. The schema supplies no field-level rule allowing month-level date equivalence or punctuation normalization. Each prediction also includes a null category field absent from the gold items. The date differences alone leave all three pairs unmatched.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Whitestone & Associates LLP — Partner",
+      "Silverbridge Legal Group — Senior Associate",
+      "Crestview & Partners — Associate Attorney"
+    ],
+    "spurious_pred_items": [
+      "Whitestone & Associates LLP — Partner",
+      "Silverbridge Legal Group — Senior Associate",
+      "Crestview & Partners — Associate Attorney"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,403 @@
+{
+  "case": "005-10kq-cash_flow_statement-shares_repurchased",
+  "judge": "gpt-6.2-sol",
+  "field": "cash_flow_statement.shares_repurchased",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "NA",
+      "scale": null,
+      "value": null
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "NA",
+      "scale": null,
+      "value": null
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "NA",
+      "scale": null,
+      "value": null
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "NA",
+      "scale": null,
+      "value": null
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.shares_repurchased",
+      "normalized_path": "shares_repurchased",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 21
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 25
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 61
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 48
+        },
+        {
+          "data_period": "FY2025 Q1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 40
+        },
+        {
+          "data_period": "FY2024 Q4",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 43
+        },
+        {
+          "data_period": "FY2024 Q3",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 26
+        },
+        {
+          "data_period": "FY2024 Q1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 23
+        }
+      ],
+      "reasoning": "The predictions for FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1 agree with the gold entries on data_period, metric_type, segment_type, and segment_name. Each pair fails on unit, scale, and value. T...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2",
+          "FY2024 Q2",
+          "FY2025 H1",
+          "FY2024 H1"
+        ],
+        "spurious_pred_items": [
+          "FY2025 Q2",
+          "FY2024 Q2",
+          "FY2025 H1",
+          "FY2024 H1",
+          "FY2025 Q1",
+          "FY2024 Q4",
+          "FY2024 Q3",
+          "FY2024 Q1"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "facbabd0bcc0022b1a6feddc7cdb724edae7f6c7e73f663d997b4c55a03eff71"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.shares_repurchased",
+      "normalized_path": "shares_repurchased",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 21,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 40,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 61,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q4",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 43,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q3",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 26,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 25,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1000000,
+          "value": 48,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "The four shared periods agree on data_period, metric_type, segment_type, and segment_name. Each fails on unit, scale, and value. The gold entries specify unit \"NA\" and null for both scale and value, w...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2",
+          "FY2024 Q2",
+          "FY2025 H1",
+          "FY2024 H1"
+        ],
+        "spurious_pred_items": [
+          "FY2025 Q2 (21 million shares)",
+          "FY2025 Q1 (40 million shares)",
+          "FY2025 H1 (61 million shares)",
+          "FY2024 Q4 (43 million shares)",
+          "FY2024 Q3 (26 million shares)",
+          "FY2024 Q2 (25 million shares)",
+          "FY2024 H1 (48 million shares)"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "8e6b5af01ad2d1c859d73c127675b8c2a6f2e7cbfbb46728d368d954f02c4e11"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.shares_repurchased",
+      "normalized_path": "shares_repurchased",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        }
+      ],
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

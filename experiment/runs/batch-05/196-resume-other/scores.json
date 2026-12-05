@@ -1,0 +1,186 @@
+{
+  "case": "196-resume-other",
+  "judge": "gpt-6.2-sol",
+  "field": "other",
+  "gold_present": true,
+  "gold": [
+    {
+      "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.other",
+      "normalized_path": "other",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+        }
+      ],
+      "extracted_value": [
+        {
+          "sectionTitle": "RESEARCH & PUBLICATIONS",
+          "content": "Principal Investigator for a government-funded study on novel antiplatelet therapy (2020–2024). Author of 42 peer-reviewed publications in major cardiology journals. H-index: 28. Selected publications: Rodriguez A, et al., “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and Rodriguez A, et al., “Novel Biomarkers in Heart Failure,” Cardiovascular Medicine (2021)."
+        }
+      ],
+      "reasoning": "The prediction preserves the principal investigator role, study topic and dates, publication count, and H-index. Its content also adds two specific publication citations absent from the gold reference...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "sectionTitle": "RESEARCH & PUBLICATIONS",
+            "content": "Principal Investigator for a government-funded study on novel antiplatelet therapy (2020–2024). Author of 42 peer-reviewed publications in major cardiology journals. H-index: 28. Selected publications: Rodriguez A, et al., “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and Rodriguez A, et al., “Novel Biomarkers in Heart Failure,” Cardiovascular Medicine (2021)."
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "d8f0a462f41811dc3c9db7335dbd23684bf539ddfe7d02ec4fbf61b05ca009fb"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.other",
+      "normalized_path": "other",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+        }
+      ],
+      "extracted_value": [
+        {
+          "sectionTitle": "RESEARCH & PUBLICATIONS",
+          "content": "Principal investigator on a government-funded study of novel antiplatelet therapy (2020–2024). Author of 42 peer-reviewed publications in major cardiology journals. H-index: 28. Selected publications by Rodriguez A, et al.: “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and “Novel Biomarkers in Heart Failure,” Cardiovascular Medicine (2021)."
+        }
+      ],
+      "reasoning": "The prediction preserves the principal investigator role, the study topic and dates, the count of 42 peer-reviewed publications, and the H-index of 28. It also adds two specific publication citations ...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "sectionTitle": "RESEARCH & PUBLICATIONS",
+            "content": "Principal investigator on a government-funded study of novel antiplatelet therapy (2020–2024). Author of 42 peer-reviewed publications in major cardiology journals. H-index: 28. Selected publications by Rodriguez A, et al.: “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and “Novel Biomarkers in Heart Failure,” Cardiovascular Medicine (2021)."
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f0c91c8f6612f99e4e24cd394228c7aa9d6d2a914f9c91887b57d4b65ef834c4"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.other",
+      "normalized_path": "other",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+        }
+      ],
+      "extracted_value": [
+        {
+          "sectionTitle": "BOARD CERTIFICATIONS",
+          "content": "National Board of Internal Medicine — Cardiology (2011) and Interventional Cardiology (2014). Advanced Cardiac Life Support (ACLS)."
+        },
+        {
+          "sectionTitle": "RESEARCH & PUBLICATIONS",
+          "content": "Principal Investigator of a government-funded study on novel antiplatelet therapy (2020–2024). 42 peer-reviewed publications and an H-index of 28. Selected publications by Rodriguez A, et al. include “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and “Novel Biomarkers in Heart Failure,” [garbled text] Cardiovascular Medicine (2021)."
+        },
+        {
+          "sectionTitle": "LANGUAGES",
+          "content": "English (Native), Spanish (Native), and Portuguese (Professional working proficiency)."
+        },
+        {
+          "sectionTitle": "SKILLS",
+          "content": "Legal research and analysis, contract negotiation and drafting, risk assessment and management, client relationship development, and team leadership and mentoring."
+        }
+      ],
+      "reasoning": "The Research & Publications entry captures the principal investigator role, study topic and dates, publication count, and H-index. Its content omits the claim that the 42 publications appeared in majo...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "sectionTitle": "BOARD CERTIFICATIONS",
+            "content": "National Board of Internal Medicine — Cardiology (2011) and Interventional Cardiology (2014). Advanced Cardiac Life Support (ACLS)."
+          },
+          {
+            "sectionTitle": "RESEARCH & PUBLICATIONS",
+            "content": "Principal Investigator of a government-funded study on novel antiplatelet therapy (2020–2024). 42 peer-reviewed publications and an H-index of 28. Selected publications by Rodriguez A, et al. include “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and “Novel Biomarkers in Heart Failure,” [garbled text] Cardiovascular Medicine (2021)."
+          },
+          {
+            "sectionTitle": "LANGUAGES",
+            "content": "English (Native), Spanish (Native), and Portuguese (Professional working proficiency)."
+          },
+          {
+            "sectionTitle": "SKILLS",
+            "content": "Legal research and analysis, contract negotiation and drafting, risk assessment and management, client relationship development, and team leadership and mentoring."
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "ca9f31fa7c8ecc284d5ebe7a583e7ac430d246a5f6abdd3aec716d477b83a4d8"
+      ]
+    }
+  }
+}

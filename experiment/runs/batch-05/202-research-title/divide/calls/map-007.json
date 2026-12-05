@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "395b98393ec174910f5745801188ca9609f4ed69b01bc4c53df7c1fcc1b4f277",
+  "seconds": 4.95,
+  "usage": {
+    "input_tokens": 21299,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The full paper title does not appear on PDF pages 20–22. On page 22, Figure 9 labels a benchmark series “FlashAttention-3,” a possible title fragment. The figure caption is “Attention forward speed (FP8) on H100 GPU.” Page 21 separately lists FlashAttention 2.5.8 among the benchmark libraries."
+  },
+  "tool_actions": []
+}

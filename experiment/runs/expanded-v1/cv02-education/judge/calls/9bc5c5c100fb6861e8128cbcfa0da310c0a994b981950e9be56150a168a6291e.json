@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "84d19213d1cb7e51a412a9d1de4f7683d51306ae257571cbb419f2f426e2096f",
+  "seconds": 9.34,
+  "usage": {
+    "input_tokens": 21766,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 356,
+    "reasoning_output_tokens": 38
+  },
+  "values": {
+    "reasoning": "The schema assigns no field-level metrics or text normalization rules, so I used exact equality for the years and case-sensitive equality for the strings. Each prediction agrees with its corresponding gold item on institution, qualification title, start year, and end year. All three descriptions differ. The MIT entry changes punctuation and adds the Samsung Scholarship. The master's entry adds a final period. The bachelor's entry rephrases the graduation honors and adds the Korean Government Presidential Science Scholarship. Under exact string comparison, each description difference makes the entire pair a mismatch.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "MIT PhD in Mechanical Engineering (2005–2009)",
+      "Seoul National University Master of Science in Mechanical Engineering (2003–2005)",
+      "Seoul National University Bachelor of Science in Mechanical Engineering (1999–2003)"
+    ],
+    "spurious_pred_items": [
+      "MIT PhD in Mechanical Engineering (2005–2009), with the added Samsung Scholarship",
+      "Seoul National University Master of Science in Mechanical Engineering (2003–2005), with an added final period in the description",
+      "Seoul National University Bachelor of Science in Mechanical Engineering (1999–2003), with rephrased honors and the added Korean Government Presidential Science Scholarship"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

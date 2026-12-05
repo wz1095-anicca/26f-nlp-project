@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cfa5395cdc5bf93e4b1cf5e75a6afbf3938444d936e1034fbcd8d023d6828bf5",
+  "seconds": 17.1,
+  "usage": {
+    "input_tokens": 24353,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 354,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 30 (printed p. 28) reports actual revenues in USD millions (scale 1000000). Values below are in order FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1, corresponding to the three and six months ended November 30, 2024 and 2023. PDF p. 29 confirms the fiscal period mapping. Company (TOTAL NIKE, INC. REVENUES, segment_name NA): 12,354 / 13,388 / 23,943 / 26,327. Geographic segments: North America 5,179 / 5,625 / 10,005 / 11,048; Europe, Middle East & Africa 3,303 / 3,567 / 6,446 / 7,177; Greater China 1,711 / 1,863 / 3,377 / 3,598; Asia Pacific & Latin America 1,744 / 1,805 / 3,206 / 3,377. Other revenue rows: Global Brand Divisions 13 / 12 / 27 / 25 (licensing and miscellaneous revenues outside geographic operating segments); TOTAL NIKE BRAND 11,950 / 12,872 / 23,061 / 25,225 (brand subtotal); Converse 429 / 519 / 930 / 1,107 (business segment); Corporate -25 / -3 / -48 / -5 (primarily centrally managed currency hedge gains and losses, so segment classification is uncertain). The non-GAAP currency-adjusted columns report percentage changes only. The fragment provides no revenue guidance."
+  },
+  "tool_actions": []
+}

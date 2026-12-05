@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8168b86d0125e16503d63d528ac3efe02d06fa64c5a89df796ebe4b0dd9ddc46",
+  "seconds": 12.65,
+  "usage": {
+    "input_tokens": 23920,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 16 defines the Term Loan Maturity Date as two years after the Revolving Loan Maturity Date and states that the Term Loan Borrowing occurs on the Revolving Loan Maturity Date. PDF page 18, Subparagraph 2.01(a), identifies the Revolving Loan Maturity Date as the end of revolving loan availability. The fragment gives no absolute Revolving Loan Maturity Date and contains no express final principal and interest repayment provision, so the absolute maturity date cannot be determined from these pages."
+  },
+  "tool_actions": []
+}

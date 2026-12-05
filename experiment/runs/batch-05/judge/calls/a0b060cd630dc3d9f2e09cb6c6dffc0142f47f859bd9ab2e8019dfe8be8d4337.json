@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a0b060cd630dc3d9f2e09cb6c6dffc0142f47f859bd9ab2e8019dfe8be8d4337",
+  "seconds": 3.9,
+  "usage": {
+    "input_tokens": 21989,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 59,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.9,
+    "reasoning": "The candidate’s full name matches exactly. The prediction adds the title “Dr.”, which the gold reference does not include and the schema treats as part of the value."
+  },
+  "tool_actions": []
+}

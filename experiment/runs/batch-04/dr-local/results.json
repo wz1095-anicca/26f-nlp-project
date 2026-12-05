@@ -1,0 +1,62 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 16,
+        "description": "Maps points into the lowest-dimensional space while preserving their original distances as closely as possible."
+      },
+      {
+        "figure": 17,
+        "description": "Compares geodesic distance along a manifold with Euclidean distance along the straight line joining the same two points."
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 134023,
+    "usage": {
+      "input_tokens": 77812,
+      "cached_input_tokens": 13696,
+      "output_tokens": 85
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 16,
+        "description": "Projects points into the lowest-dimensional space while preserving their original distances as closely as possible."
+      },
+      {
+        "figure": 17,
+        "description": "Compares geodesic distance along a manifold with Euclidean distance along the straight line between two points."
+      }
+    ],
+    "completed_calls": 3,
+    "max_input_units": 9707,
+    "usage": {
+      "input_tokens": 70915,
+      "cached_input_tokens": 57984,
+      "output_tokens": 185
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 16,
+        "description": "Projection into the lowest-dimensional space possible while preserving the original distances as closely as possible."
+      },
+      {
+        "figure": 17,
+        "description": "Comparison of geodesic distance along the manifold with Euclidean distance along the straight line between the same two points."
+      }
+    ],
+    "completed_calls": 16,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 405646,
+      "cached_input_tokens": 290560,
+      "output_tokens": 335
+    }
+  }
+}

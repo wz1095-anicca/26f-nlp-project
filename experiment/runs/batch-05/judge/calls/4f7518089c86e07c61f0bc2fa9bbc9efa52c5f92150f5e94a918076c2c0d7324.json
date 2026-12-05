@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4f7518089c86e07c61f0bc2fa9bbc9efa52c5f92150f5e94a918076c2c0d7324",
+  "seconds": 13.37,
+  "usage": {
+    "input_tokens": 23653,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 166,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold item has one predicted item with identical values in all seven fields. The diluted EPS values match exactly for all four periods, and the different array order does not affect the matches.",
+    "matched_items": [
+      "FY2025 Q2 — 1.87 USD",
+      "FY2025 H1 — 8.89 USD",
+      "FY2024 Q2 — 4.92 USD",
+      "FY2024 H1 — 11.95 USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2799a027fcd849dfc938fdce2e489b0de5b96c664e834b34adb00a9204fb03d3",
+  "seconds": 23.25,
+  "usage": {
+    "input_tokens": 24571,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 154,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6 (printed page 4), NIKE, Inc. Unaudited Condensed Consolidated Statements of Cash Flows, reports “Cash provided (used) by operations” of USD 1,443 million for the six months ended November 30, 2024 (FY2025 H1) and USD 2,751 million for the six months ended November 30, 2023 (FY2024 H1). The fiscal half-year labels are inferred from the corresponding May 31 opening balances on PDF pages 7–8. Both values are positive consolidated actuals (segment_type: company, segment_name: NA, unit: USD, scale: 1000000)."
+  },
+  "tool_actions": []
+}

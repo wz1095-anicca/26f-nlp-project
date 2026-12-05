@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "991f4f93438cd81d54011aff324934747bf768c567a10ea4de4c46beb9ee2412",
+  "seconds": 5.1,
+  "usage": {
+    "input_tokens": 21899,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "Inspect PDF page 1 for the full paper title."
+  },
+  "tool_actions": []
+}

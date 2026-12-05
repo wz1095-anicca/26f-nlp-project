@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b8dfea5257afb5e1b8ab14e9f360a6aba9562ec25483778f7f7df00926c754a3",
+  "seconds": 6.16,
+  "usage": {
+    "input_tokens": 22272,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 204,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate principal amount available across all facilities is undetermined from the supplied PDF pages. PDF pp. 63–65 refer to Lender Commitments, participants’ portions, principal amounts recorded in the Participant Register, and Advances without stating amounts. PDF p. 67 mentions facility commitments without a total. Section 8.20 (p. 69) terminates commitments under the Existing Credit Agreement upon effectiveness, and §§9.01–9.05 (pp. 69–71) give no commitment amount. Section 9.08(a)(i) (p. 72) names the 2022 and 2020 Credit Agreements without facility sizes. Its 10.0% figure is a guarantor release threshold tied to outstanding indebtedness. PDF pp. 73–102 identify The Walt Disney Company as Borrower under the 364-Day Credit Agreement and include lender signature pages. They provide no aggregate total or individual commitments to sum."
+  },
+  "tool_actions": []
+}

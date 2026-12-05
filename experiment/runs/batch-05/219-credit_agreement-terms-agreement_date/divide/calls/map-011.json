@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dbfdf0f6a0a2f9bc09ed0adfd22abc2056f6cc6a3778bc941924b927a0b9c27e",
+  "seconds": 4.43,
+  "usage": {
+    "input_tokens": 24032,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 58, § 2.17(a), refers to the defined term “Effective Date” but gives no calendar date. The 1/27/26, 3:27 PM timestamp in the page footers does not establish the agreement’s effective date. The date remains undetermined from the supplied fragment."
+  },
+  "tool_actions": []
+}

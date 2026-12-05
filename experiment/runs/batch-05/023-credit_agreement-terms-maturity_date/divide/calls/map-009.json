@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "03ace37270575235d80b0da5936e738316944837ac07e11386a0c0192bb53d9f",
+  "seconds": 12.88,
+  "usage": {
+    "input_tokens": 24064,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 43–46 show the title “The Boeing Company $2.5 Billion 364-Day Credit Agreement,” which suggests a 364-day tenor. The fragment gives neither a start date for calculating maturity nor an explicit maturity date. PDF p. 46 (§ 2.15) describes prepayment with accrued interest or conversion upon a lender-specific illegality trigger. PDF p. 47 (§ 2.16(a)) requires payment by 11:00 a.m. New York City time on the applicable due date but does not identify the final due date. The maturity date remains undetermined."
+  },
+  "tool_actions": []
+}

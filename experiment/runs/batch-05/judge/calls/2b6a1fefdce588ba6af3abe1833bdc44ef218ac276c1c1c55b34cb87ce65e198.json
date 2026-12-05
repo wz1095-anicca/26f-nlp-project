@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2b6a1fefdce588ba6af3abe1833bdc44ef218ac276c1c1c55b34cb87ce65e198",
+  "seconds": 5.24,
+  "usage": {
+    "input_tokens": 23423,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 150,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predictions match every field in their corresponding gold items. Financing cash flow matches exactly at 7,482.5 million USD for FY2025 H1 and 3,816.1 million USD for FY2024 H1. Each record also matches on metric type, segment type, segment name, unit, and scale.",
+    "matched_items": [
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

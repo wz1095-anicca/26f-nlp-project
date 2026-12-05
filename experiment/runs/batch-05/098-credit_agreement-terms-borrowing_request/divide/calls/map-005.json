@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a4973f213d00f8197f6bba1c3261f67c36cde8a9699b9a1e4c5c688d9bdfcc32",
+  "seconds": 11.9,
+  "usage": {
+    "input_tokens": 24010,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 17 states that the Designated Agent must receive the Borrower’s notice selecting an Interest Period for a Term SOFR, EURIBOR, or TIBOR Advance by 12:00 p.m. New York City time on the third Business Day before the first day of that Interest Period. This deadline applies to Interest Period selection. PDF pages 15–18 do not establish the drawdown request deadline or submission method."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aa8c7bb2cc5f02f9a46de4714cc8341dd553abb7732fa9d196a578f77fe2cfc4",
+  "seconds": 4.43,
+  "usage": {
+    "input_tokens": 24022,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not identify the loan commitment currency. PDF p. 57 references the Commitment Termination Date and Advances, and PDF p. 61 references termination of the Commitments and payment of principal, interest, and other amounts. Neither page states a denomination or ISO 4217 code. No currency can be determined from PDF pp. 56–62."
+  },
+  "tool_actions": []
+}

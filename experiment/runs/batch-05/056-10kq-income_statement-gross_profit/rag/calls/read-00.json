@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1a8d2f543cec4674d06ce4c3c1eb40930f79066418e008c937c449965d2e5043",
+  "seconds": 2.6,
+  "usage": {
+    "input_tokens": 22587,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "gross profit gross margin consolidated statements of income cost of goods sold",
+    "notes": ""
+  },
+  "tool_actions": []
+}

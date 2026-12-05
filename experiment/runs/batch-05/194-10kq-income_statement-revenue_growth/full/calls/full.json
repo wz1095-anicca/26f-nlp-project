@@ -1,0 +1,97 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fc930b5608a4d4b84d8e42547de82176df626707f1fd9272ad6f54e260134363",
+  "seconds": 18.31,
+  "usage": {
+    "input_tokens": 52583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 409,
+    "reasoning_output_tokens": 32
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": null,
+        "value": 8,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": null,
+        "value": 6,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": null,
+        "value": 8,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": null,
+        "value": 7,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "business_segment",
+        "segment_name": "Employer Services",
+        "unit": "%",
+        "scale": null,
+        "value": 8,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "business_segment",
+        "segment_name": "Employer Services",
+        "unit": "%",
+        "scale": null,
+        "value": 8,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "business_segment",
+        "segment_name": "PEO Services",
+        "unit": "%",
+        "scale": null,
+        "value": 8,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "business_segment",
+        "segment_name": "PEO Services",
+        "unit": "%",
+        "scale": null,
+        "value": 7,
+        "comparison_type": "Yoy"
+      }
+    ]
+  },
+  "tool_actions": []
+}

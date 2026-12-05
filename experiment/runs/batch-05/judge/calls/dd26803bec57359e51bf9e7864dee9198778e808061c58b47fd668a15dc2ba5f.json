@@ -1,0 +1,38 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dd26803bec57359e51bf9e7864dee9198778e808061c58b47fd668a15dc2ba5f",
+  "seconds": 16.29,
+  "usage": {
+    "input_tokens": 22942,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 313,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Nine one-to-one pairs agree on every field, yielding an array_llm score of 0.9. The gold FY2025 Q2 Corporate item (0%) is missing. The predicted FY2025 H1 International item (7%) is spurious because the gold International item is for FY2025 Q2 and already has an exact match.",
+    "matched_items": [
+      "FY2025 Q2 — U.S. Pharmaceutical — 23%",
+      "FY2025 Q2 — Prescription Technology Solutions — 11%",
+      "FY2025 Q2 — Medical-Surgical Solutions — 4%",
+      "FY2025 Q2 — International — 7%",
+      "FY2025 Q2 — company (NA) — 21%",
+      "FY2025 H1 — company (NA) — 14%",
+      "FY2025 H1 — U.S. Pharmaceutical — 15%",
+      "FY2025 H1 — Prescription Technology Solutions — 5%",
+      "FY2025 H1 — Medical-Surgical Solutions — 3%"
+    ],
+    "missed_gold_items": [
+      "FY2025 Q2 — Corporate — 0%"
+    ],
+    "spurious_pred_items": [
+      "FY2025 H1 — International — 7%"
+    ],
+    "matches_summary": {
+      "matched": 9,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

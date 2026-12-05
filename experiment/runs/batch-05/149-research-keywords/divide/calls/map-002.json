@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b7bd52fed908f479fd60413935930f697e595856512ce561220f3e7794cb96e6",
+  "seconds": 15.16,
+  "usage": {
+    "input_tokens": 24114,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 261,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 5–7: Vision-Language Models (VLMs), Multimodal Benchmarking, Model Evaluation, Image-Text Benchmarks, Video-Text Benchmarks, Visual Reasoning, Visual Question Answering, Visual Text Understanding, Multilingual Multimodal Understanding, Visual Math Reasoning, Optical Character Recognition (OCR), Chart Understanding, Text-to-Image Generation, Hallucination, Multimodal General Intelligence, Video Understanding, Commonsense and Physics Alignment, Embodied AI, Robotics, Web Agents, World Models, Human Annotation, Synthetic Data Generation, Human Validation, Simulator-Based Evaluation, Sim-to-Real Gap, Reinforcement Learning with Human Feedback (RLHF), Reinforcement Learning with Verifiable Rewards (RLVR). Page 7 also covers evaluation formats and scoring: multiple choice, yes/no, answer matching, and image-text alignment score. No explicit keyword list appears in the fragment. Benchmark counts conflict: p. 5 states 54 benchmarks and ten primary categories, p. 6 Table 3 states 95 benchmarks and 13 categories, and p. 7 Figure 2(a) shows 13 categories whose displayed counts sum to 86. The fragment does not reconcile these figures."
+  },
+  "tool_actions": []
+}

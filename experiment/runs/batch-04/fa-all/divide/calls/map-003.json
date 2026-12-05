@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "04c5793e66b518778c6127a86d81a0b2de9e3cf11ac9b3576271443c56b64e5d",
+  "seconds": 4.75,
+  "usage": {
+    "input_tokens": 23124,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 10, Figure 5 caption: Attention forward speed (FP16/BF16) on H100 GPU. PDF p. 11, Figure 6 caption: Attention backward speed (FP16/BF16) on H100 GPU. PDF p. 9 identifies Figure 7 as FP8 forward attention runtime results for head dimension 256. The corresponding plots are partially visible on p. 11, but the Figure 7 caption is cut off. Page 9 points to Appendix C.2 for the full FP8 results. No numbered appendix captions are visible in this fragment."
+  },
+  "tool_actions": []
+}

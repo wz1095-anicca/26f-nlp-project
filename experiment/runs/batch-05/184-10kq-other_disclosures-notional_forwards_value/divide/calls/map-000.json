@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2d0af1e038e84381632b4556aeee3e6d374bd42eabf0b7bf8bb375796e42cb32",
+  "seconds": 5.74,
+  "usage": {
+    "input_tokens": 24467,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 identifies Cisco Systems, Inc.’s Form 10-Q for the quarter ended January 25, 2025. The index on PDF page 2 lists Notes to Consolidated Financial Statements starting on page 9 and Quantitative and Qualitative Disclosures About Market Risk on page 60. The supplied fragment (PDF pages 1–4) does not disclose a notional value for forward derivative contracts."
+  },
+  "tool_actions": []
+}

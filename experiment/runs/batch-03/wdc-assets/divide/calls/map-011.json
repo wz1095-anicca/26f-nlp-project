@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c3f098d9f8f6644a8aa918c3552dbf48a5237a5558b73de33f506be79a330fdc",
+  "seconds": 4.06,
+  "usage": {
+    "input_tokens": 24001,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 32–34 do not report Western Digital Corporation’s consolidated total assets. Page 33 references the Condensed Consolidated Balance Sheets, but the fragment does not include those statements. Page 34 identifies $65 million as a deferred tax asset, an individual asset amount. No total assets value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

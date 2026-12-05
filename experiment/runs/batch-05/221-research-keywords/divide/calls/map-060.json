@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3f096926d098d9df4d3a428b4c4bcce92413aa333af4ce7f3e40047cf4ab09ad",
+  "seconds": 6.82,
+  "usage": {
+    "input_tokens": 23853,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 220,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords supported by the fragment: PDF p. 92 — Large Language Models (LLMs), hallucination mitigation, contrastive decoding, inference-time intervention (ITI), context-aware decoding (CAD), knowledge faithfulness, DoLa, KCTS. PDF pp. 92–93 — complex reasoning, long chain-of-thought (CoT), large reasoning models, OpenAI o-series, DeepSeek-R1, test-time scaling (introduced on p. 92), natural-language search, self-refinement, verification, reflection, backtracking, tree-of-thought (ToT), graph-of-thought (GoT). PDF pp. 93–94 — long CoT data construction, knowledge distillation, search-based data synthesis, multi-agent collaboration (listed on p. 93), Monte Carlo Tree Search (MCTS). Page 92 notes that long CoT can be tree- or graph-structured. No formal keyword list appears in the fragment, and the MCTS discussion ends mid-sentence on p. 94."
+  },
+  "tool_actions": []
+}

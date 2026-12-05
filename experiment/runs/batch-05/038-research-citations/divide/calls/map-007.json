@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4ca7b3c73f2b14ac0a298224b635760f19e8ab039140c62cf7b183ba44eb8e6f",
+  "seconds": 19.21,
+  "usage": {
+    "input_tokens": 23946,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 471,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 12–13 contain in-text citations and Figure 6 labels. Full bibliographic entries are absent, so this is a partial list of works cited.\nPDF p. 12, Figure 6: [197] ocprompting (visible fragment spelling, possibly clipped); [105] Atlas; [177] Dater; [76] SheetCopilo (as printed); [134] Xricl; [111] Synchromesh; [187] Zhang et al.; [78] AlphaFin; [85] ChatDOC; [178] Yepes et al.\nPDF p. 12, §§5.1–5.2.1: [5] Self-RAG; [6] Borgeaud et al.; [26] Di Palma; [46] REALM; [54] Fusion-in-Decoder; [55] Atlas; [68] Komeili et al.; [74] Lewis et al.; [94] Lu et al. Additional numbered references without an explicit author or work label on this page: [14], [34], [35], [36], [43], [60], [87], [91], [152], [154], [163], [188], [189], [195]. The fact-verification paragraph prints [74] twice in one citation cluster. Atlas is labeled [105] in Figure 6 and [55] in the fact-verification text. Preserve both IDs pending bibliography verification.\nPDF p. 13, §§5.2.1–6: [163] CoRAL; [108] Parvez et al.; [77] Li et al.; [160] Wang et al.; [90] Liu et al.; [97] RSA; [92] Lozano et al.; [187] Zhang et al.; [85] Lin (same citation ID as ChatDOC in Figure 6); [178] Yepes et al. Other IDs on p. 13: [11], [13], [23], [32], [38], [76], [78], [88], [105], [111], [134], [144], [161], [174], [177], [186], [197], [200]."
+  },
+  "tool_actions": []
+}

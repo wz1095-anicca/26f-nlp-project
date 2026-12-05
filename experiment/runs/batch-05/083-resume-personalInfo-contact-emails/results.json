@@ -1,0 +1,41 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "marcus.chen@devmail.com"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 2659,
+    "usage": {
+      "input_tokens": 22301,
+      "cached_input_tokens": 19328,
+      "output_tokens": 17
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "marcus.chen@devmail.com"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3180,
+    "usage": {
+      "input_tokens": 44331,
+      "cached_input_tokens": 38656,
+      "output_tokens": 35
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "marcus.chen@devmail.com"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 2736,
+    "usage": {
+      "input_tokens": 44167,
+      "cached_input_tokens": 38656,
+      "output_tokens": 46
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3c5fdbd7400f11d6fd50d3559a4f75c7b6b16c5577b2bcdeae672052fdd00368",
+  "seconds": 7.41,
+  "usage": {
+    "input_tokens": 23404,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 259,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both records match across all seven fields. The FY2025 Q2 value is 17811 and the FY2024 value is 19012, each in millions of USD. Both records also match on metric type, segment type, and segment name. JSON field order does not affect the evaluation.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 17811
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 19012
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

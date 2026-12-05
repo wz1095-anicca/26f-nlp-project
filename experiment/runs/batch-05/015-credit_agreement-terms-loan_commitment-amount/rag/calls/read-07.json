@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e83bb7a3939188bf8f85737676fe52860242dd8ccf866c83696b92be60c0358d",
+  "seconds": 11.56,
+  "usage": {
+    "input_tokens": 20416,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Schedule I commitments total aggregate principal amount revolving credit facility",
+    "notes": "PDF pp. 9, 12 and 27 define the facility cap as the sum of original commitments in Schedule I. PDF p. 3 shows no amount. Locate the commitment schedule or an explicit aggregate."
+  },
+  "tool_actions": []
+}

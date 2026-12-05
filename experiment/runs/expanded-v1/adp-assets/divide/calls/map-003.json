@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a9f6f65f64f6c26062fc7960835d21cbeadeefea4e63d9c47233b695054bcb4a",
+  "seconds": 4.67,
+  "usage": {
+    "input_tokens": 24247,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 8–12 do not report consolidated balance-sheet total assets. PDF page 10 lists $1,317.8 in total assets acquired and $1,173.1 in total net assets acquired in the preliminary purchase price allocation for the October 2024 WorkForce Software acquisition (introduced on PDF page 9). Both amounts are specific to the acquisition. PDF page 12 begins a note on corporate investments and funds held for clients, but the fragment ends before any balances are shown."
+  },
+  "tool_actions": []
+}

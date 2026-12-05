@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "edeefff63032893ff416d6c2e32f5b40ea8c559a69c3c4a43915fb99c83f1b35",
+  "seconds": 12.09,
+  "usage": {
+    "input_tokens": 24381,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 27–29 do not report the provision for income taxes. Page 29 reports consolidated earnings before income taxes, labeled EBIT, of 1,261.3 and 1,143.8 for the three months ended December 31, 2024 and 2023, respectively, and 2,497.5 and 2,236.6 for the corresponding six-month periods. These are pretax earnings. The fragment does not provide net earnings for those periods to derive the provision."
+  },
+  "tool_actions": []
+}

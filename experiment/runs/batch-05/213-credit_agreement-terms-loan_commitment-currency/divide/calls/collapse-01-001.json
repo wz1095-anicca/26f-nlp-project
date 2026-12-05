@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "246df424b85a6e59118538bc8cfc297b53557d1e3696f1b1fba950924010accc",
+  "seconds": 14.16,
+  "usage": {
+    "input_tokens": 23470,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 188,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely USD. Schedule 2.01 lists total commitments of $2,000,000,000.00 (PDF p. 175), and Exhibit C-1, item 6, uses $ for both aggregate and assigned commitments (p. 191). The recurring “$2 Billion Revolving Credit Facility” title across the excerpts (pp. 107–218) corroborates dollar denomination. Schedule 11.02 lists a New York payment account under “Dollars,” separately from Euros, Sterling, and Yen (pp. 177–178). The supplied evidence never expressly identifies the commitment currency as U.S. dollars or gives an ISO code. The Loan Notice and Form of Note allow individual loans and repayments in their respective currencies (pp. 179–180, 183), so those provisions do not conflict with the dollar-denominated commitment. No conflicting commitment currency appears."
+  },
+  "tool_actions": []
+}

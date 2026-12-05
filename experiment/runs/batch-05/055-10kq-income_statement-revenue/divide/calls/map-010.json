@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fe977b2265104298491eca67c5967c6f3c3d611198c33bf7dda2aec89d3c3f85",
+  "seconds": 15.49,
+  "usage": {
+    "input_tokens": 24122,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 274,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 27 (printed p. 25) explicitly reports actual consolidated NIKE, Inc. revenue of $23.9 billion for FY2025 H1 and $26.3 billion for FY2024 H1. Use segment_type=company, segment_name=NA, unit=USD, scale=1000000000, and metric_type=actual. These are rounded narrative figures. Consolidated Q2 revenue amounts are absent from this fragment. The gross margin table on PDF p. 27 and the expense-to-revenue ratios on PDF p. 28 could only support estimates because the percentages are rounded. PDF p. 27 separately reports NIKE Direct channel revenue of $5.0 billion and $5.7 billion for FY2025 Q2 and FY2024 Q2, respectively, and $9.7 billion and $11.1 billion for FY2025 H1 and FY2024 H1. NIKE Brand Digital sales were $2.8 billion and $3.5 billion for those Q2 periods and $5.1 billion and $6.4 billion for those H1 periods. These channel figures should not be substituted for consolidated revenue, and the fragment does not identify them as reporting segments. No revenue guidance or absolute geographic segment revenue is stated."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "70e515fbbcabb047cd5bec350ef696e50067a3cd2b66e01d3bd14e7e10ab8c74",
+  "seconds": 4.16,
+  "usage": {
+    "input_tokens": 24235,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "7",
+    "notes": "PDF p. 7 shows consolidated statements of operations in millions with three- and six-month columns ended Dec. 27, 2024 and Dec. 29, 2023. Search excerpt cuts off at the operating income row. PDF p. 41 identifies the periods as second quarter and first half."
+  },
+  "tool_actions": []
+}

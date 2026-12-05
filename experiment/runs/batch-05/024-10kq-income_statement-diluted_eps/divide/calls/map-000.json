@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "78b12995c0bb27fcd876e8207d79d4e579c33c23bf2079b05cc0e27c96cc82e9",
+  "seconds": 6.75,
+  "usage": {
+    "input_tokens": 24448,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 225,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, McKesson Corporation’s unaudited Condensed Consolidated Statements of Operations, reports actual consolidated diluted earnings per common share attributable to McKesson Corporation. Three months ended September 30, 2024 and 2023 were 1.87 and 4.92, respectively. Six months ended September 30, 2024 and 2023 were 8.89 and 11.95, respectively. All four entries use unit USD, scale 1 (per-share amounts are excluded from the table’s millions scale), metric_type actual, segment_type company, and segment_name NA. The March 31, 2024 balance-sheet comparison date listed on PDF p. 2 supports inferring FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. The EPS table itself labels periods by calendar end date. PDF p. 2 lists Note 5, Earnings Per Common Share, on p. 17, which is outside this fragment."
+  },
+  "tool_actions": []
+}

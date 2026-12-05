@@ -1,0 +1,303 @@
+{
+  "case": "122-resume-workExperience",
+  "judge": "gpt-6.2-sol",
+  "field": "workExperience",
+  "gold_present": true,
+  "gold": [
+    {
+      "employer": "NexaTech Solutions",
+      "endDate": null,
+      "jobTitle": "Senior Software Engineer",
+      "isCurrent": true,
+      "startDate": "January 2021",
+      "description": "Architected and developed microservices platform serving 2M+ daily active users\nLed migration from monolithic architecture to containerized infrastructure\nMentored team of 6 junior developers and conducted code reviews\nReduced API response times by 45% through optimization and caching strategies"
+    },
+    {
+      "employer": "CloudFlow Systems",
+      "endDate": "December 2020",
+      "jobTitle": "Software Developer",
+      "isCurrent": false,
+      "startDate": "March 2018",
+      "description": "Built real-time data processing pipeline handling 500K events per second\nImplemented CI/CD pipelines reducing deployment time by 60%\nDeveloped RESTful APIs and GraphQL endpoints for mobile applications\nCollaborated with product team to define technical requirements and roadmap"
+    },
+    {
+      "employer": "VentureSpace Digital",
+      "endDate": "February 2018",
+      "jobTitle": "Junior Developer",
+      "isCurrent": false,
+      "startDate": "July 2016",
+      "description": "Created responsive web applications using React and Node.js\nIntegrated third-party payment systems into e-commerce platform\nWrote comprehensive unit and integration tests achieving 85% code coverage\nParticipated in agile development process with daily standups and sprint planning"
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.workExperience",
+      "normalized_path": "workExperience",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "employer": "NexaTech Solutions",
+          "endDate": null,
+          "jobTitle": "Senior Software Engineer",
+          "isCurrent": true,
+          "startDate": "January 2021",
+          "description": "Architected and developed microservices platform serving 2M+ daily active users\nLed migration from monolithic architecture to containerized infrastructure\nMentored team of 6 junior developers and conducted code reviews\nReduced API response times by 45% through optimization and caching strategies"
+        },
+        {
+          "employer": "CloudFlow Systems",
+          "endDate": "December 2020",
+          "jobTitle": "Software Developer",
+          "isCurrent": false,
+          "startDate": "March 2018",
+          "description": "Built real-time data processing pipeline handling 500K events per second\nImplemented CI/CD pipelines reducing deployment time by 60%\nDeveloped RESTful APIs and GraphQL endpoints for mobile applications\nCollaborated with product team to define technical requirements and roadmap"
+        },
+        {
+          "employer": "VentureSpace Digital",
+          "endDate": "February 2018",
+          "jobTitle": "Junior Developer",
+          "isCurrent": false,
+          "startDate": "July 2016",
+          "description": "Created responsive web applications using React and Node.js\nIntegrated third-party payment systems into e-commerce platform\nWrote comprehensive unit and integration tests achieving 85% code coverage\nParticipated in agile development process with daily standups and sprint planning"
+        }
+      ],
+      "extracted_value": [
+        {
+          "employer": "NexaTech Solutions",
+          "startDate": "January 2021",
+          "endDate": null,
+          "category": null,
+          "jobTitle": "Senior Software Engineer",
+          "isCurrent": true,
+          "description": "Architected and developed a microservices platform serving 2M+ daily users. Led the migration from a monolithic architecture to containerized infrastructure. Mentored a team of 6 junior developers and conducted code reviews. Reduced API response times by 45% through optimization and caching strategies."
+        },
+        {
+          "employer": "CloudFlow Systems",
+          "startDate": "March 2018",
+          "endDate": "December 2020",
+          "category": null,
+          "jobTitle": "Software Developer",
+          "isCurrent": false,
+          "description": "Built a real-time data processing pipeline handling 500K events per second. Implemented CI/CD pipelines that reduced deployment time by 60%. Developed RESTful APIs and GraphQL endpoints for mobile applications. Collaborated with the product team to define technical requirements and the roadmap."
+        },
+        {
+          "employer": "VentureSpace Digital",
+          "startDate": "July 2016",
+          "endDate": "February 2018",
+          "category": null,
+          "jobTitle": "Junior Developer",
+          "isCurrent": false,
+          "description": "Created responsive web applications using React and Node.js. Integrated third-party payment systems into an e-commerce platform. Wrote unit and integration tests that achieved 85% code coverage. Participated in agile development, including daily standups and sprint planning."
+        }
+      ],
+      "reasoning": "All three roles match one-to-one on employer, job title, dates, and current status. No field-level exact-string rule is assigned, so the descriptions were evaluated by meaning. NexaTech Solutions pres...",
+      "array_breakdown": {
+        "matched": 3,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "NexaTech Solutions — Senior Software Engineer",
+          "CloudFlow Systems — Software Developer",
+          "VentureSpace Digital — Junior Developer"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "127dc1a1958b592c59f65545a821ef80eb736ae2cefbbe208fa947709f59ab33"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.workExperience",
+      "normalized_path": "workExperience",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "employer": "NexaTech Solutions",
+          "endDate": null,
+          "jobTitle": "Senior Software Engineer",
+          "isCurrent": true,
+          "startDate": "January 2021",
+          "description": "Architected and developed microservices platform serving 2M+ daily active users\nLed migration from monolithic architecture to containerized infrastructure\nMentored team of 6 junior developers and conducted code reviews\nReduced API response times by 45% through optimization and caching strategies"
+        },
+        {
+          "employer": "CloudFlow Systems",
+          "endDate": "December 2020",
+          "jobTitle": "Software Developer",
+          "isCurrent": false,
+          "startDate": "March 2018",
+          "description": "Built real-time data processing pipeline handling 500K events per second\nImplemented CI/CD pipelines reducing deployment time by 60%\nDeveloped RESTful APIs and GraphQL endpoints for mobile applications\nCollaborated with product team to define technical requirements and roadmap"
+        },
+        {
+          "employer": "VentureSpace Digital",
+          "endDate": "February 2018",
+          "jobTitle": "Junior Developer",
+          "isCurrent": false,
+          "startDate": "July 2016",
+          "description": "Created responsive web applications using React and Node.js\nIntegrated third-party payment systems into e-commerce platform\nWrote comprehensive unit and integration tests achieving 85% code coverage\nParticipated in agile development process with daily standups and sprint planning"
+        }
+      ],
+      "extracted_value": [
+        {
+          "employer": "NexaTech Solutions",
+          "startDate": "January 2021",
+          "endDate": null,
+          "category": null,
+          "jobTitle": "Senior Software Engineer",
+          "isCurrent": true,
+          "description": "Architected and developed a microservices platform serving 2M+ daily users. Led the migration from a monolithic architecture to containerized infrastructure. Mentored 6 junior developers and conducted code reviews. Reduced API response times by 45% through optimization and caching."
+        },
+        {
+          "employer": "CloudFlow Systems",
+          "startDate": "March 2018",
+          "endDate": "December 2020",
+          "category": null,
+          "jobTitle": "Software Developer",
+          "isCurrent": false,
+          "description": "Built a real-time data processing pipeline handling 500K events per second. Implemented CI/CD pipelines that reduced deployment time by 60%. Developed RESTful APIs and GraphQL endpoints for mobile applications. Collaborated with the product team to define technical requirements and the roadmap."
+        },
+        {
+          "employer": "VentureSpace Digital",
+          "startDate": "July 2016",
+          "endDate": "February 2018",
+          "category": null,
+          "jobTitle": "Junior Developer",
+          "isCurrent": false,
+          "description": "Created responsive web applications using React and Node.js. Integrated third-party payment systems into an e-commerce platform. Wrote unit and integration tests that achieved 85% code coverage. Participated in agile development, including daily standups and sprint planning."
+        }
+      ],
+      "reasoning": "All three predictions agree with the gold records on employer, job title, start date, end date, and current status. With no field-specific metric assigned, I evaluated the descriptions by meaning. Clo...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "CloudFlow Systems — Software Developer",
+          "VentureSpace Digital — Junior Developer"
+        ],
+        "missed_gold_items": [
+          "NexaTech Solutions — Senior Software Engineer (gold description specifies 2M+ daily active users)"
+        ],
+        "spurious_pred_items": [
+          "NexaTech Solutions — Senior Software Engineer (predicted description specifies 2M+ daily users)"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "45e98f9c44ea8eac94ecfb4575481ac9213814ffb4840dc0719d8c45a067bfcb"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.workExperience",
+      "normalized_path": "workExperience",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "employer": "NexaTech Solutions",
+          "endDate": null,
+          "jobTitle": "Senior Software Engineer",
+          "isCurrent": true,
+          "startDate": "January 2021",
+          "description": "Architected and developed microservices platform serving 2M+ daily active users\nLed migration from monolithic architecture to containerized infrastructure\nMentored team of 6 junior developers and conducted code reviews\nReduced API response times by 45% through optimization and caching strategies"
+        },
+        {
+          "employer": "CloudFlow Systems",
+          "endDate": "December 2020",
+          "jobTitle": "Software Developer",
+          "isCurrent": false,
+          "startDate": "March 2018",
+          "description": "Built real-time data processing pipeline handling 500K events per second\nImplemented CI/CD pipelines reducing deployment time by 60%\nDeveloped RESTful APIs and GraphQL endpoints for mobile applications\nCollaborated with product team to define technical requirements and roadmap"
+        },
+        {
+          "employer": "VentureSpace Digital",
+          "endDate": "February 2018",
+          "jobTitle": "Junior Developer",
+          "isCurrent": false,
+          "startDate": "July 2016",
+          "description": "Created responsive web applications using React and Node.js\nIntegrated third-party payment systems into e-commerce platform\nWrote comprehensive unit and integration tests achieving 85% code coverage\nParticipated in agile development process with daily standups and sprint planning"
+        }
+      ],
+      "extracted_value": [
+        {
+          "employer": "NexaTech Solutions",
+          "endDate": null,
+          "startDate": "January 2021",
+          "jobTitle": "Senior Software Engineer",
+          "isCurrent": true,
+          "description": "Architected and developed a microservices platform serving 2M+ daily users. Led the migration from monolithic architecture to containerized infrastructure. Mentored six junior developers and conducted code reviews. Reduced API response times by 45% through optimization and caching strategies."
+        },
+        {
+          "employer": "CloudFlow Systems",
+          "endDate": "December 2020",
+          "startDate": "March 2018",
+          "jobTitle": "Software Developer",
+          "isCurrent": false,
+          "description": "Built a real-time data processing pipeline handling 500K events per second. Implemented CI/CD pipelines that reduced deployment time by 60%. Developed RESTful APIs and GraphQL endpoints for mobile applications. Collaborated with the product team to define technical requirements and the roadmap."
+        },
+        {
+          "employer": "VentureSpace Digital",
+          "endDate": "February 2018",
+          "startDate": "July 2016",
+          "jobTitle": "Junior Developer",
+          "isCurrent": false,
+          "description": "Created responsive web applications using React and Node.js. Integrated third-party payment systems into an e-commerce platform. Wrote unit and integration tests that achieved 85% code coverage. Participated in agile development, including daily standups and sprint planning."
+        }
+      ],
+      "reasoning": "All three predictions match their corresponding gold entries on employer, job title, dates, and current-employment status. With no field-specific metric assigned, the descriptions were compared for me...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "CloudFlow Systems",
+          "VentureSpace Digital"
+        ],
+        "missed_gold_items": [
+          "NexaTech Solutions"
+        ],
+        "spurious_pred_items": [
+          "NexaTech Solutions"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "744257549d8ad2cfbe20aac0de0e88f701ab6a4c0175c54d422222590f27d7ea"
+      ]
+    }
+  }
+}

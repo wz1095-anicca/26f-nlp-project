@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b918b0653a894136ab034162e6866062bae211a2fd13aba93c0f05bd9ea01729",
+  "seconds": 4.98,
+  "usage": {
+    "input_tokens": 23867,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 143,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 24 (printed p. 22): NIKE, Inc. returned approximately $1.6 billion to shareholders through share repurchases and dividends in FY2025 Q2. This represents an approximate company-level actual financing outflow component (USD, scale 1000000000, signed value -1.6). Net financing cash flow and the individual repurchase and dividend amounts are unavailable in the fragment. PDF p. 23 (printed p. 21): The $1,009 million and $840 million supplier finance amounts are outstanding accounts payable balances as of November 30, 2024 and May 31, 2024, respectively."
+  },
+  "tool_actions": []
+}

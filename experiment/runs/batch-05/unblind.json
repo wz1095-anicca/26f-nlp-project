@@ -1,0 +1,52 @@
+{
+  "037-10kq-balance_sheet-accounts_receivable": {
+    "A": "full",
+    "B": "divide",
+    "C": "rag"
+  },
+  "011-10kq-balance_sheet-inventories": {
+    "A": "full",
+    "B": "divide",
+    "C": "rag"
+  },
+  "116-credit_agreement-terms-loan_commitment-amount": {
+    "A": "rag",
+    "B": "divide",
+    "C": "full"
+  },
+  "219-credit_agreement-terms-agreement_date": {
+    "A": "rag",
+    "B": "divide",
+    "C": "full"
+  },
+  "192-research-number_of_pages": {
+    "A": "full",
+    "B": "divide",
+    "C": "rag"
+  },
+  "181-research-venue": {
+    "A": "full",
+    "B": "rag",
+    "C": "divide"
+  },
+  "168-resume-media": {
+    "A": "full",
+    "B": "rag",
+    "C": "divide"
+  },
+  "002-resume-skills": {
+    "A": "divide",
+    "B": "full",
+    "C": "rag"
+  },
+  "001-swimming-championship": {
+    "A": "rag",
+    "B": "divide",
+    "C": "full"
+  },
+  "004-swimming-championship": {
+    "A": "full",
+    "B": "divide",
+    "C": "rag"
+  }
+}

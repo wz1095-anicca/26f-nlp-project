@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1e4b7bc72f70864fe66a7b722cc2f52ac354229075dbcfdd98432137bb615f08",
+  "seconds": 17.16,
+  "usage": {
+    "input_tokens": 24149,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 352,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s unaudited condensed consolidated balance sheets (PDF p. 6) report net accounts receivable of USD 2,597 million at December 27, 2024 (FY2025 Q2) and USD 2,166 million at June 28, 2024 (FY2024 year-end). These are actual company-level balances, with scale 1000000. The separate Flash Ventures line of 861 million and 991 million includes equity investments. Note 9 (PDF p. 25) identifies the notes receivable portion as 583 million and 491 million, respectively, with 491 calculated from the disclosed components. The two identified lines sum to 3,180 million and 2,657 million, respectively. PDF p. 27 identifies a separate USD 370 million SDSS sale consideration receivable at December 27, 2024, carried in other assets (243 million current and 127 million non-current). Including it gives 3,550 million in identified receivables for FY2025 Q2. The supplied evidence gives no June 2024 SDSS balance and does not establish an exhaustive consolidated total for either date. Unis Venture receivables are included in net accounts receivable (PDF p. 27). Factored receivables outstanding were zero at both dates (PDF p. 16). Cash flow activity (PDF pp. 9, 48), factoring volumes (p. 16), supplier finance obligations (p. 37), days sales outstanding (p. 49), and Obligor Group intercompany receivables (p. 53) do not establish consolidated receivables balances."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1946fbde67d279da0acc66cbef04ce9de4f1d3c2c6a76a47122bf60b2c1b8617",
+  "seconds": 12.79,
+  "usage": {
+    "input_tokens": 23854,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 24 (printed page 22) reports NIKE, Inc. consolidated gross margin of 43.6% for FY2025 Q2, down 100 basis points. Extraction: data_period FY2025 Q2, segment_type company, segment_name NA, unit %, scale null, value 43.6, metric_type actual. The decline implies FY2024 Q2 gross margin of 44.6%, which is not directly stated in this fragment. Management expects a negative impact on gross margin over the next several quarters, with no numeric guidance or specific fiscal quarter given. No six-month gross margin is stated."
+  },
+  "tool_actions": []
+}

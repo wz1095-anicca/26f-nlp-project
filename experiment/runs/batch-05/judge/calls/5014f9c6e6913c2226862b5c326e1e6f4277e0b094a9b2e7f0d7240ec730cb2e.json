@@ -1,0 +1,65 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5014f9c6e6913c2226862b5c326e1e6f4277e0b094a9b2e7f0d7240ec730cb2e",
+  "seconds": 13.57,
+  "usage": {
+    "input_tokens": 21548,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 483,
+    "reasoning_output_tokens": 88
+  },
+  "values": {
+    "reasoning": "Using the fields supplied in each gold item, the National Bar Association matches on both organization and description, and the Association of Corporate Counsel matches on organization. Additional prediction fields have no corresponding gold values to evaluate. The State Bar Association prediction places Corporate Law Section in the description, leaving the organization field without the section name required by the gold item. The university honor and three admissions have no corresponding gold items.",
+    "matched_items": [
+      {
+        "organization": "National Bar Association (NBA)",
+        "description": "Member"
+      },
+      {
+        "organization": "Association of Corporate Counsel (ACC)"
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "organization": "State Bar Association - Corporate Law Section"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "date": "May 2008",
+        "category": "Honor",
+        "description": "Summa Cum Laude",
+        "organization": "Northgate University"
+      },
+      {
+        "date": "2011",
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Riverside State Bar"
+      },
+      {
+        "date": "2012",
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Northern District State Bar"
+      },
+      {
+        "category": "License",
+        "description": "Admission to practice before the court",
+        "organization": "Federal District Court, Southern Region"
+      },
+      {
+        "category": "Affiliation",
+        "description": "Corporate Law Section",
+        "organization": "State Bar Association"
+      }
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 5
+    }
+  },
+  "tool_actions": []
+}

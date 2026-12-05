@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d8f0a462f41811dc3c9db7335dbd23684bf539ddfe7d02ec4fbf61b05ca009fb",
+  "seconds": 12.35,
+  "usage": {
+    "input_tokens": 22963,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 295,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The prediction preserves the principal investigator role, study topic and dates, publication count, and H-index. Its content also adds two specific publication citations absent from the gold reference, and the object adds a sectionTitle field absent from the gold item. The added material prevents a full-item match.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "sectionTitle": "RESEARCH & PUBLICATIONS",
+        "content": "Principal Investigator for a government-funded study on novel antiplatelet therapy (2020–2024). Author of 42 peer-reviewed publications in major cardiology journals. H-index: 28. Selected publications: Rodriguez A, et al., “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and Rodriguez A, et al., “Novel Biomarkers in Heart Failure,” Cardiovascular Medicine (2021)."
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

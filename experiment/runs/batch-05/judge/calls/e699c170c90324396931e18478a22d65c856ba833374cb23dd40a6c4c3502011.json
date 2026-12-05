@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e699c170c90324396931e18478a22d65c856ba833374cb23dd40a6c4c3502011",
+  "seconds": 14.92,
+  "usage": {
+    "input_tokens": 23406,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 269,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predicted records match their gold counterparts field for field. FY2025 Q2 has a value of 1031137 and FY2024 has a value of 1133915. Both records report actual company-level debt in USD at a scale of 1000, with segment_name set to NA. Every gold item has exactly one matching prediction.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 1031137
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 1133915
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

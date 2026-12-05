@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b7da828c8eda76d851f0b6f0a26e8b93cb0d3df3dbee7f335dccd7b46999427d",
+  "seconds": 5.79,
+  "usage": {
+    "input_tokens": 23656,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 178,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four predictions match their corresponding gold items exactly across all seven fields. The values are USD 63 million for FY2025 Q2, USD 119 million for FY2025 H1, USD 48 million for FY2024 Q2, and USD 91 million for FY2024 H1. Array order does not affect the one-to-one matches.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 Q2",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

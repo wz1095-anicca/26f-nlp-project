@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5571acd68e729ecf0236fd021d49a2585cb8a349c63dea5b2f83e3ec7e3b674a",
+  "seconds": 15.38,
+  "usage": {
+    "input_tokens": 24469,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 282,
+    "reasoning_output_tokens": 42
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. Form 10-Q, PDF p. 4, provides unaudited consolidated actuals. The row labeled GROSS MARGIN reports dollar amounts in millions. Divide each by total revenue to derive company gross margin percentages (unit %, scale 1, segment_name NA). FY2025 Q2, three months ended Jan. 25, 2025: 9,111 / 13,991 ≈ 65.12%. FY2024 Q2, three months ended Jan. 27, 2024: 8,217 / 12,791 ≈ 64.24%. FY2025 H1, six months ended Jan. 25, 2025: 18,232 / 27,832 ≈ 65.51%. FY2024 H1, six months ended Jan. 27, 2024: 17,774 / 27,459 ≈ 64.73%. The fiscal quarter labels follow from the three- and six-month periods sharing the same end dates. The fragment does not directly report gross margin percentages or provide guidance."
+  },
+  "tool_actions": []
+}

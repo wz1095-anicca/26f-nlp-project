@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a785912ec3aeaf8d6629df98166caf754df1949482a65a6ef0b8e8a8e59cb955",
+  "seconds": 15.77,
+  "usage": {
+    "input_tokens": 24440,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 292,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s Form 10-Q covers the quarter ended September 30, 2024 (PDF p. 1). The unaudited consolidated statements of operations (PDF p. 3) give gross profit and revenue in USD millions. Gross margin calculated as gross profit divided by revenue is approximately 3.47% for the three months ended September 30, 2024 (3,248 / 93,651), 3.97% for the three months ended September 30, 2023 (3,069 / 77,215), 3.70% for the six months ended September 30, 2024 (6,400 / 172,934), and 4.02% for the six months ended September 30, 2023 (6,091 / 151,698). These are company-level actuals (segment_name NA, unit %, scale 1). The percentages are derived from rounded statement amounts. PDF p. 2 lists a March 31, 2024 balance-sheet date, suggesting a March fiscal year-end and period labels FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. The supplied pages do not explicitly confirm the fiscal-year labels. The table of contents points to MD&A on p. 35, outside this fragment."
+  },
+  "tool_actions": []
+}

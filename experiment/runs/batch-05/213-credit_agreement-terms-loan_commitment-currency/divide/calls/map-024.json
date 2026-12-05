@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f07ad01ffba2dabe24aa45a4fec036ac125fe9afc450df7966f5d941998ab358",
+  "seconds": 3.43,
+  "usage": {
+    "input_tokens": 23834,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The page header on PDF pp. 123–126 describes a “$2 Billion Revolving Credit Facility,” suggesting USD. The $ symbol is the only currency evidence. The agreement text on PDF pp. 123–127 does not explicitly identify the commitment currency."
+  },
+  "tool_actions": []
+}

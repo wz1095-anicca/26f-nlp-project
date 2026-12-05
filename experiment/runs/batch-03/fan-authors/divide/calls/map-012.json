@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4465496870b1ff3ed0013f6311c762b9d11658d6d6da55c031a6d0b4b409dadf",
+  "seconds": 3.83,
+  "usage": {
+    "input_tokens": 24568,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 17 identifies the target paper in the running header as “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models.” PDF pages 16–17 show bibliography entries. The names in those entries belong to cited works. The fragment provides no author names, emails, or affiliations for the target paper."
+  },
+  "tool_actions": []
+}

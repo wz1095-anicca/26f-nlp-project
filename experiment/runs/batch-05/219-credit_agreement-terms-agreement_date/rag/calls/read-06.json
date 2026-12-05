@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "257d6cbac333631aceb894026d96a587b3d322710bbba56a90f7705e9d3b3e2e",
+  "seconds": 12.18,
+  "usage": {
+    "input_tokens": 23982,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Termination Date”:",
+    "notes": "PDF pp. 156 and 164 identify July 18, 2019 as the agreement’s as-of date. PDF p. 76 §5.1 makes effectiveness conditional, and p. 114 §11.22 gives no date. The previous lookup found uses of Termination Date, including the term-out fee on p. 51. Check the definition for an express link to effectiveness."
+  },
+  "tool_actions": []
+}

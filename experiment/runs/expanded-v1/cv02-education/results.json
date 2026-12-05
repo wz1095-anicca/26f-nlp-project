@@ -1,0 +1,101 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "institution": "Massachusetts Institute of Technology (MIT)",
+        "qualificationTitle": "PhD in Mechanical Engineering",
+        "startDate": 2005,
+        "endDate": 2009,
+        "description": "Thesis: \"Design and Control of Compliant Robotic Manipulators for Safe Human-Robot Interaction\". Advisor: Prof. H. Harry Asada. Received the MIT EECS Best PhD Thesis Award in 2009 and the Samsung Scholarship for PhD studies at MIT from 2005 to 2009."
+      },
+      {
+        "institution": "Seoul National University",
+        "qualificationTitle": "Master of Science in Mechanical Engineering",
+        "startDate": 2003,
+        "endDate": 2005,
+        "description": "Thesis on robotic grasping and manipulation."
+      },
+      {
+        "institution": "Seoul National University",
+        "qualificationTitle": "Bachelor of Science in Mechanical Engineering",
+        "startDate": 1999,
+        "endDate": 2003,
+        "description": "Graduated Summa Cum Laude as Valedictorian. Received the Korean Government Presidential Science Scholarship from 1999 to 2003."
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 13104,
+    "usage": {
+      "input_tokens": 25203,
+      "cached_input_tokens": 19328,
+      "output_tokens": 267
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "institution": "Massachusetts Institute of Technology (MIT)",
+        "qualificationTitle": "PhD in Mechanical Engineering",
+        "startDate": 2005,
+        "endDate": 2009,
+        "description": "Thesis: “Design and Control of Compliant Robotic Manipulators for Safe Human-Robot Interaction.” Advisor: Prof. H. Harry Asada. Received the MIT EECS Best PhD Thesis Award and the Samsung Scholarship for PhD studies."
+      },
+      {
+        "institution": "Seoul National University",
+        "qualificationTitle": "Master of Science in Mechanical Engineering",
+        "startDate": 2003,
+        "endDate": 2005,
+        "description": "Thesis on robotic grasping and manipulation."
+      },
+      {
+        "institution": "Seoul National University",
+        "qualificationTitle": "Bachelor of Science in Mechanical Engineering",
+        "startDate": 1999,
+        "endDate": 2003,
+        "description": "Graduated summa cum laude and was valedictorian. Received the Korean Government Presidential Science Scholarship."
+      }
+    ],
+    "completed_calls": 3,
+    "max_input_units": 8786,
+    "usage": {
+      "input_tokens": 68694,
+      "cached_input_tokens": 57984,
+      "output_tokens": 414
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "startDate": 2005,
+        "endDate": 2009,
+        "institution": "Massachusetts Institute of Technology (MIT)",
+        "qualificationTitle": "PhD in Mechanical Engineering",
+        "description": "Thesis: “Design and Control of Compliant Robotic Manipulators for Safe Human-Robot Interaction.” Advisor: Prof. H. Harry Asada. Received the MIT EECS Best PhD Thesis Award in 2009 and held the Samsung Scholarship for PhD studies at MIT from 2005 to 2009."
+      },
+      {
+        "startDate": 2003,
+        "endDate": 2005,
+        "institution": "Seoul National University",
+        "qualificationTitle": "Master of Science in Mechanical Engineering",
+        "description": "Thesis on robotic grasping and manipulation."
+      },
+      {
+        "startDate": 1999,
+        "endDate": 2003,
+        "institution": "Seoul National University",
+        "qualificationTitle": "Bachelor of Science in Mechanical Engineering",
+        "description": "Graduated summa cum laude and was valedictorian. Received the Presidential Science Scholarship from the Korean Government from 1999 to 2003."
+      }
+    ],
+    "completed_calls": 3,
+    "max_input_units": 9997,
+    "usage": {
+      "input_tokens": 69339,
+      "cached_input_tokens": 46720,
+      "output_tokens": 504
+    }
+  }
+}

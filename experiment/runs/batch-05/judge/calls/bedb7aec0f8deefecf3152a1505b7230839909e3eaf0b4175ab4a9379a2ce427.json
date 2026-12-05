@@ -1,0 +1,80 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bedb7aec0f8deefecf3152a1505b7230839909e3eaf0b4175ab4a9379a2ce427",
+  "seconds": 13.08,
+  "usage": {
+    "input_tokens": 23662,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 532,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 and FY2024 company-level predictions match their gold items in every field, including values of 373819 and 501316, respectively. Both gold items are accounted for. The four U.S. and Europe predictions are spurious because the gold array contains only company-level items, and each geographic prediction differs in both segment_type and segment_name.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 373819
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 501316
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "geographic_segment",
+        "segment_name": "U.S.",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 284969
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 88850
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "geographic_segment",
+        "segment_name": "U.S.",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 373031
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 128285
+      }
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

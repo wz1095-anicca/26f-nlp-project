@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d52f0027d5b61827787c25edf659e278c0bbc58bde3999b18a1c58a7d5e56eac",
+  "seconds": 5.95,
+  "usage": {
+    "input_tokens": 24440,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 189,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3, McKesson Corporation’s unaudited Condensed Consolidated Statements of Operations, reports actual company-level Interest expense in USD millions (scale 1000000, segment_name NA). In column order, the reported signed values are -78 for the three months ended September 30, 2024, -61 for the three months ended September 30, 2023, -153 for the six months ended September 30, 2024, and -108 for the six months ended September 30, 2023. Parentheses indicate deductions. PDF page 2 lists March 31, 2024 as the comparative balance-sheet date, supporting inferred fiscal labels of FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. The statement itself labels the columns by calendar end date."
+  },
+  "tool_actions": []
+}

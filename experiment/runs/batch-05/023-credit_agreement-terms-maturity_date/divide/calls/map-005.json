@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f4307571ca4ce0685bc04a19c917f87b0d8b7bb36c97bc94b0f2c780bb270b99",
+  "seconds": 5.97,
+  "usage": {
+    "input_tokens": 22605,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 190,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 28, §2.4(i): Base Rate Committed Advance interest is payable on the Termination Date, or on the Maturity Date if TBC has exercised the Term Loan Conversion Option. The fragment does not establish whether TBC exercised the option or give a date or calculation rule for either defined date. PDF p. 27(v) states that Facility Fees and utilization fees cease after the Termination Date. PDF pp. 29–30, §2.5(b)(ii), gives borrowing-specific repayment maturities: fixed-rate Bid Advances mature at least 7 days from the requested advance date and no later than 5 Business Days before the Termination Date, while Eurodollar Rate Bid Advances mature 1, 2, 3, 6, or 9 months from the Bid Borrowing date. No absolute final repayment date can be determined from this fragment."
+  },
+  "tool_actions": []
+}

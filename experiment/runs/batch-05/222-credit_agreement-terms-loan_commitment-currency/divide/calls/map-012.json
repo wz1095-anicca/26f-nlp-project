@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ff243a5b7de62301c9c5f6149792d55e333ec01515feea35e688af2fcd6ba058",
+  "seconds": 12.24,
+  "usage": {
+    "input_tokens": 23861,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 30 mentions Commitments in §2.13(d) and LIBOR Loans and LIBOR Portions in §2.13(e). PDF pages 30–32 discuss taxes on payments, including U.S. withholding on page 31. The fragment does not specify the loan commitment currency."
+  },
+  "tool_actions": []
+}

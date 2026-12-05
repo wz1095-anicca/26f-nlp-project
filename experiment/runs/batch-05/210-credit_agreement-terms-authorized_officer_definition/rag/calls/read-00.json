@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "95447b4fcdd534f2059f658393f0b68a3c8780746baa3f06bd00a1489cfe17de",
+  "seconds": 10.55,
+  "usage": {
+    "input_tokens": 21926,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 33,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Authorized Officer\" means",
+    "notes": "Locate the definition and identify which titles apply to the Borrower."
+  },
+  "tool_actions": []
+}

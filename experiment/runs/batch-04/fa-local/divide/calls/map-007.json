@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e802870707ee226f3362ae8c0bd5a10aae169a0b351c8d72445651c8f11fdc07",
+  "seconds": 4.31,
+  "usage": {
+    "input_tokens": 24181,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 19–22 contain no captions for Figures 1 or 2. The numbered appendix captions in this fragment are Figure 8, “3-Stage Pipelining” (PDF p. 20), and Figure 9, “Attention forward speed (FP8) on H100 GPU” (PDF p. 22). Both are outside the requested figure numbers."
+  },
+  "tool_actions": []
+}

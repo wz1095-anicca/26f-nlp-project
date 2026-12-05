@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f020bbb34ac11f794d6603cb6f4e94b82a1eec7cb4c1f9a91f6e029354744048",
+  "seconds": 4.35,
+  "usage": {
+    "input_tokens": 25964,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 24 prints the caption for Figure 15. It shows tensor decomposition as a sum of outer vector products in the general Tucker model, which simplifies to PARAFAC or NTF. PDF page 23 refers to Fig. 15 in the discussion of tensor factorization. Figure 15 is the only numbered figure caption in the supplied fragment (PDF pages 22–24)."
+  },
+  "tool_actions": []
+}

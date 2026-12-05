@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "42bd3a4aa4a4cf39e1e9656d8a0ef0c55215ea263d694ca4094fa6c999a49c88",
+  "seconds": 11.1,
+  "usage": {
+    "input_tokens": 20965,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 24,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "property plant and equipment net consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

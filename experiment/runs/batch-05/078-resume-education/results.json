@@ -1,0 +1,56 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "endDate": "May 2015",
+        "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014.",
+        "institution": "Crestview State University",
+        "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing"
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 5653,
+    "usage": {
+      "input_tokens": 21216,
+      "cached_input_tokens": 17536,
+      "output_tokens": 92
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "institution": "Crestview State University",
+        "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+        "endDate": "May 2015",
+        "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014."
+      }
+    ],
+    "completed_calls": 2,
+    "max_input_units": 6320,
+    "usage": {
+      "input_tokens": 45021,
+      "cached_input_tokens": 38656,
+      "output_tokens": 113
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "institution": "Crestview State University",
+        "qualificationTitle": "Bachelor of Business Administration (BBA) in Marketing",
+        "endDate": "May 2015",
+        "description": "Crestview, OR. GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, and Fall 2014."
+      }
+    ],
+    "completed_calls": 2,
+    "max_input_units": 5730,
+    "usage": {
+      "input_tokens": 44875,
+      "cached_input_tokens": 38656,
+      "output_tokens": 194
+    }
+  }
+}

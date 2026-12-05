@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "74c58bab6c3883c9e88343bd4578c5e7692aa5a7e06f30627f9aa6c25b05544b",
+  "seconds": 11.36,
+  "usage": {
+    "input_tokens": 22115,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.8,
+    "reasoning": "The prediction reproduces the gold summary verbatim, preserving all of its information. It also adds substantive claims about research, publications, honors, and exhibitions that the gold reference does not establish, reducing semantic equivalence."
+  },
+  "tool_actions": []
+}

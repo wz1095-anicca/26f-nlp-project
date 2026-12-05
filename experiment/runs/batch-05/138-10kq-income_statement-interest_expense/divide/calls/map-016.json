@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2506d9111362b929e65fe1fbc90428fba300725df2b446e59d614af165f90d7b",
+  "seconds": 5.72,
+  "usage": {
+    "input_tokens": 24102,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 34 (printed page 33), McKesson Corporation’s unaudited Financial Notes, reports consolidated Interest expense in the reconciliation to income before income taxes. Actual company-level amounts in USD millions (scale 1000000, segment_name NA), preserving the reported parentheses as negative values: FY2025 Q2 −78 (three months ended September 30, 2024), FY2024 Q2 −61 (three months ended September 30, 2023), FY2025 H1 −153 (six months ended September 30, 2024), and FY2024 H1 −108 (six months ended September 30, 2023). The notes identify the September 2024 quarter as fiscal 2025 Q2. The fragment does not report segment-level interest expense or guidance."
+  },
+  "tool_actions": []
+}

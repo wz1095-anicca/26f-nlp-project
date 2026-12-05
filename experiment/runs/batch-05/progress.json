@@ -1,0 +1,36 @@
+{
+  "selected": 223,
+  "case_state": {
+    "finished": 222,
+    "verified": 222,
+    "not_finished": 1
+  },
+  "methods": {
+    "full": {
+      "abstention": 30,
+      "calls": 222,
+      "submitted": 192
+    },
+    "rag": {
+      "abstention": 28,
+      "calls": 777,
+      "submitted": 182,
+      "lookup_budget": 12
+    },
+    "divide": {
+      "abstention": 42,
+      "calls": 6128,
+      "submitted": 178,
+      "compression_stall": 2
+    }
+  },
+  "json_agreement": {
+    "all_abstain": 25,
+    "different_json": 77,
+    "identical": 107,
+    "partial_run": 13
+  },
+  "scoring": {
+    "case_files": 222
+  }
+}

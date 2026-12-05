@@ -1,0 +1,7 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+  "gold": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.gold.json",
+  "field": "balance_sheet.total_assets",
+  "reader_instruction": "Preserve the document's units, scale and technical terms. When the requested schema explicitly requires a canonical form, use that form if the document establishes the intended meaning. Do not infer a currency from an ambiguous symbol alone or silently change magnitudes."
+}

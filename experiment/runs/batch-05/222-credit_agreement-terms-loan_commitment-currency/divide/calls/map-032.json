@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e1f95727ea66257fa5d7ed360694d8bcbc7b1d28f23450cf84eaec80787432da",
+  "seconds": 4.49,
+  "usage": {
+    "input_tokens": 23889,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency is unspecified in this fragment. PDF p. 90 shows the Term Loan Note signature block for Adobe Systems Incorporated. PDF p. 91 refers to a “Commitments or Loans Transferred” schedule in Attachment 1, which is absent from the fragment. PDF p. 92 discusses the assignment purchase price, payments, and replacement Notes without naming a currency."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a8cf45c0db1ba2511146b53b80819ed80525b03555fc6cc3cb4c03ec48a0cda2",
+  "seconds": 15.87,
+  "usage": {
+    "input_tokens": 23980,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 292,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 35–37: Large Language Models (LLMs), Instruction Tuning, Instruction Following, Synthetic Instructions, Self-Instruct, Instruction Complexity, Instruction Diversity, Instruction Difficulty Balancing, Perplexity, Data Quality, Dataset Scaling, Model Scaling, LLaMA, Chat Evaluation, Question Answering (QA), LoRA, Quantization, Alignment Tuning, Human Feedback, Reinforcement Learning from Human Feedback (RLHF), Helpfulness, Honesty, Harmlessness, Alignment Tax. No explicit author keyword list appears in the fragment. PDF p. 35 describes expanding Self-Instruct-52K with MOSS to 220K instructions and selecting 70K with moderate perplexity. LLaMA 7B and 13B are evaluated on AlpacaFarm for chat and MMLU and BBH for QA. PDF p. 36 reports that FLAN-T5 generally favored QA, ShareGPT favored chat, and mixing FLAN-T5, ShareGPT, and Self-Instruct-52K performed well in both settings. Greater instruction complexity and diversity improved performance in these experiments, while increasing instruction count alone and balancing difficulty yielded mixed or negative results. LLaMA 13B generally outperformed 7B. Alignment tuning begins on p. 36, and the discussion of alignment criteria continues into the truncated text on p. 37."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e218e1b6630bfbe37900830611e49f3ce411b558aba43e55e8e5cba49480555b",
+  "seconds": 16.8,
+  "usage": {
+    "input_tokens": 24569,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 320,
+    "reasoning_output_tokens": 49
+  },
+  "values": {
+    "notes": "THOR Industries, Inc. Form 10-Q for the quarter ended January 31, 2025 (PDF p. 1). The July 31, 2024 fiscal year-end balance-sheet date supports FY2025 Q2 and FY2025 H1 period labels (p. 2). The consolidated income statement (p. 3, amounts in thousands) reports net income (loss) of −3,089 vs. 5,326 for the three months ended January 31, 2025 and 2024, and −3,962 vs. 60,359 for the corresponding six months. These imply actual company-level YoY growth of approximately −158.0% for FY2025 Q2 and −106.6% for FY2025 H1. The separate line for net income (loss) attributable to THOR Industries, Inc. reports −551 vs. 7,217 for the quarter and −2,383 vs. 60,782 for the half year, implying −107.6% and −103.9%, respectively. Both measures moved from profit to loss. The fragment reports no growth percentages directly, so retain the distinction between calculated growth for the consolidated net income line and for the parent-attributable line."
+  },
+  "tool_actions": []
+}

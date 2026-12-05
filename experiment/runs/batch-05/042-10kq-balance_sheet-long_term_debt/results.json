@@ -1,0 +1,92 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2982.0
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2991.3
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 118652,
+    "usage": {
+      "input_tokens": 50964,
+      "cached_input_tokens": 17536,
+      "output_tokens": 143
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2982.0
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2991.3
+      }
+    ],
+    "completed_calls": 5,
+    "max_input_units": 9982,
+    "usage": {
+      "input_tokens": 114347,
+      "cached_input_tokens": 89216,
+      "output_tokens": 363
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2982.0
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2991.3
+      }
+    ],
+    "completed_calls": 19,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 455173,
+      "cached_input_tokens": 358016,
+      "output_tokens": 1715
+    }
+  }
+}

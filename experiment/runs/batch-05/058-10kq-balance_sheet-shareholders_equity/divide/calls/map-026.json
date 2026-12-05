@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bffe05ceea99556caff70c7415de0a66dee2edb400d16acec045e0b2492ca8a8",
+  "seconds": 4.66,
+  "usage": {
+    "input_tokens": 23969,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52 (printed p. 51) refers to the requested company-level measure as McKesson stockholders’ deficit but gives no balance for September 30, 2024 or March 31, 2024. The debt-to-capital ratios of 158.8% and 124.0%, respectively, use a deficit measure that excludes noncontrolling interests and accumulated other comprehensive loss. The page also identifies Treasury shares as a reduction of stockholders’ equity. No reportable shareholders’ equity value is available in this fragment."
+  },
+  "tool_actions": []
+}

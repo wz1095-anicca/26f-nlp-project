@@ -1,0 +1,40 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "name": "Y. Le Cun",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "B. Boser",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "J. S. Denker",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "D. Henderson",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "R. E. Howard",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "W. Hubbard",
+      "affiliation": "AT&T Bell Laboratories"
+    },
+    {
+      "name": "L. D. Jackel",
+      "affiliation": "AT&T Bell Laboratories"
+    }
+  ],
+  "completed_calls": 1,
+  "max_input_units": 20138,
+  "usage": {
+    "input_tokens": 24795,
+    "cached_input_tokens": 13696,
+    "output_tokens": 156
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e8fc1ca7e609b37bfcec0ce032f3c5c030f2093dab766699eaf2ed32a1b94607",
+  "seconds": 4.4,
+  "usage": {
+    "input_tokens": 23860,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 24 (printed page 22), Quarterly Financial Highlights: NIKE, Inc. reported consolidated inventories of $8.0 billion as of November 30, 2024 (FY2025 Q2). Extract as company-level actual, segment_name NA, unit USD, scale 1000000000, value 8.0. The figure is rounded. Inventories increased 6% versus May 31, 2024, primarily due to higher units. The fragment gives no May 31 inventory amount."
+  },
+  "tool_actions": []
+}

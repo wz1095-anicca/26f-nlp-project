@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8e80e920ee201c0df1ed34d37fe991d3d90ce4bc98d1284180a5599315e36c66",
+  "seconds": 3.7,
+  "usage": {
+    "input_tokens": 23177,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 79,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The signature preamble on PDF page 56 states that the parties executed the agreement “as of the day and year first above written.” The referenced date is outside the supplied fragment. PDF pages 55–59 do not establish the effective date. The recurring 1/27/26, 3:24 PM timestamp appears in the Justia footer."
+  },
+  "tool_actions": []
+}

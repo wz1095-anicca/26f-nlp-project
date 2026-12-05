@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4c1668f55d13e2e73c77accb1d3cc0cd2e0f965fb53d6adb36bd9a044ff8a4e5",
+  "seconds": 3.85,
+  "usage": {
+    "input_tokens": 24177,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 89,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely USD, inferred from the $2.5 billion facility title (PDF pp. 23–27) and §2.1(b), which specifies a $10,000,000 minimum Committed Borrowing with $1,000,000 increments (PDF p. 24). The fragment does not explicitly identify the commitment currency as USD or define the $ symbol. No conflicting denomination appears."
+  },
+  "tool_actions": []
+}

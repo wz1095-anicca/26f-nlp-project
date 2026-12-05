@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1a93e0a6f64bf6d009f03543ebb6399c15ff89acb68cbafd385035a570513fcf",
+  "seconds": 11.85,
+  "usage": {
+    "input_tokens": 23996,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 89,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 30 defines Revolving Commitment by reference to the lender’s maximum aggregate Revolving Exposure. The visible definition is truncated and does not state a commitment currency. PDF p. 29 lists US Dollars, Sterling, and Euro as Loan or Borrowing denominations in the Relevant Rate definition. Those denominations do not establish the currency of the commitment itself. The commitment currency remains undetermined from this fragment."
+  },
+  "tool_actions": []
+}

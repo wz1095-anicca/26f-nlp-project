@@ -1,0 +1,1647 @@
+{
+  "selected": 223,
+  "pending": [
+    "217-research-citations"
+  ],
+  "groups": {
+    "all": {
+      "coverage": {
+        "finished": 222,
+        "graded_cases": 222,
+        "bench_ready": 221,
+        "bench_gold_missing": 1
+      },
+      "methods": {
+        "full": {
+          "abstained": 30,
+          "benchmark_scored": 221,
+          "submitted": 192,
+          "judge_count_consistent": 127,
+          "benchmark_gold_missing": 1
+        },
+        "rag": {
+          "abstained": 28,
+          "benchmark_scored": 209,
+          "submitted": 182,
+          "judge_count_consistent": 121,
+          "lookup_limit": 12,
+          "benchmark_no_submission": 12,
+          "benchmark_gold_missing": 1
+        },
+        "divide": {
+          "abstained": 42,
+          "benchmark_scored": 219,
+          "submitted": 178,
+          "judge_count_consistent": 119,
+          "compression_stall": 2,
+          "benchmark_no_submission": 2,
+          "benchmark_gold_missing": 1
+        }
+      },
+      "shared_scored_cases": 208,
+      "mean_score_on_shared": {
+        "full": 0.6850567607679676,
+        "rag": 0.6743218706580776,
+        "divide": 0.6434954054566123
+      },
+      "shared_without_flagged_count_mismatch": 208,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6850567607679676,
+        "rag": 0.6743218706580776,
+        "divide": 0.6434954054566123
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 187,
+          "lower": 9,
+          "higher": 12
+        },
+        "full_vs_divide": {
+          "tie": 185,
+          "higher": 18,
+          "lower": 5
+        },
+        "rag_vs_divide": {
+          "tie": 179,
+          "higher": 19,
+          "lower": 10
+        }
+      },
+      "calls_total": {
+        "full": 222,
+        "rag": 777,
+        "divide": 6128
+      },
+      "calls_median": {
+        "full": 1.0,
+        "rag": 3.0,
+        "divide": 25.0
+      },
+      "maximum_input_units": {
+        "full": 863279,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "domain/swimming": {
+      "coverage": {
+        "finished": 5,
+        "graded_cases": 5,
+        "bench_ready": 5
+      },
+      "methods": {
+        "full": {
+          "abstained": 2,
+          "benchmark_scored": 5,
+          "submitted": 3
+        },
+        "rag": {
+          "abstained": 2,
+          "benchmark_scored": 5,
+          "submitted": 3
+        },
+        "divide": {
+          "abstained": 2,
+          "benchmark_scored": 5,
+          "submitted": 3
+        }
+      },
+      "shared_scored_cases": 5,
+      "mean_score_on_shared": {
+        "full": 0.6,
+        "rag": 0.6,
+        "divide": 0.6
+      },
+      "shared_without_flagged_count_mismatch": 5,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6,
+        "rag": 0.6,
+        "divide": 0.6
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 5
+        },
+        "full_vs_divide": {
+          "tie": 5
+        },
+        "rag_vs_divide": {
+          "tie": 5
+        }
+      },
+      "calls_total": {
+        "full": 5,
+        "rag": 12,
+        "divide": 10
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 2,
+        "divide": 2
+      },
+      "maximum_input_units": {
+        "full": 3342,
+        "rag": 4488,
+        "divide": 3419
+      }
+    },
+    "input/native": {
+      "coverage": {
+        "finished": 200,
+        "graded_cases": 200,
+        "bench_ready": 199,
+        "bench_gold_missing": 1
+      },
+      "methods": {
+        "full": {
+          "abstained": 26,
+          "benchmark_scored": 199,
+          "submitted": 174,
+          "judge_count_consistent": 114,
+          "benchmark_gold_missing": 1
+        },
+        "rag": {
+          "abstained": 25,
+          "benchmark_scored": 187,
+          "submitted": 163,
+          "judge_count_consistent": 108,
+          "lookup_limit": 12,
+          "benchmark_no_submission": 12,
+          "benchmark_gold_missing": 1
+        },
+        "divide": {
+          "abstained": 38,
+          "benchmark_scored": 197,
+          "submitted": 160,
+          "judge_count_consistent": 107,
+          "compression_stall": 2,
+          "benchmark_no_submission": 2,
+          "benchmark_gold_missing": 1
+        }
+      },
+      "shared_scored_cases": 186,
+      "mean_score_on_shared": {
+        "full": 0.6868735102494835,
+        "rag": 0.6784531313452337,
+        "divide": 0.6432636792202977
+      },
+      "shared_without_flagged_count_mismatch": 186,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6868735102494835,
+        "rag": 0.6784531313452337,
+        "divide": 0.6432636792202977
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 168,
+          "lower": 8,
+          "higher": 10
+        },
+        "full_vs_divide": {
+          "tie": 167,
+          "higher": 16,
+          "lower": 3
+        },
+        "rag_vs_divide": {
+          "tie": 160,
+          "higher": 18,
+          "lower": 8
+        }
+      },
+      "calls_total": {
+        "full": 200,
+        "rag": 733,
+        "divide": 6084
+      },
+      "calls_median": {
+        "full": 1.0,
+        "rag": 3.0,
+        "divide": 27.0
+      },
+      "maximum_input_units": {
+        "full": 863279,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "answer/string": {
+      "coverage": {
+        "finished": 58,
+        "graded_cases": 58,
+        "bench_ready": 58
+      },
+      "methods": {
+        "full": {
+          "abstained": 6,
+          "benchmark_scored": 58,
+          "submitted": 52
+        },
+        "rag": {
+          "abstained": 4,
+          "benchmark_scored": 53,
+          "submitted": 49,
+          "lookup_limit": 5,
+          "benchmark_no_submission": 5
+        },
+        "divide": {
+          "abstained": 11,
+          "benchmark_scored": 58,
+          "submitted": 47
+        }
+      },
+      "shared_scored_cases": 53,
+      "mean_score_on_shared": {
+        "full": 0.8428822381262199,
+        "rag": 0.9021904142268489,
+        "divide": 0.7798633702016916
+      },
+      "shared_without_flagged_count_mismatch": 53,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.8428822381262199,
+        "rag": 0.9021904142268489,
+        "divide": 0.7798633702016916
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 45,
+          "lower": 7,
+          "higher": 1
+        },
+        "full_vs_divide": {
+          "tie": 43,
+          "higher": 8,
+          "lower": 2
+        },
+        "rag_vs_divide": {
+          "tie": 39,
+          "higher": 13,
+          "lower": 1
+        }
+      },
+      "calls_total": {
+        "full": 58,
+        "rag": 188,
+        "divide": 1705
+      },
+      "calls_median": {
+        "full": 1.0,
+        "rag": 2.0,
+        "divide": 29.0
+      },
+      "maximum_input_units": {
+        "full": 863279,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "gold/populated": {
+      "coverage": {
+        "finished": 209,
+        "graded_cases": 209,
+        "bench_ready": 209
+      },
+      "methods": {
+        "full": {
+          "abstained": 22,
+          "benchmark_scored": 209,
+          "submitted": 187,
+          "judge_count_consistent": 127
+        },
+        "rag": {
+          "abstained": 21,
+          "benchmark_scored": 197,
+          "submitted": 176,
+          "judge_count_consistent": 121,
+          "lookup_limit": 12,
+          "benchmark_no_submission": 12
+        },
+        "divide": {
+          "abstained": 35,
+          "benchmark_scored": 207,
+          "submitted": 172,
+          "judge_count_consistent": 119,
+          "compression_stall": 2,
+          "benchmark_no_submission": 2
+        }
+      },
+      "shared_scored_cases": 196,
+      "mean_score_on_shared": {
+        "full": 0.6861826848966187,
+        "rag": 0.6798925974330619,
+        "divide": 0.6420767568110988
+      },
+      "shared_without_flagged_count_mismatch": 196,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6861826848966187,
+        "rag": 0.6798925974330619,
+        "divide": 0.6420767568110988
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 176,
+          "lower": 9,
+          "higher": 11
+        },
+        "full_vs_divide": {
+          "tie": 173,
+          "higher": 18,
+          "lower": 5
+        },
+        "rag_vs_divide": {
+          "tie": 168,
+          "higher": 19,
+          "lower": 9
+        }
+      },
+      "calls_total": {
+        "full": 209,
+        "rag": 736,
+        "divide": 5972
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 3,
+        "divide": 27
+      },
+      "maximum_input_units": {
+        "full": 863279,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "domain/resume": {
+      "coverage": {
+        "finished": 29,
+        "graded_cases": 29,
+        "bench_ready": 29
+      },
+      "methods": {
+        "full": {
+          "submitted": 25,
+          "benchmark_scored": 29,
+          "judge_count_consistent": 17,
+          "abstained": 4
+        },
+        "rag": {
+          "submitted": 26,
+          "benchmark_scored": 29,
+          "judge_count_consistent": 17,
+          "abstained": 3
+        },
+        "divide": {
+          "submitted": 25,
+          "benchmark_scored": 29,
+          "judge_count_consistent": 16,
+          "abstained": 4
+        }
+      },
+      "shared_scored_cases": 29,
+      "mean_score_on_shared": {
+        "full": 0.6707717569786535,
+        "rag": 0.6206896551724138,
+        "divide": 0.6564860426929392
+      },
+      "shared_without_flagged_count_mismatch": 29,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6707717569786535,
+        "rag": 0.6206896551724138,
+        "divide": 0.6564860426929392
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 23,
+          "higher": 5,
+          "lower": 1
+        },
+        "full_vs_divide": {
+          "tie": 23,
+          "lower": 3,
+          "higher": 3
+        },
+        "rag_vs_divide": {
+          "tie": 24,
+          "lower": 4,
+          "higher": 1
+        }
+      },
+      "calls_total": {
+        "full": 29,
+        "rag": 72,
+        "divide": 65
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 2,
+        "divide": 2
+      },
+      "maximum_input_units": {
+        "full": 13617,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "answer/array|object": {
+      "coverage": {
+        "finished": 2,
+        "graded_cases": 2,
+        "bench_ready": 2
+      },
+      "methods": {
+        "full": {
+          "submitted": 2,
+          "benchmark_scored": 2
+        },
+        "rag": {
+          "submitted": 2,
+          "benchmark_scored": 2
+        },
+        "divide": {
+          "submitted": 2,
+          "benchmark_scored": 2
+        }
+      },
+      "shared_scored_cases": 2,
+      "mean_score_on_shared": {
+        "full": 0.36666666666666664,
+        "rag": 0.36666666666666664,
+        "divide": 0.43333333333333335
+      },
+      "shared_without_flagged_count_mismatch": 2,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.36666666666666664,
+        "rag": 0.36666666666666664,
+        "divide": 0.43333333333333335
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 2
+        },
+        "full_vs_divide": {
+          "tie": 1,
+          "lower": 1
+        },
+        "rag_vs_divide": {
+          "tie": 1,
+          "lower": 1
+        }
+      },
+      "calls_total": {
+        "full": 2,
+        "rag": 6,
+        "divide": 5
+      },
+      "calls_median": {
+        "full": 1.0,
+        "rag": 3.0,
+        "divide": 2.5
+      },
+      "maximum_input_units": {
+        "full": 13617,
+        "rag": 9882,
+        "divide": 9995
+      }
+    },
+    "gold/null": {
+      "coverage": {
+        "finished": 3,
+        "graded_cases": 3,
+        "bench_ready": 3
+      },
+      "methods": {
+        "full": {
+          "submitted": 1,
+          "benchmark_scored": 3,
+          "abstained": 2
+        },
+        "rag": {
+          "submitted": 1,
+          "benchmark_scored": 3,
+          "abstained": 2
+        },
+        "divide": {
+          "submitted": 1,
+          "benchmark_scored": 3,
+          "abstained": 2
+        }
+      },
+      "shared_scored_cases": 3,
+      "mean_score_on_shared": {
+        "full": 0.6666666666666666,
+        "rag": 0.6666666666666666,
+        "divide": 0.6666666666666666
+      },
+      "shared_without_flagged_count_mismatch": 3,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6666666666666666,
+        "rag": 0.6666666666666666,
+        "divide": 0.6666666666666666
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 3
+        },
+        "full_vs_divide": {
+          "tie": 3
+        },
+        "rag_vs_divide": {
+          "tie": 3
+        }
+      },
+      "calls_total": {
+        "full": 3,
+        "rag": 12,
+        "divide": 43
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 4,
+        "divide": 4
+      },
+      "maximum_input_units": {
+        "full": 318216,
+        "rag": 9882,
+        "divide": 10000
+      }
+    },
+    "domain/credit_agreement": {
+      "coverage": {
+        "finished": 43,
+        "graded_cases": 43,
+        "bench_ready": 43
+      },
+      "methods": {
+        "full": {
+          "submitted": 40,
+          "benchmark_scored": 43,
+          "abstained": 3,
+          "judge_count_consistent": 5
+        },
+        "rag": {
+          "submitted": 33,
+          "benchmark_scored": 34,
+          "lookup_limit": 9,
+          "benchmark_no_submission": 9,
+          "abstained": 1,
+          "judge_count_consistent": 3
+        },
+        "divide": {
+          "submitted": 34,
+          "benchmark_scored": 43,
+          "abstained": 9,
+          "judge_count_consistent": 5
+        }
+      },
+      "shared_scored_cases": 34,
+      "mean_score_on_shared": {
+        "full": 0.9697870182555781,
+        "rag": 0.9740027045300879,
+        "divide": 0.8486105476673428
+      },
+      "shared_without_flagged_count_mismatch": 34,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.9697870182555781,
+        "rag": 0.9740027045300879,
+        "divide": 0.8486105476673428
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 29,
+          "lower": 4,
+          "higher": 1
+        },
+        "full_vs_divide": {
+          "tie": 25,
+          "higher": 7,
+          "lower": 2
+        },
+        "rag_vs_divide": {
+          "tie": 24,
+          "higher": 9,
+          "lower": 1
+        }
+      },
+      "calls_total": {
+        "full": 43,
+        "rag": 190,
+        "divide": 1693
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 3,
+        "divide": 38
+      },
+      "maximum_input_units": {
+        "full": 518955,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "domain/10kq": {
+      "coverage": {
+        "finished": 127,
+        "graded_cases": 127,
+        "bench_ready": 126,
+        "bench_gold_missing": 1
+      },
+      "methods": {
+        "full": {
+          "submitted": 108,
+          "benchmark_scored": 126,
+          "judge_count_consistent": 101,
+          "abstained": 19,
+          "benchmark_gold_missing": 1
+        },
+        "rag": {
+          "submitted": 105,
+          "benchmark_scored": 124,
+          "judge_count_consistent": 98,
+          "abstained": 20,
+          "benchmark_gold_missing": 1,
+          "lookup_limit": 2,
+          "benchmark_no_submission": 2
+        },
+        "divide": {
+          "abstained": 24,
+          "benchmark_scored": 126,
+          "submitted": 103,
+          "judge_count_consistent": 96,
+          "benchmark_gold_missing": 1
+        }
+      },
+      "shared_scored_cases": 124,
+      "mean_score_on_shared": {
+        "full": 0.6268817204301075,
+        "rag": 0.5952380952380952,
+        "divide": 0.6035714285714285
+      },
+      "shared_without_flagged_count_mismatch": 124,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6268817204301075,
+        "rag": 0.5952380952380952,
+        "divide": 0.6035714285714285
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 117,
+          "higher": 6,
+          "lower": 1
+        },
+        "full_vs_divide": {
+          "tie": 119,
+          "higher": 5
+        },
+        "rag_vs_divide": {
+          "tie": 116,
+          "lower": 5,
+          "higher": 3
+        }
+      },
+      "calls_total": {
+        "full": 127,
+        "rag": 457,
+        "divide": 3782
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 3,
+        "divide": 27
+      },
+      "maximum_input_units": {
+        "full": 284900,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "answer/array": {
+      "coverage": {
+        "finished": 155,
+        "graded_cases": 155,
+        "bench_ready": 154,
+        "bench_gold_missing": 1
+      },
+      "methods": {
+        "full": {
+          "submitted": 131,
+          "benchmark_scored": 154,
+          "judge_count_consistent": 127,
+          "abstained": 24,
+          "benchmark_gold_missing": 1
+        },
+        "rag": {
+          "submitted": 126,
+          "benchmark_scored": 149,
+          "judge_count_consistent": 121,
+          "abstained": 24,
+          "lookup_limit": 5,
+          "benchmark_no_submission": 5,
+          "benchmark_gold_missing": 1
+        },
+        "divide": {
+          "abstained": 29,
+          "benchmark_scored": 152,
+          "submitted": 124,
+          "judge_count_consistent": 119,
+          "compression_stall": 2,
+          "benchmark_no_submission": 2,
+          "benchmark_gold_missing": 1
+        }
+      },
+      "shared_scored_cases": 148,
+      "mean_score_on_shared": {
+        "full": 0.6222007722007722,
+        "rag": 0.5858751608751609,
+        "divide": 0.5989703989703989
+      },
+      "shared_without_flagged_count_mismatch": 148,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6222007722007722,
+        "rag": 0.5858751608751609,
+        "divide": 0.5989703989703989
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 135,
+          "higher": 11,
+          "lower": 2
+        },
+        "full_vs_divide": {
+          "tie": 138,
+          "higher": 8,
+          "lower": 2
+        },
+        "rag_vs_divide": {
+          "tie": 136,
+          "lower": 8,
+          "higher": 4
+        }
+      },
+      "calls_total": {
+        "full": 155,
+        "rag": 550,
+        "divide": 4155
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 3,
+        "divide": 25
+      },
+      "maximum_input_units": {
+        "full": 863263,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "gold_list_length/2-5": {
+      "coverage": {
+        "finished": 95,
+        "graded_cases": 95,
+        "bench_ready": 95
+      },
+      "methods": {
+        "full": {
+          "submitted": 92,
+          "benchmark_scored": 95,
+          "judge_count_consistent": 92,
+          "abstained": 3
+        },
+        "rag": {
+          "submitted": 90,
+          "benchmark_scored": 94,
+          "judge_count_consistent": 90,
+          "abstained": 4,
+          "lookup_limit": 1,
+          "benchmark_no_submission": 1
+        },
+        "divide": {
+          "abstained": 5,
+          "benchmark_scored": 95,
+          "submitted": 90,
+          "judge_count_consistent": 90
+        }
+      },
+      "shared_scored_cases": 94,
+      "mean_score_on_shared": {
+        "full": 0.7109929078014184,
+        "rag": 0.7039007092198581,
+        "divide": 0.7039007092198581
+      },
+      "shared_without_flagged_count_mismatch": 94,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.7109929078014184,
+        "rag": 0.7039007092198581,
+        "divide": 0.7039007092198581
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 91,
+          "lower": 1,
+          "higher": 2
+        },
+        "full_vs_divide": {
+          "tie": 91,
+          "higher": 2,
+          "lower": 1
+        },
+        "rag_vs_divide": {
+          "tie": 92,
+          "higher": 1,
+          "lower": 1
+        }
+      },
+      "calls_total": {
+        "full": 95,
+        "rag": 320,
+        "divide": 2730
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 3,
+        "divide": 27
+      },
+      "maximum_input_units": {
+        "full": 357433,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "gold_list_length/1": {
+      "coverage": {
+        "finished": 30,
+        "graded_cases": 30,
+        "bench_ready": 30
+      },
+      "methods": {
+        "full": {
+          "submitted": 16,
+          "benchmark_scored": 30,
+          "judge_count_consistent": 16,
+          "abstained": 14
+        },
+        "rag": {
+          "submitted": 16,
+          "benchmark_scored": 30,
+          "judge_count_consistent": 16,
+          "abstained": 14
+        },
+        "divide": {
+          "submitted": 13,
+          "benchmark_scored": 30,
+          "judge_count_consistent": 13,
+          "abstained": 17
+        }
+      },
+      "shared_scored_cases": 30,
+      "mean_score_on_shared": {
+        "full": 0.23333333333333334,
+        "rag": 0.23333333333333334,
+        "divide": 0.2
+      },
+      "shared_without_flagged_count_mismatch": 30,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.23333333333333334,
+        "rag": 0.23333333333333334,
+        "divide": 0.2
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 30
+        },
+        "full_vs_divide": {
+          "tie": 29,
+          "higher": 1
+        },
+        "rag_vs_divide": {
+          "tie": 29,
+          "higher": 1
+        }
+      },
+      "calls_total": {
+        "full": 30,
+        "rag": 100,
+        "divide": 644
+      },
+      "calls_median": {
+        "full": 1.0,
+        "rag": 3.0,
+        "divide": 24.0
+      },
+      "maximum_input_units": {
+        "full": 518955,
+        "rag": 9982,
+        "divide": 10000
+      }
+    },
+    "answer/number": {
+      "coverage": {
+        "finished": 5,
+        "graded_cases": 5,
+        "bench_ready": 5
+      },
+      "methods": {
+        "full": {
+          "submitted": 5,
+          "benchmark_scored": 5
+        },
+        "rag": {
+          "lookup_limit": 2,
+          "benchmark_no_submission": 2,
+          "submitted": 3,
+          "benchmark_scored": 3
+        },
+        "divide": {
+          "submitted": 5,
+          "benchmark_scored": 5
+        }
+      },
+      "shared_scored_cases": 3,
+      "mean_score_on_shared": {
+        "full": 1.0,
+        "rag": 1.0,
+        "divide": 1.0
+      },
+      "shared_without_flagged_count_mismatch": 3,
+      "mean_after_excluding_flagged_counts": {
+        "full": 1.0,
+        "rag": 1.0,
+        "divide": 1.0
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 3
+        },
+        "full_vs_divide": {
+          "tie": 3
+        },
+        "rag_vs_divide": {
+          "tie": 3
+        }
+      },
+      "calls_total": {
+        "full": 5,
+        "rag": 27,
+        "divide": 209
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 4,
+        "divide": 38
+      },
+      "maximum_input_units": {
+        "full": 518908,
+        "rag": 9982,
+        "divide": 10000
+      }
+    },
+    "domain/research": {
+      "coverage": {
+        "finished": 18,
+        "graded_cases": 18,
+        "bench_ready": 18
+      },
+      "methods": {
+        "full": {
+          "submitted": 16,
+          "benchmark_scored": 18,
+          "judge_count_consistent": 4,
+          "abstained": 2
+        },
+        "rag": {
+          "submitted": 15,
+          "benchmark_scored": 17,
+          "judge_count_consistent": 3,
+          "lookup_limit": 1,
+          "benchmark_no_submission": 1,
+          "abstained": 2
+        },
+        "divide": {
+          "submitted": 13,
+          "benchmark_scored": 16,
+          "judge_count_consistent": 2,
+          "compression_stall": 2,
+          "benchmark_no_submission": 2,
+          "abstained": 3
+        }
+      },
+      "shared_scored_cases": 16,
+      "mean_score_on_shared": {
+        "full": 0.5833333333333334,
+        "rag": 0.7708333333333334,
+        "divide": 0.5070833333333333
+      },
+      "shared_without_flagged_count_mismatch": 16,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.5833333333333334,
+        "rag": 0.7708333333333334,
+        "divide": 0.5070833333333333
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 13,
+          "lower": 3
+        },
+        "full_vs_divide": {
+          "tie": 13,
+          "higher": 3
+        },
+        "rag_vs_divide": {
+          "tie": 10,
+          "higher": 6
+        }
+      },
+      "calls_total": {
+        "full": 18,
+        "rag": 46,
+        "divide": 578
+      },
+      "calls_median": {
+        "full": 1.0,
+        "rag": 2.0,
+        "divide": 15.0
+      },
+      "maximum_input_units": {
+        "full": 863279,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "gold_list_length/6+": {
+      "coverage": {
+        "finished": 19,
+        "graded_cases": 19,
+        "bench_ready": 19
+      },
+      "methods": {
+        "full": {
+          "submitted": 19,
+          "benchmark_scored": 19,
+          "judge_count_consistent": 19
+        },
+        "rag": {
+          "submitted": 15,
+          "benchmark_scored": 15,
+          "judge_count_consistent": 15,
+          "lookup_limit": 4,
+          "benchmark_no_submission": 4
+        },
+        "divide": {
+          "submitted": 16,
+          "benchmark_scored": 17,
+          "judge_count_consistent": 16,
+          "compression_stall": 2,
+          "benchmark_no_submission": 2,
+          "abstained": 1
+        }
+      },
+      "shared_scored_cases": 14,
+      "mean_score_on_shared": {
+        "full": 0.8037414965986395,
+        "rag": 0.5387755102040817,
+        "divide": 0.6772108843537414
+      },
+      "shared_without_flagged_count_mismatch": 14,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.8037414965986395,
+        "rag": 0.5387755102040817,
+        "divide": 0.6772108843537414
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 5,
+          "higher": 8,
+          "lower": 1
+        },
+        "full_vs_divide": {
+          "tie": 8,
+          "higher": 5,
+          "lower": 1
+        },
+        "rag_vs_divide": {
+          "tie": 6,
+          "lower": 6,
+          "higher": 2
+        }
+      },
+      "calls_total": {
+        "full": 19,
+        "rag": 96,
+        "divide": 632
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 4,
+        "divide": 26
+      },
+      "maximum_input_units": {
+        "full": 863263,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "input/ocr": {
+      "coverage": {
+        "finished": 22,
+        "graded_cases": 22,
+        "bench_ready": 22
+      },
+      "methods": {
+        "full": {
+          "submitted": 18,
+          "benchmark_scored": 22,
+          "judge_count_consistent": 13,
+          "abstained": 4
+        },
+        "rag": {
+          "submitted": 19,
+          "benchmark_scored": 22,
+          "judge_count_consistent": 13,
+          "abstained": 3
+        },
+        "divide": {
+          "submitted": 18,
+          "benchmark_scored": 22,
+          "judge_count_consistent": 12,
+          "abstained": 4
+        }
+      },
+      "shared_scored_cases": 22,
+      "mean_score_on_shared": {
+        "full": 0.6696969696969697,
+        "rag": 0.6393939393939394,
+        "divide": 0.6454545454545455
+      },
+      "shared_without_flagged_count_mismatch": 22,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6696969696969697,
+        "rag": 0.6393939393939394,
+        "divide": 0.6454545454545455
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 19,
+          "higher": 2,
+          "lower": 1
+        },
+        "full_vs_divide": {
+          "tie": 18,
+          "lower": 2,
+          "higher": 2
+        },
+        "rag_vs_divide": {
+          "tie": 19,
+          "lower": 2,
+          "higher": 1
+        }
+      },
+      "calls_total": {
+        "full": 22,
+        "rag": 44,
+        "divide": 44
+      },
+      "calls_median": {
+        "full": 1.0,
+        "rag": 2.0,
+        "divide": 2.0
+      },
+      "maximum_input_units": {
+        "full": 5653,
+        "rag": 6320,
+        "divide": 5730
+      }
+    },
+    "gold/empty": {
+      "coverage": {
+        "finished": 9,
+        "graded_cases": 9,
+        "bench_ready": 9
+      },
+      "methods": {
+        "full": {
+          "submitted": 3,
+          "benchmark_scored": 9,
+          "abstained": 6
+        },
+        "rag": {
+          "submitted": 4,
+          "benchmark_scored": 9,
+          "abstained": 5
+        },
+        "divide": {
+          "submitted": 4,
+          "benchmark_scored": 9,
+          "abstained": 5
+        }
+      },
+      "shared_scored_cases": 9,
+      "mean_score_on_shared": {
+        "full": 0.6666666666666666,
+        "rag": 0.5555555555555556,
+        "divide": 0.6666666666666666
+      },
+      "shared_without_flagged_count_mismatch": 9,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6666666666666666,
+        "rag": 0.5555555555555556,
+        "divide": 0.6666666666666666
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 8,
+          "higher": 1
+        },
+        "full_vs_divide": {
+          "tie": 9
+        },
+        "rag_vs_divide": {
+          "tie": 8,
+          "lower": 1
+        }
+      },
+      "calls_total": {
+        "full": 9,
+        "rag": 27,
+        "divide": 94
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 2,
+        "divide": 2
+      },
+      "maximum_input_units": {
+        "full": 284872,
+        "rag": 9982,
+        "divide": 10000
+      }
+    },
+    "gold_list_length/0": {
+      "coverage": {
+        "finished": 9,
+        "graded_cases": 9,
+        "bench_ready": 9
+      },
+      "methods": {
+        "full": {
+          "submitted": 3,
+          "benchmark_scored": 9,
+          "abstained": 6
+        },
+        "rag": {
+          "submitted": 4,
+          "benchmark_scored": 9,
+          "abstained": 5
+        },
+        "divide": {
+          "submitted": 4,
+          "benchmark_scored": 9,
+          "abstained": 5
+        }
+      },
+      "shared_scored_cases": 9,
+      "mean_score_on_shared": {
+        "full": 0.6666666666666666,
+        "rag": 0.5555555555555556,
+        "divide": 0.6666666666666666
+      },
+      "shared_without_flagged_count_mismatch": 9,
+      "mean_after_excluding_flagged_counts": {
+        "full": 0.6666666666666666,
+        "rag": 0.5555555555555556,
+        "divide": 0.6666666666666666
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 8,
+          "higher": 1
+        },
+        "full_vs_divide": {
+          "tie": 9
+        },
+        "rag_vs_divide": {
+          "tie": 8,
+          "lower": 1
+        }
+      },
+      "calls_total": {
+        "full": 9,
+        "rag": 27,
+        "divide": 94
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 2,
+        "divide": 2
+      },
+      "maximum_input_units": {
+        "full": 284872,
+        "rag": 9982,
+        "divide": 10000
+      }
+    },
+    "gold/missing": {
+      "coverage": {
+        "finished": 1,
+        "graded_cases": 1,
+        "bench_gold_missing": 1
+      },
+      "methods": {
+        "full": {
+          "submitted": 1,
+          "benchmark_gold_missing": 1
+        },
+        "rag": {
+          "submitted": 1,
+          "benchmark_gold_missing": 1
+        },
+        "divide": {
+          "submitted": 1,
+          "benchmark_gold_missing": 1
+        }
+      },
+      "shared_scored_cases": 0,
+      "mean_score_on_shared": {},
+      "shared_without_flagged_count_mismatch": 0,
+      "mean_after_excluding_flagged_counts": {},
+      "shared_pairwise_comparison": {},
+      "calls_total": {
+        "full": 1,
+        "rag": 2,
+        "divide": 19
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 2,
+        "divide": 19
+      },
+      "maximum_input_units": {
+        "full": 118660,
+        "rag": 9981,
+        "divide": 10000
+      }
+    },
+    "answer/boolean": {
+      "coverage": {
+        "finished": 1,
+        "graded_cases": 1,
+        "bench_ready": 1
+      },
+      "methods": {
+        "full": {
+          "submitted": 1,
+          "benchmark_scored": 1
+        },
+        "rag": {
+          "submitted": 1,
+          "benchmark_scored": 1
+        },
+        "divide": {
+          "abstained": 1,
+          "benchmark_scored": 1
+        }
+      },
+      "shared_scored_cases": 1,
+      "mean_score_on_shared": {
+        "full": 1.0,
+        "rag": 1.0,
+        "divide": 0.0
+      },
+      "shared_without_flagged_count_mismatch": 1,
+      "mean_after_excluding_flagged_counts": {
+        "full": 1.0,
+        "rag": 1.0,
+        "divide": 0.0
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 1
+        },
+        "full_vs_divide": {
+          "higher": 1
+        },
+        "rag_vs_divide": {
+          "higher": 1
+        }
+      },
+      "calls_total": {
+        "full": 1,
+        "rag": 5,
+        "divide": 38
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 5,
+        "divide": 38
+      },
+      "maximum_input_units": {
+        "full": 318236,
+        "rag": 9988,
+        "divide": 10000
+      }
+    },
+    "answer/integer": {
+      "coverage": {
+        "finished": 1,
+        "graded_cases": 1,
+        "bench_ready": 1
+      },
+      "methods": {
+        "full": {
+          "submitted": 1,
+          "benchmark_scored": 1
+        },
+        "rag": {
+          "submitted": 1,
+          "benchmark_scored": 1
+        },
+        "divide": {
+          "abstained": 1,
+          "benchmark_scored": 1
+        }
+      },
+      "shared_scored_cases": 1,
+      "mean_score_on_shared": {
+        "full": 1.0,
+        "rag": 1.0,
+        "divide": 0.0
+      },
+      "shared_without_flagged_count_mismatch": 1,
+      "mean_after_excluding_flagged_counts": {
+        "full": 1.0,
+        "rag": 1.0,
+        "divide": 0.0
+      },
+      "shared_pairwise_comparison": {
+        "full_vs_rag": {
+          "tie": 1
+        },
+        "full_vs_divide": {
+          "higher": 1
+        },
+        "rag_vs_divide": {
+          "higher": 1
+        }
+      },
+      "calls_total": {
+        "full": 1,
+        "rag": 1,
+        "divide": 16
+      },
+      "calls_median": {
+        "full": 1,
+        "rag": 1,
+        "divide": 16
+      },
+      "maximum_input_units": {
+        "full": 133698,
+        "rag": 923,
+        "divide": 10000
+      }
+    }
+  },
+  "issues": {
+    "lookup_limit": [
+      [
+        "015-credit_agreement-terms-loan_commitment-amount",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "038-research-citations",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "052-credit_agreement-terms-agreement_date",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "064-credit_agreement-terms-use_of_proceeds",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "093-credit_agreement-parties-lenders",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "110-10kq-balance_sheet-total_debt",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "158-credit_agreement-terms-loan_commitment-amount",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "160-10kq-income_statement-operating_income",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "178-credit_agreement-terms-authorized_officer_definition",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "207-credit_agreement-parties-lenders",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "219-credit_agreement-terms-agreement_date",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ],
+      [
+        "220-credit_agreement-terms-agreement_date",
+        "rag",
+        "Reader requested another lookup after 8 queries."
+      ]
+    ],
+    "no_submission": [
+      [
+        "015-credit_agreement-terms-loan_commitment-amount",
+        "rag"
+      ],
+      [
+        "038-research-citations",
+        "rag"
+      ],
+      [
+        "038-research-citations",
+        "divide"
+      ],
+      [
+        "052-credit_agreement-terms-agreement_date",
+        "rag"
+      ],
+      [
+        "064-credit_agreement-terms-use_of_proceeds",
+        "rag"
+      ],
+      [
+        "093-credit_agreement-parties-lenders",
+        "rag"
+      ],
+      [
+        "110-10kq-balance_sheet-total_debt",
+        "rag"
+      ],
+      [
+        "158-credit_agreement-terms-loan_commitment-amount",
+        "rag"
+      ],
+      [
+        "160-10kq-income_statement-operating_income",
+        "rag"
+      ],
+      [
+        "178-credit_agreement-terms-authorized_officer_definition",
+        "rag"
+      ],
+      [
+        "207-credit_agreement-parties-lenders",
+        "rag"
+      ],
+      [
+        "219-credit_agreement-terms-agreement_date",
+        "rag"
+      ],
+      [
+        "220-credit_agreement-terms-agreement_date",
+        "rag"
+      ],
+      [
+        "221-research-keywords",
+        "divide"
+      ]
+    ],
+    "compression_stall": [
+      [
+        "038-research-citations",
+        "divide",
+        "Supervisor compression made no progress; all intermediate records retained."
+      ],
+      [
+        "221-research-keywords",
+        "divide",
+        "Supervisor compression made no progress; all intermediate records retained."
+      ]
+    ],
+    "gold_missing": [
+      [
+        "086-10kq-balance_sheet-commercial_paper_outstanding",
+        "full"
+      ],
+      [
+        "086-10kq-balance_sheet-commercial_paper_outstanding",
+        "rag"
+      ],
+      [
+        "086-10kq-balance_sheet-commercial_paper_outstanding",
+        "divide"
+      ]
+    ]
+  }
+}

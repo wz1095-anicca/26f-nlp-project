@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "27cc5f815c51b4468c3b4bd25ad1ca91062ecc24d2f3dd241bf82f894e888102",
+  "seconds": 11.04,
+  "usage": {
+    "input_tokens": 23887,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency is unspecified on PDF pp. 69–71. PDF p. 69, paragraph (n), specifies US Dollars (USD) for LC cash collateral, subject to exceptions for amounts payable in the currency of the relevant Letter of Credit or LC Disbursement. PDF p. 70 refers to Revolving Commitments without specifying their currency."
+  },
+  "tool_actions": []
+}

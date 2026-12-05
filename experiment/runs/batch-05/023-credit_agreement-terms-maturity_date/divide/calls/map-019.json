@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bf5701ffcdca1a078cec6b0bb3c9120664278cca3501f1a60d151839e7bad11e",
+  "seconds": 12.74,
+  "usage": {
+    "input_tokens": 24132,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 134,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The absolute maturity date cannot be determined from PDF pp. 85–90. The page headers identify a 364-Day Credit Agreement, but the fragment gives neither a start date for that period nor a clause tying it to final repayment. Section 8.1(b)(iv) (PDF p. 87) requires written consent signed by all Lenders to postpone any fixed payment date for principal or interest on Committed Advances, except as provided in Section 2.21. The fragment gives no payment date or details of that exception. The 1/27/26 timestamp appears in the web print footer."
+  },
+  "tool_actions": []
+}

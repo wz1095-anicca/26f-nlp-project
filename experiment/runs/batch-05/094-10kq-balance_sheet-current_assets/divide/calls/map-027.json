@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dcc1731cdad83d8f29935a93efdd27141dcd53f1c8c927f7cb0a7e78ddde083b",
+  "seconds": 12.63,
+  "usage": {
+    "input_tokens": 23879,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 152,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 59–61 do not report consolidated total current assets. Page 59 mentions cash and cash equivalents, investments, and inventory in its liquidity discussion without giving balances. Page 60 reports financing receivables of $6.3 billion as of January 25, 2025 and $6.7 billion as of July 27, 2024, and marketable equity securities at fair values of $339 million and $481 million on those respective dates. The fragment gives no current/noncurrent split for either balance. It also identifies privately held investments as recorded in other assets. The balance-sheet reporting dates to look for are January 25, 2025 and July 27, 2024."
+  },
+  "tool_actions": []
+}

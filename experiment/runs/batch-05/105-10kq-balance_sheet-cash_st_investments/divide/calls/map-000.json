@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9da0933c4fa41d4f72fd115187739e551408dca1a259292930dabd5957893136",
+  "seconds": 13.65,
+  "usage": {
+    "input_tokens": 24508,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "NIKE, Inc. PDF page 5 (printed page 3), Unaudited Condensed Consolidated Balance Sheets, reports both components in USD millions. November 30, 2024 (FY2025 Q2): cash and equivalents 7,979 plus short-term investments 1,782 = 9,761. May 31, 2024 (FY2024): cash and equivalents 9,860 plus short-term investments 1,722 = 11,582. Both totals are calculated from separate reported line items. For both entries, use unit USD, scale 1000000, metric_type actual, segment_type company, and segment_name NA. PDF page 1 confirms the quarterly period ended November 30, 2024."
+  },
+  "tool_actions": []
+}

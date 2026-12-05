@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b51f1b913ac78a24047479cb66f275ff45092f46260a124344626a12a85cf526",
+  "seconds": 4.0,
+  "usage": {
+    "input_tokens": 24503,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "253456",
+    "notes": "PDF p. 32 §3.01 requires delivery of each item in Schedule 3.01. The schedule starts on PDF p. 74 with credit and corporate documents and is cut off mid-item. Prior FinCEN and beneficial ownership searches found no submission mandate. Read the rest of the schedule."
+  },
+  "tool_actions": []
+}

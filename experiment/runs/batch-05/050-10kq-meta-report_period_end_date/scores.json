@@ -1,0 +1,65 @@
+{
+  "case": "050-10kq-meta-report_period_end_date",
+  "judge": "gpt-6.2-sol",
+  "field": "meta.report_period_end_date",
+  "gold_present": true,
+  "gold": "2024-08-02",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_exact"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.report_period_end_date",
+      "normalized_path": "report_period_end_date",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2024-08-02",
+      "extracted_value": "2024-08-02",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.report_period_end_date",
+      "normalized_path": "report_period_end_date",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2024-08-02",
+      "extracted_value": "2024-08-02",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.report_period_end_date",
+      "normalized_path": "report_period_end_date",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2024-08-02",
+      "extracted_value": "2024-08-02",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ea298cb245bf314d8d8b9fbaf11f3082db99e6b962e8b634c8ec2765a49a4870",
+  "seconds": 15.56,
+  "usage": {
+    "input_tokens": 24157,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 298,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 56: Large Language Models (LLMs), Language Generation, Code Synthesis, Functional Correctness, pass@k, Code Benchmarks (APPS, HumanEval, MBPP), Code Fine-Tuning and Pre-Training, Multiple Candidate Sampling, Planning-Guided Decoding, AI-Assisted Programming. PDF p. 57, Table 14: LLM Abilities and Evaluation Datasets, Language Modeling, Conditional Text Generation, Knowledge Utilization, Closed-Book QA, Open-Book QA, Knowledge Completion, Complex Reasoning, Knowledge Reasoning, Symbolic Reasoning, Mathematical Reasoning, Human Alignment, Honestness, Helpfulness, Harmlessness, Interaction with External Environments, Tool Manipulation. PDF pp. 57–58: Unreliable Generation Evaluation, Human Evaluation, Reference-Based Metrics (BLEU, ROUGE-L), LLM Evaluators, Reference-Free Evaluation, Evaluator Bias. On OpenDialKG, ChatGPT scored below fine-tuned GPT-2 on BLEU and ROUGE-L but was preferred by human judges. PDF p. 58: Specialized Generation, Domain Knowledge, Model Specialization, Catastrophic Forgetting, Alignment Tax, Structured Data Generation, Knowledge-Base Question Answering, Semantic Parsing, Factual Knowledge, External Data Retrieval. These are candidate keywords inferred from the fragment. No explicit document-level keyword list appears in the supplied pages."
+  },
+  "tool_actions": []
+}

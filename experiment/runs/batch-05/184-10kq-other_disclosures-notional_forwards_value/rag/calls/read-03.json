@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2042fd12eb7718fef59bcaa47d86b3c9911a59d723deb28734a01568fa40e3b0",
+  "seconds": 11.67,
+  "usage": {
+    "input_tokens": 21897,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"forward contracts\" \"notional\"",
+    "notes": "PDF p. 29 reports combined foreign currency derivative notionals of USD 7,411 million and USD 7,434 million. PDF p. 30 identifies forwards and options and describes forwards used for net investment hedges, without giving a forwards-only amount."
+  },
+  "tool_actions": []
+}

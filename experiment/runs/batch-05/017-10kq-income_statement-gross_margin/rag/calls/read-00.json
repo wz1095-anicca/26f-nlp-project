@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0a7d1aa4592e826dd4f4068359257b4d0471cb0a26d2080e3db1641a1a615a9c",
+  "seconds": 10.42,
+  "usage": {
+    "input_tokens": 22582,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "gross margin gross profit percentage of revenue",
+    "notes": ""
+  },
+  "tool_actions": []
+}

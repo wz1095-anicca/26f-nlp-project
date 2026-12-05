@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "496d80984d9e3799bb825a432f68d56e575356efa3313d997633df846323d0af",
+  "seconds": 12.3,
+  "usage": {
+    "input_tokens": 25051,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate date: 2019-07-18. The cover (PDF p. 2) and agreement preamble (PDF p. 9) both say “dated as of July 18, 2019,” consistent with the summary (PDF p. 1). The fragment does not confirm when the agreement became binding. The table of contents lists §5.1, Conditions to Effectiveness (PDF p. 5, agreement p. 34), and §11.22, Binding Effect (PDF p. 7, agreement p. 53), but neither section's text is supplied."
+  },
+  "tool_actions": []
+}

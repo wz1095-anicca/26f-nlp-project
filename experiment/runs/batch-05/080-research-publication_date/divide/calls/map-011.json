@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "db88e2df6701904c5df3af20e5c3a58eda7bcdea44069249792afcd6e7204100",
+  "seconds": 3.53,
+  "usage": {
+    "input_tokens": 23946,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 18–19 do not state the document’s publication date. Page 19 gives years for related work: BPE was proposed in 1994, and WordPiece was used in neural machine translation in 2016 and adopted by BERT in 2018. These dates do not establish the document’s publication date."
+  },
+  "tool_actions": []
+}

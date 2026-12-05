@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "32d1b21f8301eed89c53ae0ed19efcadfaa275bda7aaa09cf0bea0d3c11edcae",
+  "seconds": 11.06,
+  "usage": {
+    "input_tokens": 21913,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 35,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "aggregate principal amount commitments revolving credit facility term loan total commitments",
+    "notes": "Need total aggregate principal available across all facilities."
+  },
+  "tool_actions": []
+}

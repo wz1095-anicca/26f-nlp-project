@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8285a56fe8f3bab26d4613e011f0442f72a5ce986b054142d6dc988ad24987bc",
+  "seconds": 14.94,
+  "usage": {
+    "input_tokens": 24030,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 226,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Automatic Data Processing, Inc. and Subsidiaries reports consolidated total current assets of 54,254.4 at December 31, 2024 (FY2025 Q2) and 45,542.5 at June 30, 2024 (FY2024) in the unaudited Consolidated Balance Sheets (PDF p. 5). Both are actual company-level values in USD millions (scale 1000000, segment_name NA). PDF pp. 7 and 25 confirm the June 30, 2024 fiscal year-end, and p. 26 identifies December 31, 2024 as the second-quarter end. The totals include funds held for clients of 47,407.7 and 37,996.1, respectively, all classified as current (PDF p. 14). The separate p. 5 subtotals before client funds are 6,846.7 and 7,546.4. Other fragments provide components, investment balances, or averages. No conflicting total appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

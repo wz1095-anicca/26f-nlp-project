@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bd2cc9755474dcaef11090c8e9032fc74a6255564577e5454fd2594a3f8cc509",
+  "seconds": 5.8,
+  "usage": {
+    "input_tokens": 23921,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 172,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 21, Note 8, Derivative Instruments: The outstanding derivatives table reports one forward-contract row, foreign currency forwards designated as cash flow hedges. Company-level actual notional was GBP 27 million (scale 1000000) at September 30, 2024 (FY2025 Q2, also the FY2025 H1 closing balance) and GBP 39 million at March 31, 2024 (FY2024). The table gives an October 2024 to July 2025 maturity range for contracts outstanding at September 30, 2024. The interest rate risk narrative also mentions forwards used for planned bond issuances, with no separate outstanding notional reported in this fragment. The other notional amounts on p. 21 are for swaps."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4694914679f3b914fc4d03c21a3a43f706f72ba089372477d800bea962b8114d",
+  "seconds": 11.14,
+  "usage": {
+    "input_tokens": 21925,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "annual report for the fiscal year ended reporting period",
+    "notes": "No document passages inspected yet."
+  },
+  "tool_actions": []
+}

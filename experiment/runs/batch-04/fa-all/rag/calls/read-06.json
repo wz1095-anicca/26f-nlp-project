@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a7997ff381746d5b7d59e1755a634ebec258e4014266f0b00e7cb33b08f97e98",
+  "seconds": 6.69,
+  "usage": {
+    "input_tokens": 23562,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 215,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "10",
+    "notes": "Figures 1–2 (p. 6): pingpong scheduling across two warpgroups overlaps softmax with GEMMs, with matching colors marking the same iteration; two-stage WGMMA–softmax pipelining. Figures 3–4 (p. 8): FP32 accumulator register WGMMA layout and FP8 operand A register WGMMA layout, respectively, both showing rows 0 and 8, threads 0–3, entries 0–7. Figure 5 is on p. 10, caption pending. Figures 6–7 (p. 11): FP16/BF16 attention backward speed and FP8 attention forward speed on H100 GPU, respectively. Figure 8 (p. 20): three-stage pipelining. Figure 9 (p. 22): FP8 attention forward speed on H100 GPU. No numbered caption on p. 7. Check pp. 9 and 21 for coverage."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,35 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "50a25a9f139c1977e15a2f28a143cd954f22787b9f2550c6a124098238dac827",
+  "seconds": 14.25,
+  "usage": {
+    "input_tokens": 21360,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 214,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All 10 gold lender names match predicted names exactly in a one-to-one comparison, including the branch designations for Deutsche Bank AG New York Branch and Credit Suisse AG, Cayman Islands Branch. No gold items were missed and no predictions were spurious.",
+    "matched_items": [
+      "JPMorgan Chase Bank, N.A.",
+      "Citibank, N.A.",
+      "Deutsche Bank AG New York Branch",
+      "Bank of America, N.A.",
+      "Barclays Bank PLC",
+      "BNP Paribas",
+      "Credit Suisse AG, Cayman Islands Branch",
+      "Goldman Sachs Bank USA",
+      "Morgan Stanley Bank, N.A.",
+      "Wells Fargo Bank, National Association"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 10,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

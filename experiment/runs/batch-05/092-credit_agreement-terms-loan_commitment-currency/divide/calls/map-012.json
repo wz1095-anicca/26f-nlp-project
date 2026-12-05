@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f9dcfef4ef1c89d049ca58ef9f91259ca47dd3983f265967a62d5f3f6863b211",
+  "seconds": 12.25,
+  "usage": {
+    "input_tokens": 23973,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 33, Section 2.10(b)(i), compares Dollar-denominated Advances plus the Equivalent in Dollars of Foreign Currency Advances against 102% of aggregate Commitments and requires prepayment down to 100%. This implies a Dollar-denominated commitment (likely USD). Section 2.10(a) also sets a $1,000,000 partial prepayment minimum or its Foreign Currency equivalent. The fragment does not expressly define Dollars or state the commitment’s ISO code."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0effbc12e2886a17d34e89869c97a1a3da768ac12f30f50dd95cd9f2aa730216",
+  "seconds": 4.25,
+  "usage": {
+    "input_tokens": 25754,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Both captions appear on PDF page 28. Fig. 16 shows projection into the lowest-dimensional space possible while preserving the original distances as closely as possible. Figure 17 compares geodesic distance, measured along the manifold between two points, with Euclidean distance, measured along the straight line between them. PDF page 27 references both figures. No appendix captions appear in this fragment."
+  },
+  "tool_actions": []
+}

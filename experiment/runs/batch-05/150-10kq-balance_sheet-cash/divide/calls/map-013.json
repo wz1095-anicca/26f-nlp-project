@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "07cecfbad6a04bb82e5f4c95650d0e4cc65f5f4e6489c698209154700ccedd69",
+  "seconds": 11.96,
+  "usage": {
+    "input_tokens": 24068,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 94,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35 reports company-level cash and cash equivalents of $2.2 billion as of December 31, 2024 (actual; USD; value 2.2; scale 1000000000; segment_name NA). The amount is rounded, and the fragment does not establish the canonical fiscal period label. The cash-flow figures on p. 36 are changes and include restricted cash and restricted cash equivalents."
+  },
+  "tool_actions": []
+}

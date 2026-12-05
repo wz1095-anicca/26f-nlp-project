@@ -1,0 +1,124 @@
+{
+  "case": "083-resume-personalInfo-contact-emails",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.contact.emails",
+  "gold_present": true,
+  "gold": [
+    "marcus.chen@devmail.com"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.emails",
+      "normalized_path": "emails",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "marcus.chen@devmail.com"
+      ],
+      "extracted_value": [
+        "marcus.chen@devmail.com"
+      ],
+      "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "marcus.chen@devmail.com"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "39302ad7631054d2de641c11ab2e346de81828e72a448efc447a601034da8a0f"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.emails",
+      "normalized_path": "emails",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "marcus.chen@devmail.com"
+      ],
+      "extracted_value": [
+        "marcus.chen@devmail.com"
+      ],
+      "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "marcus.chen@devmail.com"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "39302ad7631054d2de641c11ab2e346de81828e72a448efc447a601034da8a0f"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.emails",
+      "normalized_path": "emails",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "marcus.chen@devmail.com"
+      ],
+      "extracted_value": [
+        "marcus.chen@devmail.com"
+      ],
+      "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "marcus.chen@devmail.com"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "39302ad7631054d2de641c11ab2e346de81828e72a448efc447a601034da8a0f"
+      ]
+    }
+  }
+}

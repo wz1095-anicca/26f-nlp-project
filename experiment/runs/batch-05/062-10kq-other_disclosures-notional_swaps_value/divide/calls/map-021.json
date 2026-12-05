@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9b9dc446476867890e44c2264ade9cd2964c81d7bf202d762f8d7c018d1ad9a5",
+  "seconds": 4.46,
+  "usage": {
+    "input_tokens": 23923,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 54 states that Western Digital uses foreign exchange contracts for hedging and refers to Part I, Item 3 for market risk disclosures. The fragment does not identify these contracts as swaps or report a notional swap value. No metric entry can be extracted from PDF pp. 52–54."
+  },
+  "tool_actions": []
+}

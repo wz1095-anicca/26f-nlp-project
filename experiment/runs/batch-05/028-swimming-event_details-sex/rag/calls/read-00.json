@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f3e18e04957f165adb39d44994f760d49f35b209919d0fc5ad2c8cd2acc12678",
+  "seconds": 2.36,
+  "usage": {
+    "input_tokens": 21910,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 19,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "MEN WOMEN",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "681699ad38c6b7ad5f7e0a5fb3ec0af132d8eb24b0276aea953330df142a603f",
+  "seconds": 12.69,
+  "usage": {
+    "input_tokens": 24654,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 396,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains citation numbers and associated labels or descriptions, but no full bibliography entries. PDF p. 8: Anthropic [110], WebGPT [81], Gopher [64], ERNIE 3.0 Titan [111], GLaM [112], LaMDA [68], MT-NLG [113], AlphaCode [114], InstructGPT [66], Chinchilla [34], PaLM [56], AlexaTM [115], Sparrow [116], WeLM [117], U-PaLM [118], Flan-PaLM and Flan-U-PaLM (both [69]), GPT-4 [46], PanGu-Σ [119], and PaLM2 [120]. The first table row is cut off and has no visible citation label. PDF p. 9: GPT-3 [55] and a basic scaling law [30]. Figure 4 mentions OpenAI papers, blog articles, and official APIs without identifying individual works. PDF p. 10: Codex [105], work cited for improved math problem solving [126], a contrastive approach to text and code embeddings [127], work on chain-of-thought prompting [47], reinforcement learning from human preference comparisons [79], Proximal Policy Optimization (PPO) [128], InstructGPT [66], work on training a summarization model using human preferences [129], an OpenAI technical article on alignment research [130], the official ChatGPT blog article [131], and GPT-4 [46]. Footnote 18 separately links the OpenAI blog article “learning from human preferences” at https://openai.com/research/learning-from-human-preferences, which describes the work cited as [79]. InstructGPT [66] is dated March 2022 in the p. 8 table and described as proposed in January 2022 on p. 10."
+  },
+  "tool_actions": []
+}

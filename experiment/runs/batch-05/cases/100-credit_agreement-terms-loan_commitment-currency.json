@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/trmb_credit-agreement_2022-03-24.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "terms.loan_commitment.currency",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/trmb_credit-agreement_2022-03-24.gold.json"
+}

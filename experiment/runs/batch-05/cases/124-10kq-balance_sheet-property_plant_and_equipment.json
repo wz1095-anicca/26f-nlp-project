@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/csco_10q_fy2025q2.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+  "field": "balance_sheet.property_plant_and_equipment",
+  "gold": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/csco_10q_fy2025q2.gold.json"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2ddfdc6939f64983099541924e1c597a1d4b079f08be619459c6b3f3f7f8fa0f",
+  "seconds": 5.06,
+  "usage": {
+    "input_tokens": 24244,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 16, Note 4, discusses net accounts receivable but does not provide an outstanding balance for accounts or notes receivable in the supplied fragment. The company sold no trade accounts receivable during the six months ended December 27, 2024, and sold $392 million during the six months ended December 29, 2023. These are factoring activity amounts and cannot be used as total receivables. The final sentence about factored receivables is truncated. No balance_sheet.total_receivables value can be extracted from pp. 13–16."
+  },
+  "tool_actions": []
+}

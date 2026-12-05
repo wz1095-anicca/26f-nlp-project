@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "591583320eb5524640d63bb1ad4bd2bb9001eff630b26b1e7b82197f2bc4c3d0",
+  "seconds": 3.32,
+  "usage": {
+    "input_tokens": 24258,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 52,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "The keyword search surfaced references and revision history rather than a document-level keyword list. Inspect PDF page 1 for the title, abstract, and any author-supplied keywords."
+  },
+  "tool_actions": []
+}

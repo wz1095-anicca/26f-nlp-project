@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9be40b3da4f6b61618fb043593322aff98fba91117fb1ba4d587bb26649de3f0",
+  "seconds": 14.53,
+  "usage": {
+    "input_tokens": 23780,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 217,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each of the four gold items has one prediction that matches all seven fields exactly. The two Q1 predictions are spurious because neither Q1 period appears in the gold array. In particular, FY2024 Q1 and FY2025 Q2 both have a value of 77, but their data_period fields differ.",
+    "matched_items": [
+      "FY2025 Q2, USD 77 million",
+      "FY2025 H1, USD 161 million",
+      "FY2024 Q2, USD 72 million",
+      "FY2024 H1, USD 149 million"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "FY2025 Q1, USD 84 million",
+      "FY2024 Q1, USD 77 million"
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

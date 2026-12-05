@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "94933c08e110df9aa9868a294a2b8fc13007d8a69bdbec35eb0a432e36531254",
+  "seconds": 4.41,
+  "usage": {
+    "input_tokens": 24003,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 30 defines a Revolving Loan as a Loan made under Section 2.01 and states that the Revolving Availability Period begins on the Effective Date and ends before the earlier of the Revolving Maturity Date or termination of the Revolving Commitments. This is the facility availability window. The fragment does not establish the required advance notice, submission method, or recipient for a drawdown request. PDF page 29 contains only a bare reference to Section 2.04 without operative text."
+  },
+  "tool_actions": []
+}

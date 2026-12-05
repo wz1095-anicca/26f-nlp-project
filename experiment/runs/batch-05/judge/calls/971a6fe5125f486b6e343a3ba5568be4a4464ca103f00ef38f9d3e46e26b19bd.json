@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "971a6fe5125f486b6e343a3ba5568be4a4464ca103f00ef38f9d3e46e26b19bd",
+  "seconds": 15.66,
+  "usage": {
+    "input_tokens": 23648,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 252,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four predictions agree with their same-period gold items on value, scale, metric type, segment type, and segment name. Each pair fails on the unit field because the prediction uses \"shares\" and the gold uses \"USD\". The schema description refers to a share count, but no evaluation rule allows the unit difference, so all four pairs are mismatches.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2: 167837 USD",
+      "FY2025 H1: 423069 USD",
+      "FY2024 Q2: 173240 USD",
+      "FY2024 H1: 515398 USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2: 167837 shares",
+      "FY2024 Q2: 173240 shares",
+      "FY2025 H1: 423069 shares",
+      "FY2024 H1: 515398 shares"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

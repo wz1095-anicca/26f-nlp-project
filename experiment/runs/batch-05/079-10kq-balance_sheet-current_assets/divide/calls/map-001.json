@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9a6efa0f83502783e13142e243efefba97ef3aeb75c74aa5634a4db76f82c48a",
+  "seconds": 5.47,
+  "usage": {
+    "input_tokens": 24585,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 171,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5, Automatic Data Processing, Inc. and Subsidiaries, unaudited Consolidated Balance Sheets. The consolidated “Total current assets” row reports 54,254.4 as of December 31, 2024 and 45,542.5 as of June 30, 2024, in USD millions (scale 1000000). Both are actual company-level values (segment_name NA). The totals include funds held for clients. The separate subtotal before funds held for clients is 6,846.7 and 7,546.4, respectively. If June 30 is the fiscal year-end, the corresponding canonical period labels are FY2025 Q2 and FY2024. The fragment gives the dates but does not explicitly identify the fiscal year-end."
+  },
+  "tool_actions": []
+}

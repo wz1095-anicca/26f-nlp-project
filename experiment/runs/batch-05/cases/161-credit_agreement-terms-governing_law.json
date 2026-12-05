@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/expel_credit-agreement_2023-04-06.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "terms.governing_law",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/expel_credit-agreement_2023-04-06.gold.json"
+}

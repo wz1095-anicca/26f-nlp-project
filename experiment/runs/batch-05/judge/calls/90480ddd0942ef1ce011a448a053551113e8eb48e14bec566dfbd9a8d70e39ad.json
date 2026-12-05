@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "90480ddd0942ef1ce011a448a053551113e8eb48e14bec566dfbd9a8d70e39ad",
+  "seconds": 12.91,
+  "usage": {
+    "input_tokens": 23407,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Every field matches exactly for both periods. Total liabilities are 85,484 million USD for FY2025 Q2 and 84,398 million USD for FY2024. Both entries also match on metric type, segment type, and segment name.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

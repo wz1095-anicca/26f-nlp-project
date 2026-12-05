@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "08a3080a6d378a88125cf7278aa144a79b28ec9f6bc92c0cd32216a10ef07b7c",
+  "seconds": 6.14,
+  "usage": {
+    "input_tokens": 24577,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 196,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5 reports 'Total Dell Technologies Inc. stockholders’ equity (deficit)' of -2,894 and -2,404 in left-to-right column order. These are actual company-level values attributable to Dell Technologies Inc. shareholders. The broader total stockholders’ equity deficits of -2,797 and -2,309 include non-controlling interests of 97 and 95. The fragment omits the p. 5 column dates and scale header, so canonical periods remain unverified. Adjacent consolidated statements on pp. 6–9 use dollars in millions (USD, scale 1000000 inferred for p. 5). Page 9 shows an equity statement heading for the three months ended August 2, 2024, but no equity values. The August 4, 2023 comparative dates on pp. 6–8 do not establish the second balance-sheet date."
+  },
+  "tool_actions": []
+}

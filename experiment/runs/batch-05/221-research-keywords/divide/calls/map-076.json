@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b13c8b1b3ed574ec10d0a91d46fea40a1ce8b9d42256d16c24c6d6deb0e1a59f",
+  "seconds": 8.49,
+  "usage": {
+    "input_tokens": 23574,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 321,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains bibliography entries only. These are candidate topics inferred from reference titles. The document’s official keywords are unverified.\nPDF p. 117, refs. [400]–[412]: Language models, instruction following, imitation learning, reinforcement learning from human feedback, prefix-tuning, continuous prompts, parameter-efficient prompt tuning, parameter-efficient transfer learning, adapter-based fine-tuning, P-tuning v2, few-shot learning, and language model knowledge probing.\nPDF p. 118, refs. [413]–[438]: AutoPrompt and knowledge elicitation, adaptive budget allocation for parameter-efficient fine-tuning, dynamic low-rank adaptation (DyLoRA), Llama-Adapter, cross-lingual transfer (MAD-X), in-context learning, example selection, prompt retrieval, self-generated demonstrations, prompt engineering, structured prompting, few-shot prompt order sensitivity, multi-step reasoning, chain-of-thought prompting, interpretable logical reasoning, self-consistency, rationale-augmented ensembles, least-to-most prompting, decomposed prompting, zero-shot reasoning, faithful chain-of-thought, program-aided language models (PAL), and HuggingGPT.\nPDF pp. 118–119, ref. [438], and p. 119, refs. [439]–[441]: Adaptive planning from feedback (AdaPlanner), multimodal procedural planning, dual text-image prompting, and world-model planning. The ChatCoT title is cut off after ‘Tool-augmented chain-’ on p. 119."
+  },
+  "tool_actions": []
+}

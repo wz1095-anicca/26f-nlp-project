@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8fe037e3e5d721eedb851be166eb0e848b014278c303100ab8dc5b66f7e4f383",
+  "seconds": 4.76,
+  "usage": {
+    "input_tokens": 24206,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 16, Inventories table, “Total inventories” row: Western Digital Corporation reported consolidated balances of 3,420 million dollars as of December 27, 2024 and 3,342 million dollars as of June 28, 2024. Both are actual company-level values (segment_name NA, scale 1000000). The table uses $ without an explicit currency code in this fragment. FY2025 Q2 and FY2024 are inferred period labels from the dates and the six-month reporting context on page 17. No conflicting inventory totals appear in the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "81130701e3c231207776b4bd2934cdf49be164e2a0380e0fcc3654b23e1cbc58",
+  "seconds": 3.83,
+  "usage": {
+    "input_tokens": 24220,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 34–36 do not report the balance-sheet carrying amount of marketable securities. PDF p. 36 reports net-of-tax unrealized losses on available-for-sale investments within AOCI of $161 million at January 25, 2025 and $241 million at July 27, 2024. These are unrealized loss balances and should be excluded from the extraction."
+  },
+  "tool_actions": []
+}

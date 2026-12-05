@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6474d6eb30bfe663f6d75c86a77d78276f6725e0cd0918d06dc11f007c46aae7",
+  "seconds": 11.24,
+  "usage": {
+    "input_tokens": 23789,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 110 (Section 10.06(a)) refers to the Lenders’ commitments for the credit facility but gives no denomination or currency code. PDF page 112 (Section 10.08) uses “in whatever currency” for deposits and obligations subject to setoff. The loan commitment currency cannot be determined from the supplied fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dc04776bcea265eeb860a6709c08080aa6751168447e48ae760515246c525e24",
+  "seconds": 5.92,
+  "usage": {
+    "input_tokens": 24324,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 191,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s Form 10-Q reports the same consolidated basic EPS on PDF p. 7 (Statements of Operations) and p. 35 (Note 13): FY2025 Q2 1.68 and FY2025 H1 3.08 for the three and six months ended December 27, 2024; FY2024 Q2 -0.93 and FY2024 H1 -3.09 for the three and six months ended December 29, 2023. All four are actuals with segment_type company, segment_name NA, unit USD, and scale 1 because per-share amounts are excluded from the millions scale. Fiscal labels follow from the period dates, fiscal year-ends on p. 12, and the explicit FY2025 Q2 identification on pp. 20 and 56. The supplied evidence shows no conflicting basic EPS figures or guidance."
+  },
+  "tool_actions": []
+}

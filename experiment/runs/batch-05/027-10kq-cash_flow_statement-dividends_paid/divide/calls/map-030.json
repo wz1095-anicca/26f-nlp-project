@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4bc609ba9b710b88802bff9121649d5b9040335a4d6350d444e3f71389ef18ef",
+  "seconds": 6.29,
+  "usage": {
+    "input_tokens": 23851,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 74, Dividend Payments, reports company-level actual payments of $0.7 billion for FY2025 H1 and $0.5 billion for FY2024 H1 (USD, scale 1000000000). These amounts are rounded and include both dividends and dividend equivalents. PDF p. 73 confirms that quarterly dividend payments were included in financing cash outflows for both periods. The fragment does not show the cash flow statement line or establish its exact values, sign convention, or whether it includes dividend equivalents."
+  },
+  "tool_actions": []
+}

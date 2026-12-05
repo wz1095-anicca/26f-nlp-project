@@ -1,0 +1,393 @@
+{
+  "case": "179-10kq-cash_flow_statement-shares_issued",
+  "judge": "gpt-6.2-sol",
+  "field": "cash_flow_statement.shares_issued",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": 167837
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": 423069
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": 173240
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1,
+      "value": 515398
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.shares_issued",
+      "normalized_path": "shares_issued",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 167837
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 423069
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 173240
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 515398
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1,
+          "value": 167837,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1,
+          "value": 173240,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1,
+          "value": 423069,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "shares",
+          "scale": 1,
+          "value": 515398,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All four predictions agree with their same-period gold items on value, scale, metric type, segment type, and segment name. Each pair fails on the unit field because the prediction uses \"shares\" and th...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2: 167837 USD",
+          "FY2025 H1: 423069 USD",
+          "FY2024 Q2: 173240 USD",
+          "FY2024 H1: 515398 USD"
+        ],
+        "spurious_pred_items": [
+          "FY2025 Q2: 167837 shares",
+          "FY2024 Q2: 173240 shares",
+          "FY2025 H1: 423069 shares",
+          "FY2024 H1: 515398 shares"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "971a6fe5125f486b6e343a3ba5568be4a4464ca103f00ef38f9d3e46e26b19bd"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.shares_issued",
+      "normalized_path": "shares_issued",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 167837
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 423069
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 173240
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 515398
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 167837
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 423069
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 173240
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 515398
+        }
+      ],
+      "reasoning": "For FY2025 Q2, FY2025 H1, FY2024 Q2, and FY2024 H1, each prediction agrees with the corresponding gold item on six of seven fields, including the exact value and scale. All four predictions use \"share...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2 | 167837 USD",
+          "FY2025 H1 | 423069 USD",
+          "FY2024 Q2 | 173240 USD",
+          "FY2024 H1 | 515398 USD"
+        ],
+        "spurious_pred_items": [
+          "FY2025 Q2 | 167837 shares",
+          "FY2025 H1 | 423069 shares",
+          "FY2024 Q2 | 173240 shares",
+          "FY2024 H1 | 515398 shares"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "76fde383b00b96db331d6d33844fe2da0ea156d140295827fb1810401c7741fe"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.shares_issued",
+      "normalized_path": "shares_issued",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 167837
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 423069
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 173240
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1,
+          "value": 515398
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 167837
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 173240
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 423069
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "shares",
+          "scale": 1,
+          "value": 515398
+        }
+      ],
+      "reasoning": "For all four periods, the prediction matches the gold value, scale, metric type, segment type, and segment name. Every prediction uses 'shares' for the unit, while every gold item specifies 'USD'. The...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2, 167837 USD",
+          "FY2025 H1, 423069 USD",
+          "FY2024 Q2, 173240 USD",
+          "FY2024 H1, 515398 USD"
+        ],
+        "spurious_pred_items": [
+          "FY2025 Q2, 167837 shares",
+          "FY2025 H1, 423069 shares",
+          "FY2024 Q2, 173240 shares",
+          "FY2024 H1, 515398 shares"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "6544e1b60f2905de6d27c8ac60fee7a915f3483d7a468f0cf7bdf50221df109a"
+      ]
+    }
+  }
+}

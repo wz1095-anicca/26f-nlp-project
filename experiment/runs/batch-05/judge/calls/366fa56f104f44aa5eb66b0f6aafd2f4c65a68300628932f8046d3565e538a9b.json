@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "366fa56f104f44aa5eb66b0f6aafd2f4c65a68300628932f8046d3565e538a9b",
+  "seconds": 14.32,
+  "usage": {
+    "input_tokens": 23411,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both items match one-to-one across all seven fields. FY2025 Q2 reports 34,681 million USD and FY2024 reports 36,862 million USD. The different field order has no effect on equality.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

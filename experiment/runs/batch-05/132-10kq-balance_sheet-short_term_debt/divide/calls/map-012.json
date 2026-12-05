@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "efb42f2fa9769ff19adf5560c934be22cc733180249dda107273f9e21ba05ab3",
+  "seconds": 11.94,
+  "usage": {
+    "input_tokens": 23898,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 26–28 provide no short-term debt figures for McKesson Corporation. PDF page 27 (printed page 26) reports current litigation liabilities of $775 million at September 30, 2024 and $665 million at March 31, 2024. These are opioid-related claim accruals classified in Other accrued liabilities and expected to be paid within 12 months. Exclude them from short-term debt."
+  },
+  "tool_actions": []
+}

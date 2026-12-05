@@ -1,0 +1,233 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1b7d1eb03721eb6745fe8ca6f2230e91ede3be636ed8c81ab49ea76bfdb1a769",
+  "seconds": 31.53,
+  "usage": {
+    "input_tokens": 84815,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1084,
+    "reasoning_output_tokens": 41
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 9111,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 8217,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 18232,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 17774,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5545,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4932,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 11285,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 10901,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "EMEA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2750,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "EMEA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2373,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "EMEA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5272,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "EMEA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4919,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "APJC",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1320,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "APJC",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1226,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "APJC",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2648,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "APJC",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2554,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Product",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 6521,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Product",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5789,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Product",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 13109,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Product",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 12971,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Services",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2590,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Services",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2428,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Services",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5123,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Services",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4803,
+        "metric_type": "actual"
+      }
+    ]
+  },
+  "tool_actions": []
+}

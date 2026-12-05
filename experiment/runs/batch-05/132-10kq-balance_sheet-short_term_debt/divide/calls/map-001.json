@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "eed32bd881ca072adba1f6bc01bfb79942e7d8257a06c2d38222c0cb5695033d",
+  "seconds": 12.99,
+  "usage": {
+    "input_tokens": 23326,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5, McKesson Corporation’s unaudited condensed consolidated balance sheets, reports “Current portion of long-term debt” of 53 at September 30, 2024 and 50 at March 31, 2024. Both are company-level actuals in USD millions (scale 1000000). No separate short-term borrowings line appears. Operating lease liabilities and noncurrent long-term debt are reported separately. The dates imply FY2025 Q2 and FY2024, respectively, assuming a March 31 fiscal year-end. The fragment does not explicitly state the fiscal period labels."
+  },
+  "tool_actions": []
+}

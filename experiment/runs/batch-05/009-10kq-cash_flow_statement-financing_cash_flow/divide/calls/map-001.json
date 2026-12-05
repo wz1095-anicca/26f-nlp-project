@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2f4670e514ef7e34f0aeea0caafddeccbcff0e469db61ca8afb3810184548362",
+  "seconds": 12.87,
+  "usage": {
+    "input_tokens": 24580,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 147,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 6, Automatic Data Processing, Inc. and Subsidiaries, Statements of Consolidated Cash Flows: the row “Net cash flows provided by financing activities” reports positive 7,482.5 for the six months ended December 31, 2024 (FY2025 H1) and positive 3,816.1 for the six months ended December 31, 2023 (FY2024 H1). Both entries are actual, with unit USD, scale 1000000, segment_type company, and segment_name NA. Period labels reflect the June 30 fiscal year-end indicated by the balance sheet on PDF p. 5."
+  },
+  "tool_actions": []
+}

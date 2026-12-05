@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0729d515abc95cb1e75f36badcf8509c57745e8adbd0533b2a1aaff9a52a82bb",
+  "seconds": 25.29,
+  "usage": {
+    "input_tokens": 22472,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 248,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 40 (printed page 39), Overview of Consolidated Results, reports diluted earnings per common share attributable to McKesson Corporation: FY2025 Q2 (three months ended September 30, 2024) 1.87; FY2024 Q2 (three months ended September 30, 2023) 4.92; FY2025 H1 (six months ended September 30, 2024) 8.89; FY2024 H1 (six months ended September 30, 2023) 11.95. All four are actual consolidated company values (segment_type company, segment_name NA), in USD per share, scale 1. The table explicitly excludes per-share data from its millions convention. PDF page 39 (printed page 38) confirms the fiscal-year mapping by identifying the quarter ended September 30, 2023 as FY2024 Q2 and March 31, 2024 as the FY2024 year-end. The reported declines of 62% for the quarter and 26% for the half year are comparison figures. No guidance or conflicting diluted EPS values appear in the fragment."
+  },
+  "tool_actions": []
+}

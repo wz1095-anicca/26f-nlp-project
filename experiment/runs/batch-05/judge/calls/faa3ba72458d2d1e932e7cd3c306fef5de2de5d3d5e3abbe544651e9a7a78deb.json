@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "faa3ba72458d2d1e932e7cd3c306fef5de2de5d3d5e3abbe544651e9a7a78deb",
+  "seconds": 16.99,
+  "usage": {
+    "input_tokens": 23413,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 339,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "FY2024 H1 matches on every field, including the value of -3151 million USD. The -3070 million USD prediction agrees with the FY2025 Q2 gold item on all other fields, but its data_period is FY2025 H1. A half-year and a quarter are distinct reporting periods, so the entire pair fails.",
+    "matched_items": [
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -3151
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -3070
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -3070
+      }
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

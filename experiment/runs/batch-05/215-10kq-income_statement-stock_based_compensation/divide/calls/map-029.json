@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "701469404d541b060a199bc5aae75e5f19d5d2773ad03bee0bb452027c52b366",
+  "seconds": 11.4,
+  "usage": {
+    "input_tokens": 22843,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 57 identifies McKesson Corporation’s Form 10-Q for the quarter ended September 30, 2024. Exhibit 101 lists the consolidated statements of operations, cash flows, and related financial notes, but the fragment contains no stock-based compensation amounts. PDF page 58 contains signatures only. The fiscal quarter label, currency, and scale are unspecified in this fragment."
+  },
+  "tool_actions": []
+}

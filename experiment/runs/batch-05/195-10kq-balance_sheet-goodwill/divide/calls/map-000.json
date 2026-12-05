@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7d8b1e71ae4d0dcd29a38ca17914e3b1937d6503b2cc86acc6c05c12c48b1f96",
+  "seconds": 5.33,
+  "usage": {
+    "input_tokens": 24469,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 161,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, Cisco Systems, Inc. unaudited Consolidated Balance Sheets, reports actual company-level goodwill of USD 58,719 million at January 25, 2025 (FY2025 Q2) and USD 58,660 million at July 27, 2024 (FY2024). Use unit USD, scale 1000000, segment_type company, segment_name NA, and metric_type actual for both. PDF p. 1 confirms the current quarter-end date, and p. 4 identifies January 25, 2025 as the six-month reporting date, supporting the Q2 label. Goodwill is a point-in-time balance. No segment-level goodwill or conflicting amounts appear in the fragment."
+  },
+  "tool_actions": []
+}

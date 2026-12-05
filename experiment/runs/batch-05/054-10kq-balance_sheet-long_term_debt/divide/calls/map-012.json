@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5ebbd8ff8421444dbd770c52ed194b2fed59bdcc6d336212cf2b2cd8e06166b8",
+  "seconds": 3.79,
+  "usage": {
+    "input_tokens": 23898,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No long-term debt balance is reported in PDF pages 26–28. PDF page 27 (printed page 26) reports McKesson’s long-term opioid litigation liabilities of $5,617 million at September 30, 2024 and $6,113 million at March 31, 2024. Exclude both figures from the long-term debt extraction."
+  },
+  "tool_actions": []
+}

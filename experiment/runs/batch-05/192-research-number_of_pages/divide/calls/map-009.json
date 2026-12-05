@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "80a5c66203afe72000187a29b8b0a02725ee57a9fed8711fbfcc8a0dde4e71be",
+  "seconds": 3.86,
+  "usage": {
+    "input_tokens": 25842,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 64,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains PDF pages 25–27. The printed page numbers on PDF pages 26 and 27 match their PDF page labels. The paper has at least 27 pages. Page 27 ends mid-equation in the supplied fragment, so the exact total is unknown."
+  },
+  "tool_actions": []
+}

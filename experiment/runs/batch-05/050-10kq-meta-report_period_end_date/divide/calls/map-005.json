@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "efdb46b5379c4fc47512cbaa0a3c2bbec40b4188424c9bf1cf85eb759f570213",
+  "seconds": 12.38,
+  "usage": {
+    "input_tokens": 24018,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely report period end date: 2024-08-02. PDF page 22 explicitly shows August 2, 2024 as the end date for both the current three- and six-month periods, with August 4, 2023 as the prior-year comparison. PDF pages 21–23 corroborate August 2, 2024 as the current as-of date. February 2, 2024 is a comparative as-of date on pages 21–22. The report cover is absent from the fragment."
+  },
+  "tool_actions": []
+}

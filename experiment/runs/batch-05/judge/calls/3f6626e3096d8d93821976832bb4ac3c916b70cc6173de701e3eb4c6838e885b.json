@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3f6626e3096d8d93821976832bb4ac3c916b70cc6173de701e3eb4c6838e885b",
+  "seconds": 4.65,
+  "usage": {
+    "input_tokens": 20800,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.7,
+    "reasoning": "The prediction captures the general corporate purpose, the acquisition and Section 10.1(j) exclusions, and the restriction on sanctioned dealings with its licensing exception. It adds a margin-stock restriction absent from the reference and assumes the Borrower is 3M Company. It also omits the restrictions on requesting Borrowings, the knowledge standard, and the commercially reasonable efforts obligation covering Subsidiaries and representatives. The summaries of corrupt payments and applicable Sanctions omit the specific prohibited conduct and legal thresholds."
+  },
+  "tool_actions": []
+}

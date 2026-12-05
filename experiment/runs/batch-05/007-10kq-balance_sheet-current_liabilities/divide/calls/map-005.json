@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "78167b95414dd5862cbd12ba655a35316857d1c4229a7a289c50e44b65e1f3f6",
+  "seconds": 12.03,
+  "usage": {
+    "input_tokens": 24205,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report Western Digital Corporation’s consolidated total current liabilities. PDF page 17 reports the current portion of the product warranty accrual, included in Accrued expenses, at $57 million as of December 27, 2024 and $36 million as of June 28, 2024. These are component amounts. Page 17’s Other liabilities table contains non-current amounts, while page 19 reports foreign exchange contract liabilities at fair value without specifying their current or non-current classification."
+  },
+  "tool_actions": []
+}

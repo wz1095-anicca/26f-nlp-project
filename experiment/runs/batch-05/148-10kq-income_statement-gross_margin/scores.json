@@ -1,0 +1,1251 @@
+{
+  "case": "148-10kq-income_statement-gross_margin",
+  "judge": "gpt-6.2-sol",
+  "field": "income_statement.gross_margin",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 65.1
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 64.2
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 65.5
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": 1,
+      "value": 64.7
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Americas",
+      "unit": "%",
+      "scale": 1,
+      "value": 67.6
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Americas",
+      "unit": "%",
+      "scale": 1,
+      "value": 65.7
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Americas",
+      "unit": "%",
+      "scale": 1,
+      "value": 68.6
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Americas",
+      "unit": "%",
+      "scale": 1,
+      "value": 65.9
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "EMEA",
+      "unit": "%",
+      "scale": 1,
+      "value": 71.3
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "EMEA",
+      "unit": "%",
+      "scale": 1,
+      "value": 68.1
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "EMEA",
+      "unit": "%",
+      "scale": 1,
+      "value": 70.8
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "EMEA",
+      "unit": "%",
+      "scale": 1,
+      "value": 68.8
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "APJC",
+      "unit": "%",
+      "scale": 1,
+      "value": 68.3
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "APJC",
+      "unit": "%",
+      "scale": 1,
+      "value": 68.2
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "APJC",
+      "unit": "%",
+      "scale": 1,
+      "value": 67.3
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "APJC",
+      "unit": "%",
+      "scale": 1,
+      "value": 67.6
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.gross_margin",
+      "normalized_path": "gross_margin",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.1
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.5
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.7
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.6
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.9
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 71.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.1
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 70.8
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.8
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.1
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.5
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.7
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Product",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 63.7
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Product",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 62.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Product",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.4
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Product",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 63.7
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Services",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.9
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Services",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Services",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.5
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Services",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.8
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.6
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.9
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 71.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.1
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 70.8
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.8
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        }
+      ],
+      "reasoning": "All 16 gold records have a one-to-one prediction that agrees on every field. This covers the company, Americas, EMEA, and APJC across all four periods. The eight additional predictions report Product ...",
+      "array_breakdown": {
+        "matched": 16,
+        "missed_gold": 0,
+        "spurious_pred": 8,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "matched_items": [
+          "FY2025 Q2 company (NA) 65.1%",
+          "FY2024 Q2 company (NA) 64.2%",
+          "FY2025 H1 company (NA) 65.5%",
+          "FY2024 H1 company (NA) 64.7%",
+          "FY2025 Q2 Americas 67.6%",
+          "FY2024 Q2 Americas 65.7%",
+          "FY2025 H1 Americas 68.6%",
+          "FY2024 H1 Americas 65.9%",
+          "FY2025 Q2 EMEA 71.3%",
+          "FY2024 Q2 EMEA 68.1%",
+          "FY2025 H1 EMEA 70.8%",
+          "FY2024 H1 EMEA 68.8%",
+          "FY2025 Q2 APJC 68.3%",
+          "FY2024 Q2 APJC 68.2%",
+          "FY2025 H1 APJC 67.3%",
+          "FY2024 H1 APJC 67.6%"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "FY2025 Q2 Product 63.7%",
+          "FY2024 Q2 Product 62.7%",
+          "FY2025 H1 Product 64.4%",
+          "FY2024 H1 Product 63.7%",
+          "FY2025 Q2 Services 68.9%",
+          "FY2024 Q2 Services 68.2%",
+          "FY2025 H1 Services 68.5%",
+          "FY2024 H1 Services 67.8%"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "30ef938aed72081cd1f05acf1f4abc2524279a0a0bc8e09bb50724bc40b477e4"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.gross_margin",
+      "normalized_path": "gross_margin",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.1
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.5
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.7
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.6
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.9
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 71.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.1
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 70.8
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.8
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.1
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.5
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.7
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.6
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.9
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 71.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.1
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 70.8
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.8
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        }
+      ],
+      "reasoning": "All 16 gold items have a unique prediction that matches exactly on every field. The company, Americas, EMEA, and APJC each have four matches covering Q2 and H1 in FY2024 and FY2025. There are no missi...",
+      "array_breakdown": {
+        "matched": 16,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Company (NA), FY2025 Q2, 65.1%",
+          "Company (NA), FY2024 Q2, 64.2%",
+          "Company (NA), FY2025 H1, 65.5%",
+          "Company (NA), FY2024 H1, 64.7%",
+          "Americas, FY2025 Q2, 67.6%",
+          "Americas, FY2024 Q2, 65.7%",
+          "Americas, FY2025 H1, 68.6%",
+          "Americas, FY2024 H1, 65.9%",
+          "EMEA, FY2025 Q2, 71.3%",
+          "EMEA, FY2024 Q2, 68.1%",
+          "EMEA, FY2025 H1, 70.8%",
+          "EMEA, FY2024 H1, 68.8%",
+          "APJC, FY2025 Q2, 68.3%",
+          "APJC, FY2024 Q2, 68.2%",
+          "APJC, FY2025 H1, 67.3%",
+          "APJC, FY2024 H1, 67.6%"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "9c878526e0bf3f11b5180bd1c688e7df8ac093b2e0a7a1d45458361dc2449e2e"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.gross_margin",
+      "normalized_path": "gross_margin",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.1
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.5
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.7
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.6
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.9
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 71.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.1
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 70.8
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.8
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.1
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.5
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 64.7
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.7
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.6
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 65.9
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 71.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.1
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 70.8
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.8
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.3
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 68.2
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.3
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "metric_type": "actual",
+          "unit": "%",
+          "scale": 1,
+          "value": 67.6
+        }
+      ],
+      "reasoning": "All 16 gold items have a unique prediction that matches exactly on every field. The company, Americas, EMEA, and APJC each have four matches covering Q2 and H1 in FY2024 and FY2025. There are no missi...",
+      "array_breakdown": {
+        "matched": 16,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Company (NA), FY2025 Q2, 65.1%",
+          "Company (NA), FY2024 Q2, 64.2%",
+          "Company (NA), FY2025 H1, 65.5%",
+          "Company (NA), FY2024 H1, 64.7%",
+          "Americas, FY2025 Q2, 67.6%",
+          "Americas, FY2024 Q2, 65.7%",
+          "Americas, FY2025 H1, 68.6%",
+          "Americas, FY2024 H1, 65.9%",
+          "EMEA, FY2025 Q2, 71.3%",
+          "EMEA, FY2024 Q2, 68.1%",
+          "EMEA, FY2025 H1, 70.8%",
+          "EMEA, FY2024 H1, 68.8%",
+          "APJC, FY2025 Q2, 68.3%",
+          "APJC, FY2024 Q2, 68.2%",
+          "APJC, FY2025 H1, 67.3%",
+          "APJC, FY2024 H1, 67.6%"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "9c878526e0bf3f11b5180bd1c688e7df8ac093b2e0a7a1d45458361dc2449e2e"
+      ]
+    }
+  }
+}

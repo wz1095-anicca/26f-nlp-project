@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fbfe61578642da6ad025127208d7b9123d53b951f191500f5b91d54a2e7f2cd7",
+  "seconds": 14.24,
+  "usage": {
+    "input_tokens": 21550,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 210,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. directly reports consolidated operating income on PDF p. 52. All four figures are actuals in USD millions (scale 1000000, segment_type company, segment_name NA). FY2025 Q2: 3113 and FY2024 Q2: 3096 for the three months ended January 25, 2025 and January 27, 2024, respectively. FY2025 H1: 5471 and FY2024 H1: 7372 for the six months ended on those same dates. Page 53 corroborates the H1 periods, and p. 61 identifies FY2025 Q2. Page 52 separately reports operating income as a percentage of revenue. Page 50 reports consolidated and geographic gross margins plus selected operating expenses, which are insufficient to derive EBIT. Pages 54–55 discuss operating cash flow or free cash flow. The supplied pages contain no segment EBIT, numerical EBIT guidance, or conflicting EBIT amounts."
+  },
+  "tool_actions": []
+}

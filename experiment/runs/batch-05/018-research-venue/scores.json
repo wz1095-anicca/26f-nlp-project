@@ -1,0 +1,71 @@
+{
+  "case": "018-research-venue",
+  "judge": "gpt-6.2-sol",
+  "field": "venue",
+  "gold_present": true,
+  "gold": "arXiv",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.venue",
+      "normalized_path": "venue",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "arXiv",
+      "extracted_value": "arXiv",
+      "reasoning": "The predicted value exactly matches the gold reference, arXiv.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3faf71108bf1d04a99a4d580b9bd4f33c1911a59bfc47c9e4fb3bbe3bb58c317"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.venue",
+      "normalized_path": "venue",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "arXiv",
+      "extracted_value": "arXiv",
+      "reasoning": "The predicted value exactly matches the gold reference, arXiv.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3faf71108bf1d04a99a4d580b9bd4f33c1911a59bfc47c9e4fb3bbe3bb58c317"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.venue",
+      "normalized_path": "venue",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "arXiv",
+      "extracted_value": "arXiv",
+      "reasoning": "The predicted value exactly matches the gold reference, arXiv.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3faf71108bf1d04a99a4d580b9bd4f33c1911a59bfc47c9e4fb3bbe3bb58c317"
+      ]
+    }
+  }
+}

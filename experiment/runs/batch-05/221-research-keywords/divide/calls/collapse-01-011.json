@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "556bbf7b9d8fb0274ee1921094ad33bc11f9a26ba493d783ffac702c0539d163",
+  "seconds": 7.98,
+  "usage": {
+    "input_tokens": 20508,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 280,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Map 92, PDF pp. 142–144. No explicit keyword list appears in this bibliography fragment. Candidate keywords are inferred from reference titles. P. 142: large language models (LLMs), question complexity (partial title), prompt compression, accelerated inference, confidence expression, self-reflective rationales, Self-RAG (entry continues on p. 143). P. 143: search-augmented instruction learning, retrieval-augmented instruction tuning and pretraining, latent retrieval, weakly supervised open-domain question answering, factuality and long-form factual precision, hallucination in natural language generation (detection and mitigation), prompt readability, formality and concreteness, chain-of-verification, sycophancy, synthetic data, scheduled sampling, sequence prediction, knowledge-enhanced chain-of-thought, retrieval with multi-step reasoning, inference-time intervention, context-aware decoding, and OpenAI o1 reasoning and evaluation. Pp. 143–144: slow-thinking reasoning systems (title spans both pages). P. 144: reinforcement learning and reinforcement fine-tuning for LLM reasoning, reward-guided tree search, multi-agent debate, mathematical reasoning, test-time compute scaling, federated LLM fine-tuning, DeepSeek-R1, QwQ, Virgo, Kimi k1.5, and DeepSeekMath."
+  },
+  "tool_actions": []
+}

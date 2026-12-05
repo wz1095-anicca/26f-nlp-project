@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e5f8a4f837ec773a91ad5cfd5cd2918faa933ff2c9726c393b21f45457a061d",
+  "seconds": 14.41,
+  "usage": {
+    "input_tokens": 22421,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 236,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35 reports actual YoY revenue growth of 8% for both consolidated revenue (company, segment_name NA) and Employer Services (business_segment), in each of the three- and six-month periods ended December 31, 2024. This yields four as-reported entries with unit %, scale null, and comparison_type Yoy. FY2025 Q2 and FY2025 H1 are inferred canonical period labels because the fragment gives end dates and durations but no fiscal period labels. The same table separately reports non-GAAP organic constant-currency growth of 8% and 7% for consolidated revenue and 7% and 7% for Employer Services, in three-month and six-month order. The schema has no adjustment-basis field, so use the as-reported values for the requested metric. The table notes that figures may not reconcile due to rounding. PDF p. 34 explains the organic constant-currency adjustments and states that PEO is unaffected by acquisitions, dispositions, or foreign currency, but gives no PEO growth rate. PDF p. 36 gives no revenue-growth percentage."
+  },
+  "tool_actions": []
+}

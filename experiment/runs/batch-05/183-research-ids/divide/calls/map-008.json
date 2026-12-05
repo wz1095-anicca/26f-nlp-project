@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fc45b485a9e3848f1945ca9b2d4a2fb2cb2260859999ea97e8ad290c6a4b346f",
+  "seconds": 12.99,
+  "usage": {
+    "input_tokens": 24192,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 161,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 13–14 do not show a DOI or arXiv ID for the paper. Page 14 identifies it as a review of retrieval-augmented large language models by Wenqi Fan, Yujuan Ding, Liangbo Ning, Shijie Wang, Hengyun Li, Dawei Yin, Tat-Seng Chua, and Qing Li. The running header reads “Conference’17, July 2017, Washington, DC, USA” and supplies no unique identifier. The arXiv IDs on page 14 belong to references [1] (arXiv:2303.08774), [9] (arXiv:2302.01318), and [12] (arXiv:2107.03374)."
+  },
+  "tool_actions": []
+}

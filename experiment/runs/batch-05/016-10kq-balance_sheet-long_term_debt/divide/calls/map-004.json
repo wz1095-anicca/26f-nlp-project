@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "547c3d6a3ad6679130e4d439e4f6c1fd899d02dee4a7d1b4251dffbf2a05118c",
+  "seconds": 12.79,
+  "usage": {
+    "input_tokens": 24018,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 143,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 14: Dell Technologies Inc. reports consolidated outstanding debt including the current portion. Carrying values in USD billions as of August 2, 2024 and February 2, 2024, respectively, were Senior Notes 14.5 and 15.5, Legacy Notes 0.9 and 0.9, and DFS Debt 9.1 and 9.5. The table also reports fair values. The fragment provides no current-portion breakout or separate long-term debt balance, so no value for balance_sheet.long_term_debt can be extracted. Page 14 refers to Note 6, which is outside the supplied fragment."
+  },
+  "tool_actions": []
+}

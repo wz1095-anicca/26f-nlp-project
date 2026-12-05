@@ -1,0 +1,98 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": 1,
+        "value": 307,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": 1,
+        "value": 212,
+        "comparison_type": "Yoy"
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 161359,
+    "usage": {
+      "input_tokens": 59033,
+      "cached_input_tokens": 19328,
+      "output_tokens": 149
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": 1,
+        "value": 307,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": 1,
+        "value": 212,
+        "comparison_type": "Yoy"
+      }
+    ],
+    "completed_calls": 4,
+    "max_input_units": 9982,
+    "usage": {
+      "input_tokens": 93878,
+      "cached_input_tokens": 77312,
+      "output_tokens": 355
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": 1,
+        "value": 307,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": 1,
+        "value": 212,
+        "comparison_type": "Yoy"
+      }
+    ],
+    "completed_calls": 27,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 644286,
+      "cached_input_tokens": 518272,
+      "output_tokens": 2844
+    }
+  }
+}

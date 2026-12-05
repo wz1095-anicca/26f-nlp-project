@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c134ab03092b7b91973ad9f97e29c80c760ee1ff91b16d444e19476affcb24e5",
+  "seconds": 13.88,
+  "usage": {
+    "input_tokens": 22216,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 185,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The abstract is absent from the supplied fragment. The running title on PDF p. 9 identifies the paper as “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models.” PDF pp. 8–10 provide partial evidence of the survey’s scope. Intermediate-layer integration requires access that most inference APIs do not provide (p. 8). The survey reviews when retrieval is needed, how irrelevant passages can increase hallucinations, and how retrieval frequency affects performance and computational cost (p. 9). It groups RA-LLM methods into training-free and training-based approaches, subdividing the latter into independent, sequential, and joint training. Training-free methods use retrieved information at inference through prompt engineering or retrieval-guided token generation (pp. 9–10). The abstract’s exact wording and full scope cannot be verified from these pages."
+  },
+  "tool_actions": []
+}

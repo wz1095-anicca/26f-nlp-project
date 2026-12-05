@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "33c78817a2c2d3a302e1dcb18670d553b65fe8c86db02a491a93b5c1cee8df56",
+  "seconds": 4.8,
+  "usage": {
+    "input_tokens": 24179,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 14–18 identify the document in the footer as The Boeing Company $2.5 Billion 364-Day Credit Agreement. The title gives a nominal tenor, but the fragment does not establish the start date or the deadline for final repayment of principal and interest. PDF p. 16 refers to Section 2.19 for the definition of “Effective Date” without stating a date or linking it to maturity. The 1/27/26 footer timestamp is not identified as a contractual date. No absolute maturity date can be determined from this fragment."
+  },
+  "tool_actions": []
+}

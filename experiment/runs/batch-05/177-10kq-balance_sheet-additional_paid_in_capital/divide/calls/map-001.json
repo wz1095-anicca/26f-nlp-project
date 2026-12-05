@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cccf582ff10fd1a50af06edf8af2ff27d1133f8e0a6fdce58765e0e36877d5f2",
+  "seconds": 13.17,
+  "usage": {
+    "input_tokens": 24582,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 141,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5, Automatic Data Processing, Inc. and Subsidiaries, Consolidated Balance Sheets (unaudited): the stockholders’ equity row labeled “Capital in excess of par value” reports additional paid-in capital of 2619.6 at December 31, 2024 (FY2025 Q2) and 2406.9 at June 30, 2024 (FY2024). Both are company-level actuals (segment_name NA), in USD millions (scale 1000000). The table explicitly gives the dates, and the canonical fiscal-period labels are inferred from the June 30 fiscal year-end."
+  },
+  "tool_actions": []
+}

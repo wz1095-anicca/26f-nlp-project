@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "68940711a22969e02d2b5340448103c954476b7c95a41c292c89cf9c5b4b68e8",
+  "seconds": 3.35,
+  "usage": {
+    "input_tokens": 24648,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 56,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7 names FlashAttention-3 in Algorithm 2, and p. 8 uses the same name. No DOI, arXiv ID, or other unique paper identifier appears on PDF pp. 5–8."
+  },
+  "tool_actions": []
+}

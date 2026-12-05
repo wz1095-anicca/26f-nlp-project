@@ -1,0 +1,671 @@
+{
+  "map_spans": [
+    {
+      "id": 0,
+      "pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "start": 0,
+      "end": 6799
+    },
+    {
+      "id": 1,
+      "pages": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "start": 6649,
+      "end": 13431
+    },
+    {
+      "id": 2,
+      "pages": [
+        8,
+        9,
+        10
+      ],
+      "start": 13281,
+      "end": 20089
+    },
+    {
+      "id": 3,
+      "pages": [
+        10,
+        11,
+        12
+      ],
+      "start": 19939,
+      "end": 26750
+    },
+    {
+      "id": 4,
+      "pages": [
+        12,
+        13,
+        14
+      ],
+      "start": 26600,
+      "end": 33406
+    },
+    {
+      "id": 5,
+      "pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "start": 33256,
+      "end": 40045
+    },
+    {
+      "id": 6,
+      "pages": [
+        17,
+        18,
+        19
+      ],
+      "start": 39895,
+      "end": 46705
+    },
+    {
+      "id": 7,
+      "pages": [
+        19,
+        20,
+        21
+      ],
+      "start": 46555,
+      "end": 53355
+    },
+    {
+      "id": 8,
+      "pages": [
+        21,
+        22
+      ],
+      "start": 53205,
+      "end": 60027
+    },
+    {
+      "id": 9,
+      "pages": [
+        22,
+        23
+      ],
+      "start": 59877,
+      "end": 66702
+    },
+    {
+      "id": 10,
+      "pages": [
+        23,
+        24,
+        25
+      ],
+      "start": 66552,
+      "end": 73359
+    },
+    {
+      "id": 11,
+      "pages": [
+        25,
+        26
+      ],
+      "start": 73209,
+      "end": 80023
+    },
+    {
+      "id": 12,
+      "pages": [
+        26,
+        27,
+        28
+      ],
+      "start": 79873,
+      "end": 86684
+    },
+    {
+      "id": 13,
+      "pages": [
+        28,
+        29
+      ],
+      "start": 86534,
+      "end": 93353
+    },
+    {
+      "id": 14,
+      "pages": [
+        29,
+        30,
+        31
+      ],
+      "start": 93203,
+      "end": 100013
+    },
+    {
+      "id": 15,
+      "pages": [
+        31,
+        32,
+        33
+      ],
+      "start": 99863,
+      "end": 106673
+    },
+    {
+      "id": 16,
+      "pages": [
+        33,
+        34,
+        35
+      ],
+      "start": 106523,
+      "end": 113333
+    },
+    {
+      "id": 17,
+      "pages": [
+        35,
+        36,
+        37
+      ],
+      "start": 113183,
+      "end": 119992
+    },
+    {
+      "id": 18,
+      "pages": [
+        37,
+        38,
+        39
+      ],
+      "start": 119842,
+      "end": 126653
+    },
+    {
+      "id": 19,
+      "pages": [
+        39,
+        40,
+        41
+      ],
+      "start": 126503,
+      "end": 133307
+    },
+    {
+      "id": 20,
+      "pages": [
+        41,
+        42
+      ],
+      "start": 133157,
+      "end": 139982
+    },
+    {
+      "id": 21,
+      "pages": [
+        42,
+        43,
+        44
+      ],
+      "start": 139832,
+      "end": 146641
+    },
+    {
+      "id": 22,
+      "pages": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "start": 146491,
+      "end": 153287
+    },
+    {
+      "id": 23,
+      "pages": [
+        47,
+        48
+      ],
+      "start": 153137,
+      "end": 159960
+    },
+    {
+      "id": 24,
+      "pages": [
+        48,
+        49,
+        50
+      ],
+      "start": 159810,
+      "end": 166615
+    },
+    {
+      "id": 25,
+      "pages": [
+        50,
+        51,
+        52
+      ],
+      "start": 166465,
+      "end": 173276
+    },
+    {
+      "id": 26,
+      "pages": [
+        51,
+        52,
+        53
+      ],
+      "start": 173126,
+      "end": 179937
+    },
+    {
+      "id": 27,
+      "pages": [
+        53,
+        54,
+        55
+      ],
+      "start": 179787,
+      "end": 186591
+    },
+    {
+      "id": 28,
+      "pages": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ],
+      "start": 186441,
+      "end": 193221
+    },
+    {
+      "id": 29,
+      "pages": [
+        58
+      ],
+      "start": 193071,
+      "end": 193556
+    }
+  ],
+  "collapse_groups": [
+    2
+  ],
+  "calls": {
+    "map-001": {
+      "input_units": 9994,
+      "usage": {
+        "input_tokens": 23328,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 114,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.85
+    },
+    "map-002": {
+      "input_units": 9995,
+      "usage": {
+        "input_tokens": 23999,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 139,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 12.23
+    },
+    "map-000": {
+      "input_units": 9998,
+      "usage": {
+        "input_tokens": 24443,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 213,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 14.2
+    },
+    "map-003": {
+      "input_units": 10000,
+      "usage": {
+        "input_tokens": 23920,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 52,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.03
+    },
+    "map-004": {
+      "input_units": 9995,
+      "usage": {
+        "input_tokens": 24044,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.72
+    },
+    "map-005": {
+      "input_units": 9992,
+      "usage": {
+        "input_tokens": 24082,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 165,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 13.37
+    },
+    "map-006": {
+      "input_units": 9999,
+      "usage": {
+        "input_tokens": 24449,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 84,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.72
+    },
+    "map-008": {
+      "input_units": 9997,
+      "usage": {
+        "input_tokens": 23898,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.74
+    },
+    "map-007": {
+      "input_units": 9989,
+      "usage": {
+        "input_tokens": 24061,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 5.16
+    },
+    "map-009": {
+      "input_units": 10000,
+      "usage": {
+        "input_tokens": 23967,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.63
+    },
+    "map-010": {
+      "input_units": 9996,
+      "usage": {
+        "input_tokens": 23891,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.73
+    },
+    "map-011": {
+      "input_units": 9989,
+      "usage": {
+        "input_tokens": 23806,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.63
+    },
+    "map-012": {
+      "input_units": 10000,
+      "usage": {
+        "input_tokens": 23911,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.61
+    },
+    "map-013": {
+      "input_units": 9994,
+      "usage": {
+        "input_tokens": 22357,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 9.86
+    },
+    "map-014": {
+      "input_units": 9999,
+      "usage": {
+        "input_tokens": 22555,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 12.12
+    },
+    "map-015": {
+      "input_units": 9999,
+      "usage": {
+        "input_tokens": 24104,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 173,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 13.73
+    },
+    "map-016": {
+      "input_units": 9999,
+      "usage": {
+        "input_tokens": 24115,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 116,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 12.05
+    },
+    "map-017": {
+      "input_units": 9998,
+      "usage": {
+        "input_tokens": 22214,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 101,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 12.42
+    },
+    "map-018": {
+      "input_units": 10000,
+      "usage": {
+        "input_tokens": 23982,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 120,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 12.56
+    },
+    "map-019": {
+      "input_units": 9993,
+      "usage": {
+        "input_tokens": 24096,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 183,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 13.75
+    },
+    "map-020": {
+      "input_units": 10000,
+      "usage": {
+        "input_tokens": 23942,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.29
+    },
+    "map-022": {
+      "input_units": 9999,
+      "usage": {
+        "input_tokens": 22474,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 87,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 6.69
+    },
+    "map-021": {
+      "input_units": 9998,
+      "usage": {
+        "input_tokens": 23904,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 160,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 13.77
+    },
+    "map-023": {
+      "input_units": 9998,
+      "usage": {
+        "input_tokens": 24113,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 166,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 5.66
+    },
+    "map-024": {
+      "input_units": 9994,
+      "usage": {
+        "input_tokens": 22338,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.64
+    },
+    "map-025": {
+      "input_units": 10000,
+      "usage": {
+        "input_tokens": 24041,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.31
+    },
+    "map-026": {
+      "input_units": 10000,
+      "usage": {
+        "input_tokens": 23934,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 72,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.64
+    },
+    "map-027": {
+      "input_units": 9993,
+      "usage": {
+        "input_tokens": 23888,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.62
+    },
+    "map-028": {
+      "input_units": 9997,
+      "usage": {
+        "input_tokens": 24197,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.39
+    },
+    "map-029": {
+      "input_units": 3646,
+      "usage": {
+        "input_tokens": 22628,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.54
+    },
+    "collapse-01-001": {
+      "input_units": 5200,
+      "usage": {
+        "input_tokens": 22991,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 245,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 14.43
+    },
+    "collapse-01-000": {
+      "input_units": 9457,
+      "usage": {
+        "input_tokens": 22491,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 257,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 15.2
+    },
+    "supervisor": {
+      "input_units": 4854,
+      "usage": {
+        "input_tokens": 22968,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 173,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 13.26
+    }
+  }
+}

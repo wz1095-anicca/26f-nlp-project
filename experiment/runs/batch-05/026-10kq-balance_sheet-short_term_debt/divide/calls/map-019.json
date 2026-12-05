@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5325d38ad6a960172b335d3ae9ca88eb4045198e32749fdf6b1f95f2cf5f8bc9",
+  "seconds": 12.55,
+  "usage": {
+    "input_tokens": 22309,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 135,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 51 shows a material cash requirements table as of December 27, 2024, in millions. The fragment cuts off at the start of the “Long-term debt” row, before any amounts. The first maturity bucket is labeled “1 Year (Remaining Six Months of 2025)” and covers six months. PDF p. 49 reports $225 million in combined revolving credit facility and Term Loan A-2 repayments and $150 million in revolving credit facility draws during the six months ended December 27, 2024. These are financing cash flows. The fragment provides no extractable short-term debt balance."
+  },
+  "tool_actions": []
+}

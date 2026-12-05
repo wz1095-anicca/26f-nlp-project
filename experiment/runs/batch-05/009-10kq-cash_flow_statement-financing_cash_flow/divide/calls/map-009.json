@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "de75bcac10fb2d32cf8ce98f18495be8f537b19cf15c78f0f8e9bebf67a23ddc",
+  "seconds": 5.49,
+  "usage": {
+    "input_tokens": 23879,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 145,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 26 reports that ADP returned USD 1,790 million to shareholders in the six months ended December 31, 2024 (FY2025 H1, based on the June 30 fiscal year-end stated on p. 25). The total comprises USD 1,145 million of dividends and USD 645 million of share repurchases, both financing cash outflows. These are company-level actuals reported in MD&A. The fragment does not provide net cash from financing activities, quantified debt cash flows, or comparative financing cash flow values. The truncated figure on p. 24 has no visible label or period and cannot be attributed to financing cash flow."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7b4bd0e3301ecd6e80ff9d6dd50f6ac2b8fa900e163ff7af809fd12a08ebd029",
+  "seconds": 10.88,
+  "usage": {
+    "input_tokens": 22582,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 25,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "operating income income from operations operating profit EBIT",
+    "notes": ""
+  },
+  "tool_actions": []
+}

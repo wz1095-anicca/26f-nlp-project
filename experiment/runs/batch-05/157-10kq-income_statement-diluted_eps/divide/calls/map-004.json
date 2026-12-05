@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c4242efe5e7b197af9c8ea8c36126e552e23e7e5e6fe46069245c27ca1220f1c",
+  "seconds": 6.21,
+  "usage": {
+    "input_tokens": 24205,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 192,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 14 (printed page 12), Note 6, reports consolidated actual diluted earnings per common share. Three months ended November 30: 2024 $0.78, 2023 $1.03. Six months ended November 30: 2024 $1.48, 2023 $1.97. Unit USD, scale 1 because per-share data are expressly excluded from the millions convention, segment_type company, segment_name NA, metric_type actual. The May 31 comparative balance-sheet date on PDF page 15 suggests a May fiscal year-end, implying FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. The fragment does not explicitly identify the fiscal year-end or label the fiscal periods. Use the Diluted row, as the Basic row differs for both 2023 periods."
+  },
+  "tool_actions": []
+}

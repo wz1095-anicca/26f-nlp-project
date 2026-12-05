@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "405f52540f7ad791bb4121a368d20feddee0c70770ac70ed4b86b000e0c72392",
+  "seconds": 12.92,
+  "usage": {
+    "input_tokens": 24090,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 90,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely USD, inferred from the $2.5 billion facility title on PDF pp. 52–54 and the $10,000,000 minimum and $1,000,000 increments for Commitment assignments in Section 2.20(a)(iv) on PDF p. 53. The fragment uses the $ symbol without explicitly naming the currency or giving an ISO code. No conflicting currency evidence appears."
+  },
+  "tool_actions": []
+}

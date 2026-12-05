@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f8ba3faa99ac349b09964e46d278ed8c7ca535cc8e97fc4debfccdd915bc0ee5",
+  "seconds": 4.74,
+  "usage": {
+    "input_tokens": 23868,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated financing cash flow amount is reported in this fragment. PDF p. 70 says cash proceeds from asset-backed financing largely offset the initial funding of DFS sales-type lease receivables, which is reflected in operating cash flow. Initial funding for DFS operating leases is classified as capital expenditure in investing cash flow. The DFS origination amounts on PDF p. 69 measure customer financing activity. PDF p. 71 begins the liquidity discussion and is cut off before any financing cash flow figures appear."
+  },
+  "tool_actions": []
+}

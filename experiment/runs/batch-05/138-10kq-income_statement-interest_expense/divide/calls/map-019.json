@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "75c44c95278600b0967663ab35b32de29b81e44cc98a53605582d564ab975435",
+  "seconds": 13.8,
+  "usage": {
+    "input_tokens": 24097,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 191,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 40 (printed p. 39), McKesson Corporation’s unaudited Overview of Consolidated Results, reports company-level actual interest expense in USD millions (scale 1000000, segment_name NA). The amounts are FY2025 Q2 -78, FY2024 Q2 -61, FY2025 H1 -153, and FY2024 H1 -108. Parentheses indicate the reported negative sign. The three-month and six-month periods ended September 30, 2024 and 2023, respectively. PDF p. 39 (printed p. 38) identifies the quarter ended September 30, 2023 as fiscal 2024 Q2 and March 31, 2024 as the fiscal 2024 year-end. The change columns show increases of 28% for the quarter and 42% for the half year."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca6012cbbcaa68b3f4d2dd0cfe44e116dcd0bcac08fdbd835ee9f98a205eef0b",
+  "seconds": 16.4,
+  "usage": {
+    "input_tokens": 22528,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 694,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Nine works are visible in the References section. The final entry is cut off, and the fragment does not establish whether additional references follow.\n\nPDF p. 8 (printed p. 403)\n- Bottou, L.-Y. and Le Cun, Y. (1989). SN2: A Simulator for Connectionist Models. Neuristique SA, Paris, France. Also cited in text on PDF p. 7.\n\nPDF p. 9 (printed p. 404)\n- Denker, J., Schwartz, D., Wittner, B., Solla, S. A., Howard, R., Jackel, L., and Hopfield, J. (1987). Large Automatic Learning, Rule Extraction and Generalization. Complex Systems, 1:877–922.\n- Denker, J. S., Gardner, W. R., Graf, H. P., Henderson, D., Howard, R. E., Hubbard, W., Jackel, L. D., Baird, H. S., and Guyon, I. (1989). Neural Network Recognizer for Hand-Written Zip Code Digits. In D. Touretzky (ed.), Neural Information Processing Systems, vol. 1, pp. 323–331, Denver, 1988. Morgan Kaufmann.\n- Fukushima, K. and Miyake, S. (1982). Neocognitron: A new algorithm for pattern recognition tolerant of deformations and shifts in position. Pattern Recognition, 15:455–469. Also cited in text on PDF p. 5.\n- Le Cun, Y. (1989). Generalization and Network Design Strategies. In R. Pfeifer, Z. Schreter, F. Fogelman, and L. Steels (eds.), Connectionism in Perspective, Zurich, Switzerland. Elsevier. Also cited in text on PDF p. 5.\n- Le Cun, Y., Boser, B., Denker, J. S., Henderson, D., Howard, R. E., Hubbard, W., and Jackel, L. D. (1990a). Back-Propagation Applied to Handwritten Zipcode Recognition. Neural Computation, 1(4). Also cited in text on PDF pp. 5 and 7.\n- Le Cun, Y., Denker, J. S., Solla, S., Howard, R. E., and Jackel, L. D. (1990b). Optimal Brain Damage. In D. Touretzky (ed.), Neural Information Processing Systems, vol. 2, Denver, 1989. Morgan Kaufman. Also cited in text on PDF p. 7. The fragment spells the publisher Kaufman here and Kaufmann in the Denker et al. (1989) entry.\n- Patarnello, S. and Carnevali, P. (1987). Learning Networks of Neurons with Boolean Logic. Europhysics Letters, 4(4):503–508.\n- Rumelhart, D. E., Hinton, G. E., and Williams, R. J. (1986). Learning internal representations by error propagation. In Parallel distributed processing: Explorations in the microstructure of cognition. The fragment ends after the word ‘volume’."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1281e27ee764d851f22139b8aa5c38f8cd5e5ad534629100ba44bde86eed6610",
+  "seconds": 12.19,
+  "usage": {
+    "input_tokens": 24057,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 13 defines the Availability Period as running from and including the Closing Date to the earliest of the Maturity Date, termination of the Aggregate Commitments under Section 2.04, or termination of each Lender’s commitment to make Loans under Section 8.02. The fragment does not state the Maturity Date, a tenor, or the Closing Date itself, so no absolute maturity date can be determined."
+  },
+  "tool_actions": []
+}

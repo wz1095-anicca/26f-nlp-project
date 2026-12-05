@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b121b44ae5def8617b3eba733fee6e0b4c94dd7e4d23d611b0c04d853ae5e701",
+  "seconds": 5.94,
+  "usage": {
+    "input_tokens": 25095,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 187,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 119–120 contain bibliography entries [441]–[479]. No explicit author keyword list is visible. Candidate keywords inferred from reference titles include Large Language Models, Prompt Engineering, Prompt Design, Prompt Optimization, Instruction Optimization, Prompt Tuning, Prompt Transfer, In-Context Learning, Few-Shot Learning, Zero-Shot Learning, Reinforcement Learning, Tool-Augmented Reasoning, and Chain-of-Thought Reasoning. Page 119 also cites language agents, retrieval augmentation, structured-data reasoning, prompt taxonomies and benchmarking, text-to-image generation, text-to-SQL, and recommender systems. Page 120 emphasizes automatic prompt search and optimization, including genetic and evolutionary methods, beam search, strategic planning, adversarial in-context learning, contextualized prompts, and soft prompt transfer. Reference [465] spans both pages and concerns prompt rewriting with reinforcement learning."
+  },
+  "tool_actions": []
+}

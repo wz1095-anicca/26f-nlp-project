@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "19ff52dece0c651ebf4b036b6983817ee1da52176c7f27919e85906f66815159",
+  "seconds": 12.57,
+  "usage": {
+    "input_tokens": 22514,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 53, Provision for Income Taxes: Cisco Systems, Inc. reported consolidated actual effective tax rates of 15.9% for FY2025 Q2 (three months ended January 25, 2025) and 16.7% for FY2024 Q2 (three months ended January 27, 2024). For both entries, use segment_type company, segment_name NA, unit %, and scale 1. The FY2025 H1 and FY2024 H1 comparison heading appears on page 53, but the fragment cuts off before either rate is given."
+  },
+  "tool_actions": []
+}

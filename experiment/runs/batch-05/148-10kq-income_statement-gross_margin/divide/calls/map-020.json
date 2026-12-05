@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c682b6118c00f5bb427482cebc91ca0929e4b1e4ddb3ddd46ae64d5b9269c9da",
+  "seconds": 13.37,
+  "usage": {
+    "input_tokens": 24215,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 45–47 contain no reported gross margin percentages, gross profit amounts, or cost of revenue figures. Page 45 discusses revenue growth. Page 46 reports product revenue by geography, including each geography’s share of product revenue. Page 47 reports product revenue by category and identifies the three months ended January 27, 2024 as FY2024 Q2. The comparative periods are FY2025 Q2 and FY2024 Q2 for the three-month columns, and FY2025 H1 and FY2024 H1 for the six-month columns. The revenue percentages in this fragment do not support gross margin extraction."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "926b6ddcb54613f4affb82031ac1b13e16bb09a5ad0981291b92b65be2edc85e",
+  "seconds": 7.75,
+  "usage": {
+    "input_tokens": 23413,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 253,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predicted items match their gold counterparts exactly across all seven fields. The FY2025 H1 value is -6729 and the FY2024 H1 value is -2721, both in millions of USD. No gold items or predictions are left unmatched.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -6729
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -2721
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

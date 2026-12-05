@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9de5556e0ffb97cc9c6e80e191cb1d210e12637cab0847f49adf07885f8eed8a",
+  "seconds": 4.88,
+  "usage": {
+    "input_tokens": 24609,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 1 identifies Automatic Data Processing, Inc.’s Form 10-Q for the quarter ended December 31, 2024. PDF p. 2 lists the consolidated balance sheets on p. 5, with balances as of December 31, 2024 and June 30, 2024. The fragment ends on p. 4 and contains no short-term debt, long-term debt, or total debt balances. The interest expense on p. 3 is an income statement expense and cannot establish total debt. Check p. 5 for debt components and the applicable unit and scale."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2953827b830fd3a10a7a28c253b3c446dbe21574c38b0bebfdacc9d94316e6ca",
+  "seconds": 5.17,
+  "usage": {
+    "input_tokens": 22312,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35, §2.13(a), requires payments in Dollars except for amounts relating to Advances denominated in a Foreign Currency, which are paid in that currency. §2.12 refers to Advances in any Agreed Currency. Dollars is a candidate based on the default payment currency, but the fragment does not specify the loan commitment’s denomination or give its ISO 4217 code."
+  },
+  "tool_actions": []
+}

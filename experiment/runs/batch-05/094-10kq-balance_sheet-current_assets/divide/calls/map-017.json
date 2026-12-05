@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a9ff3de2b2df0d6fef2638a5b999c5bb2ef7722fa869f5e70d6e1b2c3cf4aaaa",
+  "seconds": 5.07,
+  "usage": {
+    "input_tokens": 23764,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 143,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report total current assets. On PDF page 41, Cisco Systems, Inc. reports consolidated inventories of 2,927 for FY2025 Q2 (January 25, 2025) and 3,373 for FY2024 (July 27, 2024), in USD millions (scale 1000000). Cash and cash equivalents and investments were 16,853 and 17,854, respectively, in USD millions. The summary does not separate current from noncurrent investments, so the combined amounts cannot establish current assets. PDF page 42 begins an inventory valuation discussion and provides no balances for the requested field."
+  },
+  "tool_actions": []
+}

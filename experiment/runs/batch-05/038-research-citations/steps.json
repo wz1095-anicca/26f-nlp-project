@@ -1,0 +1,937 @@
+{
+  "full": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "full": {
+        "input": "full/requests/full.json",
+        "output": "full/calls/full.json",
+        "input_units": 125715,
+        "source": "All pages in document.json"
+      }
+    }
+  },
+  "rag": {
+    "status": "failed",
+    "reason": "Reader requested another lookup after 8 queries.",
+    "calls": {
+      "read-00": {
+        "input": "rag/requests/read-00.json",
+        "output": "rag/calls/read-00.json",
+        "input_units": 915,
+        "reader_notes_from": null,
+        "visible_lookups": [],
+        "executed_lookup": {
+          "index_in_trace": 0,
+          "tool": "search",
+          "argument": "References Bibliography Works Cited",
+          "returned_offsets": [
+            [
+              "124537",
+              "125020"
+            ],
+            [
+              "92749",
+              "94485"
+            ],
+            [
+              "78392",
+              "80123"
+            ],
+            [
+              "85571",
+              "87293"
+            ],
+            [
+              "117488",
+              "119221"
+            ]
+          ]
+        }
+      },
+      "read-01": {
+        "input": "rag/requests/read-01.json",
+        "output": "rag/calls/read-01.json",
+        "input_units": 8727,
+        "reader_notes_from": "read-00",
+        "visible_lookups": [
+          0
+        ],
+        "executed_lookup": {
+          "index_in_trace": 1,
+          "tool": "read_page",
+          "argument": "14",
+          "returned_offsets": [
+            [
+              "76136",
+              "84944"
+            ]
+          ]
+        }
+      },
+      "read-02": {
+        "input": "rag/requests/read-02.json",
+        "output": "rag/calls/read-02.json",
+        "input_units": 9988,
+        "reader_notes_from": "read-01",
+        "visible_lookups": [
+          1
+        ],
+        "executed_lookup": {
+          "index_in_trace": 2,
+          "tool": "read_offset",
+          "argument": "84944",
+          "returned_offsets": [
+            [
+              "84944",
+              "93656"
+            ]
+          ]
+        }
+      },
+      "read-03": {
+        "input": "rag/requests/read-03.json",
+        "output": "rag/calls/read-03.json",
+        "input_units": 9988,
+        "reader_notes_from": "read-02",
+        "visible_lookups": [
+          2
+        ],
+        "executed_lookup": {
+          "index_in_trace": 3,
+          "tool": "read_offset",
+          "argument": "93656",
+          "returned_offsets": [
+            [
+              "93656",
+              "102332"
+            ]
+          ]
+        }
+      },
+      "read-04": {
+        "input": "rag/requests/read-04.json",
+        "output": "rag/calls/read-04.json",
+        "input_units": 9988,
+        "reader_notes_from": "read-03",
+        "visible_lookups": [
+          3
+        ],
+        "executed_lookup": {
+          "index_in_trace": 4,
+          "tool": "read_offset",
+          "argument": "102332",
+          "returned_offsets": [
+            [
+              "102332",
+              "111079"
+            ]
+          ]
+        }
+      },
+      "read-05": {
+        "input": "rag/requests/read-05.json",
+        "output": "rag/calls/read-05.json",
+        "input_units": 9988,
+        "reader_notes_from": "read-04",
+        "visible_lookups": [
+          4
+        ],
+        "executed_lookup": {
+          "index_in_trace": 5,
+          "tool": "read_offset",
+          "argument": "111079",
+          "returned_offsets": [
+            [
+              "111079",
+              "119742"
+            ]
+          ]
+        }
+      },
+      "read-06": {
+        "input": "rag/requests/read-06.json",
+        "output": "rag/calls/read-06.json",
+        "input_units": 9988,
+        "reader_notes_from": "read-05",
+        "visible_lookups": [
+          5
+        ],
+        "executed_lookup": {
+          "index_in_trace": 6,
+          "tool": "read_offset",
+          "argument": "119742",
+          "returned_offsets": [
+            [
+              "119742",
+              "125021"
+            ]
+          ]
+        }
+      },
+      "read-07": {
+        "input": "rag/requests/read-07.json",
+        "output": "rag/calls/read-07.json",
+        "input_units": 6585,
+        "reader_notes_from": "read-06",
+        "visible_lookups": [
+          6
+        ],
+        "executed_lookup": {
+          "index_in_trace": 7,
+          "tool": "search",
+          "argument": "REFERENCES [1] [2] [3]",
+          "returned_offsets": [
+            [
+              "78392",
+              "80099"
+            ],
+            [
+              "63705",
+              "65398"
+            ],
+            [
+              "23871",
+              "25579"
+            ],
+            [
+              "32009",
+              "33717"
+            ],
+            [
+              "35658",
+              "36927"
+            ]
+          ]
+        }
+      },
+      "read-08": {
+        "input": "rag/requests/read-08.json",
+        "output": "rag/calls/read-08.json",
+        "input_units": 9543,
+        "reader_notes_from": "read-07",
+        "visible_lookups": [
+          7
+        ]
+      }
+    }
+  },
+  "divide": {
+    "status": "failed",
+    "reason": "Supervisor compression made no progress; all intermediate records retained.",
+    "calls": {
+      "collapse-01-000": {
+        "input": "divide/requests/collapse-01-000.json",
+        "output": "divide/calls/collapse-01-000.json",
+        "input_units": 9999,
+        "sources": [
+          "map-000",
+          "map-001",
+          "map-002",
+          "map-003",
+          "map-004",
+          "map-005"
+        ]
+      },
+      "collapse-01-001": {
+        "input": "divide/requests/collapse-01-001.json",
+        "output": "divide/calls/collapse-01-001.json",
+        "input_units": 6863,
+        "sources": [
+          "map-006",
+          "map-007",
+          "map-008"
+        ]
+      },
+      "collapse-01-002": {
+        "input": "divide/requests/collapse-01-002.json",
+        "output": "divide/calls/collapse-01-002.json",
+        "input_units": 6764,
+        "sources": [
+          "map-009"
+        ]
+      },
+      "collapse-01-003": {
+        "input": "divide/requests/collapse-01-003.json",
+        "output": "divide/calls/collapse-01-003.json",
+        "input_units": 6691,
+        "sources": [
+          "map-010"
+        ]
+      },
+      "collapse-01-004": {
+        "input": "divide/requests/collapse-01-004.json",
+        "output": "divide/calls/collapse-01-004.json",
+        "input_units": 7272,
+        "sources": [
+          "map-011"
+        ]
+      },
+      "collapse-01-005": {
+        "input": "divide/requests/collapse-01-005.json",
+        "output": "divide/calls/collapse-01-005.json",
+        "input_units": 7448,
+        "sources": [
+          "map-012"
+        ]
+      },
+      "collapse-01-006": {
+        "input": "divide/requests/collapse-01-006.json",
+        "output": "divide/calls/collapse-01-006.json",
+        "input_units": 4899,
+        "sources": [
+          "map-013"
+        ]
+      },
+      "collapse-02-000": {
+        "input": "divide/requests/collapse-02-000.json",
+        "output": "divide/calls/collapse-02-000.json",
+        "input_units": 5809,
+        "sources": [
+          "collapse-01-000"
+        ]
+      },
+      "collapse-02-001": {
+        "input": "divide/requests/collapse-02-001.json",
+        "output": "divide/calls/collapse-02-001.json",
+        "input_units": 5557,
+        "sources": [
+          "collapse-01-001"
+        ]
+      },
+      "collapse-02-002": {
+        "input": "divide/requests/collapse-02-002.json",
+        "output": "divide/calls/collapse-02-002.json",
+        "input_units": 6040,
+        "sources": [
+          "collapse-01-002"
+        ]
+      },
+      "collapse-02-003": {
+        "input": "divide/requests/collapse-02-003.json",
+        "output": "divide/calls/collapse-02-003.json",
+        "input_units": 6134,
+        "sources": [
+          "collapse-01-003"
+        ]
+      },
+      "collapse-02-004": {
+        "input": "divide/requests/collapse-02-004.json",
+        "output": "divide/calls/collapse-02-004.json",
+        "input_units": 6241,
+        "sources": [
+          "collapse-01-004"
+        ]
+      },
+      "collapse-02-005": {
+        "input": "divide/requests/collapse-02-005.json",
+        "output": "divide/calls/collapse-02-005.json",
+        "input_units": 9326,
+        "sources": [
+          "collapse-01-005",
+          "collapse-01-006"
+        ]
+      },
+      "collapse-03-000": {
+        "input": "divide/requests/collapse-03-000.json",
+        "output": "divide/calls/collapse-03-000.json",
+        "input_units": 9498,
+        "sources": [
+          "collapse-02-000",
+          "collapse-02-001"
+        ]
+      },
+      "collapse-03-001": {
+        "input": "divide/requests/collapse-03-001.json",
+        "output": "divide/calls/collapse-03-001.json",
+        "input_units": 5797,
+        "sources": [
+          "collapse-02-002"
+        ]
+      },
+      "collapse-03-002": {
+        "input": "divide/requests/collapse-03-002.json",
+        "output": "divide/calls/collapse-03-002.json",
+        "input_units": 6132,
+        "sources": [
+          "collapse-02-003"
+        ]
+      },
+      "collapse-03-003": {
+        "input": "divide/requests/collapse-03-003.json",
+        "output": "divide/calls/collapse-03-003.json",
+        "input_units": 6068,
+        "sources": [
+          "collapse-02-004"
+        ]
+      },
+      "collapse-03-004": {
+        "input": "divide/requests/collapse-03-004.json",
+        "output": "divide/calls/collapse-03-004.json",
+        "input_units": 8611,
+        "sources": [
+          "collapse-02-005"
+        ]
+      },
+      "collapse-04-000": {
+        "input": "divide/requests/collapse-04-000.json",
+        "output": "divide/calls/collapse-04-000.json",
+        "input_units": 8038,
+        "sources": [
+          "collapse-03-000"
+        ]
+      },
+      "collapse-04-001": {
+        "input": "divide/requests/collapse-04-001.json",
+        "output": "divide/calls/collapse-04-001.json",
+        "input_units": 5323,
+        "sources": [
+          "collapse-03-001"
+        ]
+      },
+      "collapse-04-002": {
+        "input": "divide/requests/collapse-04-002.json",
+        "output": "divide/calls/collapse-04-002.json",
+        "input_units": 6090,
+        "sources": [
+          "collapse-03-002"
+        ]
+      },
+      "collapse-04-003": {
+        "input": "divide/requests/collapse-04-003.json",
+        "output": "divide/calls/collapse-04-003.json",
+        "input_units": 6049,
+        "sources": [
+          "collapse-03-003"
+        ]
+      },
+      "collapse-04-004": {
+        "input": "divide/requests/collapse-04-004.json",
+        "output": "divide/calls/collapse-04-004.json",
+        "input_units": 8293,
+        "sources": [
+          "collapse-03-004"
+        ]
+      },
+      "collapse-05-000": {
+        "input": "divide/requests/collapse-05-000.json",
+        "output": "divide/calls/collapse-05-000.json",
+        "input_units": 7651,
+        "sources": [
+          "collapse-04-000"
+        ]
+      },
+      "collapse-05-001": {
+        "input": "divide/requests/collapse-05-001.json",
+        "output": "divide/calls/collapse-05-001.json",
+        "input_units": 5339,
+        "sources": [
+          "collapse-04-001"
+        ]
+      },
+      "collapse-05-002": {
+        "input": "divide/requests/collapse-05-002.json",
+        "output": "divide/calls/collapse-05-002.json",
+        "input_units": 6099,
+        "sources": [
+          "collapse-04-002"
+        ]
+      },
+      "collapse-05-003": {
+        "input": "divide/requests/collapse-05-003.json",
+        "output": "divide/calls/collapse-05-003.json",
+        "input_units": 5253,
+        "sources": [
+          "collapse-04-003"
+        ]
+      },
+      "collapse-05-004": {
+        "input": "divide/requests/collapse-05-004.json",
+        "output": "divide/calls/collapse-05-004.json",
+        "input_units": 8250,
+        "sources": [
+          "collapse-04-004"
+        ]
+      },
+      "collapse-06-000": {
+        "input": "divide/requests/collapse-06-000.json",
+        "output": "divide/calls/collapse-06-000.json",
+        "input_units": 7113,
+        "sources": [
+          "collapse-05-000"
+        ]
+      },
+      "collapse-06-001": {
+        "input": "divide/requests/collapse-06-001.json",
+        "output": "divide/calls/collapse-06-001.json",
+        "input_units": 5395,
+        "sources": [
+          "collapse-05-001"
+        ]
+      },
+      "collapse-06-002": {
+        "input": "divide/requests/collapse-06-002.json",
+        "output": "divide/calls/collapse-06-002.json",
+        "input_units": 5869,
+        "sources": [
+          "collapse-05-002"
+        ]
+      },
+      "collapse-06-003": {
+        "input": "divide/requests/collapse-06-003.json",
+        "output": "divide/calls/collapse-06-003.json",
+        "input_units": 5163,
+        "sources": [
+          "collapse-05-003"
+        ]
+      },
+      "collapse-06-004": {
+        "input": "divide/requests/collapse-06-004.json",
+        "output": "divide/calls/collapse-06-004.json",
+        "input_units": 8187,
+        "sources": [
+          "collapse-05-004"
+        ]
+      },
+      "collapse-07-000": {
+        "input": "divide/requests/collapse-07-000.json",
+        "output": "divide/calls/collapse-07-000.json",
+        "input_units": 7164,
+        "sources": [
+          "collapse-06-000"
+        ]
+      },
+      "collapse-07-001": {
+        "input": "divide/requests/collapse-07-001.json",
+        "output": "divide/calls/collapse-07-001.json",
+        "input_units": 5381,
+        "sources": [
+          "collapse-06-001"
+        ]
+      },
+      "collapse-07-002": {
+        "input": "divide/requests/collapse-07-002.json",
+        "output": "divide/calls/collapse-07-002.json",
+        "input_units": 5856,
+        "sources": [
+          "collapse-06-002"
+        ]
+      },
+      "collapse-07-003": {
+        "input": "divide/requests/collapse-07-003.json",
+        "output": "divide/calls/collapse-07-003.json",
+        "input_units": 5167,
+        "sources": [
+          "collapse-06-003"
+        ]
+      },
+      "collapse-07-004": {
+        "input": "divide/requests/collapse-07-004.json",
+        "output": "divide/calls/collapse-07-004.json",
+        "input_units": 7237,
+        "sources": [
+          "collapse-06-004"
+        ]
+      },
+      "collapse-08-000": {
+        "input": "divide/requests/collapse-08-000.json",
+        "output": "divide/calls/collapse-08-000.json",
+        "input_units": 6713,
+        "sources": [
+          "collapse-07-000"
+        ]
+      },
+      "collapse-08-001": {
+        "input": "divide/requests/collapse-08-001.json",
+        "output": "divide/calls/collapse-08-001.json",
+        "input_units": 5382,
+        "sources": [
+          "collapse-07-001"
+        ]
+      },
+      "collapse-08-002": {
+        "input": "divide/requests/collapse-08-002.json",
+        "output": "divide/calls/collapse-08-002.json",
+        "input_units": 5836,
+        "sources": [
+          "collapse-07-002"
+        ]
+      },
+      "collapse-08-003": {
+        "input": "divide/requests/collapse-08-003.json",
+        "output": "divide/calls/collapse-08-003.json",
+        "input_units": 5169,
+        "sources": [
+          "collapse-07-003"
+        ]
+      },
+      "collapse-08-004": {
+        "input": "divide/requests/collapse-08-004.json",
+        "output": "divide/calls/collapse-08-004.json",
+        "input_units": 6709,
+        "sources": [
+          "collapse-07-004"
+        ]
+      },
+      "collapse-09-000": {
+        "input": "divide/requests/collapse-09-000.json",
+        "output": "divide/calls/collapse-09-000.json",
+        "input_units": 6722,
+        "sources": [
+          "collapse-08-000"
+        ]
+      },
+      "collapse-09-001": {
+        "input": "divide/requests/collapse-09-001.json",
+        "output": "divide/calls/collapse-09-001.json",
+        "input_units": 5342,
+        "sources": [
+          "collapse-08-001"
+        ]
+      },
+      "collapse-09-002": {
+        "input": "divide/requests/collapse-09-002.json",
+        "output": "divide/calls/collapse-09-002.json",
+        "input_units": 5794,
+        "sources": [
+          "collapse-08-002"
+        ]
+      },
+      "collapse-09-003": {
+        "input": "divide/requests/collapse-09-003.json",
+        "output": "divide/calls/collapse-09-003.json",
+        "input_units": 5165,
+        "sources": [
+          "collapse-08-003"
+        ]
+      },
+      "collapse-09-004": {
+        "input": "divide/requests/collapse-09-004.json",
+        "output": "divide/calls/collapse-09-004.json",
+        "input_units": 6690,
+        "sources": [
+          "collapse-08-004"
+        ]
+      },
+      "collapse-10-000": {
+        "input": "divide/requests/collapse-10-000.json",
+        "output": "divide/calls/collapse-10-000.json",
+        "input_units": 6616,
+        "sources": [
+          "collapse-09-000"
+        ]
+      },
+      "collapse-10-001": {
+        "input": "divide/requests/collapse-10-001.json",
+        "output": "divide/calls/collapse-10-001.json",
+        "input_units": 5353,
+        "sources": [
+          "collapse-09-001"
+        ]
+      },
+      "collapse-10-002": {
+        "input": "divide/requests/collapse-10-002.json",
+        "output": "divide/calls/collapse-10-002.json",
+        "input_units": 5806,
+        "sources": [
+          "collapse-09-002"
+        ]
+      },
+      "collapse-10-003": {
+        "input": "divide/requests/collapse-10-003.json",
+        "output": "divide/calls/collapse-10-003.json",
+        "input_units": 5159,
+        "sources": [
+          "collapse-09-003"
+        ]
+      },
+      "collapse-10-004": {
+        "input": "divide/requests/collapse-10-004.json",
+        "output": "divide/calls/collapse-10-004.json",
+        "input_units": 6485,
+        "sources": [
+          "collapse-09-004"
+        ]
+      },
+      "collapse-11-000": {
+        "input": "divide/requests/collapse-11-000.json",
+        "output": "divide/calls/collapse-11-000.json",
+        "input_units": 6576,
+        "sources": [
+          "collapse-10-000"
+        ]
+      },
+      "collapse-11-001": {
+        "input": "divide/requests/collapse-11-001.json",
+        "output": "divide/calls/collapse-11-001.json",
+        "input_units": 5324,
+        "sources": [
+          "collapse-10-001"
+        ]
+      },
+      "collapse-11-002": {
+        "input": "divide/requests/collapse-11-002.json",
+        "output": "divide/calls/collapse-11-002.json",
+        "input_units": 5825,
+        "sources": [
+          "collapse-10-002"
+        ]
+      },
+      "collapse-11-003": {
+        "input": "divide/requests/collapse-11-003.json",
+        "output": "divide/calls/collapse-11-003.json",
+        "input_units": 5132,
+        "sources": [
+          "collapse-10-003"
+        ]
+      },
+      "collapse-11-004": {
+        "input": "divide/requests/collapse-11-004.json",
+        "output": "divide/calls/collapse-11-004.json",
+        "input_units": 6473,
+        "sources": [
+          "collapse-10-004"
+        ]
+      },
+      "collapse-12-000": {
+        "input": "divide/requests/collapse-12-000.json",
+        "output": "divide/calls/collapse-12-000.json",
+        "input_units": 6562,
+        "sources": [
+          "collapse-11-000"
+        ]
+      },
+      "collapse-12-001": {
+        "input": "divide/requests/collapse-12-001.json",
+        "output": "divide/calls/collapse-12-001.json",
+        "input_units": 5327,
+        "sources": [
+          "collapse-11-001"
+        ]
+      },
+      "collapse-12-002": {
+        "input": "divide/requests/collapse-12-002.json",
+        "output": "divide/calls/collapse-12-002.json",
+        "input_units": 5816,
+        "sources": [
+          "collapse-11-002"
+        ]
+      },
+      "collapse-12-003": {
+        "input": "divide/requests/collapse-12-003.json",
+        "output": "divide/calls/collapse-12-003.json",
+        "input_units": 5128,
+        "sources": [
+          "collapse-11-003"
+        ]
+      },
+      "collapse-12-004": {
+        "input": "divide/requests/collapse-12-004.json",
+        "output": "divide/calls/collapse-12-004.json",
+        "input_units": 6463,
+        "sources": [
+          "collapse-11-004"
+        ]
+      },
+      "map-000": {
+        "input": "divide/requests/map-000.json",
+        "output": "divide/calls/map-000.json",
+        "input_units": 9999,
+        "source": {
+          "id": 0,
+          "pages": [
+            1,
+            2
+          ],
+          "start": 0,
+          "end": 9445
+        }
+      },
+      "map-001": {
+        "input": "divide/requests/map-001.json",
+        "output": "divide/calls/map-001.json",
+        "input_units": 9999,
+        "source": {
+          "id": 1,
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "start": 9295,
+          "end": 18727
+        }
+      },
+      "map-002": {
+        "input": "divide/requests/map-002.json",
+        "output": "divide/calls/map-002.json",
+        "input_units": 9998,
+        "source": {
+          "id": 2,
+          "pages": [
+            4,
+            5,
+            6
+          ],
+          "start": 18577,
+          "end": 28008
+        }
+      },
+      "map-003": {
+        "input": "divide/requests/map-003.json",
+        "output": "divide/calls/map-003.json",
+        "input_units": 9997,
+        "source": {
+          "id": 3,
+          "pages": [
+            6,
+            7
+          ],
+          "start": 27858,
+          "end": 37301
+        }
+      },
+      "map-004": {
+        "input": "divide/requests/map-004.json",
+        "output": "divide/calls/map-004.json",
+        "input_units": 9997,
+        "source": {
+          "id": 4,
+          "pages": [
+            7,
+            8
+          ],
+          "start": 37151,
+          "end": 46594
+        }
+      },
+      "map-005": {
+        "input": "divide/requests/map-005.json",
+        "output": "divide/calls/map-005.json",
+        "input_units": 9995,
+        "source": {
+          "id": 5,
+          "pages": [
+            8,
+            9,
+            10
+          ],
+          "start": 46444,
+          "end": 55871
+        }
+      },
+      "map-006": {
+        "input": "divide/requests/map-006.json",
+        "output": "divide/calls/map-006.json",
+        "input_units": 9999,
+        "source": {
+          "id": 6,
+          "pages": [
+            10,
+            11,
+            12
+          ],
+          "start": 55721,
+          "end": 65150
+        }
+      },
+      "map-007": {
+        "input": "divide/requests/map-007.json",
+        "output": "divide/calls/map-007.json",
+        "input_units": 9998,
+        "source": {
+          "id": 7,
+          "pages": [
+            12,
+            13
+          ],
+          "start": 65000,
+          "end": 74442
+        }
+      },
+      "map-008": {
+        "input": "divide/requests/map-008.json",
+        "output": "divide/calls/map-008.json",
+        "input_units": 10000,
+        "source": {
+          "id": 8,
+          "pages": [
+            13,
+            14
+          ],
+          "start": 74292,
+          "end": 83736
+        }
+      },
+      "map-009": {
+        "input": "divide/requests/map-009.json",
+        "output": "divide/calls/map-009.json",
+        "input_units": 9998,
+        "source": {
+          "id": 9,
+          "pages": [
+            14,
+            15
+          ],
+          "start": 83586,
+          "end": 93028
+        }
+      },
+      "map-010": {
+        "input": "divide/requests/map-010.json",
+        "output": "divide/calls/map-010.json",
+        "input_units": 9995,
+        "source": {
+          "id": 10,
+          "pages": [
+            15,
+            16
+          ],
+          "start": 92878,
+          "end": 102317
+        }
+      },
+      "map-011": {
+        "input": "divide/requests/map-011.json",
+        "output": "divide/calls/map-011.json",
+        "input_units": 9996,
+        "source": {
+          "id": 11,
+          "pages": [
+            16,
+            17
+          ],
+          "start": 102167,
+          "end": 111607
+        }
+      },
+      "map-012": {
+        "input": "divide/requests/map-012.json",
+        "output": "divide/calls/map-012.json",
+        "input_units": 9995,
+        "source": {
+          "id": 12,
+          "pages": [
+            17,
+            18
+          ],
+          "start": 111457,
+          "end": 120896
+        }
+      },
+      "map-013": {
+        "input": "divide/requests/map-013.json",
+        "output": "divide/calls/map-013.json",
+        "input_units": 4817,
+        "source": {
+          "id": 13,
+          "pages": [
+            18
+          ],
+          "start": 120746,
+          "end": 125021
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7b24f5055d9d85443031eb22836fecc706371c22bfe339ea0a970edf4408b212",
+  "seconds": 17.04,
+  "usage": {
+    "input_tokens": 23340,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 326,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 prediction matches the gold item's data period, metric type, segment type, and segment name. Its unit is USD instead of NA, and its scale and value are numeric where the gold fields are null. These differences make the entire pair a mismatch. The FY2024 prediction has no corresponding gold item.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 2760636
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 2946770
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 1,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

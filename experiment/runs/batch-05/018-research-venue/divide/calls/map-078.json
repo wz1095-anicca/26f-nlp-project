@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6ab108d79e2e9dedf1012e7067d0a26dd573000ad5b77a0b245e6761097ce256",
+  "seconds": 3.32,
+  "usage": {
+    "input_tokens": 25134,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 64,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 120–122 contain bibliography entries. The venue of the paper containing these references is not stated in the fragment. Venue names such as NAACL 2022, EMNLP 2022, ICML 2021, and CoRR refer to cited works."
+  },
+  "tool_actions": []
+}

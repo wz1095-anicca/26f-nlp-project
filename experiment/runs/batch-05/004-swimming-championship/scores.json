@@ -1,0 +1,68 @@
+{
+  "case": "004-swimming-championship",
+  "judge": "gpt-6.2-sol",
+  "field": "championship",
+  "gold_present": true,
+  "gold": "WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_fuzzy",
+        "params": {
+          "threshold": 0.8
+        }
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.championship",
+      "normalized_path": "championship",
+      "metric_id": "string_fuzzy",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": "WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.championship",
+      "normalized_path": "championship",
+      "metric_id": "string_fuzzy",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": "WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.championship",
+      "normalized_path": "championship",
+      "metric_id": "string_fuzzy",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": "WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d884cdba4d672984d3d936e4399d1197f00b2f9094ae3ee20e46c8af71274bbb",
+  "seconds": 21.53,
+  "usage": {
+    "input_tokens": 24854,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 975,
+    "reasoning_output_tokens": 41
+  },
+  "values": {
+    "reasoning": "Four one-to-one matches satisfy every gold field. I treated year strings and integer years as equivalent under the supplied integer coercion rule. With no field-level metric assignments, I compared the remaining values in their corresponding fields and ignored prediction-only fields. The Sapienza Emerita, Bologna, Getty, Princeton, Yale, and Harvard appointments have incomplete employer values because department or location details appear only in descriptions. The two institution-specific teaching records were folded into appointment descriptions, and the general teaching record has no standalone prediction. All five curatorial entries put the role in jobTitle while the gold records require qualificationTitle. The Scientific Director and Guest Curator predictions also omit the employer field, and the Guest Curator prediction uses null for the gold endDate of \"NA\". The remaining fellowship, editorial, leadership, committee, and media predictions have no gold counterparts.",
+    "matched_items": [
+      "Sapienza University of Rome — Full Professor of Art History (1998–2020)",
+      "University of Florence — Assistant Professor (1986–1991)",
+      "University of Siena — Lecturer (1982–1986)",
+      "The Courtauld Institute of Art, University of London — Visiting Professor (1999–2000)"
+    ],
+    "missed_gold_items": [
+      "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts — Professor Emerita of Art History (2020–present)",
+      "University of Bologna, Department of the Arts — Associate Professor (1991–1998)",
+      "Getty Research Institute, Los Angeles — Visiting Professor (2015–2016, full year)",
+      "Princeton University, Department of Art and Archaeology — Visiting Professor (Spring 2010)",
+      "Yale University, Department of the History of Art — Visiting Professor (Fall 2004)",
+      "Harvard University, Department of History of Art and Architecture — Visiting Professor (Spring 1995)",
+      "Sapienza University of Rome — teaching record (1998–2020)",
+      "University of Bologna — teaching record (1991–1998)",
+      "General teaching record — Italian Renaissance and Baroque art, iconography, and historiography",
+      "Galleria Borghese / Louvre / Met Museum — Lead Curator, Caravaggio and His Legacy (2020–2022)",
+      "Metropolitan Museum of Art — Co-Curator, The Age of Caravaggio (2018)",
+      "Artemisia Gentileschi Retrospective — Scientific Director (2015–2016)",
+      "Uffizi Gallery — Curatorial Advisor (2010–2012)",
+      "Various Museums Worldwide — Guest Curator (1985–present)"
+    ],
+    "spurious_pred_items": [
+      "Sapienza University of Rome — Professor Emerita of Art History",
+      "University of Bologna — Associate Professor",
+      "Getty Research Institute — Visiting Professor",
+      "Princeton University — Visiting Professor",
+      "Yale University — Visiting Professor",
+      "Harvard University — Visiting Professor",
+      "Institute for Advanced Study — Member",
+      "Villa I Tatti, Harvard University Center for Italian Renaissance Studies — Fellow",
+      "Galleria Borghese/Louvre/Met Museum — Lead Curator",
+      "Metropolitan Museum of Art — Co-Curator",
+      "Scientific Director — Artemisia Gentileschi Retrospective",
+      "Uffizi Gallery — Curatorial Advisor",
+      "Guest Curator — worldwide exhibitions",
+      "Arte Lombarda — Editor-in-Chief",
+      "Art Bulletin — Editorial Board Member",
+      "Renaissance Studies — Editorial Board Member",
+      "Journal of the History of Collections — Editorial Board Member",
+      "Burlington Magazine — Advisory Editor",
+      "Artibus et Historiae — Editorial Advisory Board Member",
+      "International Association of Art Historians (CIHA) — President",
+      "Comité International d'Histoire de l'Art — Vice President",
+      "College Art Association — Board Member",
+      "Renaissance Society of America — President",
+      "Prix Balzan Selection Committee for Art History — Chair",
+      "Getty Foundation Council — Member",
+      "Kress Foundation Board of Trustees — Member",
+      "BBC — Consultant and On-Screen Expert",
+      "RAI — Regular Contributor"
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 14,
+      "spurious_pred": 28
+    }
+  },
+  "tool_actions": []
+}

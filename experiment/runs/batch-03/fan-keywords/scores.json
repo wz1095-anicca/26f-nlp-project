@@ -1,0 +1,143 @@
+{
+  "field": "keywords",
+  "gold": [
+    "Retrieval-Augmented Generation (RAG)",
+    "Large Language Model (LLM)",
+    "Pre-training",
+    "Fine-tuning",
+    "In-context Learning",
+    "Prompting."
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Large Language Model (LLM)",
+        "Pre-training",
+        "Fine-tuning",
+        "In-context Learning",
+        "Prompting."
+      ],
+      "extracted_value": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Large Language Model (LLM)",
+        "Pre-training",
+        "Fine-tuning",
+        "In-context Learning",
+        "Prompting"
+      ],
+      "reasoning": "Five tags match exactly. The sixth pair, \"Prompting.\" and \"Prompting\", names the same topic. The trailing period does not change its meaning, so all six items match.",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Retrieval-Augmented Generation (RAG)",
+          "Large Language Model (LLM)",
+          "Pre-training",
+          "Fine-tuning",
+          "In-context Learning",
+          "Prompting."
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    },
+    "rag": {
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Large Language Model (LLM)",
+        "Pre-training",
+        "Fine-tuning",
+        "In-context Learning",
+        "Prompting."
+      ],
+      "extracted_value": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Large Language Model (LLM)",
+        "Pre-training",
+        "Fine-tuning",
+        "In-context Learning",
+        "Prompting"
+      ],
+      "reasoning": "Five tags match exactly. The sixth pair, \"Prompting.\" and \"Prompting\", names the same topic. The trailing period does not change its meaning, so all six items match.",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Retrieval-Augmented Generation (RAG)",
+          "Large Language Model (LLM)",
+          "Pre-training",
+          "Fine-tuning",
+          "In-context Learning",
+          "Prompting."
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    },
+    "divide": {
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Large Language Model (LLM)",
+        "Pre-training",
+        "Fine-tuning",
+        "In-context Learning",
+        "Prompting."
+      ],
+      "extracted_value": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Large Language Model (LLM)",
+        "Pre-training",
+        "Fine-tuning",
+        "In-context Learning",
+        "Prompting"
+      ],
+      "reasoning": "Five tags match exactly. The sixth pair, \"Prompting.\" and \"Prompting\", names the same topic. The trailing period does not change its meaning, so all six items match.",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Retrieval-Augmented Generation (RAG)",
+          "Large Language Model (LLM)",
+          "Pre-training",
+          "Fine-tuning",
+          "In-context Learning",
+          "Prompting."
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      }
+    }
+  }
+}

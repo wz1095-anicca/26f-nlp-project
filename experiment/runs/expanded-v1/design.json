@@ -1,0 +1,75 @@
+{
+  "cases": [
+    {
+      "case": "cv01-education",
+      "pdf": "Resume-Academic01.pdf",
+      "field": "education",
+      "domain": "hiring/resume"
+    },
+    {
+      "case": "cv01-work",
+      "pdf": "Resume-Academic01.pdf",
+      "field": "workExperience",
+      "domain": "hiring/resume"
+    },
+    {
+      "case": "cv02-education",
+      "pdf": "Resume-Academic02.pdf",
+      "field": "education",
+      "domain": "hiring/resume"
+    },
+    {
+      "case": "cv02-work",
+      "pdf": "Resume-Academic02.pdf",
+      "field": "workExperience",
+      "domain": "hiring/resume"
+    },
+    {
+      "case": "swim2-distance",
+      "pdf": "ma_2023_sw_M-table2.pdf",
+      "field": "event_details.length",
+      "domain": "sport/swimming"
+    },
+    {
+      "case": "swim2-groups",
+      "pdf": "ma_2023_sw_M-table2.pdf",
+      "field": "age_groups",
+      "domain": "sport/swimming"
+    },
+    {
+      "case": "swim5-distance",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "field": "event_details.length",
+      "domain": "sport/swimming"
+    },
+    {
+      "case": "swim5-groups",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "field": "age_groups",
+      "domain": "sport/swimming"
+    },
+    {
+      "case": "adp-assets",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_assets",
+      "domain": "finance/10kq"
+    },
+    {
+      "case": "nke-assets",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_assets",
+      "domain": "finance/10kq"
+    }
+  ],
+  "reader_source_sha256": {
+    "study.py": "3f86ee4958ad774837d85d27958b5421d28cdc5d25e04e49988537f72e9f4a33",
+    "reading.py": "8b5315476dbc96f7d6e79589f1cdee90572a3e014ab838d58257d828e80c7a60",
+    "passages.py": "aadf28dd7542d0dbf6747d1335b07e56e175724457f76bafb82b1de313790604",
+    "headless.py": "028ba85df4155d98aa49d3bf353becdac725efd5b33b4892d98c950247f9510c"
+  },
+  "input_budget_chars": 10000,
+  "max_searches_or_reads": 8,
+  "map_overlap_chars": 150,
+  "selection": "Purposive paired same-field replications. Two text-layer resumes, shorter and longer unused swimming tables, two shortest filings by extractable text length. No answer key or predictions were read to choose questions. Each field projected as in the previous run.",
+  "audit": "Check PDF text and map coverage, exact request lengths, actual queries and returned evidence, budget and failures separately, original scorer and PDFs. Diagnose disagreements after initial predictions; retain originals."
+}

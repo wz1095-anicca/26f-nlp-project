@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1de7498828c916539d21c0580f0054350f2059b1ba282131dbb6dde593a81f09",
+  "seconds": 12.47,
+  "usage": {
+    "input_tokens": 23868,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated net PP&E balance is reported in this fragment. PDF p. 73 reports $2.2 billion of DFS equipment under operating leases, net, as of August 2, 2024. This is a narrower equipment balance. PDF p. 74 reports $1.3 billion in combined expenditures on PP&E and capitalized software development in each of FY2025 H1 and FY2024 H1. These are period expenditures."
+  },
+  "tool_actions": []
+}

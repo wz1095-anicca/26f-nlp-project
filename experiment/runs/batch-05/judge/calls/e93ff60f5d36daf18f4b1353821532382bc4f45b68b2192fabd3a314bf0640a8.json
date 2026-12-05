@@ -1,0 +1,42 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e93ff60f5d36daf18f4b1353821532382bc4f45b68b2192fabd3a314bf0640a8",
+  "seconds": 18.75,
+  "usage": {
+    "input_tokens": 24253,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 365,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold item has one predicted counterpart with the same period, segment, revenue growth value, and all other fields except scale. All eight gold items specify scale 1, while all eight predictions specify null. The schema provides no rule that treats null as 1, so every pair fails the all-fields requirement.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Company FY2025 Q2, 8%",
+      "Company FY2025 H1, 8%",
+      "Company FY2024 Q2, 6%",
+      "Company FY2024 H1, 7%",
+      "Employer Services FY2025 Q2, 8%",
+      "Employer Services FY2025 H1, 8%",
+      "PEO Services FY2025 Q2, 8%",
+      "PEO Services FY2025 H1, 7%"
+    ],
+    "spurious_pred_items": [
+      "Company FY2025 Q2, 8%, scale null",
+      "Company FY2024 Q2, 6%, scale null",
+      "Company FY2025 H1, 8%, scale null",
+      "Company FY2024 H1, 7%, scale null",
+      "Employer Services FY2025 Q2, 8%, scale null",
+      "Employer Services FY2025 H1, 8%, scale null",
+      "PEO Services FY2025 Q2, 8%, scale null",
+      "PEO Services FY2025 H1, 7%, scale null"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 8,
+      "spurious_pred": 8
+    }
+  },
+  "tool_actions": []
+}

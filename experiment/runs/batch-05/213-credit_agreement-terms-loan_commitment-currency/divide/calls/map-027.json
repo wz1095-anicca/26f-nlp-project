@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cd73c5928713659be5c3070f88d9b8ac410dcb780ad2c30fb13d631e2a453b53",
+  "seconds": 10.92,
+  "usage": {
+    "input_tokens": 23878,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 137–140 display the title ‘Credit Agreement for $2 Billion Revolving Credit Facility,’ which gives the $ symbol but no three-letter currency code. Page 137 refers to a Defaulting Lender’s Commitment without specifying its currency. The commitment currency cannot be confirmed from this fragment."
+  },
+  "tool_actions": []
+}

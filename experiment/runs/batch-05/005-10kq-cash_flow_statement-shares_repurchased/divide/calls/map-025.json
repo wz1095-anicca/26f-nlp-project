@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "855e559a7b3a08830bb031300f53c5f68cb11b5d5be22acb359f26ca8fd0d37b",
+  "seconds": 13.91,
+  "usage": {
+    "input_tokens": 24156,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 195,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 55, Cisco Systems, Inc. MD&A, Stock Repurchase Program, Shares column. Company-level actual share counts, unit shares, scale 1000000: FY2025 Q2 (Jan 25, 2025) 21, FY2025 Q1 (Oct 26, 2024) 40, FY2024 Q4 (Jul 27, 2024) 43, FY2024 Q3 (Apr 27, 2024) 26, FY2024 Q2 (Jan 27, 2024) 25, FY2024 Q1 (Oct 28, 2023) 23. The table reports shares repurchased under the program. This fragment does not confirm retirement or directly report half-year or annual share totals. The repurchase dollar amounts and authorization on p. 55 are separate from the share counts."
+  },
+  "tool_actions": []
+}

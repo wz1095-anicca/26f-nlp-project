@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "case": "fa-local",
+      "kind": "study-authored caption task",
+      "pdf": "shah24--flashattention-3.pdf",
+      "targets": [
+        1,
+        2
+      ]
+    },
+    {
+      "case": "fa-spread",
+      "kind": "study-authored caption task",
+      "pdf": "shah24--flashattention-3.pdf",
+      "targets": [
+        1,
+        9
+      ]
+    },
+    {
+      "case": "fa-all",
+      "kind": "study-authored caption task",
+      "pdf": "shah24--flashattention-3.pdf",
+      "targets": null
+    },
+    {
+      "case": "dr-local",
+      "kind": "study-authored caption task",
+      "pdf": "survey of dimensionality reduction techniques.pdf",
+      "targets": [
+        16,
+        17
+      ]
+    },
+    {
+      "case": "dr-spread",
+      "kind": "study-authored caption task",
+      "pdf": "survey of dimensionality reduction techniques.pdf",
+      "targets": [
+        1,
+        17
+      ]
+    },
+    {
+      "case": "dr-all",
+      "kind": "study-authored caption task",
+      "pdf": "survey of dimensionality reduction techniques.pdf",
+      "targets": null
+    },
+    {
+      "case": "sw-distance",
+      "kind": "original ExtractBench field",
+      "pdf": "ma_2023_sw_M-table4.pdf",
+      "field": "event_details.length"
+    },
+    {
+      "case": "sw-groups",
+      "kind": "original ExtractBench field",
+      "pdf": "ma_2023_sw_M-table4.pdf",
+      "field": "age_groups"
+    }
+  ],
+  "reader_source_sha256": {
+    "study.py": "3f86ee4958ad774837d85d27958b5421d28cdc5d25e04e49988537f72e9f4a33",
+    "reading.py": "8b5315476dbc96f7d6e79589f1cdee90572a3e014ab838d58257d828e80c7a60",
+    "passages.py": "aadf28dd7542d0dbf6747d1335b07e56e175724457f76bafb82b1de313790604",
+    "headless.py": "028ba85df4155d98aa49d3bf353becdac725efd5b33b4892d98c950247f9510c"
+  },
+  "rules": [
+    "Locked before generation. No page hints, gold values, locations, or count hints for all-figures requests. Same unit budget and same baseline readers as batch 03.",
+    "For the two papers, independently inventory every numbered figure, including appendices and Fig. abbreviations. Count numbered figures once, regardless of panel count. A submission needs the correct association between figure and substantive caption topic. Ignore wording, punctuation and order. Track missing, extra/duplicate, wrong topic and partial/ambiguous topics separately. No submission, abstention and empty list are distinct.",
+    "Same-count comparison is two figures on one physical page vs two figures far apart. All figures is a separate completeness stress test varying both spread and count. Source evidence anywhere in the document is allowed. Matched size does not balance the identity or difficulty of the second figure.",
+    "Sports original distance is a local control. For age_groups include every age group and every entrant, including DNS/DQ as printed. Check names, results, group, records, units independent of raw benchmark score. A short multi-page PDF may fit in one reader call.",
+    "Independent anonymous source review; no gold or method labels before freezing judgments. Also audit all retrieval results and all map and recursive merge inputs/outputs. Report resource stops separately."
+  ]
+}

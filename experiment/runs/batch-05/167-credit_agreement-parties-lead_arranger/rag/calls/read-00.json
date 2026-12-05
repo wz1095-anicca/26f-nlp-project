@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e946aa9fa1fa1eb7f85de4a2ee39c91c0f3131fe8375a0ea06eb1d508c62d3a5",
+  "seconds": 11.75,
+  "usage": {
+    "input_tokens": 21931,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"lead arranger\" \"joint lead arrangers\"",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "233174215f3efabe8b7206682b7283edaee7fb902cbf51d01eb3556f24cfcf80",
+  "seconds": 16.7,
+  "usage": {
+    "input_tokens": 24605,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 307,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3 presents ADP’s unaudited consolidated earnings in USD millions (scale 1000000). Column order is three months ended Dec. 31, 2024 and 2023, then six months ended Dec. 31, 2024 and 2023 (inferred FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1 based on the June 30, 2024 balance-sheet comparison on p. 2). No operating income or EBIT line is explicitly reported. Earnings before income taxes are 1261.3, 1143.8, 2497.5, and 2236.6. Adding reported interest expense of 129.6, 104.9, 267.4, and 196.5 yields candidate EBIT values of 1390.9, 1248.7, 2764.9, and 2433.1, which retain other net income. Revenue less cost of revenues and SG&A yields an operating subtotal of 1299.8, 1183.9, 2572.1, and 2300.6 before interest expense and other net income. Both calculations retain interest on client funds, which ADP classifies as revenue. Check later pages for an explicitly reported EBIT or operating income figure and its definition. These are company-level actuals. The fragment supplies no segment operating income or guidance."
+  },
+  "tool_actions": []
+}

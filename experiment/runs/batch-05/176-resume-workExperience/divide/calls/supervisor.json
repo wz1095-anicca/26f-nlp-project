@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5c19a250fa7843f3138e4ebc9facc210468ef0450426b6ae40901324067340c6",
+  "seconds": 17.94,
+  "usage": {
+    "input_tokens": 22278,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 361,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "employer": "Whitestone & Associates LLP",
+        "jobTitle": "Partner",
+        "startDate": "January 2020",
+        "endDate": null,
+        "isCurrent": true,
+        "category": null,
+        "description": "Leads M&A transactions valued at $50M–$500M across the technology and healthcare sectors. Advises C-suite executives and boards on corporate governance and compliance. Manages a team of 8 associates and paralegals on complex multi-jurisdictional deals. Negotiated and closed 35+ acquisition agreements with favorable terms."
+      },
+      {
+        "employer": "Silverbridge Legal Group",
+        "jobTitle": "Senior Associate",
+        "startDate": "September 2015",
+        "endDate": "December 2019",
+        "isCurrent": false,
+        "category": null,
+        "description": "Represented clients in commercial litigation cases with settlements exceeding $120M. Drafted and negotiated commercial contracts, licensing agreements, and joint ventures. Conducted legal due diligence for private equity transactions and IPO preparations. Provided regulatory compliance counsel to publicly traded companies."
+      },
+      {
+        "employer": "Crestview & Partners",
+        "jobTitle": "Associate Attorney",
+        "startDate": "August 2011",
+        "endDate": "August 2015",
+        "isCurrent": false,
+        "category": null,
+        "description": "Assisted in preparing securities filings and regulatory compliance documentation. Researched complex legal issues and prepared memoranda for senior partners. Represented clients in arbitration and mediation. Managed document discovery for major litigation cases."
+      }
+    ]
+  },
+  "tool_actions": []
+}

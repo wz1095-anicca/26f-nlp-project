@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4e40ee1203657d92a06309f43d9f294611312626d3a9495ead90ea8e9dd1f0db",
+  "seconds": 13.79,
+  "usage": {
+    "input_tokens": 24136,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 161,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7 shows Western Digital Corporation’s unaudited condensed consolidated statements of operations. The columns are three months ended December 27, 2024 (FY2025 Q2) and December 29, 2023 (FY2024 Q2), followed by six months ended on the same respective dates (FY2025 H1 and FY2024 H1). PDF p. 4 identifies June 28, 2024 as the FY2024 year-end. The statement’s millions scale excludes per-share amounts, so EPS uses scale 1. Any basic EPS in these columns would be a consolidated company actual. The fragment cuts off at the income (loss) before taxes row, so no basic EPS values are visible."
+  },
+  "tool_actions": []
+}

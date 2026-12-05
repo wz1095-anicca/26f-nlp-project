@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d0462f3dffc56218fe15a7be360401cc502fcf9f13227b76de5690274e0df2a2",
+  "seconds": 5.95,
+  "usage": {
+    "input_tokens": 23900,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 195,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No explicit keyword list appears in the supplied fragment. Candidate keywords grounded in PDF pp. 45–47: Large Language Models (LLMs), ChatGPT, Prompt Engineering, Prompt Design, Task Decomposition, Multi-Turn Conversation, In-Context Learning, Few-Shot Demonstrations, Zero-Shot Prompting, Model-Friendly Prompt Formats, Role-Playing Prompts, Prompt Optimization, Discrete Prompts, Continuous Prompts, Language Generation, Knowledge Utilization, Complex Reasoning, Mathematical Reasoning, Code Generation, Structured Data Generation, Information Retrieval, and Conversational Recommendation. PDF p. 45 covers task descriptions, decomposition, and few-shot demonstrations. PDF p. 46 continues the design principles, reports empirical comparisons, and introduces prompt optimization. PDF p. 47 shows the beginning of Table 12 on prompt design tips. These are inferred topic tags, and the fragment does not establish the document's official keywords."
+  },
+  "tool_actions": []
+}

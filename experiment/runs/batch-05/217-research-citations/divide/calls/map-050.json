@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "62b43796c4519a6fa6ea0e542e1a537f94ae592dbc70eadedf360f24f8202d89",
+  "seconds": 9.71,
+  "usage": {
+    "input_tokens": 23891,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 361,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains in-text citation IDs and topic clues, but no bibliography entries. PDF p. 78: [932] scientific writing support; [933] automated paper review; [934] and [935] human-like characteristics of LLMs, with [934] specifically evaluating theory of mind using false-belief tasks; [936] code suggestion; [937] code summarization; [938] automated program repair; [82] T5 bias; [283] ALiBi; [296] xPos; [939] NoPE; [259] limited RoPE extrapolation, slow direct fine-tuning, and position interpolation results and tradeoffs; [940] long-context training data quality; [941] position interpolation; [942] potential performance loss within the original context window; [943] ReRoPE and LeakyReRoPE; [295] RoPE wavelengths exceeding training length; [351] rotation angles unseen during training. PDF p. 79: [254], [295], and [940] smaller RoPE basis values enabling longer contexts; [351] empirical comparison of increasing and decreasing the RoPE base; [944] basis truncation and its limitations; [945] fusion-in-decoder; [424] and [946] parallel context windows; [947] and [948] attention favoring initial and nearby tokens; [949] lost in the middle; [950] LM-Infinite; [948] StreamingLLM, fixed-memory generation, and long-range limitations; [951] sparse token subsets approximating full attention. The token-selection discussion ends mid-sentence on p. 79. Method names are identification clues, with full titles, authors, and publication details unresolved."
+  },
+  "tool_actions": []
+}

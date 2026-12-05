@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "JPMorgan Chase Bank, N.A.",
+    "completed_calls": 1,
+    "max_input_units": 173928,
+    "usage": {
+      "input_tokens": 64674,
+      "cached_input_tokens": 19328,
+      "output_tokens": 17
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "JPMorgan Chase Bank, N.A.",
+    "completed_calls": 3,
+    "max_input_units": 9980,
+    "usage": {
+      "input_tokens": 68415,
+      "cached_input_tokens": 57984,
+      "output_tokens": 97
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "JPMorgan Chase Bank, N.A.",
+    "completed_calls": 22,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 525281,
+      "cached_input_tokens": 417792,
+      "output_tokens": 2803
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e2f9515ab19ef25e1340428c7e9cec335f2896a0dc020c2cb298b039daa77901",
+  "seconds": 10.06,
+  "usage": {
+    "input_tokens": 23423,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 305,
+    "reasoning_output_tokens": 43
+  },
+  "values": {
+    "reasoning": "No per-field metrics are assigned. I compared the year fields by integer value and the text fields by exact equality. The Laurea and Liceo entries agree on every field. The PhD entry has the correct years and qualification title, but its institution omits ', Italy' and its description changes the quotation punctuation and supervisor wording. Those text differences leave the entire PhD pair unmatched.",
+    "matched_items": [
+      "Laurea in Lettere (MA equivalent), 1973–1978",
+      "Liceo Classico Diploma, 1968–1973"
+    ],
+    "missed_gold_items": [
+      "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, Italy, 1978–1982"
+    ],
+    "spurious_pred_items": [
+      "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, 1978–1982"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

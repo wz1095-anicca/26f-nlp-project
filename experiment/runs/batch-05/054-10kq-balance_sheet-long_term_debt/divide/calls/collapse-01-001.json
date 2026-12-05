@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "074232a2f35858cc77509dc1a9e2fb2663d3d89271dadc79ef658c6be5b440ab",
+  "seconds": 9.53,
+  "usage": {
+    "input_tokens": 23730,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 368,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated noncurrent long-term debt balance is reported in the supplied pages for McKesson Corporation at September 30, 2024 (FY2025 Q2) or March 31, 2024 (FY2024). PDF p. 36 confirms the April–March fiscal year and points to the condensed consolidated financial statements in Part I, Item 1. PDF p. 57 lists the Condensed Consolidated Balance Sheets, and pp. 43 and 53 refer to Financial Note 7, “Debt and Financing Activities.” PDF p. 52 reports total debt-to-capital ratios of 158.8% and 124.0%, respectively, and mentions the current portion of long-term debt without giving its amount. PDF pp. 38 and 51 report the FY2025 Q2 issuance of $500 million principal of notes due September 2029 (about $496 million net proceeds) and redemption of $500 million principal of notes due February 2026. PDF p. 51 also reports June 2023 issuances of $400 million due July 2028 and $600 million due July 2033 and identifies commercial paper as short-term. These financing disclosures do not establish the period-end noncurrent carrying balance. The $4.0 billion revolver is credit capacity (PDF p. 50), and its November 2024 maturity extension does not disclose outstanding borrowings (p. 55). Other figures to exclude are $371 million of disposal-group liabilities (p. 37), $6.4 billion of opioid-related litigation liabilities, including $775 million due within 12 months (pp. 39 and 53), and a $9 million prior-year debt extinguishment gain (p. 43)."
+  },
+  "tool_actions": []
+}

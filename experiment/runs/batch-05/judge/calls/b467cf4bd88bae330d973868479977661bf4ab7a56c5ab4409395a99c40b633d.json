@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b467cf4bd88bae330d973868479977661bf4ab7a56c5ab4409395a99c40b633d",
+  "seconds": 12.21,
+  "usage": {
+    "input_tokens": 20678,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 92,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction preserves the required notice period for each borrowing type, the 11:00 a.m. Local Time cutoff, submission of a signed Borrowing Request to the Administrative Agent, and the written same-day exception for ABR Term Borrowings. The added citation and irrevocability language do not affect the notice period or submission method."
+  },
+  "tool_actions": []
+}

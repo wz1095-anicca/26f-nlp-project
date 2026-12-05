@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8573e87c8dc7edb8cd87db5ea1c6535addf2135f8e2ee54cae16bb063dcb5ffc",
+  "seconds": 4.56,
+  "usage": {
+    "input_tokens": 24077,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 56, Cisco Systems, Inc., Inventory Supply Chain table, reports actual company-level Inventories in USD millions (scale 1000000, segment_name NA): FY2025 Q2 (January 25, 2025) 2927; FY2024 (July 27, 2024) 3373; FY2023 (July 29, 2023) 3644. The reported decreases of 446 and 717 are variances. Inventory purchase commitments and inventory deposits and prepayments are separate rows."
+  },
+  "tool_actions": []
+}

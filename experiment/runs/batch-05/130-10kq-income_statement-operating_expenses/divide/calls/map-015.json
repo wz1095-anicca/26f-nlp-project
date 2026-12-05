@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "acf0e1b826dd18ebd9cc576929d313dd46822413a1e30710a2960dcff6b52587",
+  "seconds": 15.24,
+  "usage": {
+    "input_tokens": 24740,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 252,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Consolidated actual Total operating expenses, USD millions (unit USD, scale 1000000, segment_type company, segment_name NA). PDF p. 41, second quarter: FY2025 Q2 (three months ended Dec. 27, 2024) = 664, or 15.5% of net revenue. FY2024 Q2 (three months ended Dec. 29, 2023) = 702, or 23.2% of net revenue. Reported year-over-year change: −38 million (−5%). PDF p. 42, first half: FY2025 H1 (six months ended Dec. 27, 2024) = 1473, or 17.6% of net revenue. FY2024 H1 (six months ended Dec. 29, 2023) = 1397, or 24.2% of net revenue. Reported year-over-year change: +76 million (+5%). Fiscal-year labels are inferred from the period-end dates and the second-quarter and first-half heading. PDF p. 43 provides segment revenue and gross profit but no segment operating-expense totals."
+  },
+  "tool_actions": []
+}

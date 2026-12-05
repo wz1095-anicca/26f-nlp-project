@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "af68a032a545c2f36a43c37188e628638812f21adf1a6ecb6a5eed6738795b21",
+  "seconds": 2.66,
+  "usage": {
+    "input_tokens": 21919,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 31,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "loan commitment currency aggregate principal amount dollars USD EUR GBP",
+    "notes": "No document passages supplied yet."
+  },
+  "tool_actions": []
+}

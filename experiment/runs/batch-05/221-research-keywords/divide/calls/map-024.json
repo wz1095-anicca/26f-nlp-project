@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9d4a36985c6db6d039791b6926f561fef5b565df35a4ee9c903013828b5fdfd2",
+  "seconds": 14.52,
+  "usage": {
+    "input_tokens": 23959,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 207,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 38–40. P. 38: Large Language Models (LLMs), LLM Alignment, Reinforcement Learning from Human Feedback (RLHF), Supervised Fine-Tuning, Reward Model Training, Human Preference Ranking, Reinforcement Learning from AI Feedback (RLAIF), Proximal Policy Optimization (PPO), InstructGPT. P. 39: KL Divergence Penalty, Reward Model Regularization, Rejection Sampling (Best-of-N), Iterative RLHF, Beam Search, LLaMA 2, Parameter-Efficient Fine-Tuning, Adapter Tuning, Prefix Tuning, Prompt Tuning, Low-Rank Adaptation (LoRA). Pp. 39–40: Outcome-Supervised RLHF, Process-Supervised RLHF, Fine-Grained Supervision, PRM800k. The fragment contains no explicit author keyword list. P. 40 ends mid-description of PRM800k."
+  },
+  "tool_actions": []
+}

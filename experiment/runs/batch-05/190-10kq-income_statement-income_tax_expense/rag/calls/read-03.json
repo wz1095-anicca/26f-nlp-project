@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d10578760e4c9dad797092aa9bc02f72c76b1af477f8a8d1f9eacf8179030c63",
+  "seconds": 4.56,
+  "usage": {
+    "input_tokens": 23406,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "fiscal 2025 second quarter fiscal year ends March 31 September 30 2024",
+    "notes": "PDF p. 3 reports consolidated income tax expense of (247), (213), (371), and (307), in millions, for the three and six months ended September 30, 2024 and 2023, respectively. Verify fiscal-year labels."
+  },
+  "tool_actions": []
+}

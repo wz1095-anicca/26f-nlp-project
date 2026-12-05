@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "102f75ee09466d8d878c27f076a0c4e02a16252a591335ca94e7c83a975bd98b",
+  "seconds": 10.58,
+  "usage": {
+    "input_tokens": 24099,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 397,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 34 (printed p. 33) provides actual McKesson revenues in millions for the three and six months ended September 30, 2024 and 2023. The fragment identifies fiscal 2025 Q2, supporting FY2025 Q2 for the three-month period and FY2025 H1 for the six-month period. Calculated Yoy growth percentages (FY2025 Q2 / FY2025 H1, rounded to two decimals) are consolidated 21.29 / 14.00; U.S. Pharmaceutical 22.88 / 14.98; Prescription Technology Solutions 10.96 / 5.12; Medical-Surgical Solutions 4.02 / 2.55; International 6.73 / 6.58. Underlying 2024/2023 revenue pairs for Q2 and H1, respectively, are consolidated 93,651/77,215 and 172,934/151,698; U.S. Pharmaceutical 85,726/69,766 and 157,441/136,926; Prescription Technology Solutions 1,265/1,140 and 2,506/2,384; Medical-Surgical Solutions 2,948/2,834 and 5,584/5,445; International 3,709/3,475 and 7,400/6,943. For schema mapping, use actual, Yoy, unit %, and scale 1 for the calculated growth rates. Use company with segment_name NA for consolidated and business_segment for the four named reportable segments, including International. Corporate is a reconciling line with 3 million in both 2024 periods and a dash in both 2023 periods, so no percentage growth can be calculated for it. The percentages above are derived from the revenue table. The fragment gives no explicitly reported revenue growth rates or guidance."
+  },
+  "tool_actions": []
+}

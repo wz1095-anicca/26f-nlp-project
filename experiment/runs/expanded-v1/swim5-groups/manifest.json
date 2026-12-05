@@ -1,0 +1,101 @@
+{
+  "pdf": "ma_2023_sw_M-table5.pdf",
+  "pdf_sha256": "626106bddd42b3d0b5590ca12996fe3b41836ecb213f22fd645641b4d909750f",
+  "request": {
+    "field": "age_groups",
+    "answer_schema": {
+      "type": "array",
+      "description": "Results grouped by age bracket. Each entry contains the age group label and the ranked results for that group.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "age_group": {
+            "type": "string",
+            "description": "Age bracket label (e.g., '25-29', '90-94')."
+          },
+          "results": {
+            "type": "array",
+            "description": "Ranked list of athletes and their performances in this age group.",
+            "items": {
+              "type": "object",
+              "properties": {
+                "rank": {
+                  "anyOf": [
+                    {
+                      "type": "integer"
+                    },
+                    {
+                      "type": "string"
+                    }
+                  ],
+                  "description": "Finishing position (integer), or 'NA' for DNS/DQ."
+                },
+                "time": {
+                  "type": "string",
+                  "description": "Recorded time (e.g., '44.01', '1:03.28') or 'DNS'/'DQ' if the athlete did not start or was disqualified."
+                },
+                "records": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "enum": [
+                          "WR",
+                          "CR",
+                          "NR",
+                          "AR",
+                          "ER"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ],
+                  "description": "Records set by this performance: WR (World Record), CR (Championship Record), NR (National Record), AR (Americas Record), ER (European Record). Null if no records."
+                },
+                "athlete_details": {
+                  "type": "object",
+                  "description": "Information about the athlete.",
+                  "properties": {
+                    "athlete": {
+                      "type": "string",
+                      "description": "Full name of the athlete (e.g., 'Fusao TAKAHASHI')."
+                    },
+                    "country": {
+                      "type": "string",
+                      "description": "Three-letter country code (e.g., 'JPN', 'USA', 'GER')."
+                    },
+                    "year_birth": {
+                      "type": "integer",
+                      "description": "Year of birth (e.g., 1933)."
+                    },
+                    "team": {
+                      "type": "string",
+                      "description": "Team or club name (e.g., 'JUMP', 'Berliner TSC')."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "model": "gpt-6.2-sol",
+  "reasoning": "low",
+  "encoder": "2bd46a25019aeea091fd42d1f0fd4801675cf699",
+  "budget": 10000,
+  "unit": "Unicode characters",
+  "tokenizer_sha256": null,
+  "map_overlap_chars": 150,
+  "max_rag_queries": 8,
+  "source_sha256": {
+    "study.py": "3f86ee4958ad774837d85d27958b5421d28cdc5d25e04e49988537f72e9f4a33",
+    "reading.py": "8b5315476dbc96f7d6e79589f1cdee90572a3e014ab838d58257d828e80c7a60",
+    "passages.py": "aadf28dd7542d0dbf6747d1335b07e56e175724457f76bafb82b1de313790604",
+    "headless.py": "028ba85df4155d98aa49d3bf353becdac725efd5b33b4892d98c950247f9510c"
+  }
+}

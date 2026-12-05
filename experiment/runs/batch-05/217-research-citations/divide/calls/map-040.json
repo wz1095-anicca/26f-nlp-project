@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b58fece99f5673f45c7a5ef9faaf563702429ed07eb80fa402a966490a508f7f",
+  "seconds": 19.21,
+  "usage": {
+    "input_tokens": 24068,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 473,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains numbered in-text citations and Table 15, but no bibliography entries. The names below are labels in the fragment, so full titles, authors, and publication details remain unverified.\nPDF p. 63: MMLU [362]; BIG-bench [70]; BIG-bench hard (BBH) [363]; HELM [522]; AGIEval [710]; MMCU [711]; M3KE [712]; C-Eval [713]; Xiezhi [714]; TyDiQA [737]; MGSM [526]; Language Model Evaluation Harness [738]; Open LLM Leaderboard [709]. Citation [46] accompanies both GPT-4's MMLU result and OpenAI Evals. Other IDs without work titles here: [708] for self-improvement; [735, 736] for evaluation benchmarks and approaches; [35, 56, 57, 69] for MMLU performance or scaling, with [56] also cited for BIG-bench performance. The evaluation approaches cite [362] for benchmark-based, [729] for human-based, and [731] for model-based evaluation. BIG-bench-Lite is mentioned without a separate citation.\nPDF p. 64, Table 15: Repeats [362], [70], [522], and [709]–[714] with the same labels. Additional labels: OpenCompass [715]; Chain-of-Thought Hub [716]; KoLA [717]; ARB [718]; APIBench [719]; APIBank [720]; ToolAlpaca [721]; T-Bench [722]; ToolBench [723]; BOLAA [724]; AgentBench [725]; HaluEval [604]; PromptBench [726]; HumanEval [105]; MultiMedQA [354]; FLUE [727]; LegalBench [728]; Chatbot Arena [729]; SciBench [730]; AlpacaEval [731]; MT-bench [729]; TrustGPT [732]; LMExamQA [733]; ChatEval [734]. Chatbot Arena and MT-bench share citation [729] and should be tracked under the same reference ID. The prose below the table cites MMLU [362] and C-Eval [713] again."
+  },
+  "tool_actions": []
+}

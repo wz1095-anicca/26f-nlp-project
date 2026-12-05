@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4b51fb0d34d005e09fc2a753864c04d9a6a75c06f710ee5b41df2f0019f2744f",
+  "seconds": 12.72,
+  "usage": {
+    "input_tokens": 22330,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 123,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.88,
+    "reasoning": "The prediction captures the 11:00 a.m. New York City deadline, the correct lead times for each advance type, the Section 2.08 condition for Daily Simple SOFR Advances, and the Designated Agent as the recipient. It leaves the same-day Business Day requirement for Base Rate Advances implicit and adds an Exhibit A form requirement and submission methods that the gold text does not specify. The omitted duty to notify lenders promptly is outside the schema's focus on the borrower's request."
+  },
+  "tool_actions": []
+}

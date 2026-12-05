@@ -1,0 +1,51 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fccdf905577bdc40c8ad2fe04c507e6e9510725dae59a880bf1e94c6cbb9d4c5",
+  "seconds": 17.14,
+  "usage": {
+    "input_tokens": 23309,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 341,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "No field-specific metric or normalization is configured, so I used exact string equality. Jay Shah, Ganesh Bikshandi, Ying Zhang, and Pradeep Ramani match on every field. Vijay Thakkar and Tri Dao have matching names and emails, but their predicted affiliation strings use commas where the gold strings use slashes. Each affiliation mismatch leaves one gold item unmatched and one prediction spurious.",
+    "matched_items": [
+      "Jay Shah",
+      "Ganesh Bikshandi",
+      "Ying Zhang",
+      "Pradeep Ramani"
+    ],
+    "missed_gold_items": [
+      {
+        "name": "Vijay Thakkar",
+        "email": "vithakkar@nvidia.com",
+        "affiliation": "NVIDIA / Georgia Tech"
+      },
+      {
+        "name": "Tri Dao",
+        "email": "tri@tridao.me",
+        "affiliation": "Princeton University / Together AI"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "name": "Vijay Thakkar",
+        "email": "vithakkar@nvidia.com",
+        "affiliation": "NVIDIA, Georgia Tech"
+      },
+      {
+        "name": "Tri Dao",
+        "email": "tri@tridao.me",
+        "affiliation": "Princeton University, Together AI"
+      }
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

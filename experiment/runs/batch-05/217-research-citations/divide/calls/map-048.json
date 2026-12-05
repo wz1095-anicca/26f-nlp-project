@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "23c5aa44f9d670037ce6f02e907f3099b6884bd32cbe611935f9e9045cc38955",
+  "seconds": 9.55,
+  "usage": {
+    "input_tokens": 23926,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 374,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 75 cites [862] (the supporting sentence begins before the fragment), [863] (RLHF and MLLM factuality), [864] (knowledge enhancement with structured data), [604] (hallucination), [865] (domain-specific knowledge gaps), [866–868] (injecting KG knowledge into PLMs during training), [869] (retrieving question-related triples), [451] (iterative KG retrieval and reasoning), [468, 653] (serializing subgraphs for prompts), [870] (transforming subgraphs into natural language), [871] (training pairs), [872] (model capability), [658] (multi-hop question answering), and [451, 873, 874] (LLM–KG interaction). PDF p. 76 cites [873, 874] (iterative candidate selection and evidence gathering), [875] (large KG search spaces), [451] (StructGPT and specialized KG access interfaces), [876, 877] (updating LLM knowledge), [878, 879] (KG facts for faithful generation), [865, 880] (LLM4KG), [881] (human evaluation costs and inconsistency), [649, 729] (LLMs as evaluators), [352, 649, 729] (pairwise comparison), [718, 729, 730] (reference-guided scoring), [369, 377, 882, 883] (language-based critiques), [884] (multi-turn evaluation feedback), and [885, 886] (varied evaluation perspectives). StructGPT [451] is the only explicit name linked to a numbered citation. The fragment contains no bibliography entries, author lists, or publication details."
+  },
+  "tool_actions": []
+}

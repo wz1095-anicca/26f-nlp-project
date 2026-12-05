@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "35ec754aedcbb7c604b68ac26a1c4ebabcf573f78b04421636363d61d3417a82",
+  "seconds": 11.46,
+  "usage": {
+    "input_tokens": 22958,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No swap notional value is disclosed on PDF pages 4–7. PDF page 6 reports a cash outflow of $12.5 million for settlement of cash flow hedges in the six months ended December 31, 2024, with a dash for the comparable 2023 period. This is a settlement cash flow, not a swap notional amount."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6a0da6fedcdb33f424aca5296e9bcd74dd860690fd1401f26ff15e57fcc77cc6",
+  "seconds": 12.9,
+  "usage": {
+    "input_tokens": 24073,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17, Note 5 (Earnings Per Common Share), identifies net income as the numerator for basic EPS. The fragment ends before the EPS computation table, so no net income amounts are visible. PDF p. 15 identifies the three months ended September 30, 2024 as FY2025 Q2, which also establishes the six months ended that date as FY2025 H1. The comparative periods ending September 30, 2023 correspond to FY2024 Q2 and FY2024 H1. The income tax expense and rounded tax rates on p. 15 do not establish exact reported net income."
+  },
+  "tool_actions": []
+}

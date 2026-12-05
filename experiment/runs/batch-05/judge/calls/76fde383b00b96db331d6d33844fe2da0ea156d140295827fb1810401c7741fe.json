@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "76fde383b00b96db331d6d33844fe2da0ea156d140295827fb1810401c7741fe",
+  "seconds": 15.48,
+  "usage": {
+    "input_tokens": 23648,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 281,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "For FY2025 Q2, FY2025 H1, FY2024 Q2, and FY2024 H1, each prediction agrees with the corresponding gold item on six of seven fields, including the exact value and scale. All four predictions use \"shares\" for unit, while all four gold items use \"USD\". The schema description refers to share counts, but no evaluation rule allows the unit field to be overridden or treats these units as equivalent. The unit mismatch disqualifies every pair.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2 | 167837 USD",
+      "FY2025 H1 | 423069 USD",
+      "FY2024 Q2 | 173240 USD",
+      "FY2024 H1 | 515398 USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2 | 167837 shares",
+      "FY2025 H1 | 423069 shares",
+      "FY2024 Q2 | 173240 shares",
+      "FY2024 H1 | 515398 shares"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

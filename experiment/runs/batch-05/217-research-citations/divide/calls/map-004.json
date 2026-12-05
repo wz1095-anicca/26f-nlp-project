@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e1667288b555ac4b6c1adc875268481a3dbdfb8fa19a1d03bc67a07a03e6480",
+  "seconds": 12.66,
+  "usage": {
+    "input_tokens": 24635,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 514,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7: [80] external tool use for calculator-based computation; [81] search-engine retrieval, identified as WebGPT on p. 8; [121] early OpenAI language modeling with RNNs; [122] GPT-1; [26] GPT-2; [22] Transformer; [123] similar approaches to conditional multitask modeling; [124] and [125] downstream dialog work using GPT-2. Linked sources on p. 7: footnote 12, https://openai.com/blog/chatgpt-plugins; footnote 14, https://hackernoon.com/an-interview-with-ilya-sutskever-co-founder-of-openai; footnote 16, https://lifearchitect.ai/ilya/ (Jensen Huang's interview with Ilya Sutskever). Footnotes 13 and 15 are explanatory and supply no specific additional works.\nPDF p. 8, Table 1: [82] T5; [83] mT5; [84] PanGu-α; [85] CPM-2; [28] T0; [86] CodeGen; [87] GPT-NeoX-20B; [88] Tk-Instruct; [89] UL2; [90] OPT; [91] NLLB; [92] CodeGeeX; [93] GLM; [69] Flan-T5; [78] BLOOM; [94] mT0 and BLOOMZ (both rows cite the same reference); [35] Galactica; [95] OPT-IML; [57] LLaMA; [96] Pythia; [97] CodeGen2; [98] StarCoder; [99] LLaMA2; [100] Baichuan2; [101] QWEN; [102] FLM; [103] Skywork; [55] GPT-3; [104] GShard; [105] Codex; [106] ERNIE 3.0; [107] Jurassic-1; [108] HyperCLOVA; [67] FLAN; [109] Yuan 1.0; [110] Anthropic (table label); [81] WebGPT. The fragment ends at the Gopher row before its reference number appears. Full bibliography entries are absent. Table labels and contextual descriptions are partial identifiers."
+  },
+  "tool_actions": []
+}

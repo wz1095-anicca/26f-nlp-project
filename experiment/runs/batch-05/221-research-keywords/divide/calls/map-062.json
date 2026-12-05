@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0401830032bd43d9a7cd76d58abcdfa2dd04f65020b8343f80ef444c22847d89",
+  "seconds": 8.12,
+  "usage": {
+    "input_tokens": 23797,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 226,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 95–97. The fragment contains no explicit author keyword list. Survey-wide topics (p. 96): Large Language Models (LLMs), Pre-training, Adaptation, Utilization, Evaluation, LLM Development Resources, and Model Reproduction. The survey focuses on models larger than 10B. Reasoning and training topics (pp. 95–96): Long Chain-of-Thought (CoT) Reasoning, Reinforcement Learning (RL), Reinforcement Fine-Tuning (ReFT), Reward Modeling, PPO, GRPO, RLOO, Test-Time Scaling (Inference-Time Scaling), Self-Consistency, Agentic Planning, Token Efficiency, Performance Ceiling, and Reasoning Model Alignment. Foundations and architecture topics (pp. 96–97): Unsupervised Pre-training, Next-Token Prediction, Model Scaling, Generalization, Data Contamination, Evaluation Protocols, Transformer Architecture, Scalable Parallel Training, FlashAttention, and Long-Context Modeling. The long-context discussion is cut off on p. 97."
+  },
+  "tool_actions": []
+}

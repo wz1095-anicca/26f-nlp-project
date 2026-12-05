@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e2d87ee0db23c8ae3fa5c896283d0f1bb45f37e22bdf2c8fb022305a7888226c",
+  "seconds": 5.39,
+  "usage": {
+    "input_tokens": 24003,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 145,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 46–48 contain no reported operating income (EBIT) actuals or guidance. PDF p. 47 reports consolidated income (loss) before taxes in USD millions: FY2025 Q2 741 and FY2025 H1 1,369 (periods ended December 27, 2024), and FY2024 Q2 -259 and FY2024 H1 -941 (periods ended December 29, 2023). The fragment lacks the period-specific interest and other non-operating items needed to reconcile pretax income to operating income. PDF p. 48 reports cash flow from operating activities, a separate metric."
+  },
+  "tool_actions": []
+}

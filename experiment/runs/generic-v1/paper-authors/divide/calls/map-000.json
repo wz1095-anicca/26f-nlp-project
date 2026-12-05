@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3ff466b1ba33bdbc97704a5270394c6a67261da7c6ae5cfe304eb444594d9310",
+  "seconds": 4.67,
+  "usage": {
+    "input_tokens": 22312,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 117,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 (printed page 396) lists seven authors in order: Y. Le Cun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, and L. D. Jackel. The shared affiliation is AT&T Bell Laboratories, Holmdel, N. J. 07733. The fragment gives initials only and contains no author email addresses. The running headers on PDF pages 3 and 5 repeat the same surnames in the same order."
+  },
+  "tool_actions": []
+}

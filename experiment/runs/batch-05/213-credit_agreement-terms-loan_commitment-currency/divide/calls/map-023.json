@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "28ab8a6110782d09ac58cb50ebea1409e9090702e0dde964212933512ed44cd3",
+  "seconds": 4.71,
+  "usage": {
+    "input_tokens": 23973,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The Justia title on PDF pp. 118–122 identifies a “$2 Billion Revolving Credit Facility,” which suggests USD but does not establish the ISO 4217 code. Section 8.02(a) on PDF p. 119 refers to each lender’s commitment to make Loans without specifying its currency. The $500,000,000 figure on p. 119 is a judgment threshold. No explicit commitment currency or conflicting currency evidence appears in the fragment."
+  },
+  "tool_actions": []
+}

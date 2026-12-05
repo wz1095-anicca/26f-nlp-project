@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8c31646ef0bf751e5976a068d91c85dbbff62a50f142452eb476ca67cea7279d",
+  "seconds": 2.81,
+  "usage": {
+    "input_tokens": 21966,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 31,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Figure",
+    "notes": "Locate numbered figure captions throughout the 22-page PDF, including appendices."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,65 @@
+{
+  "case": "136-10kq-meta-report_period",
+  "judge": "gpt-6.2-sol",
+  "field": "meta.report_period",
+  "gold_present": true,
+  "gold": "FY2025 Q2",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_exact"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.report_period",
+      "normalized_path": "report_period",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "FY2025 Q2",
+      "extracted_value": "FY2025 Q2",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.report_period",
+      "normalized_path": "report_period",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "FY2025 Q2",
+      "extracted_value": "FY2025 Q2",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.report_period",
+      "normalized_path": "report_period",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "FY2025 Q2",
+      "extracted_value": "FY2025 Q2",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

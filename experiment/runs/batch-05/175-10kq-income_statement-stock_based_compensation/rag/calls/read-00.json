@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aa9385d3531aa9d9cf024877dbc6914f1e7dd604a957be00f0b6880becb05ad6",
+  "seconds": 2.76,
+  "usage": {
+    "input_tokens": 20960,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "stock-based compensation expense share-based compensation",
+    "notes": ""
+  },
+  "tool_actions": []
+}

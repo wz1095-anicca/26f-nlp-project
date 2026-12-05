@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "15d43b092cff06de0e8f03026763cf63965ee8a946011174213f0be765934116",
+  "seconds": 8.74,
+  "usage": {
+    "input_tokens": 23418,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 312,
+    "reasoning_output_tokens": 66
+  },
+  "values": {
+    "reasoning": "The schema assigns no field-specific metrics, so I used exact JSON value equality without type coercion. All three predictions give the correct years as numbers, while the gold entries store them as strings. The Laurea entry agrees on every other field. The PhD entry also omits ', Italy' from the institution and rephrases the supervisor text. The diploma entry also omits ', Rome' from the institution. Each pair therefore fails at least one field check.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Dottorato di Ricerca (PhD) in Art History",
+      "Laurea in Lettere (MA equivalent)",
+      "Liceo Classico Diploma"
+    ],
+    "spurious_pred_items": [
+      "Dottorato di Ricerca (PhD) in Art History",
+      "Laurea in Lettere (MA equivalent)",
+      "Liceo Classico Diploma"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

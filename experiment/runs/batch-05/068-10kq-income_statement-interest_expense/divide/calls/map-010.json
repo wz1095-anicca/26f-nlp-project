@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "567508333c22043d947b5633470750673aa9ada5d88969ac82d0802a8a8e129d",
+  "seconds": 13.6,
+  "usage": {
+    "input_tokens": 23937,
+    "cached_input_tokens": 8320,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 160,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No income statement interest expense amount is reported in the supplied fragment. PDF p. 29 describes swaps that hedge interest payments on structured financing debt and senior unsecured eurobonds. PDF p. 30 reports interest rate derivative notionals of USD 6,564 million as of August 2, 2024 and USD 6,551 million as of February 2, 2024. These are outstanding contract notionals. PDF p. 31 begins a table of income statement effects from derivatives not designated as hedges for the three and six months ended August 2, 2024 and August 4, 2023, in millions. The fragment ends before the table rows, so their amounts and income statement classifications are unavailable."
+  },
+  "tool_actions": []
+}

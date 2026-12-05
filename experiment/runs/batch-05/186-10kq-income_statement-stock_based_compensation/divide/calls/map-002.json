@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ee25d560f676823b6bd7d3b66394d89cad5e3cc5bd6a1c22b5c077ed8e4cfce2",
+  "seconds": 7.75,
+  "usage": {
+    "input_tokens": 24618,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 239,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation reports consolidated actual stock-based compensation in USD millions (scale 1000000). PDF p. 9, cash flows: 161 for the six months ended December 27, 2024 (FY2025 H1), and 149 for the six months ended December 29, 2023 (FY2024 H1). PDF p. 10, shareholders’ equity: 84 for the quarter ended September 27, 2024 (FY2025 Q1), and 77 for the quarter ended December 27, 2024 (FY2025 Q2). PDF p. 11, shareholders’ equity: 77 for the quarter ended September 29, 2023 (FY2024 Q1), and 72 for the quarter ended December 29, 2023 (FY2024 Q2). The quarterly amounts sum to the reported six-month cash-flow amounts in both years. Fiscal labels follow from the fiscal year opening balances and quarter-end dates on pp. 10–11. The visible income statement excerpt on p. 7 does not separately present stock-based compensation."
+  },
+  "tool_actions": []
+}

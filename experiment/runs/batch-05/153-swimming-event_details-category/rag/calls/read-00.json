@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5296fe40249111db653bd35a2c1099285126a2313412100899cc37fd1243c5a2",
+  "seconds": 3.25,
+  "usage": {
+    "input_tokens": 21926,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 39,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Freestyle Backstroke Butterfly Breaststroke Individual Medley event stroke",
+    "notes": "Need document evidence identifying the swimming event’s stroke or discipline."
+  },
+  "tool_actions": []
+}

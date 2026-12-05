@@ -1,0 +1,42 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f2f61b1ed266a2a8e7df8ec7f43f10485f4caad6eba6e4666af5fba6c8493f5b",
+  "seconds": 19.63,
+  "usage": {
+    "input_tokens": 27119,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 478,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All 24 predictions match a distinct gold item exactly across all seven fields, regardless of array order. Each of the four periods includes six exact matches covering company total revenue, HDD, Flash, Asia, Americas, and Europe, Middle East and Africa. The predictions omit Cloud, Client, and Consumer revenue in all four periods, leaving 12 of 36 gold items unmatched. The array score is 24/36, or approximately 66.7%.",
+    "matched_items": [
+      "FY2025 Q2: company 4285, HDD 2409, Flash 1876, Asia 1995, Americas 1428, Europe, Middle East and Africa 862",
+      "FY2025 H1: company 8380, HDD 4620, Flash 3760, Asia 3832, Americas 3118, Europe, Middle East and Africa 1430",
+      "FY2024 Q2: company 3032, HDD 1367, Flash 1665, Asia 1699, Americas 804, Europe, Middle East and Africa 529",
+      "FY2024 H1: company 5782, HDD 2561, Flash 3221, Asia 3250, Americas 1466, Europe, Middle East and Africa 1066"
+    ],
+    "missed_gold_items": [
+      "FY2025 Q2 Cloud 2346",
+      "FY2025 Q2 Client 1168",
+      "FY2025 Q2 Consumer 771",
+      "FY2025 H1 Cloud 4554",
+      "FY2025 H1 Client 2377",
+      "FY2025 H1 Consumer 1449",
+      "FY2024 Q2 Cloud 1071",
+      "FY2024 Q2 Client 1122",
+      "FY2024 Q2 Consumer 839",
+      "FY2024 H1 Cloud 1943",
+      "FY2024 H1 Client 2269",
+      "FY2024 H1 Consumer 1570"
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 24,
+      "missed_gold": 12,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

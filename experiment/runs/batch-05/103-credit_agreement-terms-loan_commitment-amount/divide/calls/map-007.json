@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d608d82eba2fb9a98f2862d29a253077cf85b45dcd6cf9f0835f823b602ac81c",
+  "seconds": 3.35,
+  "usage": {
+    "input_tokens": 23953,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 23–25 provide no aggregate borrowing commitment amount or individual facility amounts. PDF page 24 defines “Extensions of Credit” using outstanding Loans and a Lender’s Commitment Percentage of outstanding L/C Obligations. That definition measures outstanding credit and does not establish total borrowing capacity."
+  },
+  "tool_actions": []
+}

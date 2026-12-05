@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7c6fc00bf4aa87d28dafb82e5277a85f7f6987da7de65dc6602b7d5bfd011803",
+  "seconds": 3.14,
+  "usage": {
+    "input_tokens": 22009,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "education degree university college academic qualifications",
+    "notes": ""
+  },
+  "tool_actions": []
+}

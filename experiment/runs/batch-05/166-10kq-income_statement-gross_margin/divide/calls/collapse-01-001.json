@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4e3e00fa5db3e197c4b9398fb5cb99846df260ca61346f7403593d1ea4f43fe5",
+  "seconds": 6.12,
+  "usage": {
+    "input_tokens": 22834,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 198,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson’s gross margin is neither reported nor calculable from the supplied PDF pages. PDF p. 45 (printed p. 44) gives consolidated revenue denominators in USD millions for periods ended September 30: three months, 93,651 (2024) and 77,215 (2023); six months, 172,934 (2024) and 151,698 (2023). It also gives segment revenues. No gross profit or cost of revenue amounts are provided. PDF p. 47 (printed p. 46) reports segment operating profit margins, which reflect operating expenses and other income, net. PDF p. 48 supports FY2025 Q2 and FY2025 H1 labels for the 2024 periods. PDF p. 57 lists the Condensed Consolidated Statements of Operations under Exhibit 101 for the September 30, 2024 Form 10-Q."
+  },
+  "tool_actions": []
+}

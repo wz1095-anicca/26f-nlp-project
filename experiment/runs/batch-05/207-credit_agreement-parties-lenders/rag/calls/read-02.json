@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e7327dda71b422cb09b252cc44a7bd5d0f9f4ac647a14ee4bdc9a2b5f079f939",
+  "seconds": 11.48,
+  "usage": {
+    "input_tokens": 24123,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 67,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"SCHEDULE I\"",
+    "notes": "PDF pp. 53–55 point to Schedule I for original lenders and the Agent’s Register for actual assignees. No assignees are named in the retrieved passages. Locate Schedule I or its table-of-contents entry."
+  },
+  "tool_actions": []
+}

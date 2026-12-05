@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "625abe874c6cd884db4fff9273c0b2b61fa51a5f97868a4cbd1dc74bd25b7497",
+  "seconds": 13.53,
+  "usage": {
+    "input_tokens": 23474,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "FY2025 H1 and FY2024 H1 match on every field, including the USD unit, the scale of 1000000, and the respective values of -4109 and -3829. The FY2025 Q2 gold entry is missing from the prediction. It counts as a missed item even though its scale and value are null. Both predictions matched, so there are no spurious items.",
+    "matched_items": [
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [
+      "FY2025 Q2"
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

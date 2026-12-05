@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "737acf90f159a5f63ab8601e23e9b8079f6386a623809ce65e9cae8aa83b3804",
+  "seconds": 12.12,
+  "usage": {
+    "input_tokens": 21919,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"loan commitment\" \"aggregate principal amount\" currency",
+    "notes": ""
+  },
+  "tool_actions": []
+}

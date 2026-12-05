@@ -1,0 +1,71 @@
+{
+  "case": "106-credit_agreement-terms-borrowing_request",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.borrowing_request",
+  "gold_present": true,
+  "gold": "To request a Revolving Borrowing, the applicable Borrower (or the Company on its behalf) shall submit a Borrowing Request, signed by its Authorized Officer, to the Administrative Agent (a) in the case of a Term SOFR Borrowing denominated in US Dollars, not later than 11:00 a.m., Local Time, two Business Days before the date of the proposed Borrowing, (b) in the case of SONIA Borrowing, a EURIBOR Borrowing or any other Borrowing denominated in an Alternative Currency, not later than 11:00 a.m., Local Time, four Business Days before the date of the proposed Borrowing or (c) in the case of an ABR Borrowing, not later than 11:00 a.m., Local Time, on the day of the proposed Borrowing (or, in the case of any ABR Term Borrowing, such later time on such day as may be agreed to in writing by the Administrative Agent).",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.borrowing_request",
+      "normalized_path": "borrowing_request",
+      "metric_id": "string_semantic",
+      "score": 0.93,
+      "passed": true,
+      "reason": null,
+      "gold_value": "To request a Revolving Borrowing, the applicable Borrower (or the Company on its behalf) shall submit a Borrowing Request, signed by its Authorized Officer, to the Administrative Agent (a) in the case of a Term SOFR Borrowing denominated in US Dollars, not later than 11:00 a.m., Local Time, two Business Days before the date of the proposed Borrowing, (b) in the case of SONIA Borrowing, a EURIBOR Borrowing or any other Borrowing denominated in an Alternative Currency, not later than 11:00 a.m., Local Time, four Business Days before the date of the proposed Borrowing or (c) in the case of an ABR Borrowing, not later than 11:00 a.m., Local Time, on the day of the proposed Borrowing (or, in the case of any ABR Term Borrowing, such later time on such day as may be agreed to in writing by the Administrative Agent).",
+      "extracted_value": "The Borrower (or the Company on its behalf) must submit an irrevocable written Borrowing Request to the Administrative Agent, signed by its Authorized Officer and using Exhibit B or another form approved by the Administrative Agent. The deadline is 11:00 a.m. Local Time two Business Days before the proposed drawdown for USD Term SOFR, four Business Days before for SONIA, EURIBOR or any other Alternative Currency borrowing, and on the proposed drawdown date for ABR. For an ABR Term Borrowing, the Administrative Agent may agree in writing to a later time that day. Delivery may be by hand, overnight courier, certified or registered mail, fax, or approved electronic procedures.",
+      "reasoning": "The prediction preserves all three notice deadlines, the 11:00 a.m. Local Time cutoff, the signed Borrowing Request to the Administrative Agent, and the written exception for ABR Term Borrowings. It o...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3a09c527ddf5ced458e78e966585a2f90ead99bd8b49b3daf6e3571a547e218c"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.borrowing_request",
+      "normalized_path": "borrowing_request",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "To request a Revolving Borrowing, the applicable Borrower (or the Company on its behalf) shall submit a Borrowing Request, signed by its Authorized Officer, to the Administrative Agent (a) in the case of a Term SOFR Borrowing denominated in US Dollars, not later than 11:00 a.m., Local Time, two Business Days before the date of the proposed Borrowing, (b) in the case of SONIA Borrowing, a EURIBOR Borrowing or any other Borrowing denominated in an Alternative Currency, not later than 11:00 a.m., Local Time, four Business Days before the date of the proposed Borrowing or (c) in the case of an ABR Borrowing, not later than 11:00 a.m., Local Time, on the day of the proposed Borrowing (or, in the case of any ABR Term Borrowing, such later time on such day as may be agreed to in writing by the Administrative Agent).",
+      "extracted_value": "Under Section 2.03 (PDF p. 39), the applicable Borrower or the Company on its behalf must submit an irrevocable Borrowing Request signed by its Authorized Officer to the Administrative Agent by 11:00 a.m. Local Time two Business Days before a USD Term SOFR Borrowing, four Business Days before a SONIA, EURIBOR, or other Alternative Currency Borrowing, or on the day of an ABR Borrowing. For an ABR Term Borrowing, the Administrative Agent may agree in writing to a later time that day.",
+      "reasoning": "The prediction preserves the required notice period for each borrowing type, the 11:00 a.m. Local Time cutoff, submission of a signed Borrowing Request to the Administrative Agent, and the written sam...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b467cf4bd88bae330d973868479977661bf4ab7a56c5ab4409395a99c40b633d"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.borrowing_request",
+      "normalized_path": "borrowing_request",
+      "metric_id": "string_semantic",
+      "score": 0.95,
+      "passed": true,
+      "reason": null,
+      "gold_value": "To request a Revolving Borrowing, the applicable Borrower (or the Company on its behalf) shall submit a Borrowing Request, signed by its Authorized Officer, to the Administrative Agent (a) in the case of a Term SOFR Borrowing denominated in US Dollars, not later than 11:00 a.m., Local Time, two Business Days before the date of the proposed Borrowing, (b) in the case of SONIA Borrowing, a EURIBOR Borrowing or any other Borrowing denominated in an Alternative Currency, not later than 11:00 a.m., Local Time, four Business Days before the date of the proposed Borrowing or (c) in the case of an ABR Borrowing, not later than 11:00 a.m., Local Time, on the day of the proposed Borrowing (or, in the case of any ABR Term Borrowing, such later time on such day as may be agreed to in writing by the Administrative Agent).",
+      "extracted_value": "The Borrower, or the Company on its behalf, must submit an irrevocable written Borrowing Request signed by an Authorized Officer to the Administrative Agent (Bank of America, N.A.), using Exhibit B or another form the Agent approves. The deadline is 11:00 a.m. Local Time two Business Days before a US Dollar Term SOFR Borrowing, four Business Days before a SONIA, EURIBOR, or other Alternative Currency Borrowing, and on the proposed borrowing date for an ABR Borrowing. For an ABR Term Borrowing, the Agent may agree in writing to a later time that same day. The proposed borrowing date must be a Business Day. The specific delivery channel is unverified.",
+      "reasoning": "The prediction captures the signed Borrowing Request, the parties responsible for submitting and receiving it, all three 11:00 a.m. Local Time deadlines, and the written same-day exception for ABR Ter...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "04cdca54c9cf7e0018c676d207773a9ad8492a3e8263f2466169f0cd172c3995"
+      ]
+    }
+  }
+}

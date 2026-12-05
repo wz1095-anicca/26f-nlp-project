@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6b20707480c124e225c2b8672854bc3963ea76aba3c2446365b540c8939e27c4",
+  "seconds": 6.02,
+  "usage": {
+    "input_tokens": 23954,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 159,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 22 (printed page 21) reports U.S. dollar notionals in millions for foreign currency forwards. At September 30, 2024 (FY2025 Q2), current forwards were 34 and non-current forwards were shown as a dash, yielding a total of 34. At March 31, 2024 (FY2024), current forwards were 35 and non-current forwards were 15, yielding a total of 50. Both totals are calculated from the disclosed rows and are company-level actuals (unit USD, scale 1000000, segment_name NA). Forward-starting interest rate swaps are classified separately as swaps. PDF page 23 discusses valuation and provides no additional forward notionals."
+  },
+  "tool_actions": []
+}

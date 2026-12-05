@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5322ebb24cea180fa07550ad1ef90568c8b8a688837f2a7f7277f7d30ca540d7",
+  "seconds": 9.31,
+  "usage": {
+    "input_tokens": 23114,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 352,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Automatic Data Processing, Inc. PDF pp. 40–41 identify a June 30, 2024 fiscal year-end and a December 31, 2024 quarter-end, supporting FY2025 Q2 and FY2025 H1 for the three and six months ended December 31, 2024. As-reported growth is actual, Yoy, and in %. PDF p. 35 reports 8% in both periods for consolidated revenue (company, segment_name NA) and Employer Services (business_segment). PDF p. 32 shows 9% for Q2 and 8% for H1 on a clipped row inferred to be total PEO Services revenue (business_segment). H1 amounts are 2,104.4 versus 1,947.5. The supplied notes propose scale null for p. 35 and scale 1 for p. 32, an unresolved convention difference. P. 32 separately reports 6% in both periods for PEO Services revenue excluding zero-margin benefits pass-throughs. The 3% figure measures average worksite employee growth. P. 35 separately reports organic constant-currency growth of 8% and 7% for consolidated revenue and 7% and 7% for Employer Services, in Q2 and H1 order, and notes possible rounding differences. Keep the adjusted rates qualified since the schema has no adjustment-basis field. Pp. 33–34 discuss organic constant currency, including that acquisitions, dispositions, and foreign currency do not affect PEO, without giving additional growth rates. Pp. 36 and 39–41 add no growth rates. No guidance appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

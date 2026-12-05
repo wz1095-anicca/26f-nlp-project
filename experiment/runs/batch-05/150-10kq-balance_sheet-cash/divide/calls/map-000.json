@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "62ac267ef7e5f67e4ffe17b3b00cd9deb4fc55728a120798243c0b13fcefe92d",
+  "seconds": 12.44,
+  "usage": {
+    "input_tokens": 24594,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 identifies Automatic Data Processing, Inc. and the 10-Q quarter ended December 31, 2024. The table of contents on PDF page 2 lists Consolidated Balance Sheets on page 5, with balances as of December 31, 2024 and June 30, 2024. Page 5 is outside the supplied fragment, so neither consolidated cash and cash equivalents value nor the applicable scale is verified. Page 2 also lists Consolidated Cash Flows on page 6, which is outside the fragment."
+  },
+  "tool_actions": []
+}

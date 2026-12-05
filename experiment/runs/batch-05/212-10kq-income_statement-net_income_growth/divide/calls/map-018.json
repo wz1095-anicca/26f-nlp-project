@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ebd2254134d84f4cb5e586947035e1716a5f5f298eb38db79bfacaa2344565b9",
+  "seconds": 12.67,
+  "usage": {
+    "input_tokens": 23984,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 47 provides consolidated pretax income (loss) and income tax expense in USD millions. Subtracting tax expense implies net income of $594 million for FY2025 Q2 (three months ended Dec. 27, 2024) versus a $287 million net loss for the comparable FY2024 quarter, and net income of $1,087 million for FY2025 H1 (six months ended Dec. 27, 2024) versus a $972 million net loss for the comparable FY2024 half. Both comparisons are company-level actual YoY turnarounds. The fragment reports no net income growth percentages and specifies no percentage convention for a prior-period net loss."
+  },
+  "tool_actions": []
+}

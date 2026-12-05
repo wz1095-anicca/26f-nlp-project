@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/adbe_credit_agreement_2000_08_09.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "terms.loan_commitment.amount",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/adbe_credit_agreement_2000_08_09.gold.json"
+}

@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b3ba078146b999b882abad0426f73db073ef3f52b68522e3fda058aed2406621",
+  "seconds": 2.96,
+  "usage": {
+    "input_tokens": 24195,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 45,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": null,
+        "value": 0,
+        "metric_type": "actual"
+      }
+    ]
+  },
+  "tool_actions": []
+}

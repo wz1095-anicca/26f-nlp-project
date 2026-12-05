@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d1dcb5ee459c0d5e9205f8df7935fa613e9aedb0f5dba32c933b5497bc250f15",
+  "seconds": 4.23,
+  "usage": {
+    "input_tokens": 22158,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 40–43 contain no shareholders’ equity amount. PDF page 40 references November 30, 2024, and PDF page 42 identifies May 31, 2024, as the prior fiscal year-end. The fragment supports FY2025 as the fiscal year for the November 30, 2024 date, but contains no balance sheet figures to extract."
+  },
+  "tool_actions": []
+}

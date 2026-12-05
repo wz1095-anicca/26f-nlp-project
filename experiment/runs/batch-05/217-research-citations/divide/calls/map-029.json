@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ecba54c4fc311febc54bf4887cffe815b6176d8ae5122c4d3260c079230d9ffd",
+  "seconds": 5.42,
+  "usage": {
+    "input_tokens": 23942,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 156,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 45 cites [447] for listing subtasks as numbered items. PDF p. 46 cites [455] for role-playing prompts, [355, 456] in the discussion of recommendation tasks requiring domain knowledge and task adaptation, and [404, 413] for automatic optimization of discrete and continuous prompts. It also mentions OpenAI documentation for using delimiters to separate instructions and context, without a citation number, title, or URL. The GitHub URL on p. 46 points to the paper's prompt-tip contribution instructions. PDF p. 47, Table 12, cites online notes [446–449], which include [447]. The fragment contains no bibliography entries identifying the numbered works."
+  },
+  "tool_actions": []
+}

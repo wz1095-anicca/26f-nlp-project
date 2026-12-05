@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "480b941a5b8ed431e85662f2715ff9f6b51f10bad8a75a80e63b4012ce84f5b4",
+  "seconds": 12.46,
+  "usage": {
+    "input_tokens": 23376,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "fiscal 2025 outlook revenue growth fiscal year ending June 30 2025",
+    "notes": "PDF p. 27 reports consolidated YoY revenue growth of 8% and 6% for the December 2024 and 2023 quarters and 8% and 7% for the corresponding six-month periods. PDF p. 31 confirms December 2024 as-reported YoY growth of 8% for both periods for Employer Services and 8% and 7% for PEO Services. The same table marks Other as n/m for both periods. Check fiscal labels and reported revenue growth guidance."
+  },
+  "tool_actions": []
+}

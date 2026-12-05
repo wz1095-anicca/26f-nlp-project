@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e80ce1a8ec062a963361d1c1abda70abacc719d9a803fd43148823ec78675d5d",
+  "seconds": 16.22,
+  "usage": {
+    "input_tokens": 24603,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 304,
+    "reasoning_output_tokens": 63
+  },
+  "values": {
+    "notes": "PDF p. 3 provides consolidated actuals for Automatic Data Processing, Inc. Gross margin is not explicitly reported in this fragment. Using (total revenues − total costs of revenues) / total revenues × 100, the derived company-level margins are FY2025 Q2 45.68% (5,048.4 revenue, 2,742.5 costs), FY2024 Q2 45.12% (4,668.0, 2,561.6), FY2025 H1 45.59% (9,881.1, 5,376.2), and FY2024 H1 44.70% (9,180.3, 5,076.9). Source amounts are in millions. Percentage entries use unit %, scale 1, segment_type company, segment_name NA, and metric_type actual. The columns cover three and six months ended December 31, 2024 and 2023. Fiscal labels are inferred from the June 30 balance-sheet comparison date listed on PDF p. 2. No segment gross margins or guidance appear in the fragment."
+  },
+  "tool_actions": []
+}

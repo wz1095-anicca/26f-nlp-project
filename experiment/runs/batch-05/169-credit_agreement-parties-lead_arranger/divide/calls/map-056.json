@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "be343faca71aa10f13e4224a78c268c463c8b000549ca65298f4766d136c184a",
+  "seconds": 5.83,
+  "usage": {
+    "input_tokens": 22843,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 123 identifies Wells Fargo Bank, National Association as Administrative Agent, Issuing Lender and Lender. The signature block does not list a lead arranger role, and no lead arranger is identified in the supplied fragment (PDF pages 120–123)."
+  },
+  "tool_actions": []
+}

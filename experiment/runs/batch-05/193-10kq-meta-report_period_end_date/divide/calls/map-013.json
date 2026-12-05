@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2c84d1a85b88e3617c30c7f31155a083bbf74470dc169e068ba57ec8394139c4",
+  "seconds": 11.9,
+  "usage": {
+    "input_tokens": 23554,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely reporting period end: 2024-11-30. PDF page 42 (printed page 40) dates management’s disclosure controls evaluation as of November 30, 2024, and refers to the most recent fiscal quarter. The fragment does not explicitly label November 30 as the reporting period end. The same page cites 2024-05-31 as the fiscal year end of the prior Annual Report on Form 10-K."
+  },
+  "tool_actions": []
+}

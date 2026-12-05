@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:1766; next_offset=1766]\n[PDF page 1]\n396 \nLe Cun, Boser, Denker, Henderson, Howard, Hubbard and Jackel \nHandwritten Digit Recognition with a \nBack-Propagation Network \nY. Le Cun, B. Boser, J. S. Denker, D. Henderson, \nR. E. Howard, W. Hubbard, and L. D. Jackel \nAT&T Bell Laboratories, Holmdel, N. J. 07733 \nABSTRACT \nWe present an application of back-propagation networks to hand-\nwritten digit recognition. Minimal preprocessing of the data was \nrequired, but architecture of the network was highly constrained \nand specifically designed for the task. The input of the network \nconsists of normalized images of isolated digits. The method has \n1 % error rate and about a 9% reject rate on zipcode digits provided \nby the U.S. Postal Service. \n1 \nINTRODUCTION \nThe main point of this paper is to show that large back-propagation (BP) net-\nworks can be applied to real image-recognition problems without a large, complex \npreprocessing stage requiring detailed engineering. Unlike most previous work on \nthe subject (Denker et al., 1989), the learning network is directly fed with images, \nrather than feature vectors, thus demonstrating the ability of BP networks to deal \nwith large amounts of low level information. \nPrevious work performed on simple digit images (Le Cun, 1989) showed that the \narchitecture of the network strongly influences the network's generalization ability. \nGood generalization can only be obtained by designing a network architecture that \ncontains a certain amount of a priori knowledge about the problem. The basic de-\nsign principle is to minimize the number of free parameters that must be determined \nby the learning algorithm, without overly reducing the computational power of the \nnetwork. This principle increases the probability of correct generalization because \n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 1320,
+      "usage": {
+        "input_tokens": 20377,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 31,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.28
+    },
+    "read-01": {
+      "input_units": 3233,
+      "usage": {
+        "input_tokens": 22421,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 156,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 5.19
+    }
+  }
+}

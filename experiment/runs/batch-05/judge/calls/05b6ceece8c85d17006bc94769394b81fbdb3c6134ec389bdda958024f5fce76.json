@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "05b6ceece8c85d17006bc94769394b81fbdb3c6134ec389bdda958024f5fce76",
+  "seconds": 10.78,
+  "usage": {
+    "input_tokens": 21984,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 35,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The predicted full name exactly matches the gold reference."
+  },
+  "tool_actions": []
+}

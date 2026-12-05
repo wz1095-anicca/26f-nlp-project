@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f7d3af4a5a43755e25dfe6f238d82c6c26ec277e3ce4924eff0bde1f1a44fd95",
+  "seconds": 11.95,
+  "usage": {
+    "input_tokens": 24210,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 95,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The repeated page footer on PDF pp. 73–77 identifies The Boeing Company’s “$2.5 Billion 364-Day Credit Agreement.” The $ symbol is a currency clue, but the fragment does not specify USD or otherwise identify the dollar currency. Section 5.5 (PDF p. 76) discusses Committed Borrowing without stating the commitment currency. No conflicting currency appears on PDF pp. 73–78."
+  },
+  "tool_actions": []
+}

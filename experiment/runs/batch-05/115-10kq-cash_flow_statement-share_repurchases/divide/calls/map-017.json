@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a2132909087a20289e7176908dfc217e3244a20af849756feb433b79070483dd",
+  "seconds": 14.36,
+  "usage": {
+    "input_tokens": 23972,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 208,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 (printed p. 37), Cash Flow Activity, reports NIKE’s consolidated share repurchase cash outflows of USD 2,280 million for FY2025 H1 (six months ended November 30, 2024) and USD 2,331 million for FY2024 H1. Both are actuals (segment_type company, segment_name NA, unit USD, scale 1000000). The narrative reports positive magnitudes and identifies them as financing outflows. The same page separately reports FY2025 H1 purchases of 27.9 million Class B shares for USD 2,254 million under the repurchase plan and cumulative program cost of approximately USD 11.3 billion as of November 30, 2024. Use the financing cash flow figures for the requested field. The fragment does not reconcile the USD 26 million difference or show the signed cash flow statement line. PDF p. 40 adds no relevant figures."
+  },
+  "tool_actions": []
+}

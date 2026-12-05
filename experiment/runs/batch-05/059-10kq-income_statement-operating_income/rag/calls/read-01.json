@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "92e28dfda4ccf8a3b5339937b1a9c35b161116055b6c39d0573cc46325c3ea85",
+  "seconds": 12.08,
+  "usage": {
+    "input_tokens": 24204,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 109,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Total segment operating income\" \"Operating income\" \"Infrastructure Solutions Group\" \"Client Solutions Group\"",
+    "notes": "PDF p. 65 maps Aug. 2, 2024 periods to FY2025 Q2 and H1 and reports rounded consolidated GAAP operating income of $1.3B and $2.3B. Seek exact consolidated and reportable segment figures for current and comparative periods. The Obligor Group on p. 76 is a separate reporting subset."
+  },
+  "tool_actions": []
+}

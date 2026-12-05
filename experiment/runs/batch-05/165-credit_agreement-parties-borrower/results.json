@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "BKRF OCB, LLC",
+    "completed_calls": 1,
+    "max_input_units": 466977,
+    "usage": {
+      "input_tokens": 128255,
+      "cached_input_tokens": 19328,
+      "output_tokens": 14
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "BKRF OCB, LLC",
+    "completed_calls": 2,
+    "max_input_units": 1703,
+    "usage": {
+      "input_tokens": 44084,
+      "cached_input_tokens": 38656,
+      "output_tokens": 46
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "BKRF OCB, LLC",
+    "completed_calls": 55,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 1301086,
+      "cached_input_tokens": 1041280,
+      "output_tokens": 6763
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "097aa771571829c5d4e3a20e31493286a903a606195aad77de79efdc312482ef",
+  "seconds": 3.89,
+  "usage": {
+    "input_tokens": 22387,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 90,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 14 defines “Commitment” as a Revolving Commitment. The fragment does not state the Revolving Commitment amount or currency. PDF p. 12 permits borrowings in US Dollars and Alternative Currencies and uses US Dollar Equivalents to set minimums and multiples for Alternative Currency borrowings. This points to USD as a possible commitment currency, but the borrowing rules do not confirm it."
+  },
+  "tool_actions": []
+}

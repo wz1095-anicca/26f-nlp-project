@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f9dd2eebd45b84b462a9722fec4828ac04e09d36151206b00a14b40c229de7cf",
+  "seconds": 4.79,
+  "usage": {
+    "input_tokens": 24086,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17, Financial Note 5, describes McKesson’s diluted earnings per common share and says fewer than 1 million potentially dilutive securities were excluded from the computation for the three and six months ended September 30, 2024 and 2023. The fragment cuts off before any diluted EPS values appear. PDF p. 15 identifies the quarter ended September 30, 2024 as FY2025 Q2, so the relevant consolidated actual periods are FY2025 Q2, FY2025 H1, FY2024 Q2, and FY2024 H1."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9a544f33ec7e64915b7991c9af0794fbe7188d64d6bf20914b7cb1abb664103f",
+  "seconds": 13.61,
+  "usage": {
+    "input_tokens": 24519,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3 (printed page 1), NIKE, Inc. Unaudited Condensed Consolidated Statements of Income, reports actual company-level basic earnings per common share in USD, scale 1 (per-share data are excluded from the millions scale). Three months ended November 30: 2024 $0.78 (FY2025 Q2), 2023 $1.04 (FY2024 Q2). Six months ended November 30: 2024 $1.48 (FY2025 H1), 2023 $1.99 (FY2024 H1). Fiscal labels are inferred from the May 31 fiscal year-end indicated by the comparative balance sheet date on PDF page 5. Use segment_type company, segment_name NA, and metric_type actual for all four values."
+  },
+  "tool_actions": []
+}

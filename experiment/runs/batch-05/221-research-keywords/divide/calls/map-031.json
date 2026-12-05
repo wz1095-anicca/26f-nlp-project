@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3e9d125a04b178125da1b295567f0d6008a11632c966779bb9cb358604ee6878",
+  "seconds": 5.69,
+  "usage": {
+    "input_tokens": 23921,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 170,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from the fragment. No explicit keyword list appears. PDF pp. 48–49: Large Language Models (LLMs), Discrete Prompt Optimization, Reinforcement Learning (RL), Edit-Based Prompt Optimization, Genetic Prompt Search (GPS), LLM-Based Prompt Optimization, Textual Gradient Descent, Monte Carlo Tree Search. PDF p. 49: Continuous Prompt Optimization, Continuous Prompt Embeddings, Prefix Tuning, Prompt Tuning, Context Tuning, Parameter-Efficient Tuning, Prompt Transfer Learning. PDF pp. 49–50: In-Context Learning (ICL), Demonstration Design, Demonstration Selection, Demonstration Formatting, Demonstration Ordering, Instruction Tuning, Zero-Shot Learning. The fragment starts mid-discussion and ends mid-sentence. No conflicts are apparent."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,37 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c9010e614528bb7313e207f274f5bba8440ea5ced6aed40a0f066bc39e0d4b22",
+  "seconds": 7.65,
+  "usage": {
+    "input_tokens": 23828,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 249,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "institution": "Scuola Normale Superiore di Pisa",
+        "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History",
+        "startDate": 1978,
+        "endDate": 1982,
+        "description": "Dissertation: \"Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence\". Supervisors: Prof. Roberto Longhi (posthumously) and Prof. Mina Gregori."
+      },
+      {
+        "institution": "Università degli Studi di Roma \"La Sapienza\"",
+        "qualificationTitle": "Laurea in Lettere (MA equivalent)",
+        "startDate": 1973,
+        "endDate": 1978,
+        "description": "Summa cum laude. Thesis on Caravaggio's early Roman period."
+      },
+      {
+        "institution": "Liceo Classico Torquato Tasso",
+        "qualificationTitle": "Liceo Classico Diploma",
+        "startDate": 1968,
+        "endDate": 1973
+      }
+    ]
+  },
+  "tool_actions": []
+}

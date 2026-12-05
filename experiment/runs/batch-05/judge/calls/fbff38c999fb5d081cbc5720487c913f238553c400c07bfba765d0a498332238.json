@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fbff38c999fb5d081cbc5720487c913f238553c400c07bfba765d0a498332238",
+  "seconds": 7.4,
+  "usage": {
+    "input_tokens": 23406,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 258,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2024 value of 6685 and the FY2025 Q2 value of 5669 each match their corresponding gold item exactly. All seven fields agree in both pairs, including the USD unit and the scale of 1000000. The reversed array order does not affect matching.",
+    "matched_items": [
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 6685
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5669
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

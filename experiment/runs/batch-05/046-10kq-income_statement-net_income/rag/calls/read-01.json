@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "08cce2f43b50cb469359c9b36350cfaa14d0ba375c70e0c0d890fed17322835c",
+  "seconds": 13.03,
+  "usage": {
+    "input_tokens": 24401,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 155,
+    "reasoning_output_tokens": 43
+  },
+  "values": {
+    "tool": "search",
+    "argument": "fiscal 2025 fiscal 2024 second quarter December 27 2024 December 29 2023",
+    "notes": "PDF pp. 7–8 show consolidated USD amounts in millions. Net income (loss) on p. 8 is 594 and -287 for the three months ended Dec. 27, 2024 and Dec. 29, 2023, and 1087 and -972 for the corresponding six-month periods. Confirm fiscal-year labels."
+  },
+  "tool_actions": []
+}

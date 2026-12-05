@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e6a6e19d7d6351ec46d01dc93a8b1320bbe189befff9da45f607315930ef0f2",
+  "seconds": 10.46,
+  "usage": {
+    "input_tokens": 23693,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 412,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "None of the supplied fragments reports Western Digital Corporation’s consolidated total current liabilities. PDF p. 53 reports actual current liabilities of USD 1,426 million at December 27, 2024 (FY2025 Q2, also H1 end) and USD 3,758 million at June 28, 2024 (FY2024 year-end). Both figures cover the combined Obligor Group (Western Digital Corporation and Western Digital Technologies, Inc.), with specified intercompany and non-guarantor exclusions. The evidence supplies no applicable segment classification. Reporting dates are corroborated on pp. 38–40, 48, and 55–56. All amounts below are USD millions. Accrued expenses included business realignment reserves of 18 and 28 at the later and earlier dates, respectively (p. 36). Accounts payable included supplier-finance obligations of 37 at both dates, with 60–90 day terms (p. 37, supplied in map 13). Page 38 reports a 384 MRT litigation liability without a current/non-current classification and no accrued SPEX liability at the later date. No liability remained for the 2008–2015 IRS settlements after 162 in tax and interest payments (pp. 40, 48). A separate estimated 331 repatriation tax obligation was expected to be paid within twelve months of the later date (p. 54). Scheduled payments of 3,309 for the remaining six months of FY2025 include 1,675 in debt principal and do not establish current-liability carrying amounts (p. 51). The twelve-month change in unrecognized tax benefits could not be estimated (pp. 34, 51). The 1,600 in 2028 Convertible Notes principal was classified as long-term at the later date (p. 52), and no current portion was specified for the 2,500 outstanding under Term Loan A-2 (p. 56)."
+  },
+  "tool_actions": []
+}

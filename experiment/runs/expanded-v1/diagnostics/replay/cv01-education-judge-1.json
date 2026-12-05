@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "15d43b092cff06de0e8f03026763cf63965ee8a946011174213f0be765934116",
+  "seconds": 10.14,
+  "usage": {
+    "input_tokens": 21799,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 350,
+    "reasoning_output_tokens": 25
+  },
+  "values": {
+    "reasoning": "The schema does not assign metrics to individual fields, so this evaluation uses exact, type-sensitive comparison. All three predictions express the same years as their gold counterparts, but the predicted dates are JSON numbers and the gold dates are JSON strings. This makes every pair fail. The PhD prediction also omits ', Italy' from the institution and changes the supervisor wording and punctuation. The diploma prediction omits ', Rome' from the institution. The Laurea entry agrees on every field except the two date types.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Dottorato di Ricerca (PhD) in Art History — Scuola Normale Superiore di Pisa, Italy",
+      "Laurea in Lettere (MA equivalent) — Università degli Studi di Roma \"La Sapienza\"",
+      "Liceo Classico Diploma — Liceo Classico Torquato Tasso, Rome"
+    ],
+    "spurious_pred_items": [
+      "Dottorato di Ricerca (PhD) in Art History — Scuola Normale Superiore di Pisa",
+      "Laurea in Lettere (MA equivalent) — Università degli Studi di Roma \"La Sapienza\"",
+      "Liceo Classico Diploma — Liceo Classico Torquato Tasso"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

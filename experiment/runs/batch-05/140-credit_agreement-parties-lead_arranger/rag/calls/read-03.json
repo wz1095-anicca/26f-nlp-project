@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4741a3698f3f8dfadefe74aa5583b398a74754a3d5e398c9170eac320868004e",
+  "seconds": 5.04,
+  "usage": {
+    "input_tokens": 23723,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 73,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "lead arranger sole bookrunner syndication agent",
+    "notes": "Cover (p. 1) names ABN AMRO Bank N.V. as Administrative Agent. Fee provisions (pp. 4–5), assignment forms (pp. 94–97), and the standalone arranger search yielded no role identification."
+  },
+  "tool_actions": []
+}

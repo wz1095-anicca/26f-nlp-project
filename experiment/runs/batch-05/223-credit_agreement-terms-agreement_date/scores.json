@@ -1,0 +1,71 @@
+{
+  "case": "223-credit_agreement-terms-agreement_date",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.agreement_date",
+  "gold_present": true,
+  "gold": "2000-08-09",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.agreement_date",
+      "normalized_path": "agreement_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2000-08-09",
+      "extracted_value": "2000-08-09",
+      "reasoning": "The predicted effective date exactly matches the gold reference and uses the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "4494dcd1252661be6b9d984d62bc2d9071d288c5e8ef7cb8f85c86e3efe0bd30"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.agreement_date",
+      "normalized_path": "agreement_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2000-08-09",
+      "extracted_value": "2000-08-09",
+      "reasoning": "The predicted effective date exactly matches the gold reference and uses the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "4494dcd1252661be6b9d984d62bc2d9071d288c5e8ef7cb8f85c86e3efe0bd30"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.agreement_date",
+      "normalized_path": "agreement_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2000-08-09",
+      "extracted_value": "2000-08-09",
+      "reasoning": "The predicted effective date exactly matches the gold reference and uses the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "4494dcd1252661be6b9d984d62bc2d9071d288c5e8ef7cb8f85c86e3efe0bd30"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "931fbeae69ac4329f8a0bc157e9c3e1736c6637bfe832b9511884aae59afa64d",
+  "seconds": 7.83,
+  "usage": {
+    "input_tokens": 23417,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 240,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited consolidated tables agree (PDF pp. 40 and 47, printed pp. 39 and 46). Actual company-level interest expense in USD millions (scale 1000000, segment_name NA), preserving reported signs: FY2025 Q2 -78 and FY2024 Q2 -61 for the three months ended September 30, 2024 and 2023, respectively, and FY2025 H1 -153 and FY2024 H1 -108 for the corresponding six months. The reported 28% and 42% are year-over-year increases. MD&A (PDF p. 43) attributes the increases primarily to higher average loan portfolio balances and mentions a $9 million prior-year debt extinguishment gain that affected the six-month comparison. Exclude that gain, the $37 million discrete tax expense related to accrued interest (PDF p. 44), debt terms and unquantified accrued interest (PDF p. 51), and the 0% contractual SOFR adjustment (PDF p. 55). No additional interest expense amounts or guidance appear in the supplied evidence."
+  },
+  "tool_actions": []
+}

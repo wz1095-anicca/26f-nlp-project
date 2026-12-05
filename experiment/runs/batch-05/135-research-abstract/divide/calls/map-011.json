@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "00e87790e3a2674b4e6437731ecb4873bf91cc0fb53dc4df0068901e5bb505d7",
+  "seconds": 3.43,
+  "usage": {
+    "input_tokens": 24550,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 53,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17 identifies the paper as “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models.” PDF pp. 16–17 contain bibliography entries and do not provide the abstract."
+  },
+  "tool_actions": []
+}

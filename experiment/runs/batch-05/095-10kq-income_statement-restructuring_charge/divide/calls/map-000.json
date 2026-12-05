@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ba7c117213c38822736d4c783c25385c5198306c9694bb97ca2edddfd3511a1f",
+  "seconds": 12.63,
+  "usage": {
+    "input_tokens": 24468,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. Form 10-Q for the quarter ended January 25, 2025 (PDF p. 1). The unaudited Consolidated Statements of Operations (PDF p. 4) report amounts in millions of USD and present, in order, three months ended January 25, 2025 and January 27, 2024, then six months ended those same dates. The supplied fragment ends partway through the General and administrative row. No restructuring charge amount is visible, so no value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

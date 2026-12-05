@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1cb2a0ba646a3d62327591cb88fdeae42538547aa6d3eee0ef431df377cf4594",
+  "seconds": 13.86,
+  "usage": {
+    "input_tokens": 24339,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 220,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 29 begins the consolidated table titled Earnings Before Income Taxes (EBIT) and Adjusted EBIT. The fragment ends in the column headers, so the reported values are missing. The document uses EBIT to mean earnings before income taxes, which differs from the requested definition of earnings before interest and taxes. PDF p. 27 supports a calculated operating subtotal (total revenues less total costs of revenues and SG&A) of 1,299.8 and 1,183.9 for the three months ended December 31, 2024 and 2023, respectively, and 2,572.1 and 2,300.6 for the six months ended those dates, respectively, in dollars millions. These are derived consolidated actuals. The subtotal retains interest on funds held for clients because the document includes it in revenue. It excludes separately listed interest expense (p. 27) and other income or expense, including interest income on corporate funds (p. 28). Fiscal-year labels are not explicit in the fragment."
+  },
+  "tool_actions": []
+}

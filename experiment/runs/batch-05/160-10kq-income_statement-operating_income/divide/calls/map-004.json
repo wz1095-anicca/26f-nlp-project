@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7979fdf32d80ae21d986bbfc58e90804f8747fb528925a0907a689d7582b64ff",
+  "seconds": 3.6,
+  "usage": {
+    "input_tokens": 24704,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No operating income or EBIT value is identifiable in the supplied fragment. PDF p. 11 contains unlabeled trailing figures that cannot be attributed to the metric. PDF pp. 12–14 cover corporate investments and funds held for clients, including securities fair values and unrealized gains and losses."
+  },
+  "tool_actions": []
+}

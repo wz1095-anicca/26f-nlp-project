@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6db8aef9dbb30355cde308e88b6b372a490a652b878ad7ba827d69625739d6fa",
+  "seconds": 13.99,
+  "usage": {
+    "input_tokens": 24445,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 19, Note 7, reports McKesson Corporation’s consolidated noncurrent debt in the row “Total long-term debt.” Actual company-level values in USD millions (scale 1000000, segment_name NA) are 5691 as of September 30, 2024 (FY2025 Q2, supported by p. 18) and 5579 as of March 31, 2024 (FY2024). The reported values equal total debt of 5744 and 5629 less current portions of 53 and 50, respectively. The nearby $5.7 billion and $5.6 billion figures describe rounded total debt, including the current portions."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9b78211d3cb6bde73118cc8d81e8a811ce730ffc34206e34cf5c787851f1db52",
+  "seconds": 11.41,
+  "usage": {
+    "input_tokens": 23171,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 55,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No DOI, arXiv ID, or other unique paper identifier appears on PDF pages 20–22. Figure 9 on PDF page 22 names FlashAttention-3 in the benchmark legend, which may help identify the paper."
+  },
+  "tool_actions": []
+}

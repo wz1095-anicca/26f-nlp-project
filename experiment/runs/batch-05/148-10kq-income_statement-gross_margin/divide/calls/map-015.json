@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1222cbd96365a3e968804cf93b6f6c43334fa14336fa55aad98bec56d985e3a4",
+  "seconds": 17.98,
+  "usage": {
+    "input_tokens": 22635,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 413,
+    "reasoning_output_tokens": 83
+  },
+  "values": {
+    "notes": "PDF p. 37, Cisco Systems Note 19(a), provides actual gross margin amounts and revenue in USD millions. Column order is FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. Gross margin as a percentage is calculated by dividing each gross margin amount by the corresponding revenue. Consolidated gross margin/revenue pairs are 9,111/13,991, 8,217/12,791, 18,232/27,832, and 17,774/27,459, yielding approximately 65.1%, 64.2%, 65.5%, and 64.7%. Geographic segment pairs in the same order are Americas (5,545/8,202, 4,932/7,510, 11,285/16,454, 10,901/16,532), EMEA (2,750/3,855, 2,373/3,484, 5,272/7,444, 4,919/7,148), and APJC (1,320/1,934, 1,226/1,798, 2,648/3,934, 2,554/3,779). Use consolidated totals after unallocated corporate items for company entries. Percentages are derived from rounded amounts and may differ from directly reported percentages elsewhere. PDF p. 38 gives U.S. and product/service revenue without corresponding gross margin. PDF p. 39 gives no gross margin guidance values."
+  },
+  "tool_actions": []
+}

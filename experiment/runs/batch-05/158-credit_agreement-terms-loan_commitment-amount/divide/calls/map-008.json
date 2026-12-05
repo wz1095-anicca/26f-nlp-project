@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9109ed3be7db403a3c79dd5ff91820fe3b0895b02110a67be89144d363ca4563",
+  "seconds": 5.62,
+  "usage": {
+    "input_tokens": 23956,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 23, §2.06(a)(i): Total Commitment cannot be increased above $100,000,000 without all Lenders’ consent. This is a threshold for increases. The fragment does not state the initial or current aggregate commitment. Under §2.05 (PDF p. 23), Term Loans are used solely to repay Revolving Loans on the Revolving Loan Maturity Date. PDF p. 21 lists minimum Term Loan portion sizes of $1,000,000 for Base Rate Portions and $2,500,000 for LIBOR Portions, with increments of $100,000 and $500,000, respectively. The aggregate amount available for borrowing cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

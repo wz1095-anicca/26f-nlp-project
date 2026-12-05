@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e8b42eeaf90d9049b5810eb6e43ef59fa56ae0e6e24ebcb82c1c3fc3c14d9dc5",
+  "seconds": 5.67,
+  "usage": {
+    "input_tokens": 24101,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35, Note 13, reports Western Digital Corporation’s consolidated actual net income (loss) in USD millions (scale 1000000, segment_type company, segment_name NA). The three months ended December 27, 2024 and December 29, 2023 were 594 and -287, respectively. The six months ended on those dates were 1087 and -972, respectively. Use the ‘Net income (loss)’ row. The rows attributable to common shareholders and the per-share rows report different metrics. The fragment gives period end dates and durations but does not explicitly label the fiscal years or quarters."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,19 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9c6bb368b7ce7fdcab3b09b1af9020a4c17d04140fd2f7043e12ccff44e3fd5f",
+  "seconds": 2.55,
+  "usage": {
+    "input_tokens": 23440,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      "Merrill Lynch, Pierce, Fenner & Smith Incorporated",
+      "HSBC Securities (USA) Inc."
+    ]
+  },
+  "tool_actions": []
+}

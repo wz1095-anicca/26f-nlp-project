@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0f36899ca8fe1c0379c872c947d452821561ba483b302b371911210380031f2a",
+  "seconds": 3.35,
+  "usage": {
+    "input_tokens": 23875,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "45",
+    "notes": "PDF p. 45, §3.01(b), requires board or committee resolutions authorizing execution and a Secretary or Assistant Secretary certificate. Read the full clause to identify which officers the certificate designates and what they may sign."
+  },
+  "tool_actions": []
+}

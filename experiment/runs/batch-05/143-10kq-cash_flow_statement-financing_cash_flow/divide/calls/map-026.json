@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4c317f7071d665275e13f3a4847289b122e320759040b80284ac7f3251d22788",
+  "seconds": 7.46,
+  "usage": {
+    "input_tokens": 23974,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 252,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report McKesson’s consolidated net cash provided by or used in financing activities. PDF p. 51 reports open-market common stock repurchases of $1.5 billion for the three months ended September 30, 2024 and $528 million for the three months ended June 30, 2024. The corresponding 2023 amounts were $840 million and $673 million. The September repurchase amounts include $22 million in 2024 and $23 million in 2023 accrued at quarter-end and settled in early October, so the reported repurchase amounts cannot be used directly as cash outflows. PDF p. 52 identifies the six months ended September 30, 2024 as FY2025 H1 and mentions share repurchases and dividend payments without giving a dividend cash amount. Repurchase excise taxes of $16 million and $12 million for the six months ended September 30, 2024 and 2023, respectively, were incurred and accrued. The $4.0 billion increase in repurchase authorization and $8.6 billion remaining authorization are authorization amounts. PDF p. 53 ends mid-sentence before giving a quarterly amount."
+  },
+  "tool_actions": []
+}

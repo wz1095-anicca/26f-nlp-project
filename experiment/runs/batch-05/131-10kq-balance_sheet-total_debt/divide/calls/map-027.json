@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e91b63bd08ca25643265587a2e72f275ad5b4c56f529642e32fad41970436403",
+  "seconds": 12.38,
+  "usage": {
+    "input_tokens": 23886,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 60 reports that as of January 25, 2025, outstanding senior fixed-rate notes had a carrying amount of USD 20.1 billion (value 20.1, scale 1000000000), principal of USD 20.3 billion, and fair value of USD 20.2 billion. The carrying amount is a partial data point for total debt. The fragment does not establish whether other borrowings were outstanding or provide a consolidated short-term plus long-term debt total. The USD 0.5 billion of hedged debt is mentioned as an exclusion from the interest-rate sensitivity analysis and should not be added to the notes balance."
+  },
+  "tool_actions": []
+}

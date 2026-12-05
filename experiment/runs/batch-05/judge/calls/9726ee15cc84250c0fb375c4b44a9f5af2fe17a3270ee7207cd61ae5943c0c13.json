@@ -1,0 +1,53 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9726ee15cc84250c0fb375c4b44a9f5af2fe17a3270ee7207cd61ae5943c0c13",
+  "seconds": 8.79,
+  "usage": {
+    "input_tokens": 23338,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 334,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 prediction agrees with the gold item on every field except scale. Its scale is 1, while the gold scale is 1000000. The matching zero values do not resolve the scale mismatch because every field must pass independently. FY2024 has no corresponding prediction. Both gold items are therefore unmatched, and the sole prediction is spurious.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 0
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 0
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1,
+        "value": 0
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

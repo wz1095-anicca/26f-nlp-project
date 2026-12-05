@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a89fe4fd2883d5fc5781f64436bc1448939031025c7c153cb5d9dd6eb647e91a",
+  "seconds": 4.47,
+  "usage": {
+    "input_tokens": 24320,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "8998",
+    "notes": "PDF p. 6 reports consolidated share-based compensation of 48 million for the three months ended September 30, 2023. Read the preceding current-year quarter row and subsequent six-month tables on pp. 7–8. PDF p. 18 refers to the annual testing periods as fiscal 2025 and 2024."
+  },
+  "tool_actions": []
+}

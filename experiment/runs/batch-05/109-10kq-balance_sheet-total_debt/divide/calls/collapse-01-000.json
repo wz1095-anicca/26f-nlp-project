@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9a672752f180608025598dd929b9d6780e460b7cdcb844dd4351edbc041a448c",
+  "seconds": 15.43,
+  "usage": {
+    "input_tokens": 24279,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 269,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "ADP’s unaudited Consolidated Balance Sheets (PDF p. 5) support company-level actual total debt in USD millions (scale 1000000, segment_name NA). Sum the reported short-term and long-term debt rows: FY2025 Q2 (Dec. 31, 2024), 1,000.5 + 2,982.0 = 3,982.5. FY2024 (June 30, 2024), 1.1 + 2,991.3 = 2,992.4. PDF pp. 7, 25–26 support the fiscal labels. Note 11 (p. 18) corroborates the carrying amounts and lists gross principal of 4,003.5 and 3,004.1, respectively, before discounts and issuance costs. Reverse repurchase obligations are a separate balance-sheet line (p. 5), with zero and 385.4 outstanding, respectively (pp. 17, 37). A broader borrowing measure including that line would give 3,377.8 for FY2024 and leave FY2025 Q2 at 3,982.5. Commercial paper outstanding was zero at both dates (pp. 17, 36)."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bff91282bf5b72ab5ed04cebdcf31634b24e55bdb7bace91b8a83d1ccc1bd71c",
+  "seconds": 5.71,
+  "usage": {
+    "input_tokens": 24612,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3, Statements of Consolidated Earnings, reports actual company-level diluted EPS in USD, unscaled (scale 1, segment_name NA). For the three months ended December 31, 2024, diluted EPS was 2.35 (FY2025 Q2), versus 2.13 for December 31, 2023 (FY2024 Q2). For the six months ended December 31, 2024, diluted EPS was 4.69 (FY2025 H1), versus 4.20 for December 31, 2023 (FY2024 H1). The fiscal labels are inferred from the June 30 fiscal year-end indicated by the comparative balance sheet dates on PDF page 2. Page 3 explicitly excludes per-share amounts from the statement’s millions scale."
+  },
+  "tool_actions": []
+}

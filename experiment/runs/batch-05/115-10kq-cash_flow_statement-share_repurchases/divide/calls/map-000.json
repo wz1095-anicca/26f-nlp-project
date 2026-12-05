@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8d8cc83a980440a8fb1c788316cc5342d7456e70503e3bb6af537162bb1d41ca",
+  "seconds": 12.41,
+  "usage": {
+    "input_tokens": 24510,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "NIKE, Inc.'s Form 10-Q covers the quarter ended November 30, 2024 (PDF page 1). The table of contents (PDF page 2) lists the Unaudited Condensed Consolidated Statements of Cash Flows on printed page 4. The supplied fragment ends on printed page 3 (PDF page 5), before the cash flow statement. No cash amounts for share repurchases are reported in this fragment. The share counts on PDF pages 1 and 5 are shares outstanding."
+  },
+  "tool_actions": []
+}

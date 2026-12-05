@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ba7c8e695c5b4037244747c4eedd58f2a080d9e0a7f2f55e686c87c1283148f2",
+  "seconds": 4.74,
+  "usage": {
+    "input_tokens": 23909,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 48–51 provide no reported stock-based compensation expense. On p. 49, Operating Activities mentions non-cash charges in aggregate without identifying a stock-based compensation amount. Financing Activities reports $80 million in taxes paid on vested stock awards and $52 million in proceeds from stock issued under employee stock plans for the six months ended December 27, 2024. Both amounts are financing cash flows and should be excluded from the expense extraction."
+  },
+  "tool_actions": []
+}

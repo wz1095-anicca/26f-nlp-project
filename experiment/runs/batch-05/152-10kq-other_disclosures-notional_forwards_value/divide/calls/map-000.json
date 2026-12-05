@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c8d106a66393410703aa92ab1e50d05384639dff4d1ae4cc7afa1f745e94e877",
+  "seconds": 5.12,
+  "usage": {
+    "input_tokens": 24437,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s Form 10-Q covers the quarter ended September 30, 2024 (PDF p. 1). No forward-contract notional value appears in the supplied fragment (PDF pp. 1–4). The table of contents (PDF p. 2) points to Note 8, Hedging Activities (p. 21), Note 9, Fair Value Measurements (p. 22), and Quantitative and Qualitative Disclosures About Market Risk (p. 52). PDF p. 4 reports unrealized gains and losses on cash flow and other hedges, which do not measure contract notional value."
+  },
+  "tool_actions": []
+}

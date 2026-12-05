@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c4e148cb047d41ba0bc168e77961efde01082c6471659289e1700e72a0a89b01",
+  "seconds": 12.9,
+  "usage": {
+    "input_tokens": 24109,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 150,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 47–48, Payment Due Dates (c): Payments due on a non-Business Day generally move to the next Business Day, but cannot extend beyond the Termination Date or, if the Term Loan Election has been exercised, the Maturity Date. If that shift would move a principal or interest payment on a Eurodollar Rate Advance into the next calendar month, payment is due on the immediately preceding Business Day. PDF p. 51 mentions the initial Termination Date in §2.19(c), but the sentence is truncated. The fragment gives neither an absolute Maturity Date nor a rule for calculating it, and does not establish whether the Term Loan Election was exercised."
+  },
+  "tool_actions": []
+}

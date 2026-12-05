@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ef6c2c9cfd1f3d1c75a1cd1635a148c91591f12b3bb30007b2d385c4ed7d8497",
+  "seconds": 11.42,
+  "usage": {
+    "input_tokens": 24015,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 79,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 11 gives the title “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models.” PDF page 12 lists Wenqi Fan as first author. No DOI, arXiv ID, or other unique identifier for this paper appears on PDF pages 10–12. Bracketed numbers refer to cited works."
+  },
+  "tool_actions": []
+}

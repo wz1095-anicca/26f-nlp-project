@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "11eb5bde31b9b97cb37f700a15f8b79848bc01c687419e8279800df310aea80e",
+  "seconds": 11.4,
+  "usage": {
+    "input_tokens": 24156,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 67, Section 10.2, refers to termination of the Commitments and leaves their denomination unspecified. PDF pp. 65–66 give a $300,000,000 cross-default threshold and a $500,000,000 judgment-default threshold. Both figures apply to default provisions. The loan commitment currency remains undetermined from this fragment."
+  },
+  "tool_actions": []
+}

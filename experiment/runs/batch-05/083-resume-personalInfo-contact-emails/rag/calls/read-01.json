@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fd26a963a29876972c74bf1ec82fe8ef02f74aadeeed85069199e5018a52d8ea",
+  "seconds": 2.55,
+  "usage": {
+    "input_tokens": 22426,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 17,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      "marcus.chen@devmail.com"
+    ]
+  },
+  "tool_actions": []
+}

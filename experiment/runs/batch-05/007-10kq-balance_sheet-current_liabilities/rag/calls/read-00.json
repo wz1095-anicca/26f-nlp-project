@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e4501b3738905fa27ce93af3e563b1201d393aa66dcc21f5d3156cf9facfd8f9",
+  "seconds": 3.01,
+  "usage": {
+    "input_tokens": 22579,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "total current liabilities consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

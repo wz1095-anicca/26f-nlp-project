@@ -1,0 +1,43 @@
+{
+  "field": "event_details.category",
+  "gold": "Breaststroke",
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.category",
+      "normalized_path": "category",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Breaststroke",
+      "extracted_value": "Breaststroke",
+      "reasoning": null,
+      "array_breakdown": null
+    },
+    "rag": {
+      "path": "$.properties.category",
+      "normalized_path": "category",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Breaststroke",
+      "extracted_value": "Breaststroke",
+      "reasoning": null,
+      "array_breakdown": null
+    },
+    "divide": {
+      "path": "$.properties.category",
+      "normalized_path": "category",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Breaststroke",
+      "extracted_value": "Breaststroke",
+      "reasoning": null,
+      "array_breakdown": null
+    }
+  }
+}

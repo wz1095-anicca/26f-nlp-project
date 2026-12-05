@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "47d2a238d1f97af594e67f019482fea5390d7feea619b1599c8489ac5d211d2d",
+  "seconds": 13.73,
+  "usage": {
+    "input_tokens": 24185,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 193,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated long-term debt amount is reported on PDF pp. 14–16. PDF p. 15 states that long-term operating lease liabilities are recorded separately and reports current operating lease liabilities of $94.6 million at December 31, 2024 and $92.2 million at June 30, 2024. PDF p. 16 reports total net operating lease obligations of $394.9 million at December 31, 2024, implying a noncurrent operating lease liability of $300.3 million ($394.9 million less $94.6 million). This is a derived operating lease amount, with no evidence in the fragment that it belongs in the requested long-term debt metric. Client funds obligations are due within one year (PDF p. 14), and the marketable securities and their maturities are investments held as assets (PDF pp. 14–15)."
+  },
+  "tool_actions": []
+}

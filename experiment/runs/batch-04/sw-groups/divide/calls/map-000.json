@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "df9e1f2b7e646054dc0543afea3004e6ae692873ee30b4b237d879221fb9f320",
+  "seconds": 15.91,
+  "usage": {
+    "input_tokens": 23030,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 669,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Event No. 14, men’s 50m butterfly, SEIKO Results Summary. PDF pages 1–3 each show printed Page 1. Rows below use rank | time | records | athlete | country | year_birth | team. WR and CR values in page headers are benchmarks. Only CR markers printed beside individual performances are recorded as records.\n\nPDF page 1, age_group 90-94\nNA | DNS | null | Chen-I LIN | TPE | 1933 | Chinese Taipei Master Swim\n\nPDF page 2, age_group 85-89\n1 | 45.52 | [\"CR\"] | David CUMMING | GBR | 1938 | Eastbourne SC\n2 | 47.49 | null | Tony GOODWIN | AUS | 1937 | Manly Masters Swimming Club\n3 | 1:09.63 | null | Masakazu MITSUHASHI | JPN | 1938 | CFC SOGA\nNA | DNS | null | Hiroshi MATSUMOTO | JPN | 1936 | TEAM FURINKAZAN\n\nPDF page 3, age_group 80-84\n1 | 37.31 | [\"CR\"] | Yasutaka KOIKE | JPN | 1943 | NARITASUIEIAIKO\n2 | 38.14 | null | Akira TAKAKURA | JPN | 1941 | KONAMI TENJIN\n3 | 40.94 | null | Takahiro TOKUDA | JPN | 1941 | MURASAKI SPORTS\n4 | 41.83 | null | Koutarou YUGAWA | JPN | 1941 | NAGASAKISC\n5 | 41.97 | null | Kazuhiko EBARA | JPN | 1941 | BIG S AMI\n6 | 49.70 | null | Kenji HIROSE | JPN | 1940 | TEAM SHIMABARA\n7 | 54.23 | null | Anan AEOCHAROEN | THA | 1942 | Prachaniwet Sport Center\n8 | 59.02 | null | Hikaru KAGAMI | JPN | 1943 | ITOMAN KOGA\n9 | 1:19.02 | null | Jamie CHALMERS | CAN | 1943 | Carleton University Masters\nNA | NT | null | Hiroshi ABE | JPN | 1942 | SAPPORO MST\nNA | DQ | null | Istvan PRIBOJ | SRB | 1942 | SC Spartak\nNA | DNS | null | Yoni TADIR | ISR | 1943 | Aquatikim\n\nStatus normalization on PDF page 3: Istvan PRIBOJ is listed as DSQ with reason BfD, ‘Did not bring arms forward and/or backward simultaneously.’ Use DQ per the requested schema. Hiroshi ABE has a blank rank and literal NT. The schema does not specify how to handle NT, so the row above preserves NT and uses NA for the blank rank."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "132c40bc2a4195f335cb04d5d2ab1058ecf9a84364677e3a0127fe5a7b2dbd73",
+  "seconds": 13.6,
+  "usage": {
+    "input_tokens": 24452,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 167,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17 reports McKesson Corporation’s consolidated Net income in USD millions (scale 1000000), all company-level actuals: FY2025 Q2 = 287 and FY2024 Q2 = 703 for the three months ended September 30, 2024 and 2023, respectively. FY2025 H1 = 1247 and FY2024 H1 = 1700 for the six months ended on those same dates. PDF p. 18 identifies September 2024 as fiscal 2025 Q2, supporting the fiscal period mapping. The separate Net income attributable to McKesson Corporation row on p. 17 reports 241, 664, 1156, and 1622 in the same column order."
+  },
+  "tool_actions": []
+}

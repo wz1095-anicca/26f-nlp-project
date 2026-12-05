@@ -1,0 +1,37 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d5d8963fc02ee193546de8e8f7807579476693a0122c203f00ff35c828d6fe0f",
+  "seconds": 8.89,
+  "usage": {
+    "input_tokens": 24741,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 312,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly in each of the 12 one-to-one pairs. The prediction covers the company, Infrastructure Solutions Group, and Client Solutions Group for Q2 and H1 in both fiscal years. No gold items were missed, and there are no spurious predictions.",
+    "matched_items": [
+      "FY2025 Q2 | Infrastructure Solutions Group | 11646",
+      "FY2025 Q2 | Client Solutions Group | 12414",
+      "FY2025 Q2 | Company | 25026",
+      "FY2025 H1 | Company | 47270",
+      "FY2025 H1 | Infrastructure Solutions Group | 20873",
+      "FY2025 H1 | Client Solutions Group | 24381",
+      "FY2024 Q2 | Company | 22934",
+      "FY2024 Q2 | Infrastructure Solutions Group | 8461",
+      "FY2024 Q2 | Client Solutions Group | 12942",
+      "FY2024 H1 | Company | 43856",
+      "FY2024 H1 | Infrastructure Solutions Group | 16054",
+      "FY2024 H1 | Client Solutions Group | 24925"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 12,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5500f1443b7d2daaada1f41da8293e1e474685d80f57d5369f9f2136aead941d",
+  "seconds": 14.58,
+  "usage": {
+    "input_tokens": 23518,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 241,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four institution names match, but every predicted startDate and endDate gives only a month and year, and each differs from the month shown in the corresponding gold UTC timestamp. The schema specifies no date normalization, time-zone conversion, or tolerance that would make those values equivalent. The qualification titles convey the same credentials but differ in wording or trailing whitespace. The Bayshore and Springdale descriptions match exactly, while Pinewood uses an en dash instead of a hyphen in the year range. The date discrepancies alone disqualify all four pairs.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Clearwater Medical Institute",
+      "Pinewood General Hospital",
+      "Bayshore Medical College",
+      "Springdale University"
+    ],
+    "spurious_pred_items": [
+      "Clearwater Medical Institute",
+      "Pinewood General Hospital",
+      "Bayshore Medical College",
+      "Springdale University"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

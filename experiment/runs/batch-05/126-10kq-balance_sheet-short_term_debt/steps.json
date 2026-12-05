@@ -1,0 +1,426 @@
+{
+  "full": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "full": {
+        "input": "full/requests/full.json",
+        "output": "full/calls/full.json",
+        "input_units": 137255,
+        "source": "All pages in document.json"
+      }
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "read-00": {
+        "input": "rag/requests/read-00.json",
+        "output": "rag/calls/read-00.json",
+        "input_units": 3555,
+        "reader_notes_from": null,
+        "visible_lookups": [],
+        "executed_lookup": {
+          "index_in_trace": 0,
+          "tool": "search",
+          "argument": "consolidated balance sheet current liabilities short-term debt short-term borrowings current portion of long-term debt",
+          "returned_offsets": [
+            [
+              "19393",
+              "20595"
+            ],
+            [
+              "30929",
+              "32117"
+            ],
+            [
+              "21119",
+              "22307"
+            ],
+            [
+              "5673",
+              "6879"
+            ],
+            [
+              "7761",
+              "8967"
+            ]
+          ]
+        }
+      },
+      "read-01": {
+        "input": "rag/requests/read-01.json",
+        "output": "rag/calls/read-01.json",
+        "input_units": 9979,
+        "reader_notes_from": "read-00",
+        "visible_lookups": [
+          0
+        ],
+        "executed_lookup": {
+          "index_in_trace": 1,
+          "tool": "read_page",
+          "argument": "5",
+          "returned_offsets": [
+            [
+              "5401",
+              "7089"
+            ]
+          ]
+        }
+      },
+      "read-02": {
+        "input": "rag/requests/read-02.json",
+        "output": "rag/calls/read-02.json",
+        "input_units": 5706,
+        "reader_notes_from": "read-01",
+        "visible_lookups": [
+          1
+        ]
+      }
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "map-000": {
+        "input": "divide/requests/map-000.json",
+        "output": "divide/calls/map-000.json",
+        "input_units": 10000,
+        "source": {
+          "id": 0,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": 0,
+          "end": 6767
+        }
+      },
+      "map-001": {
+        "input": "divide/requests/map-001.json",
+        "output": "divide/calls/map-001.json",
+        "input_units": 9999,
+        "source": {
+          "id": 1,
+          "pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "start": 6617,
+          "end": 13369
+        }
+      },
+      "map-002": {
+        "input": "divide/requests/map-002.json",
+        "output": "divide/calls/map-002.json",
+        "input_units": 9996,
+        "source": {
+          "id": 2,
+          "pages": [
+            10,
+            11,
+            12
+          ],
+          "start": 13219,
+          "end": 20005
+        }
+      },
+      "map-003": {
+        "input": "divide/requests/map-003.json",
+        "output": "divide/calls/map-003.json",
+        "input_units": 10000,
+        "source": {
+          "id": 3,
+          "pages": [
+            12,
+            13,
+            14
+          ],
+          "start": 19855,
+          "end": 26645
+        }
+      },
+      "map-004": {
+        "input": "divide/requests/map-004.json",
+        "output": "divide/calls/map-004.json",
+        "input_units": 9999,
+        "source": {
+          "id": 4,
+          "pages": [
+            14,
+            15,
+            16
+          ],
+          "start": 26495,
+          "end": 33284
+        }
+      },
+      "map-005": {
+        "input": "divide/requests/map-005.json",
+        "output": "divide/calls/map-005.json",
+        "input_units": 9992,
+        "source": {
+          "id": 5,
+          "pages": [
+            16,
+            17,
+            18
+          ],
+          "start": 33134,
+          "end": 39916
+        }
+      },
+      "map-006": {
+        "input": "divide/requests/map-006.json",
+        "output": "divide/calls/map-006.json",
+        "input_units": 9997,
+        "source": {
+          "id": 6,
+          "pages": [
+            18,
+            19,
+            20,
+            21
+          ],
+          "start": 39766,
+          "end": 46539
+        }
+      },
+      "map-007": {
+        "input": "divide/requests/map-007.json",
+        "output": "divide/calls/map-007.json",
+        "input_units": 9999,
+        "source": {
+          "id": 7,
+          "pages": [
+            21,
+            22,
+            23
+          ],
+          "start": 46389,
+          "end": 53178
+        }
+      },
+      "map-008": {
+        "input": "divide/requests/map-008.json",
+        "output": "divide/calls/map-008.json",
+        "input_units": 9997,
+        "source": {
+          "id": 8,
+          "pages": [
+            23,
+            24,
+            25
+          ],
+          "start": 53028,
+          "end": 59815
+        }
+      },
+      "map-009": {
+        "input": "divide/requests/map-009.json",
+        "output": "divide/calls/map-009.json",
+        "input_units": 9994,
+        "source": {
+          "id": 9,
+          "pages": [
+            25,
+            26,
+            27
+          ],
+          "start": 59665,
+          "end": 66449
+        }
+      },
+      "map-010": {
+        "input": "divide/requests/map-010.json",
+        "output": "divide/calls/map-010.json",
+        "input_units": 9999,
+        "source": {
+          "id": 10,
+          "pages": [
+            27,
+            28
+          ],
+          "start": 66299,
+          "end": 73102
+        }
+      },
+      "map-011": {
+        "input": "divide/requests/map-011.json",
+        "output": "divide/calls/map-011.json",
+        "input_units": 9997,
+        "source": {
+          "id": 11,
+          "pages": [
+            28,
+            29,
+            30
+          ],
+          "start": 72952,
+          "end": 79739
+        }
+      },
+      "map-012": {
+        "input": "divide/requests/map-012.json",
+        "output": "divide/calls/map-012.json",
+        "input_units": 10000,
+        "source": {
+          "id": 12,
+          "pages": [
+            30,
+            31,
+            32
+          ],
+          "start": 79589,
+          "end": 86379
+        }
+      },
+      "map-013": {
+        "input": "divide/requests/map-013.json",
+        "output": "divide/calls/map-013.json",
+        "input_units": 9989,
+        "source": {
+          "id": 13,
+          "pages": [
+            32,
+            33,
+            34
+          ],
+          "start": 86229,
+          "end": 93008
+        }
+      },
+      "map-014": {
+        "input": "divide/requests/map-014.json",
+        "output": "divide/calls/map-014.json",
+        "input_units": 9999,
+        "source": {
+          "id": 14,
+          "pages": [
+            34,
+            35,
+            36
+          ],
+          "start": 92858,
+          "end": 99647
+        }
+      },
+      "map-015": {
+        "input": "divide/requests/map-015.json",
+        "output": "divide/calls/map-015.json",
+        "input_units": 9990,
+        "source": {
+          "id": 15,
+          "pages": [
+            36,
+            37
+          ],
+          "start": 99497,
+          "end": 106291
+        }
+      },
+      "map-016": {
+        "input": "divide/requests/map-016.json",
+        "output": "divide/calls/map-016.json",
+        "input_units": 9994,
+        "source": {
+          "id": 16,
+          "pages": [
+            37,
+            38,
+            39
+          ],
+          "start": 106141,
+          "end": 112925
+        }
+      },
+      "map-017": {
+        "input": "divide/requests/map-017.json",
+        "output": "divide/calls/map-017.json",
+        "input_units": 9992,
+        "source": {
+          "id": 17,
+          "pages": [
+            39,
+            40
+          ],
+          "start": 112775,
+          "end": 119571
+        }
+      },
+      "map-018": {
+        "input": "divide/requests/map-018.json",
+        "output": "divide/calls/map-018.json",
+        "input_units": 9996,
+        "source": {
+          "id": 18,
+          "pages": [
+            40,
+            41,
+            42,
+            43
+          ],
+          "start": 119421,
+          "end": 126193
+        }
+      },
+      "map-019": {
+        "input": "divide/requests/map-019.json",
+        "output": "divide/calls/map-019.json",
+        "input_units": 9995,
+        "source": {
+          "id": 19,
+          "pages": [
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "start": 126043,
+          "end": 132800
+        }
+      },
+      "map-020": {
+        "input": "divide/requests/map-020.json",
+        "output": "divide/calls/map-020.json",
+        "input_units": 4047,
+        "source": {
+          "id": 20,
+          "pages": [
+            47,
+            48
+          ],
+          "start": 132650,
+          "end": 133501
+        }
+      },
+      "supervisor": {
+        "input": "divide/requests/supervisor.json",
+        "output": "divide/calls/supervisor.json",
+        "input_units": 7883,
+        "sources": [
+          "map-000",
+          "map-001",
+          "map-002",
+          "map-003",
+          "map-008",
+          "map-011",
+          "map-012",
+          "map-017",
+          "map-018",
+          "map-019"
+        ]
+      }
+    }
+  }
+}

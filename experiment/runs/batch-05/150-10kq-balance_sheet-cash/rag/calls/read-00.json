@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "844b317dd8b3988b25cee154dcad8426533a1bea9e603f9c9f29626e34585d9c",
+  "seconds": 10.91,
+  "usage": {
+    "input_tokens": 22587,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "cash and cash equivalents consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4494dcd1252661be6b9d984d62bc2d9071d288c5e8ef7cb8f85c86e3efe0bd30",
+  "seconds": 3.1,
+  "usage": {
+    "input_tokens": 20360,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 43,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The predicted effective date exactly matches the gold reference and uses the required YYYY-MM-DD format."
+  },
+  "tool_actions": []
+}

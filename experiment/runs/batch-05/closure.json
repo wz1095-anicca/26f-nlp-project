@@ -1,0 +1,33 @@
+{
+  "selected": 223,
+  "completed": 222,
+  "complete_case_unit": "All three readers reached an answer, abstention or recorded stop",
+  "verified": 222,
+  "scoring_records": 222,
+  "drawn_but_stopped": [
+    "217-research-citations"
+  ],
+  "reason": "User closed the batch at 222; case 217 was still merging notes. Its partial work is retained and excluded from all comparisons and usage totals.",
+  "preselected_source_reviews": 10,
+  "reader_usage_on_completed": {
+    "full": {
+      "input_tokens": 14900335,
+      "cached_input_tokens": 4203008,
+      "output_tokens": 35860,
+      "reasoning_output_tokens": 1371
+    },
+    "rag": {
+      "input_tokens": 17989452,
+      "cached_input_tokens": 14729600,
+      "output_tokens": 59447,
+      "reasoning_output_tokens": 629
+    },
+    "divide": {
+      "input_tokens": 145883877,
+      "cached_input_tokens": 116286720,
+      "output_tokens": 663010,
+      "reasoning_output_tokens": 1202
+    }
+  },
+  "primary_scope": "Current readers and shared text input; no estimate of provider-billed dollars or standalone latency."
+}

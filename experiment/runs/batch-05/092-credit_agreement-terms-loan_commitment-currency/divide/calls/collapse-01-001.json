@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "04d6ac0f56b61067bb01958e71bcf73eb5fb36c397d36bf7dbff3f1fe50c6865",
+  "seconds": 6.75,
+  "usage": {
+    "input_tokens": 22518,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 235,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Loan commitment currency remains undetermined. PDF p. 62 (§8.07(a)(ii)) uses $ for assignments of Commitments and a pro rata share of outstanding Advances ($5 million minimum, with $500,000 increments, subject to exceptions), but gives no ISO code or express commitment denomination. USD is unconfirmed. The $500 million threshold on p. 57 (§7.06) applies to the successor Designated Agent’s capital and surplus. Term SOFR, EURIBOR, and TIBOR on pp. 61–62 (§8.04(b)) identify Advance types. PDF pp. 66–67 (§§8.11, 8.13) refer to Dollars, Foreign Currency, and the Primary Currency of a particular sum in judgment conversion and currency substitution provisions. Other references on pp. 58–59 and 64–72, including U.S. registration and assignment rules, termination of existing commitments, and guaranty payments in cash, give no denomination for the current Commitments. Signature blocks on pp. 96–102 give no commitment amount or currency."
+  },
+  "tool_actions": []
+}

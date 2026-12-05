@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "619d60899c0b94f23d00017ee1da37dd0021ab86a4fbafc44e98dc9ec0e28fd6",
+  "seconds": 2.65,
+  "usage": {
+    "input_tokens": 22586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "shares repurchased and retired",
+    "notes": ""
+  },
+  "tool_actions": []
+}

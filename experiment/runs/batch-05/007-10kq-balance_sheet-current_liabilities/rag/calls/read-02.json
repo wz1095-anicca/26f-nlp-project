@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2caec4a790c1cbbd82b50f40eed4676ffef77179fc53599946526c7d514a869c",
+  "seconds": 12.51,
+  "usage": {
+    "input_tokens": 23518,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Total current liabilities December 27, 2024 June 28, 2024",
+    "notes": "PDF p. 24 contains pension-related current liabilities only. PDF p. 4 identifies June 28, 2024 as the FY2024 year-end. Locate the consolidated balance sheet for reported totals and scale."
+  },
+  "tool_actions": []
+}

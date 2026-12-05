@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5d174a8d44ff07b8d64a838d1fdfca4afa3e3162345ad531422bedf5226aa9ca",
+  "seconds": 13.52,
+  "usage": {
+    "input_tokens": 23663,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 185,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for each of the four one-to-one pairs. Company EBIT matches at 3,113 million USD for FY2025 Q2, 3,096 million USD for FY2024 Q2, 5,471 million USD for FY2025 H1, and 7,372 million USD for FY2024 H1. No gold items or predictions remain unmatched.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024 Q2",
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

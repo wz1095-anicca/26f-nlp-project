@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "92077c2dfa5b2cdfe3aef0e8085581b750192fe7ea98899f81cb2320ddf1c86b",
+  "seconds": 10.58,
+  "usage": {
+    "input_tokens": 20476,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 34,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The predicted string matches the gold string exactly."
+  },
+  "tool_actions": []
+}

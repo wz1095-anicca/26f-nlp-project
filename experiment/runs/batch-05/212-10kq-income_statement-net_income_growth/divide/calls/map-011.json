@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fd811807fbb95f2e032fc72f2b91bc53447a9c2b838d9f8731deee5007185f50",
+  "seconds": 5.78,
+  "usage": {
+    "input_tokens": 24008,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 33, Western Digital consolidated Note 12, provides pretax income (loss) and income tax expense in USD millions. Subtracting tax expense implies net income of 594 for FY2025 Q2 versus a net loss of 287 in the prior-year quarter, and net income of 1,087 for FY2025 H1 versus a net loss of 972 in the prior-year half. Both comparisons are company-level actuals on a Yoy basis. The fragment reports no net income growth percentage. Both comparisons cross from loss to profit, so any calculated percentage would depend on the convention for a negative prior-period base."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,62 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9250e95f6565487f632c39a36718cba045ca43ca6fd7f99abb81218306bae1bc",
+  "seconds": 17.92,
+  "usage": {
+    "input_tokens": 23399,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 399,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "For both FY2025 Q2 and FY2024, data_period, metric_type, segment_type, and segment_name agree. Both predictions use unit \"USD\" and scale 1000000, while the gold records use unit \"NA\" and a null scale. The predicted values of 7411 and 7434 also differ from the corresponding null gold values. Each pair fails the all-fields requirement.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 7411
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 7434
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

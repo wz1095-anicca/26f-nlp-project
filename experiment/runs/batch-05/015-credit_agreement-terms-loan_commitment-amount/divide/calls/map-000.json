@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a03d32bf735582efa2ce82a1440e222a2ae6900c38626ee87d5231ef189c2f34",
+  "seconds": 11.7,
+  "usage": {
+    "input_tokens": 24992,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The supported aggregate commitment is 1250000000 USD. PDF page 1 shows “U.S. $1,250,000,000” on the execution-copy cover and describes a single $1.25 billion, 364-day credit facility for 3M Company. PDF page 9 defines “Aggregate Commitment Amount” as the sum of each Bank’s Commitment. The fragment does not include the operative advances provision (§2.1) or individual bank commitments. No conflicting amount appears."
+  },
+  "tool_actions": []
+}

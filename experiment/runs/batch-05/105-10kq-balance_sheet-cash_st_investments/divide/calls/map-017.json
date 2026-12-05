@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1d51036f6676892d67b26b8e7291110bf3d9b032e951b0e872dc36a3d6ec127f",
+  "seconds": 13.32,
+  "usage": {
+    "input_tokens": 23969,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 167,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 40, Capital Resources: NIKE reported company-level Cash and equivalents plus Short-term investments totaling USD 9.8 billion as of November 30, 2024. Candidate entry: data_period = FY2025 Q2, segment_type = company, segment_name = NA, metric_type = actual, unit = USD, scale = 1000000000, value = 9.8. PDF p. 39 identifies the period ending November 30, 2024 as the first six months of fiscal 2025. The p. 40 total is rounded to one decimal place in billions. This fragment supplies neither the precise component balances nor a comparative balance. The short-term investment changes on p. 39 are cash flows, not balances."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,61 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1dd9e7e2ac6232af1428578cc63433edda73d9ea8d670f31495c71a48ce9160c",
+  "seconds": 16.63,
+  "usage": {
+    "input_tokens": 23221,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 330,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All six email addresses agree exactly. Four authors also have identical names. Hongyang Du and Guangyao Shi have spaces absent from the gold names HongyangDu and GuangyaoShi. With no rule permitting internal whitespace normalization, each name difference makes the entire pair a mismatch. The prediction-only null affiliation is outside the reference fields and does not affect matching.",
+    "matched_items": [
+      {
+        "name": "Zongxia Li",
+        "email": "zli12321@umd.edu"
+      },
+      {
+        "name": "Xiyang Wu",
+        "email": "wuxiyang@umd.edu"
+      },
+      {
+        "name": "Fuxiao Liu",
+        "email": "fl3es@umd.edu"
+      },
+      {
+        "name": "Huy Nghiem",
+        "email": "nghiemh@umd.edu"
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "name": "HongyangDu",
+        "email": "hdu1@umd.edu"
+      },
+      {
+        "name": "GuangyaoShi",
+        "email": "shig@usc.edu"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "name": "Hongyang Du",
+        "email": "hdu1@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Guangyao Shi",
+        "email": "shig@usc.edu",
+        "affiliation": null
+      }
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

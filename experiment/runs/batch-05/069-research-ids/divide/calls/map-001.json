@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "59f666100a061d78dc6fe8f8fd9f8ef82c8e531f186d7c81d57e2be0fece7dec",
+  "seconds": 4.01,
+  "usage": {
+    "input_tokens": 24591,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 89,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 4–5 identify the paper’s subject as FlashAttention-3. Page 4 has the section heading “FlashAttention-3: Algorithm,” and p. 5 labels Algorithm 1 “FlashAttention-3 forward pass without intra-consumer overlapping – CTA view.” No DOI, arXiv ID, or other unique paper identifier appears on PDF pp. 3–5."
+  },
+  "tool_actions": []
+}

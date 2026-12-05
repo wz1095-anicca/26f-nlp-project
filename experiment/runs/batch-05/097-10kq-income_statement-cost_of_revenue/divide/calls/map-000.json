@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ec048bfdba7f708da175dd55dd0a86f43b0fbc37d50ecd70335bedca119269e4",
+  "seconds": 14.1,
+  "usage": {
+    "input_tokens": 24438,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 216,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, McKesson Corporation’s unaudited Condensed Consolidated Statements of Operations, reports cost of revenue as “Cost of sales.” Consolidated actuals in USD millions (scale 1000000), preserving the expense signs shown in parentheses: FY2025 Q2 (three months ended September 30, 2024) −90,403; FY2024 Q2 (three months ended September 30, 2023) −74,146; FY2025 H1 (six months ended September 30, 2024) −166,534; FY2024 H1 (six months ended September 30, 2023) −145,607. Fiscal labels are inferred from the March 31 year-end indicated by the comparative balance-sheet date in the PDF p. 2 table of contents. For all four entries, use segment_type=company, segment_name=NA, and metric_type=actual. The fragment provides no segment-level cost of sales or guidance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7e513c5fa5eac903c3579886932c105f2c9fd15dc4a0942cb2770f994ce9ca22",
+  "seconds": 10.68,
+  "usage": {
+    "input_tokens": 22817,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 420,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Event No. 37, MEN 50m Breaststroke. Rows below are rank | time | records | athlete | country | year_birth | team. Source references are PDF page numbers. Each page footer reads 'Page 1'. Header WR and CR values are benchmarks. Only Tony GOODWIN's result carries a record annotation.\nPDF page 1, age_group 95-99:\n1 | 1:29.46 | null | Kazuo YASUIKE | JPN | 1928 | OISO MSC\nPDF page 2, age_group 90-94:\n1 | 1:09.12 | null | Yoichiro ARAI | JPN | 1931 | BIG S SENDAIIZUMI\n2 | 1:16.36 | null | Kiyoshi FUJII | JPN | 1931 | RED SHAKE\nPDF page 3, age_group 85-89:\n1 | 45.42 | [\"WR\",\"CR\"] | Tony GOODWIN | AUS | 1937 | Manly Masters Swimming Club\n2 | 50.85 | null | Hirofumi HOSOTANI | JPN | 1935 | UP SIDE\n3 | 55.88 | null | Yoshikatsu OSHIKAWA | JPN | 1934 | RN MIYAZAKI\n4 | 1:00.78 | null | Shigeru INOUE | JPN | 1936 | HIROSHIMA SEIFU SHINTO\n5 | 1:08.78 | null | Lieh Yung CHI | HKG | 1934 | Sword Fish Club\n6 | 1:13.97 | null | Iuliu Eugen Lehel FOLLERT | ROU | 1938 | Tribeach Brasov\nNA | DNS | null | Kazuo HOSOYAMADA | JPN | 1938 | RE-S AC"
+  },
+  "tool_actions": []
+}

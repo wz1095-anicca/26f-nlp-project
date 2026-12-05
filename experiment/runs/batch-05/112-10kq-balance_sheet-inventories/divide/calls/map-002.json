@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0812096893b31054e8fafd563bf4d33d97982247456fc83c59bda9c67a702821",
+  "seconds": 11.26,
+  "usage": {
+    "input_tokens": 24104,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 9 identifies Cisco’s consolidated balance sheet dates as January 25, 2025 (FY2025 Q2, unaudited) and July 27, 2024 (FY2024 year-end, derived from audited financial statements). The supplied fragment (PDF pages 7–10) contains no inventory balances."
+  },
+  "tool_actions": []
+}

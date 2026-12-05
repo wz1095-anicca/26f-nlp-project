@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "28db639a0c1b8d7437e630b82e576bede775ec7ad966808457e6bec4e72c8fd6",
+  "seconds": 12.76,
+  "usage": {
+    "input_tokens": 24038,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is the default borrowing currency when the request omits currency (PDF p. 40). Section 2.01 permits Revolving Loans in US Dollars or Alternative Currencies, and Section 2.02(b) expressly identifies USD, EUR and GBP borrowings (PDF p. 38). Section 2.03 requires the request to specify currency and contemplates other Alternative Currencies (PDF p. 39). The Administrative Agent determines the US Dollar Equivalent of Alternative Currency borrowings (PDF p. 37). The fragment does not expressly state the denomination of the Revolving Commitment or Aggregate Revolving Commitment itself."
+  },
+  "tool_actions": []
+}

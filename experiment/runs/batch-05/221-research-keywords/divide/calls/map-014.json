@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "372d0b0715f47019ad92dc0a741e076bde33cfac4d9cc2fc8ccf333533a69666",
+  "seconds": 5.41,
+  "usage": {
+    "input_tokens": 24526,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 171,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from the fragment. PDF pp. 22–23: Large Language Models (LLMs), Transformers, State Space Models (SSMs), Mamba, RWKV, RetNet, Hyena, recurrent computation, GPU parallelism, Parallel Scan, FFT, chunkwise recurrence, multi-scale retention, long convolution, training and decoding complexity. PDF p. 23: causal decoder, prefix decoder, encoder-decoder, attention patterns, LLM model cards, context length. PDF p. 24: Transformer configuration, pre-training stability, normalization, LayerNorm, RMSNorm, DeepNorm, post-LN, pre-LN, Sandwich-LN, position embeddings, RoPE, ALiBi, activation functions, attention, bias. The fragment contains no explicit author keyword list."
+  },
+  "tool_actions": []
+}

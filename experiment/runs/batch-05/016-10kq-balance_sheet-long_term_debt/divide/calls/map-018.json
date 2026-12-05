@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e9a83ecf88193cefc554aa027370fd0336efe79ff7c1477b75348e5dd6539b5c",
+  "seconds": 4.39,
+  "usage": {
+    "input_tokens": 24217,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 46–51 do not report a consolidated long-term debt balance. Page 47 identifies August 2, 2024 and February 2, 2024 as comparative balance-sheet dates, but its table covers selected assets. Page 49 classifies the $1.2 billion and $1.1 billion in Supply Chain Finance Program balances at those respective dates as accounts payable and presents interest expense separately as an income-statement item. No long-term debt value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

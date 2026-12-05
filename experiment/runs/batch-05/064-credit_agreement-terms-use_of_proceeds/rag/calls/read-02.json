@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "750f92e3e8e208ec0dbdfe4a35b555e4c30fe6936b361f8c43cdccab5e970340",
+  "seconds": 8.22,
+  "usage": {
+    "input_tokens": 23939,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 69,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "general corporate purposes working capital proceeds of the Loans",
+    "notes": "Prior results on PDF pp. 38, 43, 62, 69, 84, 89, 97–99, and 105 do not establish permitted uses. Seek an operative loan-purpose provision."
+  },
+  "tool_actions": []
+}

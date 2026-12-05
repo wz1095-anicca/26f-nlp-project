@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8a73e2107ebe6be3aa0d8b92fc390d829c9c894b63f5513e5b73fb6a1cb6f5c6",
+  "seconds": 13.25,
+  "usage": {
+    "input_tokens": 24132,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 146,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 6, Western Digital Corporation’s unaudited condensed consolidated balance sheets (USD millions, scale 1000000), reports net accounts receivable of 2,597 at December 27, 2024 (FY2025 Q2) and 2,166 at June 28, 2024 (FY2024 year-end). These are actual company-level balances. A separate line, “Notes receivable and investments in Flash Ventures,” reports 861 and 991, respectively. The fragment provides no breakdown of that combined line and no explicit total for all accounts and notes receivable, so the exact requested totals cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

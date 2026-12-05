@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a18436770d553e9694b4714277b96ef4da6779d339c4cd6a555314857a4f25e1",
+  "seconds": 8.68,
+  "usage": {
+    "input_tokens": 24010,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment amount is not stated in PDF pp. 102–105. PDF p. 103 references the Tranche A Funding Date and permits indebtedness under the Financing Documents in §6.02(a), but gives no commitment amount. PDF p. 104, §6.02(e), refers to a separate aggregate cap for Permitted Working Capital Facilities in their definition, which is absent from this fragment. The dollar figures on p. 104 are limits on other categories of permitted indebtedness and do not establish the aggregate loan commitment."
+  },
+  "tool_actions": []
+}

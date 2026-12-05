@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "083d897bb5adeea88d0c898c1eaef7856cd73ec2abab5222062c3632d0c822f3",
+  "seconds": 13.73,
+  "usage": {
+    "input_tokens": 24104,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated income statement provision for income taxes is reported in this fragment. The tax amounts relate to hedges in other comprehensive income and should be excluded from the extraction. PDF p. 31 reports USD 7 million of tax expense on net investment hedges and USD 8 million on cash flow and other hedges for the three months ended September 30, 2023. PDF p. 32 reports a USD 3 million tax benefit for each hedge category for the six months ended September 30, 2024. PDF p. 33 reports USD 2 million and USD 11 million of tax expense for those respective hedge categories for the six months ended September 30, 2023. PDF p. 33 also states that segment operating profit is measured before interest expense and income taxes."
+  },
+  "tool_actions": []
+}

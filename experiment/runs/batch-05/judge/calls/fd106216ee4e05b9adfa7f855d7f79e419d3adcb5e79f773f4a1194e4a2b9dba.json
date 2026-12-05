@@ -1,0 +1,36 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fd106216ee4e05b9adfa7f855d7f79e419d3adcb5e79f773f4a1194e4a2b9dba",
+  "seconds": 12.19,
+  "usage": {
+    "input_tokens": 24399,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 292,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All eight gold items have a distinct predicted item with identical values in every field. The four company records and both records for each of Employer Services and PEO Services match regardless of order. The two Other segment predictions report n/m for FY2025 Q2 and FY2025 H1 and have no gold counterparts.",
+    "matched_items": [
+      "Company FY2025 Q2, 8% YoY",
+      "Company FY2025 H1, 8% YoY",
+      "Company FY2024 Q2, 6% YoY",
+      "Company FY2024 H1, 7% YoY",
+      "Employer Services FY2025 Q2, 8% YoY",
+      "Employer Services FY2025 H1, 8% YoY",
+      "PEO Services FY2025 Q2, 8% YoY",
+      "PEO Services FY2025 H1, 7% YoY"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "Other FY2025 Q2, n/m YoY",
+      "Other FY2025 H1, n/m YoY"
+    ],
+    "matches_summary": {
+      "matched": 8,
+      "missed_gold": 0,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

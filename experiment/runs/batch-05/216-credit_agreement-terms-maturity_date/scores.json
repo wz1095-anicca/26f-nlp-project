@@ -1,0 +1,69 @@
+{
+  "case": "216-credit_agreement-terms-maturity_date",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.maturity_date",
+  "gold_present": true,
+  "gold": "2016-09-05",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2016-09-05",
+      "extracted_value": "2016-09-05",
+      "reasoning": "The predicted repayment date exactly matches the gold reference and uses the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "969384d354e7ddc2ebf4f0d789ffa8ced178709b75d7e5c7157f2ea8b03ab8af"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2016-09-05",
+      "extracted_value": "2016-09-05",
+      "reasoning": "The predicted repayment date exactly matches the gold reference and uses the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "969384d354e7ddc2ebf4f0d789ffa8ced178709b75d7e5c7157f2ea8b03ab8af"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": "2016-09-05",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

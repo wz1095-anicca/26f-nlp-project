@@ -1,0 +1,143 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "sectionTitle": "RESEARCH AREAS",
+        "content": "Italian Renaissance and Baroque painting (15th–17th centuries), Caravaggio and Caravaggism, artistic patronage and collecting practices, cultural exchange between Italy and Northern Europe, gender and art in early modern Italy, conservation and technical art history, reception history and historiography of Italian art, and sacred and profane imagery in Counter-Reformation Rome."
+      },
+      {
+        "sectionTitle": "GRADUATE SUPERVISION",
+        "content": "Supervised 34 completed doctoral students and over 120 MA/Laurea Magistrale thesis projects (1986–2020). The CV lists three current PhD students and five selected doctoral completions: Marco Bellini, Laura Ferretti, Hans Mueller, Elena Bianchi, and James Foster."
+      },
+      {
+        "sectionTitle": "CURATORIAL WORK",
+        "content": "Lead curator of Caravaggio and His Legacy at Galleria Borghese, the Louvre, and the Metropolitan Museum of Art (2020–2022), with over 850,000 visitors. Co-curator of The Age of Caravaggio at the Metropolitan Museum of Art (2018), scientific director of Artemisia Gentileschi Retrospective (2015–2016), and curatorial advisor for the Uffizi Gallery permanent collection reinstallation (2010–2012). Guest curator for exhibitions at major museums worldwide since 1985."
+      },
+      {
+        "sectionTitle": "SERVICE TO PROFESSION",
+        "content": "Editor-in-chief of Arte Lombarda (2010–2018), with editorial roles at Art Bulletin, Renaissance Studies, Journal of the History of Collections, Burlington Magazine, and Artibus et Historiae. Held leadership roles with the International Association of Art Historians, Comité International d'Histoire de l'Art, College Art Association, and Renaissance Society of America. Served on the Prix Balzan Selection Committee for Art History, Getty Foundation Council, Kress Foundation Board of Trustees, PhD examination committees, and grant review panels."
+      },
+      {
+        "sectionTitle": "PEER REVIEW & MANUSCRIPT EVALUATION",
+        "content": "Completed over 400 manuscript reviews for major publishers and journals, including Yale, Princeton, Cambridge, Chicago, and Oxford University Presses. Served as an external examiner for PhD theses at more than 25 universities internationally."
+      },
+      {
+        "sectionTitle": "CONFERENCE PRESENTATIONS & KEYNOTES",
+        "content": "Delivered over 200 conference presentations and invited lectures worldwide (1982–2024). Selected appearances include the Renaissance Society of America Annual Meeting, College Art Association Annual Conference, European Association of Art Historians Congress, International Congress of the History of Art, Getty Research Institute Symposium, Clark Art Institute Lecture Series, and A. W. Mellon Lectures at the National Gallery of Art in Washington."
+      },
+      {
+        "sectionTitle": "MEDIA APPEARANCES & PUBLIC ENGAGEMENT",
+        "content": "Consultant and on-screen expert for the BBC documentary series The Art of Italy (2023), featured in Netflix's Caravaggio: Into the Shadows (2021), and a regular contributor to Italian cultural programs on RAI since 2000. Gave interviews to major newspapers and magazines and public lectures at major museums. Her 2019 TEDx talk on Caravaggio and modern visual culture received 1.2 million views."
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 13408,
+    "usage": {
+      "input_tokens": 25382,
+      "cached_input_tokens": 19328,
+      "output_tokens": 784,
+      "reasoning_output_tokens": 46
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "sectionTitle": "Research Areas",
+        "content": "Italian Renaissance and Baroque painting, Caravaggio and Caravaggism, patronage and collecting, artistic exchange between Italy and Northern Europe, gender and art in early modern Italy, conservation and technical art history, reception and historiography of Italian art, and sacred and profane imagery in Counter-Reformation Rome."
+      },
+      {
+        "sectionTitle": "Graduate Supervision",
+        "content": "Supervised 34 completed PhDs, three current PhD students, and more than 120 master's thesis projects from 1986 to 2020."
+      },
+      {
+        "sectionTitle": "Curatorial Work",
+        "content": "Lead curator of Caravaggio and His Legacy (2020–2022), which drew over 850,000 visitors. Co-curator of The Age of Caravaggio (2018), scientific director of the Artemisia Gentileschi Retrospective (2015–2016), and advisor on the Uffizi Gallery's permanent collection reinstallation (2010–2012). Guest curator at major museums worldwide since 1985."
+      },
+      {
+        "sectionTitle": "Professional Service",
+        "content": "The CV lists professional service on page 6."
+      },
+      {
+        "sectionTitle": "Peer Review and Manuscript Evaluation",
+        "content": "Completed more than 400 reviews and served as an external PhD examiner at more than 25 universities."
+      },
+      {
+        "sectionTitle": "Conference Presentations and Keynotes",
+        "content": "Delivered more than 200 conference presentations and invited lectures from 1982 to 2024."
+      },
+      {
+        "sectionTitle": "Media and Public Engagement",
+        "content": "Consultant and on-screen expert for the BBC's The Art of Italy (2023), featured in Netflix's Caravaggio: Into the Shadows (2021), and a regular contributor to RAI cultural programs since 2000. Gave interviews to major newspapers and magazines and public lectures at major museums. A 2019 TEDx talk on Caravaggio and modern visual culture received 1.2 million views."
+      },
+      {
+        "sectionTitle": "Languages",
+        "content": "Native Italian, fluent English and French, and reading proficiency in German and Latin."
+      },
+      {
+        "sectionTitle": "Professional Societies",
+        "content": "Fellow of the American Academy in Rome and corresponding member of the British Academy. Member of the Accademia Nazionale dei Lincei, American Academy of Arts and Sciences, Renaissance Society of America, College Art Association, Association of Art Historians (UK), and Comité International d’Histoire de l’Art."
+      }
+    ],
+    "completed_calls": 8,
+    "max_input_units": 8786,
+    "usage": {
+      "input_tokens": 183335,
+      "cached_input_tokens": 154624,
+      "output_tokens": 1523
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "sectionTitle": "Research Areas",
+        "content": "Italian Renaissance and Baroque painting (15th–17th centuries), Caravaggio and Caravaggism, patronage and collecting, cultural exchange between Italy and Northern Europe, gender and art in early modern Italy, conservation and technical art history, reception history and historiography, and sacred and profane imagery in Counter-Reformation Rome."
+      },
+      {
+        "sectionTitle": "Teaching",
+        "content": "Undergraduate and graduate teaching at Sapienza University of Rome (1998–2020), including PhD dissertation seminars and a Museum Studies Practicum. Also taught at the University of Bologna (1991–1998) and held earlier teaching appointments."
+      },
+      {
+        "sectionTitle": "Graduate Supervision",
+        "content": "Supervised 34 doctoral students to completion and over 120 MA/Laurea Magistrale thesis projects (1986–2020). The document lists three current PhD students. One selected doctoral completion is Dr. James Foster (2010–2016), whose dissertation was “Caravaggio's Technique and Materials” and who is listed as a Conservation Scientist at the Getty Conservation Institute."
+      },
+      {
+        "sectionTitle": "Curatorial Work",
+        "content": "Lead Curator of Caravaggio and His Legacy at Galleria Borghese, the Louvre, and the Metropolitan Museum of Art (2020–2022, over 850,000 visitors). Co-Curator of The Age of Caravaggio at the Metropolitan Museum of Art (2018). Scientific Director of the Artemisia Gentileschi Retrospective at multiple venues (2015–2016). Curatorial Advisor for the Uffizi Gallery permanent collection reinstallation (2010–2012). Guest curator for numerous exhibitions at major museums worldwide from 1985 onward, as reported in the document."
+      },
+      {
+        "sectionTitle": "Service to Profession",
+        "content": "Editor-in-Chief of Arte Lombarda (2010–2018). Served on the editorial boards of Art Bulletin (2005–2015), Renaissance Studies (2000–2012), and Journal of the History of Collections (1998–2010). Listed as Advisory Editor of Burlington Magazine from 2012 and on the Editorial Advisory Board of Artibus et Historiae from 1995. President of the International Association of Art Historians (CIHA) (2012–2016), Vice President of the Comité International d'Histoire de l'Art (2008–2012), board member of the College Art Association (2004–2010), and President of the Renaissance Society of America (2002–2004). Chaired the Prix Balzan Selection Committee for Art History (2018–2020), served on the Getty Foundation Council (2014–2020) and Kress Foundation Board of Trustees (2010–2018), and participated in international PhD examination committees and grant review panels for NEH, ACLS, the Mellon Foundation, and the Kress Foundation."
+      },
+      {
+        "sectionTitle": "Peer Review & Manuscript Evaluation",
+        "content": "Completed over 400 manuscript reviews for major journals and publishers, including Yale, Princeton, Cambridge, Chicago, and Oxford University Presses. Served as an external PhD thesis examiner at more than 25 universities internationally."
+      },
+      {
+        "sectionTitle": "Conference Presentations & Keynotes",
+        "content": "Delivered over 200 conference presentations and invited lectures worldwide (1982–2024). Listed keynotes include the Renaissance Society of America Annual Meeting (2023), College Art Association Annual Conference (2022, 2015, 2008), European Association of Art Historians Congress (2021), International Congress of the History of Art (2016, 2008, 2000), Getty Research Institute Symposium (2019), Clark Art Institute Lecture Series (2018), and National Gallery of Art A. W. Mellon Lectures in Washington (2014)."
+      },
+      {
+        "sectionTitle": "Media Appearances & Public Engagement",
+        "content": "Consultant and on-screen expert for BBC's The Art of Italy (2023), featured in Netflix's Caravaggio: Into the Shadows (2021), and listed as a regular contributor to RAI cultural programs from 2000. Gave interviews to The New York Times, The Guardian, Financial Times, Il Corriere della Sera, and La Repubblica. Public lectures at major museums drew thousands, and a 2019 TEDx talk on Caravaggio and modern visual culture drew 1.2 million views."
+      },
+      {
+        "sectionTitle": "Languages",
+        "content": "Italian (native), English and French (fluent), and German and Latin (reading proficiency)."
+      },
+      {
+        "sectionTitle": "Professional Societies",
+        "content": "Fellow of the American Academy in Rome and Corresponding Member of the British Academy. Member of the Accademia Nazionale dei Lincei, American Academy of Arts and Sciences, Renaissance Society of America, College Art Association, Association of Art Historians (UK), and Comité International d'Histoire de l'Art."
+      }
+    ],
+    "completed_calls": 3,
+    "max_input_units": 9998,
+    "usage": {
+      "input_tokens": 70304,
+      "cached_input_tokens": 57984,
+      "output_tokens": 2283
+    }
+  }
+}

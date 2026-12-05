@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "486e9661599a1518e518a5cc3abe29f941be2bab46f8636d9992ae2dc68c2866",
+  "seconds": 8.81,
+  "usage": {
+    "input_tokens": 24043,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 313,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson’s fiscal year runs April 1–March 31 (PDF pp. 9, 36). FY2025 Q2 and FY2025 H1 are the three and six months ended September 30, 2024, compared with the same periods in 2023. All entries use metric_type actual, comparison_type Yoy, unit %, and scale 1. Consolidated (segment_type company, segment_name NA) reported 21% for Q2 and 14% for H1 (PDF pp. 37, 40). Revenue in USD millions was 93,651 vs. 77,215 for Q2 and 172,934 vs. 151,698 for H1 (PDF pp. 3, 34, 40), implying 21.29% and 14.00%, consistent with the reported rounded rates. Use the reported consolidated values. Calculated business_segment growth from PDF p. 34 (Q2 / H1) was U.S. Pharmaceutical 22.88% / 14.98%, Prescription Technology Solutions (RxTS) 10.96% / 5.12%, Medical-Surgical Solutions 4.02% / 2.55%, and International 6.73% / 6.58%. International is a reportable business segment. Corporate is a reconciling line with a dash for both prior-year periods, so growth is unavailable. The supplied evidence gives no revenue growth guidance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,71 @@
+{
+  "case": "161-credit_agreement-terms-governing_law",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.governing_law",
+  "gold_present": true,
+  "gold": "Texas",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Texas",
+      "extracted_value": "State of Texas",
+      "reasoning": "Both strings identify the same governing-law jurisdiction. “State of” is a formal prefix that does not change the meaning.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0160ad998b162ff42eecbab1a525d9c4e744e54a40b5f36359c4ca385a2e60bc"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Texas",
+      "extracted_value": "State of Texas",
+      "reasoning": "Both strings identify the same governing-law jurisdiction. “State of” is a formal prefix that does not change the meaning.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0160ad998b162ff42eecbab1a525d9c4e744e54a40b5f36359c4ca385a2e60bc"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Texas",
+      "extracted_value": "State of Texas",
+      "reasoning": "Both strings identify the same governing-law jurisdiction. “State of” is a formal prefix that does not change the meaning.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0160ad998b162ff42eecbab1a525d9c4e744e54a40b5f36359c4ca385a2e60bc"
+      ]
+    }
+  }
+}

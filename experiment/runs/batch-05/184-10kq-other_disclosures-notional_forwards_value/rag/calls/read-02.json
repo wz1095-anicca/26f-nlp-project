@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2450e2a0e7cfcd317455ab14967d07d365ae181bd2e4f6ba64431643ce7a6d91",
+  "seconds": 10.9,
+  "usage": {
+    "input_tokens": 23923,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "30",
+    "notes": "PDF p. 29 gives combined foreign currency derivative notionals of USD 7,411 million and USD 7,434 million, covering forwards and options. Check the rest of p. 30 for a forwards-only disclosure."
+  },
+  "tool_actions": []
+}

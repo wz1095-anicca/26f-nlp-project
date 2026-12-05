@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a71f690d9bd0d99743ad7c67a38be82a61342ae41645e6447b6d32c6fc75d9ba",
+  "seconds": 6.11,
+  "usage": {
+    "input_tokens": 21977,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 193,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 9 contains two complete citations and one truncated citation.\n1. Truncated at the start of the fragment. The visible title begins “earning internal representations by error propagation.” In Parallel distributed processing: Explorations in the microstructure of cognition, volume I, pages 318–362. Bradford Books, Cambridge, MA. Authors and year are not visible.\n2. Tishby, N., Levin, E., and Solla, S. A. (1989). Consistent Inference of Probabilities in Layered Networks: Predictions and Generalization. In Proceedings of the International Joint Conference on Neural Networks, Washington DC.\n3. Wang, C. H. and Srihari, S. N. (1988). A Framework for Object Recognition in a Visually Complex Environment and its Application to Locating Address Blocks on Mail Pieces. International Journal of Computer Vision, 2:125."
+  },
+  "tool_actions": []
+}

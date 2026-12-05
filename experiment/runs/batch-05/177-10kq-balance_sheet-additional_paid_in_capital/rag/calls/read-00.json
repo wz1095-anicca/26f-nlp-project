@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "47d39e08ad22dcdfba54e1d354131059f9c91e177b064160370d4707f7fd153d",
+  "seconds": 10.36,
+  "usage": {
+    "input_tokens": 20967,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 20,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "additional paid-in capital",
+    "notes": ""
+  },
+  "tool_actions": []
+}

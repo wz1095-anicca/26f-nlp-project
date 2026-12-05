@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fd7ff2c3d6daf462f2a66fdfa8fb746b18b42824ced3e8e1c02023fe7103423b",
+  "seconds": 11.53,
+  "usage": {
+    "input_tokens": 22343,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 52,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "3",
+    "notes": "PDF p. 36 reports $4.0 billion in senior unsecured notes across several maturities. Need the consolidated balance sheet carrying amounts and column dates for long-term debt."
+  },
+  "tool_actions": []
+}

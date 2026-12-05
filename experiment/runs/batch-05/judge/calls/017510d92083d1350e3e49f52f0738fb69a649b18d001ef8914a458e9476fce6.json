@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "017510d92083d1350e3e49f52f0738fb69a649b18d001ef8914a458e9476fce6",
+  "seconds": 14.0,
+  "usage": {
+    "input_tokens": 23404,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predicted records match their gold counterparts field for field. FY2025 Q2 reports -3017 million USD and FY2024 reports -1971 million USD. The period, metric type, segment type, segment name, unit, scale, and value match exactly for each record.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

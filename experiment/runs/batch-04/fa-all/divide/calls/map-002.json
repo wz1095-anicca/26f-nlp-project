@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a7c28bcfd3279d03b69f8a1af9373890dab0696c65fb4350054ac92f120bdfa3",
+  "seconds": 6.1,
+  "usage": {
+    "input_tokens": 24604,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 180,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6, Figure 1: Pingpong scheduling for two warpgroups overlaps one warpgroup’s softmax with the other’s GEMMs. The same color denotes the same iteration. PDF page 6, Figure 2: Two-stage WGMMA–softmax pipelining. PDF page 8, Figure 3: FP32 accumulator register WGMMA layout for rows 0 and 8, threads 0–3, and entries 0–7. PDF page 8, Figure 4: FP8 operand A register WGMMA layout for rows 0 and 8, threads 0–3, and entries 0–7. This fragment contains no numbered appendix figures. Page 7 refers to Appendix B.3 for the three-stage algorithm and its evaluation but supplies no figure number or caption for it."
+  },
+  "tool_actions": []
+}

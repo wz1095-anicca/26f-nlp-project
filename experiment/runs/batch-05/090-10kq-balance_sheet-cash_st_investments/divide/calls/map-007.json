@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bf4c54dc5aa18bc95425e9c85de81418bf8788600830b49582f5d1014fcb57dd",
+  "seconds": 4.21,
+  "usage": {
+    "input_tokens": 24057,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 19–21 do not report McKesson’s cash, cash equivalents and short-term investments balance. Page 19 mentions cash on hand used to redeem notes but does not quantify the cash balance. Page 20 describes U.S. government obligations irrevocably deposited with a trustee to discharge debt and does not report a company-held short-term investment balance. Page 21 discusses credit facilities and commercial paper. No metric entry can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

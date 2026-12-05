@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f07d8dfafae101d4ebcb67d13ec5c2808396ff584815406c7810da158c019a91",
+  "seconds": 12.24,
+  "usage": {
+    "input_tokens": 21176,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 109,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The predicted phone number \"123456789\" exactly matches the sole gold item. Both arrays contain one item, so there are no missed gold items or spurious predictions.",
+    "matched_items": [
+      "123456789"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30115683e777830cbabd4bf606f01ca150ed264bd5cbf8c3f398a716c9a782fb",
+  "seconds": 3.43,
+  "usage": {
+    "input_tokens": 24187,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "lawful money of the United States",
+    "notes": "PDF pp. 23–24 denominate the Total Commitment and reductions in dollars. The search for “United States dollars” yielded no explicit denomination in the displayed passages. Check payment provisions and loan notes for equivalent wording."
+  },
+  "tool_actions": []
+}

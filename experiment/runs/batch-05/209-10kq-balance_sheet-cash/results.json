@@ -1,0 +1,102 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2509,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4583,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2524,
+        "metric_type": "actual"
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 197474,
+    "usage": {
+      "input_tokens": 66921,
+      "cached_input_tokens": 19328,
+      "output_tokens": 223,
+      "reasoning_output_tokens": 18
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2509,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4583,
+        "metric_type": "actual"
+      }
+    ],
+    "completed_calls": 5,
+    "max_input_units": 9978,
+    "usage": {
+      "input_tokens": 117389,
+      "cached_input_tokens": 91008,
+      "output_tokens": 423
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2509
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4583
+      }
+    ],
+    "completed_calls": 33,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 786058,
+      "cached_input_tokens": 632448,
+      "output_tokens": 2907
+    }
+  }
+}

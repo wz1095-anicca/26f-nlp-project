@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2e406102494ad9536b3c76a5aaaf5c5ddcaefa50cd04518a2b420207516fc715",
+  "seconds": 11.62,
+  "usage": {
+    "input_tokens": 23623,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "swap swaps interest rate swap treasury lock notional derivative contracts",
+    "notes": "PDF p. 18 reports $1.0 billion aggregate notional for terminated interest-rate hedge derivatives without identifying their contract type. PDF p. 37 mentions credit default swaps only as investments the portfolio does not hold. Check for explicit identification or a separately reported swap total."
+  },
+  "tool_actions": []
+}

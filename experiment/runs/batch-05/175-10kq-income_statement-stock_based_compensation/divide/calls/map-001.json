@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a02c16a4c0c208263053fc9d7b5aa31a91409fe36abb3a54025dbf395c037cac",
+  "seconds": 6.4,
+  "usage": {
+    "input_tokens": 24583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 214,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. consolidated actuals in USD millions (scale 1000000, segment_type company, segment_name NA). PDF p. 6 explicitly reports “Share-based compensation expense” as a noncash operating cash flow adjustment: FY2025 H1 = 1,748 (six months ended January 25, 2025) and FY2024 H1 = 1,463 (six months ended January 27, 2024). PDF p. 5 identifies the three-month periods ending on those dates as the respective fiscal second quarters. PDF p. 7 reports FY2025 Q2 “Share-based compensation” of 921 in the statement of equity. Treat 921 as a candidate pending confirmation from an expense disclosure, since the equity entry may differ from expense. The FY2025 H1 equity row is cut off before its amount. The visible income statement on p. 4 has no separate stock-based compensation line. No FY2024 Q2 amount is visible."
+  },
+  "tool_actions": []
+}

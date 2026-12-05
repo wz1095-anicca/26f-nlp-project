@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8d1eca0bb1c85f362255a739b74ad0d64886a4d13f3f8bfd5441cd27ab43df0a",
+  "seconds": 8.85,
+  "usage": {
+    "input_tokens": 24208,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is likely. The title on PDF pp. 14–18 identifies Boeing’s $2.5 billion 364-day credit agreement, and the Eurodollar Rate definition on PDF pp. 17–18 explicitly references U.S. dollar deposits for pricing Eurodollar Rate Committed Advances. The Commitment definition on PDF p. 14 refers to Schedule I or the Agent’s Register for lender amounts and specifies no currency. Neither source of lender amounts is included in the fragment."
+  },
+  "tool_actions": []
+}

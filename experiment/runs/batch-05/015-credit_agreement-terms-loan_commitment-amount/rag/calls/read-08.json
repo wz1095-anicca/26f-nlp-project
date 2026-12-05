@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fef938409648482797da638d75ed733d025074dd6b5e3313c7825b037f961e68",
+  "seconds": 11.85,
+  "usage": {
+    "input_tokens": 24413,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 79,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"SCHEDULE I\" \"COMMITMENTS\" \"TOTAL\"",
+    "notes": "PDF pp. 9, 12 and 27 tie the facility cap to the sum of original Schedule I commitments. PDF p. 51 gives a $10 million reduction increment, not the facility cap. Locate the schedule total or individual bank amounts."
+  },
+  "tool_actions": []
+}

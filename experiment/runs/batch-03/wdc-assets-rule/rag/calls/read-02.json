@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "31c6a9a8238a14141fdedc8454f4f1e65e3b7eef629d7b777da276c8f3c6530b",
+  "seconds": 4.4,
+  "usage": {
+    "input_tokens": 21605,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "fiscal 2025 second quarter December 27 2024 fiscal year ended June 28 2024 U.S. dollars reporting currency",
+    "notes": "PDF page 6 reports consolidated total assets of $25,456 million at December 27, 2024 and $24,188 million at June 28, 2024. Verify fiscal period labels and currency denomination."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c5549e2d58af411be47288bd8b490a8b8bed5532ef7e776c010ec09858e4cc64",
+  "seconds": 4.92,
+  "usage": {
+    "input_tokens": 24035,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 50–51 do not report a balance-sheet amount for short-term marketable securities. PDF p. 50 (printed p. 49) reports $92 million in proceeds from the sale of equity securities during the six months ended September 30, 2024 (FY2025 H1). This is an investing cash flow. The disclosure refers to Financial Note 9, “Fair Value Measurements,” which is outside the fragment. PDF p. 51 describes U.S. government obligations deposited with a trustee to service debt and gives no short-term investment balance."
+  },
+  "tool_actions": []
+}

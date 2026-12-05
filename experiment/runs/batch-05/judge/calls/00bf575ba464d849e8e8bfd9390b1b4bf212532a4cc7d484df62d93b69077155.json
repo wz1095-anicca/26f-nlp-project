@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "00bf575ba464d849e8e8bfd9390b1b4bf212532a4cc7d484df62d93b69077155",
+  "seconds": 14.84,
+  "usage": {
+    "input_tokens": 23662,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 228,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All six other fields match for each corresponding period. In every pair, the predicted value has the same magnitude as the gold value and the opposite sign. The schema specifies no tolerance or sign normalization, so the value field fails for all four pairs.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2, value 90403",
+      "FY2025 H1, value 166534",
+      "FY2024 Q2, value 74146",
+      "FY2024 H1, value 145607"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2, value -90403",
+      "FY2025 H1, value -166534",
+      "FY2024 Q2, value -74146",
+      "FY2024 H1, value -145607"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

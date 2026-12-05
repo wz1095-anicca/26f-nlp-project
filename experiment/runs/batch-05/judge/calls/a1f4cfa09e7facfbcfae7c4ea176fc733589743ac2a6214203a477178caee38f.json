@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a1f4cfa09e7facfbcfae7c4ea176fc733589743ac2a6214203a477178caee38f",
+  "seconds": 6.89,
+  "usage": {
+    "input_tokens": 23653,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 227,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four periods appear in the predictions, and every field other than value agrees within each period. Each predicted value has the correct magnitude and the opposite sign. No tolerance or sign normalization is configured, so all four pairs fail the value check.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2, USD 95 million",
+      "FY2025 H1, USD 194 million",
+      "FY2024 Q2, USD 108 million",
+      "FY2024 H1, USD 206 million"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2, USD -95 million",
+      "FY2025 H1, USD -194 million",
+      "FY2024 Q2, USD -108 million",
+      "FY2024 H1, USD -206 million"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

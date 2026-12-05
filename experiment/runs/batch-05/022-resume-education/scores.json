@@ -1,0 +1,330 @@
+{
+  "case": "022-resume-education",
+  "judge": "gpt-6.2-sol",
+  "field": "education",
+  "gold_present": true,
+  "gold": [
+    {
+      "institution": "Clearwater Medical Institute",
+      "qualificationTitle": "Fellowship – Interventional Cardiology",
+      "startDate": "2011-06-30T22:00:00.000Z",
+      "endDate": "2014-05-31T22:00:00.000Z"
+    },
+    {
+      "institution": "Pinewood General Hospital",
+      "qualificationTitle": "Residency – Internal Medicine",
+      "startDate": "2008-06-30T22:00:00.000Z",
+      "endDate": "2011-05-31T22:00:00.000Z",
+      "description": "Chief Resident (2010-2011)"
+    },
+    {
+      "institution": "Bayshore Medical College",
+      "qualificationTitle": "Doctor of Medicine (MD)  ",
+      "startDate": "2004-07-31T22:00:00.000Z",
+      "endDate": "2008-04-30T22:00:00.000Z",
+      "description": "Honor Society for Medical Excellence"
+    },
+    {
+      "institution": "Springdale University",
+      "qualificationTitle": "BS – Biology ",
+      "startDate": "2000-08-31T22:00:00.000Z",
+      "endDate": "2004-04-30T22:00:00.000Z",
+      "description": "Summa Cum Laude (GPA: 3.98/4.0)"
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "institution": "Clearwater Medical Institute",
+          "qualificationTitle": "Fellowship – Interventional Cardiology",
+          "startDate": "2011-06-30T22:00:00.000Z",
+          "endDate": "2014-05-31T22:00:00.000Z"
+        },
+        {
+          "institution": "Pinewood General Hospital",
+          "qualificationTitle": "Residency – Internal Medicine",
+          "startDate": "2008-06-30T22:00:00.000Z",
+          "endDate": "2011-05-31T22:00:00.000Z",
+          "description": "Chief Resident (2010-2011)"
+        },
+        {
+          "institution": "Bayshore Medical College",
+          "qualificationTitle": "Doctor of Medicine (MD)  ",
+          "startDate": "2004-07-31T22:00:00.000Z",
+          "endDate": "2008-04-30T22:00:00.000Z",
+          "description": "Honor Society for Medical Excellence"
+        },
+        {
+          "institution": "Springdale University",
+          "qualificationTitle": "BS – Biology ",
+          "startDate": "2000-08-31T22:00:00.000Z",
+          "endDate": "2004-04-30T22:00:00.000Z",
+          "description": "Summa Cum Laude (GPA: 3.98/4.0)"
+        }
+      ],
+      "extracted_value": [
+        {
+          "institution": "Clearwater Medical Institute",
+          "qualificationTitle": "Fellowship - Interventional Cardiology",
+          "startDate": "July 2011",
+          "endDate": "June 2014"
+        },
+        {
+          "institution": "Pinewood General Hospital",
+          "qualificationTitle": "Residency - Internal Medicine",
+          "startDate": "July 2008",
+          "endDate": "June 2011",
+          "description": "Chief Resident (2010-2011)"
+        },
+        {
+          "institution": "Bayshore Medical College",
+          "qualificationTitle": "Doctor of Medicine (MD)",
+          "startDate": "August 2004",
+          "endDate": "May 2008",
+          "description": "Honor Society for Medical Excellence"
+        },
+        {
+          "institution": "Springdale University",
+          "qualificationTitle": "BS - Biology",
+          "startDate": "September 2000",
+          "endDate": "May 2004",
+          "description": "Summa Cum Laude (GPA: 3.98/4.0)"
+        }
+      ],
+      "reasoning": "All four institution names match, and all three descriptions present in the gold array are reproduced exactly. The qualification titles convey the same credentials, with differences in dash characters...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Clearwater Medical Institute — Fellowship in Interventional Cardiology",
+          "Pinewood General Hospital — Residency in Internal Medicine",
+          "Bayshore Medical College — Doctor of Medicine (MD)",
+          "Springdale University — BS in Biology"
+        ],
+        "spurious_pred_items": [
+          "Clearwater Medical Institute — July 2011 to June 2014",
+          "Pinewood General Hospital — July 2008 to June 2011",
+          "Bayshore Medical College — August 2004 to May 2008",
+          "Springdale University — September 2000 to May 2004"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "30eca3c6367379589037b11c8d9ce895f79f20840faa961d9b61c9e182df0d9d"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "institution": "Clearwater Medical Institute",
+          "qualificationTitle": "Fellowship – Interventional Cardiology",
+          "startDate": "2011-06-30T22:00:00.000Z",
+          "endDate": "2014-05-31T22:00:00.000Z"
+        },
+        {
+          "institution": "Pinewood General Hospital",
+          "qualificationTitle": "Residency – Internal Medicine",
+          "startDate": "2008-06-30T22:00:00.000Z",
+          "endDate": "2011-05-31T22:00:00.000Z",
+          "description": "Chief Resident (2010-2011)"
+        },
+        {
+          "institution": "Bayshore Medical College",
+          "qualificationTitle": "Doctor of Medicine (MD)  ",
+          "startDate": "2004-07-31T22:00:00.000Z",
+          "endDate": "2008-04-30T22:00:00.000Z",
+          "description": "Honor Society for Medical Excellence"
+        },
+        {
+          "institution": "Springdale University",
+          "qualificationTitle": "BS – Biology ",
+          "startDate": "2000-08-31T22:00:00.000Z",
+          "endDate": "2004-04-30T22:00:00.000Z",
+          "description": "Summa Cum Laude (GPA: 3.98/4.0)"
+        }
+      ],
+      "extracted_value": [
+        {
+          "institution": "Clearwater Medical Institute",
+          "qualificationTitle": "Fellowship in Interventional Cardiology",
+          "startDate": "July 2011",
+          "endDate": "June 2014"
+        },
+        {
+          "institution": "Pinewood General Hospital",
+          "qualificationTitle": "Residency in Internal Medicine",
+          "startDate": "July 2008",
+          "endDate": "June 2011",
+          "description": "Chief Resident (2010–2011)"
+        },
+        {
+          "institution": "Bayshore Medical College",
+          "qualificationTitle": "Doctor of Medicine (MD)",
+          "startDate": "August 2004",
+          "endDate": "May 2008",
+          "description": "Honor Society for Medical Excellence"
+        },
+        {
+          "institution": "Springdale University",
+          "qualificationTitle": "BS in Biology",
+          "startDate": "September 2000",
+          "endDate": "May 2004",
+          "description": "Summa Cum Laude (GPA: 3.98/4.0)"
+        }
+      ],
+      "reasoning": "All four institution names match, but every predicted startDate and endDate gives only a month and year, and each differs from the month shown in the corresponding gold UTC timestamp. The schema speci...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Clearwater Medical Institute",
+          "Pinewood General Hospital",
+          "Bayshore Medical College",
+          "Springdale University"
+        ],
+        "spurious_pred_items": [
+          "Clearwater Medical Institute",
+          "Pinewood General Hospital",
+          "Bayshore Medical College",
+          "Springdale University"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "5500f1443b7d2daaada1f41da8293e1e474685d80f57d5369f9f2136aead941d"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "institution": "Clearwater Medical Institute",
+          "qualificationTitle": "Fellowship – Interventional Cardiology",
+          "startDate": "2011-06-30T22:00:00.000Z",
+          "endDate": "2014-05-31T22:00:00.000Z"
+        },
+        {
+          "institution": "Pinewood General Hospital",
+          "qualificationTitle": "Residency – Internal Medicine",
+          "startDate": "2008-06-30T22:00:00.000Z",
+          "endDate": "2011-05-31T22:00:00.000Z",
+          "description": "Chief Resident (2010-2011)"
+        },
+        {
+          "institution": "Bayshore Medical College",
+          "qualificationTitle": "Doctor of Medicine (MD)  ",
+          "startDate": "2004-07-31T22:00:00.000Z",
+          "endDate": "2008-04-30T22:00:00.000Z",
+          "description": "Honor Society for Medical Excellence"
+        },
+        {
+          "institution": "Springdale University",
+          "qualificationTitle": "BS – Biology ",
+          "startDate": "2000-08-31T22:00:00.000Z",
+          "endDate": "2004-04-30T22:00:00.000Z",
+          "description": "Summa Cum Laude (GPA: 3.98/4.0)"
+        }
+      ],
+      "extracted_value": [
+        {
+          "institution": "Clearwater Medical Institute",
+          "qualificationTitle": "Fellowship in Interventional Cardiology",
+          "startDate": "2011-07",
+          "endDate": "2014-06"
+        },
+        {
+          "institution": "Pinewood General Hospital",
+          "qualificationTitle": "Residency in Internal Medicine",
+          "startDate": "2008-07",
+          "endDate": "2011-06",
+          "description": "Chief Resident (2010–2011)."
+        },
+        {
+          "institution": "Bayshore Medical College",
+          "qualificationTitle": "Doctor of Medicine (MD)",
+          "startDate": "2004-08",
+          "endDate": "2008-05",
+          "description": "Honor Society for Medical Excellence."
+        },
+        {
+          "institution": "Springdale University",
+          "qualificationTitle": "BS in Biology",
+          "startDate": "2000-09",
+          "endDate": "2004-05",
+          "description": "Summa Cum Laude, GPA 3.98/4.0."
+        }
+      ],
+      "reasoning": "All four predictions name the correct institutions and preserve the meaning of the qualifications and any descriptions. Every predicted start and end date, however, gives only a year and month and fal...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 4,
+        "spurious_pred": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Clearwater Medical Institute",
+          "Pinewood General Hospital",
+          "Bayshore Medical College",
+          "Springdale University"
+        ],
+        "spurious_pred_items": [
+          "Clearwater Medical Institute",
+          "Pinewood General Hospital",
+          "Bayshore Medical College",
+          "Springdale University"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a65d024438658f3c546bb907b6221a96f09c6d9eb3bc5c49b81a5c1b5bd1d471"
+      ]
+    }
+  }
+}

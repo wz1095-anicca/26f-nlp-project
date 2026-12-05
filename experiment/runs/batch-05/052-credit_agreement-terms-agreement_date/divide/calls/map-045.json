@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f1e704778c5195ae94c61cceab46321e18b8f1566606fac066f68447a752f0fc",
+  "seconds": 11.58,
+  "usage": {
+    "input_tokens": 23845,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 123–125 do not state when the Bakersfield Refinery Senior Credit Agreement became binding. PDF p. 123 references conditions precedent in Sections 4.03(b) and 4.03(g) but gives no date. The timestamp '03/11/2025, 17:52' appears in the PDF footer on pp. 123–124 and is not identified as the agreement date."
+  },
+  "tool_actions": []
+}

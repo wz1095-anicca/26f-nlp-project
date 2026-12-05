@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a0e1e09e64898fa3010067c4941610c981fd0aeb4c431db37d5e790ab12b4dea",
+  "seconds": 14.06,
+  "usage": {
+    "input_tokens": 24746,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 209,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Reported consolidated operating margins, from the Operating income (loss) row as a percentage of net revenue. PDF p. 41: FY2025 Q2 (three months ended Dec. 27, 2024) 19.9%; FY2024 Q2 (three months ended Dec. 29, 2023) -6.9%. PDF p. 42: FY2025 H1 (six months ended Dec. 27, 2024) 19.0%; FY2024 H1 (six months ended Dec. 29, 2023) -13.9%. Fiscal-year labels are inferred from the December period-end dates and the Second Quarter and First Half heading. All four entries use metric_type actual, segment_type company, segment_name NA, unit %, and scale 1. PDF p. 43 reports HDD and Flash gross margins and disaggregated revenue only. No segment operating margins or operating-margin guidance appear in the fragment."
+  },
+  "tool_actions": []
+}

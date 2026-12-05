@@ -1,0 +1,1462 @@
+{
+  "field": "age_groups",
+  "gold": [
+    {
+      "age_group": "90-94",
+      "results": [
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Chen-I LIN",
+            "country": "TPE",
+            "year_birth": 1933,
+            "team": "Chinese Taipei Master Swim"
+          },
+          "time": "DNS"
+        }
+      ]
+    },
+    {
+      "age_group": "85-89",
+      "results": [
+        {
+          "rank": 1,
+          "athlete_details": {
+            "athlete": "David CUMMING",
+            "country": "GBR",
+            "year_birth": 1938,
+            "team": "Eastbourne SC"
+          },
+          "time": "45.52"
+        },
+        {
+          "rank": 2,
+          "athlete_details": {
+            "athlete": "Tony GOODWIN",
+            "country": "AUS",
+            "year_birth": 1937,
+            "team": "Manly Masters Swimming Club"
+          },
+          "time": "47.49"
+        },
+        {
+          "rank": 3,
+          "athlete_details": {
+            "athlete": "Masakazu MITSUHASHI",
+            "country": "JPN",
+            "year_birth": 1938,
+            "team": "CFC SOGA"
+          },
+          "time": "1:09.63"
+        },
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Hiroshi MATSUMOTO",
+            "country": "JPN",
+            "year_birth": 1936,
+            "team": "TEAM FURINKAZAN"
+          },
+          "time": "DNS"
+        }
+      ]
+    },
+    {
+      "age_group": "80-84",
+      "results": [
+        {
+          "rank": 1,
+          "athlete_details": {
+            "athlete": "Yasutaka KOIKE",
+            "country": "JPN",
+            "year_birth": 1943,
+            "team": "NARITASUIEIAIKO"
+          },
+          "time": "37.31"
+        },
+        {
+          "rank": 2,
+          "athlete_details": {
+            "athlete": "Akira TAKAKURA",
+            "country": "JPN",
+            "year_birth": 1941,
+            "team": "KONAMI TENJIN"
+          },
+          "time": "38.14"
+        },
+        {
+          "rank": 3,
+          "athlete_details": {
+            "athlete": "Takahiro TOKUDA",
+            "country": "JPN",
+            "year_birth": 1941,
+            "team": "MURASAKI SPORTS"
+          },
+          "time": "40.94"
+        },
+        {
+          "rank": 4,
+          "athlete_details": {
+            "athlete": "Koutarou YUGAWA",
+            "country": "JPN",
+            "year_birth": 1941,
+            "team": "NAGASAKISC"
+          },
+          "time": "41.83"
+        },
+        {
+          "rank": 5,
+          "athlete_details": {
+            "athlete": "Kazuhiko EBARA",
+            "country": "JPN",
+            "year_birth": 1941,
+            "team": "BIG S AMI"
+          },
+          "time": "41.97"
+        },
+        {
+          "rank": 6,
+          "athlete_details": {
+            "athlete": "Kenji HIROSE",
+            "country": "JPN",
+            "year_birth": 1940,
+            "team": "TEAM SHIMABARA"
+          },
+          "time": "49.7"
+        },
+        {
+          "rank": 7,
+          "athlete_details": {
+            "athlete": "Anan AEOCHAROEN",
+            "country": "THA",
+            "year_birth": 1942,
+            "team": "Prachaniwet Sport Center"
+          },
+          "time": "54.23"
+        },
+        {
+          "rank": 8,
+          "athlete_details": {
+            "athlete": "Hikaru KAGAMI",
+            "country": "JPN",
+            "year_birth": 1943,
+            "team": "ITOMAN KOGA"
+          },
+          "time": "59.02"
+        },
+        {
+          "rank": 9,
+          "athlete_details": {
+            "athlete": "Jamie CHALMERS",
+            "country": "CAN",
+            "year_birth": 1943,
+            "team": "Carleton University Masters"
+          },
+          "time": "1:19.02"
+        },
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Hiroshi ABE",
+            "country": "JPN",
+            "year_birth": 1942,
+            "team": "SAPPORO MST"
+          },
+          "time": "NT"
+        },
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Istvan PRIBOJ",
+            "country": "SRB",
+            "year_birth": 1942,
+            "team": "SC Spartak"
+          },
+          "time": "DSQ"
+        },
+        {
+          "rank": "NA",
+          "athlete_details": {
+            "athlete": "Yoni TADIR",
+            "country": "ISR",
+            "year_birth": 1943,
+            "team": "Aquatikim"
+          },
+          "time": "DNS"
+        }
+      ]
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.age_groups",
+      "normalized_path": "age_groups",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "David CUMMING",
+                "country": "GBR",
+                "year_birth": 1938,
+                "team": "Eastbourne SC"
+              },
+              "time": "45.52"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Tony GOODWIN",
+                "country": "AUS",
+                "year_birth": 1937,
+                "team": "Manly Masters Swimming Club"
+              },
+              "time": "47.49"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Masakazu MITSUHASHI",
+                "country": "JPN",
+                "year_birth": 1938,
+                "team": "CFC SOGA"
+              },
+              "time": "1:09.63"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Hiroshi MATSUMOTO",
+                "country": "JPN",
+                "year_birth": 1936,
+                "team": "TEAM FURINKAZAN"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "80-84",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Yasutaka KOIKE",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "NARITASUIEIAIKO"
+              },
+              "time": "37.31"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Akira TAKAKURA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "KONAMI TENJIN"
+              },
+              "time": "38.14"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Takahiro TOKUDA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "MURASAKI SPORTS"
+              },
+              "time": "40.94"
+            },
+            {
+              "rank": 4,
+              "athlete_details": {
+                "athlete": "Koutarou YUGAWA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "NAGASAKISC"
+              },
+              "time": "41.83"
+            },
+            {
+              "rank": 5,
+              "athlete_details": {
+                "athlete": "Kazuhiko EBARA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "BIG S AMI"
+              },
+              "time": "41.97"
+            },
+            {
+              "rank": 6,
+              "athlete_details": {
+                "athlete": "Kenji HIROSE",
+                "country": "JPN",
+                "year_birth": 1940,
+                "team": "TEAM SHIMABARA"
+              },
+              "time": "49.7"
+            },
+            {
+              "rank": 7,
+              "athlete_details": {
+                "athlete": "Anan AEOCHAROEN",
+                "country": "THA",
+                "year_birth": 1942,
+                "team": "Prachaniwet Sport Center"
+              },
+              "time": "54.23"
+            },
+            {
+              "rank": 8,
+              "athlete_details": {
+                "athlete": "Hikaru KAGAMI",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "ITOMAN KOGA"
+              },
+              "time": "59.02"
+            },
+            {
+              "rank": 9,
+              "athlete_details": {
+                "athlete": "Jamie CHALMERS",
+                "country": "CAN",
+                "year_birth": 1943,
+                "team": "Carleton University Masters"
+              },
+              "time": "1:19.02"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Hiroshi ABE",
+                "country": "JPN",
+                "year_birth": 1942,
+                "team": "SAPPORO MST"
+              },
+              "time": "NT"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Istvan PRIBOJ",
+                "country": "SRB",
+                "year_birth": 1942,
+                "team": "SC Spartak"
+              },
+              "time": "DSQ"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Yoni TADIR",
+                "country": "ISR",
+                "year_birth": 1943,
+                "team": "Aquatikim"
+              },
+              "time": "DNS"
+            }
+          ]
+        }
+      ],
+      "extracted_value": [
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "time": "45.52",
+              "records": [
+                "CR"
+              ],
+              "athlete_details": {
+                "athlete": "David CUMMING",
+                "country": "GBR",
+                "year_birth": 1938,
+                "team": "Eastbourne SC"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "47.49",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Tony GOODWIN",
+                "country": "AUS",
+                "year_birth": 1937,
+                "team": "Manly Masters Swimming Club"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "1:09.63",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Masakazu MITSUHASHI",
+                "country": "JPN",
+                "year_birth": 1938,
+                "team": "CFC SOGA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hiroshi MATSUMOTO",
+                "country": "JPN",
+                "year_birth": 1936,
+                "team": "TEAM FURINKAZAN"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "80-84",
+          "results": [
+            {
+              "rank": 1,
+              "time": "37.31",
+              "records": [
+                "CR"
+              ],
+              "athlete_details": {
+                "athlete": "Yasutaka KOIKE",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "NARITASUIEIAIKO"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "38.14",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Akira TAKAKURA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "KONAMI TENJIN"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "40.94",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Takahiro TOKUDA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "MURASAKI SPORTS"
+              }
+            },
+            {
+              "rank": 4,
+              "time": "41.83",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Koutarou YUGAWA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "NAGASAKISC"
+              }
+            },
+            {
+              "rank": 5,
+              "time": "41.97",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kazuhiko EBARA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "BIG S AMI"
+              }
+            },
+            {
+              "rank": 6,
+              "time": "49.70",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kenji HIROSE",
+                "country": "JPN",
+                "year_birth": 1940,
+                "team": "TEAM SHIMABARA"
+              }
+            },
+            {
+              "rank": 7,
+              "time": "54.23",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Anan AEOCHAROEN",
+                "country": "THA",
+                "year_birth": 1942,
+                "team": "Prachaniwet Sport Center"
+              }
+            },
+            {
+              "rank": 8,
+              "time": "59.02",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hikaru KAGAMI",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "ITOMAN KOGA"
+              }
+            },
+            {
+              "rank": 9,
+              "time": "1:19.02",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Jamie CHALMERS",
+                "country": "CAN",
+                "year_birth": 1943,
+                "team": "Carleton University Masters"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "NT",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hiroshi ABE",
+                "country": "JPN",
+                "year_birth": 1942,
+                "team": "SAPPORO MST"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DQ",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Istvan PRIBOJ",
+                "country": "SRB",
+                "year_birth": 1942,
+                "team": "SC Spartak"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Yoni TADIR",
+                "country": "ISR",
+                "year_birth": 1943,
+                "team": "Aquatikim"
+              }
+            }
+          ]
+        }
+      ],
+      "reasoning": "All three age-group labels align, and each group contains the expected athletes. With no field-level configuration, I used exact string comparison and treated extra fields as differences. Every predic...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 3,
+        "spurious_pred": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "90-94",
+          "85-89",
+          "80-84"
+        ],
+        "spurious_pred_items": [
+          "90-94",
+          "85-89",
+          "80-84"
+        ]
+      }
+    },
+    "rag": {
+      "path": "$.properties.age_groups",
+      "normalized_path": "age_groups",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "David CUMMING",
+                "country": "GBR",
+                "year_birth": 1938,
+                "team": "Eastbourne SC"
+              },
+              "time": "45.52"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Tony GOODWIN",
+                "country": "AUS",
+                "year_birth": 1937,
+                "team": "Manly Masters Swimming Club"
+              },
+              "time": "47.49"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Masakazu MITSUHASHI",
+                "country": "JPN",
+                "year_birth": 1938,
+                "team": "CFC SOGA"
+              },
+              "time": "1:09.63"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Hiroshi MATSUMOTO",
+                "country": "JPN",
+                "year_birth": 1936,
+                "team": "TEAM FURINKAZAN"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "80-84",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Yasutaka KOIKE",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "NARITASUIEIAIKO"
+              },
+              "time": "37.31"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Akira TAKAKURA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "KONAMI TENJIN"
+              },
+              "time": "38.14"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Takahiro TOKUDA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "MURASAKI SPORTS"
+              },
+              "time": "40.94"
+            },
+            {
+              "rank": 4,
+              "athlete_details": {
+                "athlete": "Koutarou YUGAWA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "NAGASAKISC"
+              },
+              "time": "41.83"
+            },
+            {
+              "rank": 5,
+              "athlete_details": {
+                "athlete": "Kazuhiko EBARA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "BIG S AMI"
+              },
+              "time": "41.97"
+            },
+            {
+              "rank": 6,
+              "athlete_details": {
+                "athlete": "Kenji HIROSE",
+                "country": "JPN",
+                "year_birth": 1940,
+                "team": "TEAM SHIMABARA"
+              },
+              "time": "49.7"
+            },
+            {
+              "rank": 7,
+              "athlete_details": {
+                "athlete": "Anan AEOCHAROEN",
+                "country": "THA",
+                "year_birth": 1942,
+                "team": "Prachaniwet Sport Center"
+              },
+              "time": "54.23"
+            },
+            {
+              "rank": 8,
+              "athlete_details": {
+                "athlete": "Hikaru KAGAMI",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "ITOMAN KOGA"
+              },
+              "time": "59.02"
+            },
+            {
+              "rank": 9,
+              "athlete_details": {
+                "athlete": "Jamie CHALMERS",
+                "country": "CAN",
+                "year_birth": 1943,
+                "team": "Carleton University Masters"
+              },
+              "time": "1:19.02"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Hiroshi ABE",
+                "country": "JPN",
+                "year_birth": 1942,
+                "team": "SAPPORO MST"
+              },
+              "time": "NT"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Istvan PRIBOJ",
+                "country": "SRB",
+                "year_birth": 1942,
+                "team": "SC Spartak"
+              },
+              "time": "DSQ"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Yoni TADIR",
+                "country": "ISR",
+                "year_birth": 1943,
+                "team": "Aquatikim"
+              },
+              "time": "DNS"
+            }
+          ]
+        }
+      ],
+      "extracted_value": [
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "time": "45.52",
+              "records": [
+                "CR"
+              ],
+              "athlete_details": {
+                "athlete": "David CUMMING",
+                "country": "GBR",
+                "year_birth": 1938,
+                "team": "Eastbourne SC"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "47.49",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Tony GOODWIN",
+                "country": "AUS",
+                "year_birth": 1937,
+                "team": "Manly Masters Swimming Club"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "1:09.63",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Masakazu MITSUHASHI",
+                "country": "JPN",
+                "year_birth": 1938,
+                "team": "CFC SOGA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hiroshi MATSUMOTO",
+                "country": "JPN",
+                "year_birth": 1936,
+                "team": "TEAM FURINKAZAN"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "80-84",
+          "results": [
+            {
+              "rank": 1,
+              "time": "37.31",
+              "records": [
+                "CR"
+              ],
+              "athlete_details": {
+                "athlete": "Yasutaka KOIKE",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "NARITASUIEIAIKO"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "38.14",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Akira TAKAKURA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "KONAMI TENJIN"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "40.94",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Takahiro TOKUDA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "MURASAKI SPORTS"
+              }
+            },
+            {
+              "rank": 4,
+              "time": "41.83",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Koutarou YUGAWA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "NAGASAKISC"
+              }
+            },
+            {
+              "rank": 5,
+              "time": "41.97",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kazuhiko EBARA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "BIG S AMI"
+              }
+            },
+            {
+              "rank": 6,
+              "time": "49.70",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kenji HIROSE",
+                "country": "JPN",
+                "year_birth": 1940,
+                "team": "TEAM SHIMABARA"
+              }
+            },
+            {
+              "rank": 7,
+              "time": "54.23",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Anan AEOCHAROEN",
+                "country": "THA",
+                "year_birth": 1942,
+                "team": "Prachaniwet Sport Center"
+              }
+            },
+            {
+              "rank": 8,
+              "time": "59.02",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hikaru KAGAMI",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "ITOMAN KOGA"
+              }
+            },
+            {
+              "rank": 9,
+              "time": "1:19.02",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Jamie CHALMERS",
+                "country": "CAN",
+                "year_birth": 1943,
+                "team": "Carleton University Masters"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "NT",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hiroshi ABE",
+                "country": "JPN",
+                "year_birth": 1942,
+                "team": "SAPPORO MST"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DQ",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Istvan PRIBOJ",
+                "country": "SRB",
+                "year_birth": 1942,
+                "team": "SC Spartak"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Yoni TADIR",
+                "country": "ISR",
+                "year_birth": 1943,
+                "team": "Aquatikim"
+              }
+            }
+          ]
+        }
+      ],
+      "reasoning": "All three age-group labels align, and each group contains the expected athletes. With no field-level configuration, I used exact string comparison and treated extra fields as differences. Every predic...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 3,
+        "spurious_pred": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "90-94",
+          "85-89",
+          "80-84"
+        ],
+        "spurious_pred_items": [
+          "90-94",
+          "85-89",
+          "80-84"
+        ]
+      }
+    },
+    "divide": {
+      "path": "$.properties.age_groups",
+      "normalized_path": "age_groups",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "David CUMMING",
+                "country": "GBR",
+                "year_birth": 1938,
+                "team": "Eastbourne SC"
+              },
+              "time": "45.52"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Tony GOODWIN",
+                "country": "AUS",
+                "year_birth": 1937,
+                "team": "Manly Masters Swimming Club"
+              },
+              "time": "47.49"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Masakazu MITSUHASHI",
+                "country": "JPN",
+                "year_birth": 1938,
+                "team": "CFC SOGA"
+              },
+              "time": "1:09.63"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Hiroshi MATSUMOTO",
+                "country": "JPN",
+                "year_birth": 1936,
+                "team": "TEAM FURINKAZAN"
+              },
+              "time": "DNS"
+            }
+          ]
+        },
+        {
+          "age_group": "80-84",
+          "results": [
+            {
+              "rank": 1,
+              "athlete_details": {
+                "athlete": "Yasutaka KOIKE",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "NARITASUIEIAIKO"
+              },
+              "time": "37.31"
+            },
+            {
+              "rank": 2,
+              "athlete_details": {
+                "athlete": "Akira TAKAKURA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "KONAMI TENJIN"
+              },
+              "time": "38.14"
+            },
+            {
+              "rank": 3,
+              "athlete_details": {
+                "athlete": "Takahiro TOKUDA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "MURASAKI SPORTS"
+              },
+              "time": "40.94"
+            },
+            {
+              "rank": 4,
+              "athlete_details": {
+                "athlete": "Koutarou YUGAWA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "NAGASAKISC"
+              },
+              "time": "41.83"
+            },
+            {
+              "rank": 5,
+              "athlete_details": {
+                "athlete": "Kazuhiko EBARA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "BIG S AMI"
+              },
+              "time": "41.97"
+            },
+            {
+              "rank": 6,
+              "athlete_details": {
+                "athlete": "Kenji HIROSE",
+                "country": "JPN",
+                "year_birth": 1940,
+                "team": "TEAM SHIMABARA"
+              },
+              "time": "49.7"
+            },
+            {
+              "rank": 7,
+              "athlete_details": {
+                "athlete": "Anan AEOCHAROEN",
+                "country": "THA",
+                "year_birth": 1942,
+                "team": "Prachaniwet Sport Center"
+              },
+              "time": "54.23"
+            },
+            {
+              "rank": 8,
+              "athlete_details": {
+                "athlete": "Hikaru KAGAMI",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "ITOMAN KOGA"
+              },
+              "time": "59.02"
+            },
+            {
+              "rank": 9,
+              "athlete_details": {
+                "athlete": "Jamie CHALMERS",
+                "country": "CAN",
+                "year_birth": 1943,
+                "team": "Carleton University Masters"
+              },
+              "time": "1:19.02"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Hiroshi ABE",
+                "country": "JPN",
+                "year_birth": 1942,
+                "team": "SAPPORO MST"
+              },
+              "time": "NT"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Istvan PRIBOJ",
+                "country": "SRB",
+                "year_birth": 1942,
+                "team": "SC Spartak"
+              },
+              "time": "DSQ"
+            },
+            {
+              "rank": "NA",
+              "athlete_details": {
+                "athlete": "Yoni TADIR",
+                "country": "ISR",
+                "year_birth": 1943,
+                "team": "Aquatikim"
+              },
+              "time": "DNS"
+            }
+          ]
+        }
+      ],
+      "extracted_value": [
+        {
+          "age_group": "90-94",
+          "results": [
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Chen-I LIN",
+                "country": "TPE",
+                "year_birth": 1933,
+                "team": "Chinese Taipei Master Swim"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "85-89",
+          "results": [
+            {
+              "rank": 1,
+              "time": "45.52",
+              "records": [
+                "CR"
+              ],
+              "athlete_details": {
+                "athlete": "David CUMMING",
+                "country": "GBR",
+                "year_birth": 1938,
+                "team": "Eastbourne SC"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "47.49",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Tony GOODWIN",
+                "country": "AUS",
+                "year_birth": 1937,
+                "team": "Manly Masters Swimming Club"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "1:09.63",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Masakazu MITSUHASHI",
+                "country": "JPN",
+                "year_birth": 1938,
+                "team": "CFC SOGA"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hiroshi MATSUMOTO",
+                "country": "JPN",
+                "year_birth": 1936,
+                "team": "TEAM FURINKAZAN"
+              }
+            }
+          ]
+        },
+        {
+          "age_group": "80-84",
+          "results": [
+            {
+              "rank": 1,
+              "time": "37.31",
+              "records": [
+                "CR"
+              ],
+              "athlete_details": {
+                "athlete": "Yasutaka KOIKE",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "NARITASUIEIAIKO"
+              }
+            },
+            {
+              "rank": 2,
+              "time": "38.14",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Akira TAKAKURA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "KONAMI TENJIN"
+              }
+            },
+            {
+              "rank": 3,
+              "time": "40.94",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Takahiro TOKUDA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "MURASAKI SPORTS"
+              }
+            },
+            {
+              "rank": 4,
+              "time": "41.83",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Koutarou YUGAWA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "NAGASAKISC"
+              }
+            },
+            {
+              "rank": 5,
+              "time": "41.97",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kazuhiko EBARA",
+                "country": "JPN",
+                "year_birth": 1941,
+                "team": "BIG S AMI"
+              }
+            },
+            {
+              "rank": 6,
+              "time": "49.70",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Kenji HIROSE",
+                "country": "JPN",
+                "year_birth": 1940,
+                "team": "TEAM SHIMABARA"
+              }
+            },
+            {
+              "rank": 7,
+              "time": "54.23",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Anan AEOCHAROEN",
+                "country": "THA",
+                "year_birth": 1942,
+                "team": "Prachaniwet Sport Center"
+              }
+            },
+            {
+              "rank": 8,
+              "time": "59.02",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hikaru KAGAMI",
+                "country": "JPN",
+                "year_birth": 1943,
+                "team": "ITOMAN KOGA"
+              }
+            },
+            {
+              "rank": 9,
+              "time": "1:19.02",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Jamie CHALMERS",
+                "country": "CAN",
+                "year_birth": 1943,
+                "team": "Carleton University Masters"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "NT",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Hiroshi ABE",
+                "country": "JPN",
+                "year_birth": 1942,
+                "team": "SAPPORO MST"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DQ",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Istvan PRIBOJ",
+                "country": "SRB",
+                "year_birth": 1942,
+                "team": "SC Spartak"
+              }
+            },
+            {
+              "rank": "NA",
+              "time": "DNS",
+              "records": null,
+              "athlete_details": {
+                "athlete": "Yoni TADIR",
+                "country": "ISR",
+                "year_birth": 1943,
+                "team": "Aquatikim"
+              }
+            }
+          ]
+        }
+      ],
+      "reasoning": "All three age-group labels align, and each group contains the expected athletes. With no field-level configuration, I used exact string comparison and treated extra fields as differences. Every predic...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 3,
+        "spurious_pred": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "90-94",
+          "85-89",
+          "80-84"
+        ],
+        "spurious_pred_items": [
+          "90-94",
+          "85-89",
+          "80-84"
+        ]
+      }
+    }
+  }
+}

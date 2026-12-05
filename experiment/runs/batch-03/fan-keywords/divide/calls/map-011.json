@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "caec8a5393404204c5b9dcef6f07f83840fd9bd01f1c7760b5b9e6ac1aef0bc1",
+  "seconds": 6.41,
+  "usage": {
+    "input_tokens": 24560,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 189,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17 gives the title “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models,” which supports the strongest keyword candidates: Retrieval-Augmented Generation (RAG) and Large Language Models (LLMs). No explicit author keyword list appears in this fragment. References on pp. 16–17 also support Information Retrieval, In-Context Learning, Prompt Retrieval, Open-Domain Question Answering, and Dense Passage Retrieval as candidate topics. Other reference topics include TF-IDF and retrieval-augmented code generation and summarization (p. 16), BM25, sentence embeddings, iterative retrieval and generation, long-context compression, and hallucination reduction (p. 17), and maximum inner-product search and retrieval-augmented image captioning (pp. 16–17). The domain adaptation citation is cut off on p. 17."
+  },
+  "tool_actions": []
+}

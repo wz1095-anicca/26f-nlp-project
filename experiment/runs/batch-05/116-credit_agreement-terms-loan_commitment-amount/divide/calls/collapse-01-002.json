@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6e1d0376f03caef7aaf199a6a29f2bb16d0bc6bce25b7d779c1bd667eb979565",
+  "seconds": 5.83,
+  "usage": {
+    "input_tokens": 22086,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 174,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The total aggregate principal available for borrowing across all facilities cannot be determined from the supplied pages. On PDF p. 126, §10.04(b) gives a $500,000 minimum for certain lender assignments and a $3,500 processing and recordation fee. The lender Register (p. 127, §10.04(c)) and Participant Register (p. 128, §10.04(f)) record principal amounts, but no figures are provided. Section 10.05 (p. 129) refers to expiration or termination of the Commitments without specifying an amount. Section 10.14 (p. 134) confirms the Lenders agree to make the Loan under the Senior Credit Agreement, but PDF pp. 132–134 provide neither an aggregate amount nor facility-level amounts."
+  },
+  "tool_actions": []
+}

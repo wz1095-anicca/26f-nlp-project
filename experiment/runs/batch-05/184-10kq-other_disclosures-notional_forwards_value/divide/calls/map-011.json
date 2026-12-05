@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5f129bba5285d77f441f09608b1f1279ae36e69525a93ec46124b302dfe2996a",
+  "seconds": 13.09,
+  "usage": {
+    "input_tokens": 23856,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 164,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No forwards-only notional value is disclosed in this fragment. PDF p. 29 shows outstanding derivative amounts in millions. Foreign currency derivatives were $7,411 million as of January 25, 2025 and $7,434 million as of July 27, 2024. These are aggregate figures with no separate forward and option amounts. Total derivatives were $11,392 million and $8,919 million, respectively, and also include interest rate derivatives and deferred compensation total return swaps. PDF pp. 29–30 describe currency forwards and options used for cash flow hedges and for currency exposures on assets and liabilities, plus forwards used to hedge net investments in foreign operations. None of these uses has a separately disclosed notional amount in the fragment."
+  },
+  "tool_actions": []
+}

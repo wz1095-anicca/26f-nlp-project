@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ea282de6d20c42133bd81caeac743fa63d5d8ca3dde1a39a531459e48ab775fe",
+  "seconds": 3.79,
+  "usage": {
+    "input_tokens": 24065,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely USD. The title in the footer on PDF pp. 31–35 describes a $2 Billion Revolving Credit Facility. The fragment does not explicitly give the commitment currency or its ISO code. PDF p. 33 lists Dollars, Euro, Sterling, and Yen as LIBOR Quoted Currencies, which does not establish the denomination of the commitment."
+  },
+  "tool_actions": []
+}

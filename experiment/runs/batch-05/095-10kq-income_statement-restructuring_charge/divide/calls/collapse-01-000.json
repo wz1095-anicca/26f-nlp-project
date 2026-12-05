@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0dc0392d2e630583671b861806fccd7f675334d42171a874d511057e196eaf8d",
+  "seconds": 10.42,
+  "usage": {
+    "input_tokens": 24190,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 399,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. consolidated operating expense line “Restructuring and other charges” (PDF pp. 4, 39) reports actuals in USD millions (scale 1000000, segment_type company, segment_name NA): FY2025 Q2 10, FY2024 Q2 12, FY2025 H1 675, FY2024 H1 135. Q2 and H1 are the three and six months ended Jan. 25, 2025 and Jan. 27, 2024, respectively (PDF pp. 4–5, 8–9, 39–41). Note 6 and MD&A (PDF pp. 15, 52) confirm FY2025 Q2 10 and H1 675 as actual pre-tax Fiscal 2025 Plan restructuring charges. H1 comprises 605 employee severance and 70 other costs, with zero additional charges under the Fiscal 2024 Plan. FY2025 Q1 665 is derived from H1 less Q2. The FY2024 comparative values come from the combined expense line, with no restructuring-only breakdown. The completed Fiscal 2024 Plan’s cumulative pre-tax charge of 654 million is a plan-to-date figure (p. 15). Fiscal 2025 Plan guidance is plan-wide, with no explicit fiscal-period allocation (data_period NA, company, segment_name NA, USD, scale 1000000000). Note 6 says “up to 1” billion (p. 15), while MD&A says approximately 1 billion (p. 52). The plan was announced in FY2025 Q1, and substantial completion was expected by FY2025 year-end. Share-based compensation amounts on p. 35 are components of the combined expense line. The geographic reconciliations on pp. 37 and 50 do not isolate or allocate restructuring charges."
+  },
+  "tool_actions": []
+}

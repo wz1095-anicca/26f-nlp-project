@@ -1,0 +1,420 @@
+{
+  "field": "authors",
+  "gold": [
+    {
+      "name": "Wenqi Fan",
+      "email": "wenqifan03@gmail.com",
+      "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+    },
+    {
+      "name": "Yujuan Ding",
+      "email": "dingyujuan385@gmail.com",
+      "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+    },
+    {
+      "name": "Liangbo Ning",
+      "email": "BigLemon1123@gmail.com",
+      "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+    },
+    {
+      "name": "Shijie Wang",
+      "email": "shijie.wang@connect.polyu.hk",
+      "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+    },
+    {
+      "name": "Hengyun Li",
+      "email": "neilhengyun.li@polyu.edu.hk",
+      "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+    },
+    {
+      "name": "Dawei Yin",
+      "email": "yindawei@acm.org",
+      "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+    },
+    {
+      "name": "Tat-Seng Chua",
+      "email": "dcscts@nus.edu.sg",
+      "affiliation": "National University of Singapore, Singapore"
+    },
+    {
+      "name": "Qing Li",
+      "email": "csqli@comp.polyu.edu.hk",
+      "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.875,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Wenqi Fan",
+          "email": "wenqifan03@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Yujuan Ding",
+          "email": "dingyujuan385@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Liangbo Ning",
+          "email": "BigLemon1123@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Shijie Wang",
+          "email": "shijie.wang@connect.polyu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Hengyun Li",
+          "email": "neilhengyun.li@polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Dawei Yin",
+          "email": "yindawei@acm.org",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Tat-Seng Chua",
+          "email": "dcscts@nus.edu.sg",
+          "affiliation": "National University of Singapore, Singapore"
+        },
+        {
+          "name": "Qing Li",
+          "email": "csqli@comp.polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Wenqi Fan",
+          "email": "wenqifan03@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Yujuan Ding",
+          "email": "dingyujuan385@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Liangbo Ning",
+          "email": "BigLemon1123@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Shijie Wang",
+          "email": "shijie.wang@connect.polyu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Hengyun Li",
+          "email": "neilhengyun.li@polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Dawei Yin",
+          "email": "yindawei@acm.org",
+          "affiliation": "Baidu Inc, China"
+        },
+        {
+          "name": "Tat-Seng Chua",
+          "email": "dcscts@nus.edu.sg",
+          "affiliation": "National University of Singapore, Singapore"
+        },
+        {
+          "name": "Qing Li",
+          "email": "csqli@comp.polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        }
+      ],
+      "reasoning": "Seven authors match exactly on name, email, and affiliation. Dawei Yin's name and email match, but the predicted affiliation is Baidu Inc, China, while the gold affiliation is The Hong Kong Polytechni...",
+      "array_breakdown": {
+        "matched": 7,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "matched_items": [
+          "Wenqi Fan",
+          "Yujuan Ding",
+          "Liangbo Ning",
+          "Shijie Wang",
+          "Hengyun Li",
+          "Tat-Seng Chua",
+          "Qing Li"
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "Baidu Inc, China"
+          }
+        ]
+      }
+    },
+    "rag": {
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.875,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Wenqi Fan",
+          "email": "wenqifan03@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Yujuan Ding",
+          "email": "dingyujuan385@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Liangbo Ning",
+          "email": "BigLemon1123@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Shijie Wang",
+          "email": "shijie.wang@connect.polyu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Hengyun Li",
+          "email": "neilhengyun.li@polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Dawei Yin",
+          "email": "yindawei@acm.org",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Tat-Seng Chua",
+          "email": "dcscts@nus.edu.sg",
+          "affiliation": "National University of Singapore, Singapore"
+        },
+        {
+          "name": "Qing Li",
+          "email": "csqli@comp.polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Wenqi Fan",
+          "email": "wenqifan03@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Yujuan Ding",
+          "email": "dingyujuan385@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Liangbo Ning",
+          "email": "BigLemon1123@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Shijie Wang",
+          "email": "shijie.wang@connect.polyu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Hengyun Li",
+          "email": "neilhengyun.li@polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Dawei Yin",
+          "email": "yindawei@acm.org",
+          "affiliation": "Baidu Inc, China"
+        },
+        {
+          "name": "Tat-Seng Chua",
+          "email": "dcscts@nus.edu.sg",
+          "affiliation": "National University of Singapore, Singapore"
+        },
+        {
+          "name": "Qing Li",
+          "email": "csqli@comp.polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        }
+      ],
+      "reasoning": "Seven authors match exactly on name, email, and affiliation. Dawei Yin's name and email match, but the predicted affiliation is Baidu Inc, China, while the gold affiliation is The Hong Kong Polytechni...",
+      "array_breakdown": {
+        "matched": 7,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "matched_items": [
+          "Wenqi Fan",
+          "Yujuan Ding",
+          "Liangbo Ning",
+          "Shijie Wang",
+          "Hengyun Li",
+          "Tat-Seng Chua",
+          "Qing Li"
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "Baidu Inc, China"
+          }
+        ]
+      }
+    },
+    "divide": {
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.875,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Wenqi Fan",
+          "email": "wenqifan03@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Yujuan Ding",
+          "email": "dingyujuan385@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Liangbo Ning",
+          "email": "BigLemon1123@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Shijie Wang",
+          "email": "shijie.wang@connect.polyu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Hengyun Li",
+          "email": "neilhengyun.li@polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Dawei Yin",
+          "email": "yindawei@acm.org",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Tat-Seng Chua",
+          "email": "dcscts@nus.edu.sg",
+          "affiliation": "National University of Singapore, Singapore"
+        },
+        {
+          "name": "Qing Li",
+          "email": "csqli@comp.polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Wenqi Fan",
+          "email": "wenqifan03@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Yujuan Ding",
+          "email": "dingyujuan385@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Liangbo Ning",
+          "email": "BigLemon1123@gmail.com",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Shijie Wang",
+          "email": "shijie.wang@connect.polyu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Hengyun Li",
+          "email": "neilhengyun.li@polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        },
+        {
+          "name": "Dawei Yin",
+          "email": "yindawei@acm.org",
+          "affiliation": "Baidu Inc, China"
+        },
+        {
+          "name": "Tat-Seng Chua",
+          "email": "dcscts@nus.edu.sg",
+          "affiliation": "National University of Singapore, Singapore"
+        },
+        {
+          "name": "Qing Li",
+          "email": "csqli@comp.polyu.edu.hk",
+          "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+        }
+      ],
+      "reasoning": "Seven authors match exactly on name, email, and affiliation. Dawei Yin's name and email match, but the predicted affiliation is Baidu Inc, China, while the gold affiliation is The Hong Kong Polytechni...",
+      "array_breakdown": {
+        "matched": 7,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "matched_items": [
+          "Wenqi Fan",
+          "Yujuan Ding",
+          "Liangbo Ning",
+          "Shijie Wang",
+          "Hengyun Li",
+          "Tat-Seng Chua",
+          "Qing Li"
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "The Hong Kong Polytechnic University, HK SAR"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Dawei Yin",
+            "email": "yindawei@acm.org",
+            "affiliation": "Baidu Inc, China"
+          }
+        ]
+      }
+    }
+  }
+}

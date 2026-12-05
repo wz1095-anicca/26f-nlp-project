@@ -1,0 +1,71 @@
+{
+  "case": "164-credit_agreement-terms-governing_law",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.governing_law",
+  "gold_present": true,
+  "gold": "State of New York",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "State of New York",
+      "extracted_value": "State of New York",
+      "reasoning": "The prediction exactly matches the gold string and identifies the same governing jurisdiction.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f1d1046b20a5c0754c74f3286935e49eb9ee5604fbd8dc500c6cdf62f82b61e4"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "State of New York",
+      "extracted_value": "State of New York",
+      "reasoning": "The prediction exactly matches the gold string and identifies the same governing jurisdiction.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f1d1046b20a5c0754c74f3286935e49eb9ee5604fbd8dc500c6cdf62f82b61e4"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "State of New York",
+      "extracted_value": "State of New York",
+      "reasoning": "The prediction exactly matches the gold string and identifies the same governing jurisdiction.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f1d1046b20a5c0754c74f3286935e49eb9ee5604fbd8dc500c6cdf62f82b61e4"
+      ]
+    }
+  }
+}

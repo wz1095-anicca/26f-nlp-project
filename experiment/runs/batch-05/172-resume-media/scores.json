@@ -1,0 +1,157 @@
+{
+  "case": "172-resume-media",
+  "judge": "gpt-6.2-sol",
+  "field": "media",
+  "gold_present": true,
+  "gold": [
+    "Featured in MIT Technology Review article on soft robotics advances (2023)",
+    "Interview on Korean national television (KBS) about future of robotics (2022)",
+    "Profile in KAIST Magazine highlighting research impact (2021)",
+    "Multiple articles in Korean media about research breakthroughs"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Featured in MIT Technology Review article on soft robotics advances (2023)",
+        "Interview on Korean national television (KBS) about future of robotics (2022)",
+        "Profile in KAIST Magazine highlighting research impact (2021)",
+        "Multiple articles in Korean media about research breakthroughs"
+      ],
+      "extracted_value": [
+        "Featured in an MIT Technology Review article on soft robotics advances (2023)",
+        "Interviewed on Korean national television (KBS) about the future of robotics (2022)",
+        "Profiled in KAIST Magazine for his research impact (2021)",
+        "Multiple articles in Korean media about his research breakthroughs"
+      ],
+      "reasoning": "All four predictions match distinct gold items in meaning. The MIT Technology Review feature, KBS interview, and KAIST Magazine profile preserve their outlets, topics, and years. The fourth prediction...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Featured in MIT Technology Review article on soft robotics advances (2023)",
+          "Interview on Korean national television (KBS) about future of robotics (2022)",
+          "Profile in KAIST Magazine highlighting research impact (2021)",
+          "Multiple articles in Korean media about research breakthroughs"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "1dc8ec389a2c92aa72d6292bf8ee7bd7a3987287d0374db466fc362c1d3e26f4"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Featured in MIT Technology Review article on soft robotics advances (2023)",
+        "Interview on Korean national television (KBS) about future of robotics (2022)",
+        "Profile in KAIST Magazine highlighting research impact (2021)",
+        "Multiple articles in Korean media about research breakthroughs"
+      ],
+      "extracted_value": [
+        "Featured in a MIT Technology Review article on soft robotics advances (2023)",
+        "Interview on Korean national television (KBS) about the future of robotics (2022)",
+        "Profile in KAIST Magazine highlighting research impact (2021)",
+        "Multiple articles in Korean media about research breakthroughs"
+      ],
+      "reasoning": "All four media mentions match one-to-one. The added articles 'a' in the MIT Technology Review entry and 'the' in the KBS entry preserve the meaning, including the outlet, topic, and year. The KAIST Ma...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Featured in MIT Technology Review article on soft robotics advances (2023)",
+          "Interview on Korean national television (KBS) about future of robotics (2022)",
+          "Profile in KAIST Magazine highlighting research impact (2021)",
+          "Multiple articles in Korean media about research breakthroughs"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a10be4de1b00f51ab743df38f93789c4d4105b6821f8db553979a9809a410dcc"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Featured in MIT Technology Review article on soft robotics advances (2023)",
+        "Interview on Korean national television (KBS) about future of robotics (2022)",
+        "Profile in KAIST Magazine highlighting research impact (2021)",
+        "Multiple articles in Korean media about research breakthroughs"
+      ],
+      "extracted_value": [
+        "Featured in an MIT Technology Review article on advances in soft robotics (2023).",
+        "Interviewed on Korean national television (KBS) about the future of robotics (2022).",
+        "Profiled in KAIST Magazine for research impact (2021).",
+        "Research breakthroughs were covered in multiple Korean media articles. The outlets, titles, and dates were unspecified.",
+        "Named to MIT Technology Review’s Innovators Under 35 – Korea list (2017)."
+      ],
+      "reasoning": "All four gold items have one-to-one semantic matches. The first three predictions preserve the outlet, topic, and year of the MIT Technology Review feature, the KBS interview, and the KAIST Magazine p...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 1,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889,
+        "matched_items": [
+          "Featured in MIT Technology Review article on soft robotics advances (2023)",
+          "Interview on Korean national television (KBS) about future of robotics (2022)",
+          "Profile in KAIST Magazine highlighting research impact (2021)",
+          "Multiple articles in Korean media about research breakthroughs"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "Named to MIT Technology Review’s Innovators Under 35 – Korea list (2017)."
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "8fcc786e97cff5aef08323679b6ff67e844b59a71c98b86efeca97bf1e8c9a56"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6faf706cc5b66ed0a0bc42df9dc9463e5957d97fe3d37801a6a23ee10b76e108",
+  "seconds": 11.62,
+  "usage": {
+    "input_tokens": 24225,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "restructuring reorganization severance plant closure facility consolidation one-time charges",
+    "notes": "PDF p. 3 shows no separately stated restructuring charge on the consolidated income statement. Initial search did not establish a charge. Check management discussion and notes for costs embedded in another line."
+  },
+  "tool_actions": []
+}

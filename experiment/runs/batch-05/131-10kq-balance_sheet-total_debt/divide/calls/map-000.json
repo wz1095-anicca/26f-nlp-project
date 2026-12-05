@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c211a71a2d11a7ed02e62006b2d9b994cd3174b60b0394982467115ed1013138",
+  "seconds": 5.17,
+  "usage": {
+    "input_tokens": 24477,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 141,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3, Cisco Systems, Inc. consolidated balance sheets, reports short-term and long-term debt in USD millions. Calculated total debt is 31,038 for FY2025 Q2 (January 25, 2025: 11,413 + 19,625) and 30,962 for FY2024 (July 27, 2024: 11,341 + 19,621). Both entries are actual, company-level, with segment_name NA and scale 1000000. Page 1 confirms the January 25, 2025 quarter-end. Page 3 does not show a separate total debt line."
+  },
+  "tool_actions": []
+}

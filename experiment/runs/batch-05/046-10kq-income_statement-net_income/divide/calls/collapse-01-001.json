@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "66e643dbc4d43e22242eaf95677532e30d6dcb3e933d9810a0eb63bf05656793",
+  "seconds": 8.44,
+  "usage": {
+    "input_tokens": 23560,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 308,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital consolidated actual net income (loss), USD millions (scale 1000000, segment_type company, segment_name NA). PDF p. 41 reports FY2025 Q2 594 (three months ended Dec. 27, 2024) and FY2024 Q2 −287 (three months ended Dec. 29, 2023). PDF p. 42 reports FY2025 H1 1087 and FY2024 H1 −972 for the six months ended on the same respective dates. The p. 42 row label is clipped, but the row follows income tax expense and precedes preferred shareholder deductions. PDF p. 47 independently corroborates all four amounts as pretax income less income tax expense. PDF p. 56 confirms the FY2025 period labels. The FY2024 comparative labels are inferred from the period dates, table headings, and June 28, 2024 fiscal year-end (pp. 39, 46, 55). The tables separately report net income (loss) attributable to common shareholders. No business or geographic segment net income or net income guidance appears in the supplied evidence. PDF p. 53 separately reports combined Obligor Group net income (loss) of USD 52 million for FY2025 H1 and −1211 million for FY2024. Those figures exclude investments in and equity in earnings of non-guarantor subsidiaries, and the group falls outside the schema’s reporting categories."
+  },
+  "tool_actions": []
+}

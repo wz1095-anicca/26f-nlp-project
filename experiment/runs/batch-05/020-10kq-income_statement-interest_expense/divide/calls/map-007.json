@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8bc55850795e1899900ad389346d2cb5054e1ceeda893e109976f53992089f60",
+  "seconds": 13.58,
+  "usage": {
+    "input_tokens": 24123,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 185,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 22 (printed p. 20) reports NIKE, Inc.’s consolidated actual “Interest expense (income), net” in USD millions (scale 1000000, segment_type company, segment_name NA). The three months ended November 30, 2024 (FY2025 Q2) and November 30, 2023 (FY2024 Q2) were −24 and −22, respectively. The six months ended on those dates (FY2025 H1 and FY2024 H1) were −67 and −56, respectively. Parentheses indicate negative expense (net interest income). PDF p. 21 (printed p. 19) confirms that this is the line item in the Unaudited Condensed Consolidated Statements of Income. Gross interest expense and segment-level interest expense are unavailable in this fragment."
+  },
+  "tool_actions": []
+}

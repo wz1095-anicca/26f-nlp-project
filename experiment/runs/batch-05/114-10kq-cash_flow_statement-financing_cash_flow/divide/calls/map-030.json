@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "37c1f481c1581188406c06a0b643a2cf0ace7a2aa625203b38842dda8ceb86b7",
+  "seconds": 4.89,
+  "usage": {
+    "input_tokens": 23864,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 73, Financing Activities: Company-level actual net cash used in financing activities was USD -4.1 billion for FY2025 H1 and USD -3.8 billion for FY2024 H1. Use unit USD, scale 1000000000, segment_type company, segment_name NA, and metric_type actual for both. The negative signs reflect cash outflows. These figures are rounded narrative disclosures. PDF p. 74 provides supporting repurchase and dividend details but no more precise financing cash flow totals."
+  },
+  "tool_actions": []
+}

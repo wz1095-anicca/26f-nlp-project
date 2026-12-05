@@ -1,0 +1,62 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "525116614fb7d5b690185292168b56f30f7e05cc2eb92bf7b284509dc5ca3233",
+  "seconds": 11.2,
+  "usage": {
+    "input_tokens": 23406,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 414,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All fields except value agree within each reporting period. No numeric tolerance is specified. For FY2025 H1, the prediction is 385 million USD versus 242 million USD in the gold reference, a difference of 143 million USD. For FY2024 H1, the prediction is 264 million USD versus 153 million USD in the gold reference, a difference of 111 million USD. Both pairs fail the value check.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 242
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 153
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 385
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 264
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

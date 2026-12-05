@@ -1,0 +1,174 @@
+{
+  "case": "187-resume-media",
+  "judge": "gpt-6.2-sol",
+  "field": "media",
+  "gold_present": true,
+  "gold": [
+    "Consultant and on-screen expert for BBC documentary series *The Art of Italy* (2023)",
+    "Featured in Netflix documentary *Caravaggio: Into the Shadows* (2021)",
+    "Regular contributor to Italian cultural programs on RAI (2000-present)",
+    "Numerous interviews for major newspapers and magazines: *The New York Times*, *The Guardian*, *Financial Times*, *Il Corriere della Sera*, *La Repubblica*",
+    "Public lectures at major museums attended by thousands",
+    "TEDx talk on Caravaggio and modern visual culture (2019, 1.2M views)"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Consultant and on-screen expert for BBC documentary series *The Art of Italy* (2023)",
+        "Featured in Netflix documentary *Caravaggio: Into the Shadows* (2021)",
+        "Regular contributor to Italian cultural programs on RAI (2000-present)",
+        "Numerous interviews for major newspapers and magazines: *The New York Times*, *The Guardian*, *Financial Times*, *Il Corriere della Sera*, *La Repubblica*",
+        "Public lectures at major museums attended by thousands",
+        "TEDx talk on Caravaggio and modern visual culture (2019, 1.2M views)"
+      ],
+      "extracted_value": [
+        "Consultant and on-screen expert for the BBC documentary series The Art of Italy (2023)",
+        "Featured in the Netflix documentary Caravaggio: Into the Shadows (2021)",
+        "Regular contributor to Italian cultural programs on RAI (2000–present)",
+        "Interviews with The New York Times, The Guardian, Financial Times, Il Corriere della Sera, and La Repubblica",
+        "Public lectures at major museums attended by thousands",
+        "TEDx talk on Caravaggio and modern visual culture (2019, 1.2 million views)"
+      ],
+      "reasoning": "All six entries match one-to-one by meaning. The BBC and Netflix entries preserve the roles, documentary titles, and years. The RAI entry preserves the contributor role and date range. The interview e...",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Consultant and on-screen expert for BBC documentary series *The Art of Italy* (2023)",
+          "Featured in Netflix documentary *Caravaggio: Into the Shadows* (2021)",
+          "Regular contributor to Italian cultural programs on RAI (2000-present)",
+          "Numerous interviews for major newspapers and magazines: *The New York Times*, *The Guardian*, *Financial Times*, *Il Corriere della Sera*, *La Repubblica*",
+          "Public lectures at major museums attended by thousands",
+          "TEDx talk on Caravaggio and modern visual culture (2019, 1.2M views)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "586e7e8fb75a8b2b854697308d456588fbec7073700af0e375050fbee19c0b48"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 0.8333333333333334,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Consultant and on-screen expert for BBC documentary series *The Art of Italy* (2023)",
+        "Featured in Netflix documentary *Caravaggio: Into the Shadows* (2021)",
+        "Regular contributor to Italian cultural programs on RAI (2000-present)",
+        "Numerous interviews for major newspapers and magazines: *The New York Times*, *The Guardian*, *Financial Times*, *Il Corriere della Sera*, *La Repubblica*",
+        "Public lectures at major museums attended by thousands",
+        "TEDx talk on Caravaggio and modern visual culture (2019, 1.2M views)"
+      ],
+      "extracted_value": [
+        "Consultant and on-screen expert for the BBC documentary series The Art of Italy (2023)",
+        "Featured in the Netflix documentary Caravaggio: Into the Shadows (2021)",
+        "Regular contributor to Italian cultural programs on RAI (2000–present)",
+        "Interviewed by The New York Times, The Guardian, Financial Times, Il Corriere della Sera, and La Repubblica",
+        "TEDx talk on Caravaggio and modern visual culture (2019, 1.2 million views)"
+      ],
+      "reasoning": "Five predictions preserve the corresponding gold items’ meaning. The BBC, Netflix, and RAI entries retain the same roles or appearances and dates. The interview entry names all five publications, and ...",
+      "array_breakdown": {
+        "matched": 5,
+        "missed_gold": 1,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "matched_items": [
+          "Consultant and on-screen expert for BBC documentary series *The Art of Italy* (2023)",
+          "Featured in Netflix documentary *Caravaggio: Into the Shadows* (2021)",
+          "Regular contributor to Italian cultural programs on RAI (2000-present)",
+          "Numerous interviews for major newspapers and magazines: *The New York Times*, *The Guardian*, *Financial Times*, *Il Corriere della Sera*, *La Repubblica*",
+          "TEDx talk on Caravaggio and modern visual culture (2019, 1.2M views)"
+        ],
+        "missed_gold_items": [
+          "Public lectures at major museums attended by thousands"
+        ],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "c575ecabf86809986abadc6836be390570183cbebc5b83dd50ee3a9599835dd5"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.media",
+      "normalized_path": "media",
+      "metric_id": "array_llm",
+      "score": 0.8333333333333334,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Consultant and on-screen expert for BBC documentary series *The Art of Italy* (2023)",
+        "Featured in Netflix documentary *Caravaggio: Into the Shadows* (2021)",
+        "Regular contributor to Italian cultural programs on RAI (2000-present)",
+        "Numerous interviews for major newspapers and magazines: *The New York Times*, *The Guardian*, *Financial Times*, *Il Corriere della Sera*, *La Repubblica*",
+        "Public lectures at major museums attended by thousands",
+        "TEDx talk on Caravaggio and modern visual culture (2019, 1.2M views)"
+      ],
+      "extracted_value": [
+        "Consultant and on-screen expert for the BBC documentary series The Art of Italy (2023).",
+        "Featured in the Netflix documentary Caravaggio: Into the Shadows (2021).",
+        "Regular contributor to Italian cultural programs on RAI (2000–present, as stated in the document).",
+        "Numerous interviews with outlets including The New York Times, The Guardian, Financial Times, Il Corriere della Sera, and La Repubblica.",
+        "TEDx talk on Caravaggio and modern visual culture (2019, 1.2 million views)."
+      ],
+      "reasoning": "Five predictions preserve the meaning of their gold counterparts. The BBC and Netflix entries retain the roles, titles, and years. The RAI entry retains the contributor role and date range. The interv...",
+      "array_breakdown": {
+        "matched": 5,
+        "missed_gold": 1,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091,
+        "matched_items": [
+          "Consultant and on-screen expert for BBC documentary series *The Art of Italy* (2023)",
+          "Featured in Netflix documentary *Caravaggio: Into the Shadows* (2021)",
+          "Regular contributor to Italian cultural programs on RAI (2000-present)",
+          "Numerous interviews for major newspapers and magazines: *The New York Times*, *The Guardian*, *Financial Times*, *Il Corriere della Sera*, *La Repubblica*",
+          "TEDx talk on Caravaggio and modern visual culture (2019, 1.2M views)"
+        ],
+        "missed_gold_items": [
+          "Public lectures at major museums attended by thousands"
+        ],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "cd7859cf40e58dcfa37d9543eabe2e36e91961676cc5ea0dc2bfdce9166aaa40"
+      ]
+    }
+  }
+}

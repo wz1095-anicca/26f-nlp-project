@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "95b4a0818546c71e131750a28d7dce229704e6b915dc3452c014335a6c68e3dc",
+  "seconds": 4.21,
+  "usage": {
+    "input_tokens": 23999,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 90,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 8–10 disclose no forward derivative notional values. Page 9 establishes that McKesson’s fiscal year ends March 31, so September 30, 2024 corresponds to FY2025 Q2 and September 30, 2023 to FY2024 Q2. Page 8 reports the effect of exchange rate changes on cash, which does not measure derivative notionals."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5aea59e3b44e3766096b3496209168c469ac1c584140c12e2e681c99cadc2e9a",
+  "seconds": 12.44,
+  "usage": {
+    "input_tokens": 24122,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The running title on PDF pp. 164–174 identifies Amazon’s facility as a “$2 Billion Revolving Credit Facility.” The $ symbol suggests USD as a candidate, but the fragment does not explicitly identify the commitment currency or give an ISO code. Section 11.19 (PDF pp. 165–167) defines “Agreement Currency” by reference to the currency in which the sum due is denominated under the applicable agreement provisions and discusses conversion to a “Judgment Currency.” It does not name the commitment currency. No conflicting currency code appears."
+  },
+  "tool_actions": []
+}

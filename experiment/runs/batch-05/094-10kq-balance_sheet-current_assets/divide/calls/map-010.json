@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7ca8be99adf7a5d40a5e01376398926922a517f4f696dd7b2874d1fb459978e3",
+  "seconds": 13.67,
+  "usage": {
+    "input_tokens": 22796,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report Cisco's consolidated total current assets. PDF p. 28 reports derivative asset components recorded in Other current assets for January 25, 2025 and July 27, 2024, respectively, in $ millions: designated foreign currency derivatives 45 and 47, designated interest rate derivatives 41 and —, and non-designated foreign currency derivatives 4 and 2. These components sum to 90 and 49, respectively. The reported total derivative assets of 105 and 64 include 15 in Other assets at each date. PDF p. 27 indicates January 25, 2025 was the FY2025 midpoint, supporting FY2025 Q2, and July 27, 2024 is the prior fiscal year-end comparison, supporting FY2024."
+  },
+  "tool_actions": []
+}

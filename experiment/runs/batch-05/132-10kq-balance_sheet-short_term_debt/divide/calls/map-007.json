@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0c792ed403c7141ec06358d5593c94fcd20d5e92375615f37c6fdd0f596e973f",
+  "seconds": 7.12,
+  "usage": {
+    "input_tokens": 24074,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 245,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s consolidated short-term debt balance is not shown in this fragment. PDF p. 21 explicitly reports zero outstanding under the 2022 Credit Facility at September 30, 2024 and March 31, 2024. The commercial paper program had $6.9 billion borrowed and repaid during the six months ended September 30, 2024 and $2.0 billion during the comparable 2023 period. These are period flows. The balance-date sentence ends after 'there were no' for September 30, 2024 and March 31, 2024, so check the continuation before recording a commercial paper balance. The $4.0 billion program limit is capacity. PDF p. 20 reports that $271 million principal of notes due March 15, 2024 was repurchased and the remaining $647 million principal was satisfied and discharged on June 16, 2023. Both transactions were accounted for as debt extinguishments. PDF p. 19 begins mid-sentence in a discussion of extinguishment of notes due February 15, 2026 and provides no principal amount in the visible text."
+  },
+  "tool_actions": []
+}

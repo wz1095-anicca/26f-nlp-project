@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3a70834b83e2b34e0320dbfa9b44ce44790b59ac002fd40bc13995b779da0ad0",
+  "seconds": 15.66,
+  "usage": {
+    "input_tokens": 24170,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 263,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s consolidated balance sheets (PDF p. 5) and Note 7 (PDF p. 19) both report current portions of long-term debt of 53 at September 30, 2024 (FY2025 Q2) and 50 at March 31, 2024 (FY2024). Use these as short-term debt actuals (segment_type company, segment_name NA, unit USD, scale 1000000). PDF p. 9 confirms the March 31 fiscal year-end, and p. 13 identifies FY2025 Q2. The balance sheet shows no separate short-term borrowings line. The complete disclosure on PDF p. 21 confirms zero commercial paper and zero outstanding under the 2022 Credit Facility at both dates, resolving the truncated commercial paper sentence in the preceding fragment. Exclude borrowing proceeds and repayments (pp. 8, 21), credit capacity (p. 21), and long-term debt totals that include current maturities (p. 24). The cover’s 1.500% Notes due 2025 disclosure lacks a principal balance and exact maturity date (p. 1). Exclude operating lease liabilities, restructuring reserves, derivative amounts, and litigation accruals."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0a9e584b6f47df5e903c1929a8f5f2b67e039deb950e9dc8ca5d6e2dca33130b",
+  "seconds": 12.03,
+  "usage": {
+    "input_tokens": 24625,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "“FlashAttention-3” is a candidate title component. PDF page 7 identifies it as the algorithm name, and page 8 repeats it in the FP8 discussion. PDF page 6 mentions “FlashAttention-2” as a prior approach. The full paper title and any subtitle are absent from pages 5–8."
+  },
+  "tool_actions": []
+}

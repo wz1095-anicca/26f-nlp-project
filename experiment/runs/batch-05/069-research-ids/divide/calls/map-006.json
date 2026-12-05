@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fa909cfae1156f17d62ece0d227ee85ab353281ede895c6778f3095a3fd5af14",
+  "seconds": 11.08,
+  "usage": {
+    "input_tokens": 25527,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 47,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 17–20 contain no DOI, arXiv ID, or other unique paper identifier. Pages 17–18 name FlashAttention-3 as the method discussed in the paper."
+  },
+  "tool_actions": []
+}

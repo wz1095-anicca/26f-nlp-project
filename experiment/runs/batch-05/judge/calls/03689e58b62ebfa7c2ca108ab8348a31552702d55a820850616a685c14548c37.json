@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "03689e58b62ebfa7c2ca108ab8348a31552702d55a820850616a685c14548c37",
+  "seconds": 5.9,
+  "usage": {
+    "input_tokens": 23667,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 183,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four periods have a one-to-one match. Every field agrees exactly, including the gross profit value, USD unit, and scale of 1,000,000. The arrays are unordered, so the different item order does not affect the result.",
+    "matched_items": [
+      "FY2025 Q2 — 5,311 million USD",
+      "FY2025 H1 — 10,117 million USD",
+      "FY2024 Q2 — 5,387 million USD",
+      "FY2024 H1 — 10,405 million USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

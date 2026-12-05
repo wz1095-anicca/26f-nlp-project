@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4ac8df70318c26f21c8e272d237f04cd390ba03a6d7582b5537ce1fff10bdab5",
+  "seconds": 13.01,
+  "usage": {
+    "input_tokens": 24517,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 26 (printed p. 24), Results of Operations, reports consolidated NIKE, Inc. actuals for “Interest expense (income), net” in USD millions (scale 1000000): FY2025 Q2 -24 and FY2024 Q2 -22 for the three months ended November 30, 2024 and 2023, respectively, and FY2025 H1 -67 and FY2024 H1 -56 for the six months ended on those dates. All four entries are company-level (segment_name NA). PDF p. 25 (printed p. 23) confirms the same signed amounts in the EBIT reconciliation, and PDF p. 27 identifies the fiscal quarter mapping. Parentheses indicate net interest income. Gross interest expense is not separately disclosed in this fragment."
+  },
+  "tool_actions": []
+}

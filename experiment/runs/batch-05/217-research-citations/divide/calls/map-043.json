@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7b81ccfe589179668e4faed9ad007472e47c9e1f3aff3bc01ecd0d98cbff6681",
+  "seconds": 6.5,
+  "usage": {
+    "input_tokens": 24403,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 223,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 67 identifies [57] as LLaMA, cited for TruthfulQA scoring and CrowS-Pairs and WinoGender evaluation settings. It also identifies [611] as ALFWorld, [612] as WebShop, and [442] as ReAct. Footnote 42 links to Perspective API (https://perspectiveapi.com/). PDF p. 68, Table 17, cites supervised results from [741] for WMT, [742] for XSum, [743] for both ARC and OBQA, [522] for WikiF, [744] for GSM8k, [745] for HumanEval, [746] for Spider, [747] for MovieLens, and [748] for ReDial. The table gives no work titles for these references. PDF p. 69 identifies [581] as HotpotQA and [619] as Gorilla, and cites ReAct [442] again for the HotpotQA evaluation setup. Full bibliographic entries are absent from the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aa9217f18d7c64e3e9c133017f8e66f5199cd64b958d767894c30cc5e806de58",
+  "seconds": 10.24,
+  "usage": {
+    "input_tokens": 22580,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 32,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"provision for income taxes\" \"income tax expense\" consolidated statements of income",
+    "notes": ""
+  },
+  "tool_actions": []
+}

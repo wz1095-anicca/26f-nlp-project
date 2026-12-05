@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b77fddf38cf5a996bf5a4105efa12e9df70875e5c4351b3d42d872d9993a87c2",
+  "seconds": 5.26,
+  "usage": {
+    "input_tokens": 24090,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "5",
+    "notes": "PDF p. 3 is the earnings statement. PDF pp. 18 and 36 describe $4.0 billion in senior notes, including maturities in 2025. Need the consolidated balance sheet carrying amounts for long-term debt and the associated column dates."
+  },
+  "tool_actions": []
+}

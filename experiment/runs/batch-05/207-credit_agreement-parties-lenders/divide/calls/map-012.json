@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9d5cb34819f8396e101d8360a5a1be1f703d7c969793e71f322d9d5bacf0bb29",
+  "seconds": 9.13,
+  "usage": {
+    "input_tokens": 24051,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 217,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No initial lenders or actual assignees are named on PDF pages 55–59. PDF p. 55 states that the Agent accepts qualifying assignments and records them in the Register. PDF pp. 55–56, §2.20(e), allow participations to lender affiliates or other commercial banks but expressly exclude participation purchasers from the definition of Lender. PDF pp. 57–58, §2.21(a)–(b), describe Continuing Lenders and Non-Extending Lenders without naming them. PDF p. 59, §2.21(c), permits assignment to qualifying existing Lenders or other commercial banks nominated by TBC and willing to serve as Replacement Lenders. Upon assignment, the replaced Non-Extending Lender ceases to be a Lender, the Replacement Lender becomes a Continuing Lender, and the Agent updates the Register. TBC acts as a Borrower under §2.21(a) and §2.22(a) (PDF pp. 57, 59)."
+  },
+  "tool_actions": []
+}

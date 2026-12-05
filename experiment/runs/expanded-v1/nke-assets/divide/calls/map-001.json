@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fcccaa676066a8b24073c3f49bc8f2da01028395390855f70243802ec44d64b1",
+  "seconds": 6.19,
+  "usage": {
+    "input_tokens": 22951,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 179,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5 (printed p. 3) shows consolidated TOTAL LIABILITIES AND SHAREHOLDERS’ EQUITY of $37,959 and $38,110, in column order. These equal total assets by the balance-sheet identity. The fragment omits the TOTAL ASSETS row, balance-sheet dates, and unit heading. Matching equity totals ($14,037 and $14,430) on PDF p. 7 identify the columns as November 30, 2024 (FY2025 Q2) and May 31, 2024 (FY2024), respectively. Millions is supported by the adjacent consolidated statements on PDF pp. 6–7. Candidate company-level actuals are USD 37,959 million for FY2025 Q2 and USD 38,110 million for FY2024."
+  },
+  "tool_actions": []
+}

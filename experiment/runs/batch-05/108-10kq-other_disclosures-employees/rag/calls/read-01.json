@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ee5c3b1f9cec7193d2db043e090c09d5762d238ee02cf1ef410e013da51ae2a7",
+  "seconds": 4.02,
+  "usage": {
+    "input_tokens": 22741,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 71,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "associates number of associates employs employed approximately employees PEO worksite employees",
+    "notes": "Initial search found employee benefits (p. 18), workforce acquisition references (pp. 10, 36), and payroll liabilities (p. 5), with no company headcount in those passages."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "employer": "Whitestone & Associates LLP",
+      "startDate": "January 2020",
+      "endDate": null,
+      "category": null,
+      "jobTitle": "Partner",
+      "isCurrent": true,
+      "description": "Lead M&A transactions valued between $50M-$500M across technology and healthcare sectors. Advise C-suite executives and boards on corporate governance and compliance matters. Manage team of 8 associates and paralegals on complex multi-jurisdictional deals. Successfully negotiated and closed 35+ acquisition agreements with favorable terms."
+    },
+    {
+      "employer": "Silverbridge Legal Group",
+      "startDate": "September 2015",
+      "endDate": "December 2019",
+      "category": null,
+      "jobTitle": "Senior Associate",
+      "isCurrent": false,
+      "description": "Represented clients in commercial litigation cases with settlements exceeding $120M. Drafted and negotiated commercial contracts, licensing agreements, and joint ventures. Conducted legal due diligence for private equity transactions and IPO preparations. Provided regulatory compliance counsel for publicly traded companies."
+    },
+    {
+      "employer": "Crestview & Partners",
+      "startDate": "August 2011",
+      "endDate": "August 2015",
+      "category": null,
+      "jobTitle": "Associate Attorney",
+      "isCurrent": false,
+      "description": "Assisted in preparation of securities filings and regulatory compliance documentation. Researched complex legal issues and prepared memoranda for senior partners. Represented clients in arbitration and mediation proceedings. Managed document discovery process for major litigation cases."
+    }
+  ],
+  "completed_calls": 1,
+  "max_input_units": 3670,
+  "usage": {
+    "input_tokens": 22473,
+    "cached_input_tokens": 19328,
+    "output_tokens": 360
+  }
+}

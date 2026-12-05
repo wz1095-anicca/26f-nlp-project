@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7f6aece4315eb70bdf143c61777dcbaeca21e7005512039a39cc171fa8d61ed3",
+  "seconds": 11.4,
+  "usage": {
+    "input_tokens": 22221,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 71 mentions expected access to future issuances under the commercial paper program in its liquidity discussion. It reports no issuance amount or period-specific cash flow. PDF pages 69–70 discuss DFS financing and provide no commercial paper issuance figure. No metric entry is supported by this fragment."
+  },
+  "tool_actions": []
+}

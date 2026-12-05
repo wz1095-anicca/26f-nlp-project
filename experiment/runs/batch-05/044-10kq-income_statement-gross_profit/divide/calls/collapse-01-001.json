@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b75256924b5031592ac718d0dd14e2115d6386b3f9b260ffcfb4be1d584c02cc",
+  "seconds": 11.48,
+  "usage": {
+    "input_tokens": 23959,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 462,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. actual gross profit is reported in USD millions (scale 1000000) in the Gross Margin amount columns. All values below follow this period order: FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. Q2 covers three months and H1 covers six months, ended January 25, 2025 for FY2025 and January 27, 2024 for FY2024. PDF pp. 48 and 50 agree on consolidated gross profit (company, segment_name NA): 9,111 / 8,217 / 18,232 / 17,774. PDF p. 48 reports Product 6,521 / 5,789 / 13,109 / 12,971 and Services 2,590 / 2,428 / 5,123 / 4,803. These are offering breakdowns, and the supplied evidence does not establish them as formal business segments. PDF p. 50 reports geographic segment gross profit: Americas 5,545 / 4,932 / 11,285 / 10,901; EMEA 2,750 / 2,373 / 5,272 / 4,919; APJC 1,320 / 1,226 / 2,648 / 2,554. The reported geographic subtotal is 9,614 / 8,532 / 19,204 / 18,373 before unallocated corporate items of −503 / −315 / −972 / −599. Use reported amounts because sums may differ due to rounding. PDF p. 45 reports consolidated revenue of 13,991 / 12,791 / 27,832 / 27,459 in USD millions. The geographic table on p. 48 reports services revenue. The 0.7 percentage-point H1 services gross margin increase on p. 49 is a margin change. PDF pp. 44–47, 51–53, 61–66, 67–68, and 69–70 supply no additional gross profit amounts or sufficient inputs to derive them. No numerical gross profit guidance appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

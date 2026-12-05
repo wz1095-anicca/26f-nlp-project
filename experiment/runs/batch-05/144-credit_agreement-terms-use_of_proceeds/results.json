@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "Permitted Acquisitions, repurchases of the Borrower’s Equity Interests in compliance with Regulation U of the FRB, and working capital, capital expenditures, and other general corporate purposes consistent with applicable Law and the Loan Documents.",
+    "completed_calls": 1,
+    "max_input_units": 367751,
+    "usage": {
+      "input_tokens": 106191,
+      "cached_input_tokens": 19328,
+      "output_tokens": 54
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "Permitted Acquisitions, repurchases of the Borrower’s Equity Interests that comply with Regulation U of the FRB, and working capital, capital expenditures, and other general corporate purposes that comply with applicable Law and the Loan Documents.",
+    "completed_calls": 4,
+    "max_input_units": 9980,
+    "usage": {
+      "input_tokens": 92078,
+      "cached_input_tokens": 77312,
+      "output_tokens": 296
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Credit Extension proceeds may be used for (a) Permitted Acquisitions, (b) repurchases of the Borrower’s Equity Interests that do not violate Regulation U of the FRB, or (c) working capital, capital expenditures, and other general corporate purposes that do not contravene any Law or any Loan Document.",
+    "completed_calls": 41,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 981116,
+      "cached_input_tokens": 785024,
+      "output_tokens": 1868
+    }
+  }
+}

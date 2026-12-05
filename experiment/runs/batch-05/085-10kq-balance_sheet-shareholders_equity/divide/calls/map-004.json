@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a938911c1009a754892dd30d541b7a99ec66efb9be7aed1f6b05abdb6aabddd8",
+  "seconds": 11.66,
+  "usage": {
+    "input_tokens": 24180,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 14–16 do not report total shareholders’ equity. Page 15 references the Unaudited Condensed Consolidated Balance Sheets and gives derivative asset and liability balances as of November 30, 2024 and May 31, 2024. Check the balance sheets for the equity totals at those dates. Page 14 reports stock-based compensation and EPS, and page 16 reports hedge-related changes in other comprehensive income. None establishes the equity balance."
+  },
+  "tool_actions": []
+}

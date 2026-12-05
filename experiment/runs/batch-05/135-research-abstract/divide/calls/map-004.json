@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2919c0c0bf4516cca647c56cee7833eafdb8934f14daa43b0663dadc297dc989",
+  "seconds": 14.42,
+  "usage": {
+    "input_tokens": 23859,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 237,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 7–8 contain a body excerpt from a survey of retrieval-augmented large language models (RA-LLMs). The abstract itself is absent. The excerpt reviews Internet search as a retriever that offers broad, up-to-date knowledge without maintaining a separate index, with applications in knowledge augmentation, fact-checking, and LLM agents (p. 7). It distinguishes parameter-accessible (white-box) generators, which can be trained to adapt to retrieval and augmentation, from parameter-inaccessible (black-box) generators, which are enhanced mainly through retrieved knowledge, guidance, or examples in the prompt (pp. 7–8). It identifies retrieval integration as central to RA-LLMs and describes three designs: input-layer integration adds retrieved content to the prompt, output-layer integration combines retrieval and generation results or refines an initial answer, and intermediate-layer integration incorporates retrieved representations into the generator’s internal layers and requires access to the model internals (p. 8). The fragment starts and ends mid-sentence, so the abstract’s wording and the paper’s full scope cannot be recovered from it."
+  },
+  "tool_actions": []
+}

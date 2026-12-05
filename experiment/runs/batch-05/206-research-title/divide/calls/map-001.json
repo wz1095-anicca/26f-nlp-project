@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "60b15284e9f006610fb5edb8043982e92972833fd6a7165f7171f9b8148374eb",
+  "seconds": 7.25,
+  "usage": {
+    "input_tokens": 24503,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The full paper title does not appear on PDF pages 2–5. The fragment covers vision-language model (VLM) pre-training and contrastive learning (pp. 2–3), architectures and pretrained LLM backbones (pp. 3–4), and alignment and reinforcement learning (pp. 4–5). The 'Title' label on p. 5 is a column heading in Table 2 for cited works, not the paper title."
+  },
+  "tool_actions": []
+}

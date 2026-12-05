@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6cbc60cee51b3235d07828d3d026dab161bdc3d197dfa8b0c6c879538f102417",
+  "seconds": 4.95,
+  "usage": {
+    "input_tokens": 25659,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 92,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6, Figure 3: A scientific article’s word-frequency vector x is projected onto the subspace spanned by topic vectors w_i (rows of Wᵗ). Each topic vector describes a topic’s word composition, and each component of the projected vector χ indicates that topic’s importance for the article. This is the only numbered figure caption in the supplied fragment (PDF pages 5–8)."
+  },
+  "tool_actions": []
+}

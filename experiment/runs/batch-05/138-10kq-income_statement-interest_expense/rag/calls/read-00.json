@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5190652fb17a09f47393ed32ab16f101e04f98bf1b0bcab41851c945bad31b3f",
+  "seconds": 3.04,
+  "usage": {
+    "input_tokens": 22582,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 22,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "interest expense consolidated statements of income",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "04e0067aff04a5896d599eaedae1b9a90481ecefff9f2051ac99479856a5f53c",
+  "seconds": 8.18,
+  "usage": {
+    "input_tokens": 24335,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 282,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. Form 10-Q reports four actual consolidated net income amounts in USD millions (scale 1000000, segment_type company, segment_name NA). In statement column order: FY2025 Q2 = 2,428; FY2024 Q2 = 2,634; FY2025 H1 = 5,139; FY2024 H1 = 6,272. Q2 covers three months and H1 covers six months. FY2025 periods ended January 25, 2025, and FY2024 periods ended January 27, 2024. PDF p. 4 contains the NET INCOME row in a later fragment; the earlier p. 4 fragment cuts off before it. PDF p. 5 repeats all four values and confirms order, dates, and scale. PDF pp. 38–39 independently report all four values. PDF p. 6 corroborates both H1 amounts, p. 7 corroborates the FY2025 amounts, and p. 8 corroborates the FY2024 amounts, which appear twice in the equity statement and should be counted once per period. Pretax income less the tax provision on p. 37 yields the same four values. No conflicting amounts, quantitative net income guidance, or segment-level net income appear in the supplied evidence."
+  },
+  "tool_actions": []
+}

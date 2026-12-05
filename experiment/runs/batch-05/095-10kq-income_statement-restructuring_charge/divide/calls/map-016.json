@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "266a0f6ec5b7d26c9d606edb1460e1b0f68cbc17a0a425e8b0aa7777b66cff24",
+  "seconds": 13.93,
+  "usage": {
+    "input_tokens": 24126,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 reports Cisco’s consolidated actual “Restructuring and other charges included in operating expenses” in USD millions (scale 1000000, segment_type company, segment_name NA). FY2025 Q2 (three months ended Jan. 25, 2025) was 10. FY2024 Q2 (three months ended Jan. 27, 2024) was 12. FY2025 H1 (six months ended Jan. 25, 2025) was 675. FY2024 H1 (six months ended Jan. 27, 2024) was 135. PDF p. 40 confirms the quarter labels, and p. 41 confirms the FY2025 H1 amount. The line combines restructuring and other charges. The fragment does not disclose a restructuring-only breakdown."
+  },
+  "tool_actions": []
+}

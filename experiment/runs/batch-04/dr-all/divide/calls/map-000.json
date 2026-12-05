@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "20c642bb1537c7a3e7262ab41100dde2aae90d8d3bcaec20fc6927cf971ea514",
+  "seconds": 3.76,
+  "usage": {
+    "input_tokens": 25313,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3, Figure 1: An example of vector quantization. Black circles represent input data, and red squares represent class representatives. No numbered figure captions appear on PDF pages 1–2. Later pages and any appendix figures are outside this fragment."
+  },
+  "tool_actions": []
+}

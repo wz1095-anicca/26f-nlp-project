@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "300220c555762c8407b92687a9c73868738f8d3598ba277dafa642397cb155d2",
+  "seconds": 7.85,
+  "usage": {
+    "input_tokens": 23720,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 278,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The master's entry passes every field. Its description differs only by a final period, which preserves the meaning. The PhD and bachelor's entries have matching institutions, qualifications, and exact integer dates. Their descriptions preserve the reference facts but add substantive claims absent from the gold array. The PhD adds an award year and a Samsung Scholarship, and the bachelor's entry adds a Korean Government Presidential Science Scholarship. Under a conservative semantic comparison, those additions make both descriptions fail, so neither pair counts as a match.",
+    "matched_items": [
+      "Seoul National University, Master of Science in Mechanical Engineering, 2003–2005"
+    ],
+    "missed_gold_items": [
+      "Massachusetts Institute of Technology (MIT), PhD in Mechanical Engineering, 2005–2009",
+      "Seoul National University, Bachelor of Science in Mechanical Engineering, 1999–2003"
+    ],
+    "spurious_pred_items": [
+      "MIT PhD entry with the added 2009 award date and Samsung Scholarship claim",
+      "Seoul National University bachelor's entry with the added Korean Government Presidential Science Scholarship claim"
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

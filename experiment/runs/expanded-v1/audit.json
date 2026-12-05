@@ -1,0 +1,228 @@
+{
+  "cv01-education": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 13698
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 8753,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "cv01-work": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 14197
+    },
+    "rag": {
+      "status": "failed",
+      "calls": 9,
+      "peak": 9711,
+      "actions": {
+        "search": 1,
+        "read_page": 7
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9998,
+      "groups_per_collapse_level": []
+    }
+  },
+  "cv02-education": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 13104
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 8786,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9997,
+      "groups_per_collapse_level": []
+    }
+  },
+  "cv02-work": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 13603
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 8878,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9999,
+      "groups_per_collapse_level": []
+    }
+  },
+  "swim2-distance": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 1714
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 2251,
+      "actions": {
+        "search": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 1791,
+      "groups_per_collapse_level": []
+    }
+  },
+  "swim2-groups": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 3073
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 3640,
+      "actions": {
+        "read_offset": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 3150,
+      "groups_per_collapse_level": []
+    }
+  },
+  "swim5-distance": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 3270
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 3933,
+      "actions": {
+        "search": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 3347,
+      "groups_per_collapse_level": []
+    }
+  },
+  "swim5-groups": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 4629
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 5152,
+      "actions": {
+        "read_offset": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 4706,
+      "groups_per_collapse_level": []
+    }
+  },
+  "adp-assets": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 118648
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9979,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 19,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "nke-assets": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 137249
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 6,
+      "peak": 9980,
+      "actions": {
+        "search": 3,
+        "read_page": 2
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 22,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  }
+}

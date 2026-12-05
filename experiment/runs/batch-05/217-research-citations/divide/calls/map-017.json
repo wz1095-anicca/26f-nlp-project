@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "63ae71ea8d9f887a31786ce5f36b8fcf52c8c49603b5fb4942139174433fe53b",
+  "seconds": 16.83,
+  "usage": {
+    "input_tokens": 24437,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 342,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 27–28 mention OpenAI documentation on API decoding and output variability without giving a title, URL, or reference number. PDF p. 28 cites an NVIDIA interview with Ilya Sutskever, hosted by Jensen Huang (footnote a: https://www.nvidia.com/en-us/on-demand/session/gtcspring23-S52092/), and the transcript reproduced in the paper (footnote b: https://lifearchitect.ai/ilya/). Numbered citations on p. 28: [29, 89] on architecture choice, with [29] specifically on zero-shot performance; [55] GPT-3; [66, 67, 69] instruction tuning and alignment tuning; [30, 55] scaling laws; [56] dynamic batch sizing, identified as PaLM on p. 29; [318] Adam; [319] AdamW; [320] Adafactor. Numbered citations on p. 29: [55, 78, 90, 93, 113] on training stability, with [56] identified as PaLM, [90] as OPT, and [93] as GLM in the surrounding discussion; [75, 321, 322] on 3D parallelism, with [75] specifically on tensor parallelism and [321, 322] on pipeline parallelism; [323] on mixed precision training. Footnote marker 24 appears after the tensor parallelism citation, but its text is outside the fragment. Full bibliography entries are absent, and Table 8 lists model names without numbered citations."
+  },
+  "tool_actions": []
+}

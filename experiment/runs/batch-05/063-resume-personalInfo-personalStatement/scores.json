@@ -1,0 +1,71 @@
+{
+  "case": "063-resume-personalInfo-personalStatement",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.personalStatement",
+  "gold_present": true,
+  "gold": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.personalStatement",
+      "normalized_path": "personalStatement",
+      "metric_id": "string_semantic",
+      "score": 0.8,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks.",
+      "extracted_value": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks. Internationally recognized authority on Caravaggio and the cultural exchanges between Italy and Northern Europe in the 16th-17th centuries. Author of 8 books and over 160 scholarly articles. Recipient of numerous prestigious awards including Guggenheim Fellowship and membership in multiple national academies. Extensive curatorial experience including major exhibitions at the Uffizi, Louvre, and Metropolitan Museum of Art.",
+      "reasoning": "The prediction reproduces the gold summary verbatim, preserving all of its information. It also adds substantive claims about research, publications, honors, and exhibitions that the gold reference do...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "74c58bab6c3883c9e88343bd4578c5e7692aa5a7e06f30627f9aa6c25b05544b"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.personalStatement",
+      "normalized_path": "personalStatement",
+      "metric_id": "string_semantic",
+      "score": 0.8,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks.",
+      "extracted_value": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks. Internationally recognized authority on Caravaggio and the cultural exchanges between Italy and Northern Europe in the 16th-17th centuries. Author of 8 books and over 160 scholarly articles. Recipient of numerous prestigious awards including Guggenheim Fellowship and membership in multiple national academies. Extensive curatorial experience including major exhibitions at the Uffizi, Louvre, and Metropolitan Museum of Art.",
+      "reasoning": "The prediction reproduces the gold summary verbatim, preserving all of its information. It also adds substantive claims about research, publications, honors, and exhibitions that the gold reference do...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "74c58bab6c3883c9e88343bd4578c5e7692aa5a7e06f30627f9aa6c25b05544b"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.personalStatement",
+      "normalized_path": "personalStatement",
+      "metric_id": "string_semantic",
+      "score": 0.8,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks.",
+      "extracted_value": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks. Internationally recognized authority on Caravaggio and the cultural exchanges between Italy and Northern Europe in the 16th-17th centuries. Author of 8 books and over 160 scholarly articles. Recipient of numerous prestigious awards including Guggenheim Fellowship and membership in multiple national academies. Extensive curatorial experience including major exhibitions at the Uffizi, Louvre, and Metropolitan Museum of Art.",
+      "reasoning": "The prediction reproduces the gold summary verbatim, preserving all of its information. It also adds substantive claims about research, publications, honors, and exhibitions that the gold reference do...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "74c58bab6c3883c9e88343bd4578c5e7692aa5a7e06f30627f9aa6c25b05544b"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b7db7d8e6b03ac28dfcfbe7c0641342551ec5fe4da0c498b400adf0615a35cbc",
+  "seconds": 6.6,
+  "usage": {
+    "input_tokens": 24307,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 224,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The abstract itself does not appear on PDF pp. 2–4. The paper is titled “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models” (PDF p. 3). The authors describe a technical survey that systematically reviews retrieval-augmented large language models (RA-LLMs) by architecture, training paradigm, and application task. Sections 4–6 cover main training techniques, applications, and key challenges and future research directions, respectively (PDF p. 2). The paper motivates retrieval-augmented generation (RAG) by noting that in-context learning depends on demonstration quality and may lack the information needed for accurate responses. It presents the integration of retrieval and generation as a promising way to improve LLM performance and adaptability across tasks. Its framework covers retrieval, generation, augmentation, and deciding when retrieval is needed (PDF pp. 3–4). Figure 2 organizes RAG and RA-LLM methods by design focus, year introduced, and citation impact (PDF p. 3)."
+  },
+  "tool_actions": []
+}

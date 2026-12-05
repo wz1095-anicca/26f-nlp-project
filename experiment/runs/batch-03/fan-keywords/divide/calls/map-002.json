@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "819c3137d2ace4a249cc21493e1c693b16586053f8d5916a9d1d4ec97a12b3fb",
+  "seconds": 14.89,
+  "usage": {
+    "input_tokens": 24025,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 241,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords supported by the fragment. PDF p. 4: Retrieval-Augmented Generation (RAG), Retrieval-Augmented Large Language Models (RA-LLMs), sparse retrieval, BM25, dense retrieval, embedding models, BERT bi-encoders, Dense Passage Retriever (DPR), contrastive learning, retriever fine-tuning, in-context learning, diverse example retrieval, open-domain question answering, Contriever, Spider. PDF pp. 4–5: retrieval granularity, document retrieval, passage or chunk retrieval, token retrieval, entity retrieval, mention-level retrieval. PDF p. 5: chunking, tokenization, indexing, relevance scoring, retrieval, augmentation, generation, input-layer augmentation, intermediate-layer augmentation, output-layer augmentation, pre-retrieval enhancement, post-retrieval enhancement, query rewriting, filtering, compression. PDF pp. 5–6: query expansion, Query2doc, few-shot prompting, Hypothetical Document Embedding (HyDE). The fragment provides topics for extraction but does not show an author-designated keyword list. The HyDE discussion is cut off on p. 6."
+  },
+  "tool_actions": []
+}

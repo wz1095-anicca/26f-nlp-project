@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "259f36e50d2796b615ba5b44ed7b9f0313a93b268324bb3ec03b30a4288f8c09",
+  "seconds": 4.99,
+  "usage": {
+    "input_tokens": 24090,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 20–26 do not state the aggregate commitment amount. PDF p. 22 defines Outstandings as each Bank’s aggregate principal balance of Advances then outstanding, measured in Equivalent in Dollars. It references aggregate Credit Exposure of all Banks without giving a figure. PDF p. 25 states that outstanding Advances convert into a term loan on the Commitment Termination Date under Section 6.2(c). This conversion provides no separate commitment amount."
+  },
+  "tool_actions": []
+}

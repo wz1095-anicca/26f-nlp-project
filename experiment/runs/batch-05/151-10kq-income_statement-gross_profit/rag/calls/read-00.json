@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "11af8e79040d1e2d0fe554d9fce46e3b53cd3eecde9ad24e9ee0bf3049ebaa7c",
+  "seconds": 11.26,
+  "usage": {
+    "input_tokens": 22581,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 33,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "gross profit",
+    "notes": "Locate reported gross profit and its period, currency, scale, and segment headings."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0a1eb70135a6abf978151cc1caf007c0d94da3579c8907ca5443f8cf501e5cc1",
+  "seconds": 6.18,
+  "usage": {
+    "input_tokens": 23863,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 204,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 24 (printed page 22), Quarterly Financial Highlights: NIKE, Inc. consolidated revenue was USD 12.4 billion for FY2025 Q2 and USD 13.4 billion for FY2024 Q2. Both are actual company-level values (segment_name NA, scale 1000000000), reported to one decimal place in billions. The same page gives channel figures for FY2025 Q2 and FY2024 Q2, respectively: NIKE Direct USD 5.0 billion and USD 5.7 billion, and NIKE Brand wholesale USD 6.9 billion and USD 7.1 billion. The document identifies these as distribution channels. NIKE Direct represented approximately 42% of total NIKE Brand revenues in FY2025 Q2. The page discusses six-month revenue pressures and expects a negative revenue impact over the next several quarters, with no six-month revenue amount or quantified revenue guidance in this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e9f07f68a36cfcb57c9836819d227443dd12d18bc224eba7c87f259bf1617b46",
+  "seconds": 14.09,
+  "usage": {
+    "input_tokens": 23650,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 185,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold item has a unique prediction with identical values in all seven fields. The provision for income taxes matches exactly at 247 million USD for FY2025 Q2, 371 million USD for FY2025 H1, 307 million USD for FY2024 H1, and 213 million USD for FY2024 Q2. Array order and object field order do not affect the matches.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 H1",
+      "FY2024 Q2"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

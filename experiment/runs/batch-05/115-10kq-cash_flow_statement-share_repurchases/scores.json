@@ -1,0 +1,294 @@
+{
+  "case": "115-10kq-cash_flow_statement-share_repurchases",
+  "judge": "gpt-6.2-sol",
+  "field": "cash_flow_statement.share_repurchases",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "NA",
+      "scale": null,
+      "value": null
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 2280
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 2331
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.share_repurchases",
+      "normalized_path": "share_repurchases",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2280
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2331
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": -2280
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": -2331
+        }
+      ],
+      "reasoning": "Both H1 predictions match their corresponding gold items on every field except value. FY2025 H1 predicts -2280 against 2280, and FY2024 H1 predicts -2331 against 2331. The signs differ, and no rule al...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 3,
+        "spurious_pred": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2: null value and scale",
+          "FY2025 H1: 2280 USD million",
+          "FY2024 H1: 2331 USD million"
+        ],
+        "spurious_pred_items": [
+          "FY2025 H1: -2280 USD million",
+          "FY2024 H1: -2331 USD million"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "062a2394b82f7675993fa2b441c3b74d5798af1ad084a97fe1a33f645a198d3c"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.share_repurchases",
+      "normalized_path": "share_repurchases",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2280
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2331
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": -2280
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": -2331
+        }
+      ],
+      "reasoning": "No items match. Both H1 predictions agree with their gold counterparts on every field except value. FY2025 H1 predicts -2280 instead of 2280, and FY2024 H1 predicts -2331 instead of 2331. No sign norm...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 3,
+        "spurious_pred": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2 (unit NA, scale null, value null)",
+          "FY2025 H1 (2280 million USD)",
+          "FY2024 H1 (2331 million USD)"
+        ],
+        "spurious_pred_items": [
+          "FY2025 H1 (-2280 million USD)",
+          "FY2024 H1 (-2331 million USD)"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "28795d641e3d9ce73273f3aa197443f279cbc802eb21f5613d2e26ba6709b31f"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.share_repurchases",
+      "normalized_path": "share_repurchases",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2280
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2331
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": -2280
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": -2331
+        }
+      ],
+      "reasoning": "Both H1 predictions match their corresponding gold items on every field except value. FY2025 H1 predicts -2280 against 2280, and FY2024 H1 predicts -2331 against 2331. The signs differ, and no rule al...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 3,
+        "spurious_pred": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "FY2025 Q2: null value and scale",
+          "FY2025 H1: 2280 USD million",
+          "FY2024 H1: 2331 USD million"
+        ],
+        "spurious_pred_items": [
+          "FY2025 H1: -2280 USD million",
+          "FY2024 H1: -2331 USD million"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "062a2394b82f7675993fa2b441c3b74d5798af1ad084a97fe1a33f645a198d3c"
+      ]
+    }
+  }
+}

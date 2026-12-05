@@ -1,0 +1,72 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6661f6c8612a230519500344d73ff581aa7446507539ae87e12e51b35996cc93",
+  "seconds": 18.96,
+  "usage": {
+    "input_tokens": 23533,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 461,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 prediction of GBP 27 million matches every gold field. The FY2024 prediction of GBP 39 million agrees on currency, scale, and value but fails the data_period criterion because the gold item specifies FY2024 Q4. Both USD predictions fail the unit criterion, and the FY2024 USD prediction also lacks the required quarter.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 27
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2024 Q4",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 39
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 34
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 39
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 50
+      }
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 1,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

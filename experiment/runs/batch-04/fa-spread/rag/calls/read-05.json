@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1006da5d88636abb4f386b05580e922d0351341fe171230bdfe9dab1942b1386",
+  "seconds": 11.39,
+  "usage": {
+    "input_tokens": 25388,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "17236",
+    "notes": "PDF p. 22 establishes Figure 9: Attention forward speed (FP8) on H100 GPU. PDF p. 5 begins discussing pingpong scheduling just before offset 17236. Check the continuation for the printed Figure 1 caption."
+  },
+  "tool_actions": []
+}

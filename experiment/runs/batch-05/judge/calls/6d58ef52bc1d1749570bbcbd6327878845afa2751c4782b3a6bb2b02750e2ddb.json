@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6d58ef52bc1d1749570bbcbd6327878845afa2751c4782b3a6bb2b02750e2ddb",
+  "seconds": 13.68,
+  "usage": {
+    "input_tokens": 23660,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 172,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly in each of the four one-to-one pairs. The reported net income values match for FY2025 Q2 (2428), FY2024 Q2 (2634), FY2025 H1 (5139), and FY2024 H1 (6272), all in millions of USD. Every gold item and prediction is accounted for.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024 Q2",
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

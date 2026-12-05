@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d6d472ef9505935dd583076afb625ccddd35d0a20299121e4cd4f06de0518508",
+  "seconds": 3.78,
+  "usage": {
+    "input_tokens": 24068,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 69,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "swap",
+    "notes": "PDF p.18 reports $1.0 billion aggregate notional for terminated interest-rate hedge derivative contracts. Confirm whether the filing identifies these as swaps or discloses a separate total. PDF p.37 only mentions credit default swaps as excluded from the investment portfolio."
+  },
+  "tool_actions": []
+}

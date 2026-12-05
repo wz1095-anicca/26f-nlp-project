@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:732; next_offset=732]\n[PDF page 1]\nEvent No. 15\nMEN\n  50m\nFreestyle\nWR           40.72\nAge Group :90-94\nCR           42.32\nRank\nHT/LN\nName\nFed.\nYB\nTeam\nTime\n50m\n(R.T.)\n1\n1/4\nFusao TAKAHASHI\nJPN\n1933\nJUMP\n  44.01\n(  1.02)\n2\n1/5\nMitsunobu YOSHIZAWA\nJPN\n1932\nJSS TATEISHI\n  46.80\n(  1.02)\n3\n1/3\nKazuyuki FUKUDA\nJPN\n1932\nRYOGOKU KINGYO\n  55.77\n(  1.23)\n4\n1/2\nToshiyasu MINAMI\nJPN\n1933\nFUKUOKA MOON CLUB\n  59.63\n(  1.40)\n5\n1/7\nJose PENALOZA\nPER\n1932\nPERU MASTER - Swim\n  59.84\n(  1.38)\n6\n1/1\nItaru YANAGAWA\nJPN\n1930\nITOMAN NAGAZUMI\n1:03.28\n(  1.54)\n7\n1/6\nAdelson LEITE JULIAO\nBRA\n1933\nCIRCULO MILITAR DE FORTALEZA\n1:04.81\n( -----)\n1/8\nCarlos SALAZAR FLORES\nMEX\n1933\nCLUB BANCARIO DE GUADALAJARA\nDNS\n2023/08/08 09:35:49\nPage\n1\nSEIKO Swimming Results System\nResults Summary\n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 908,
+      "usage": {
+        "input_tokens": 21910,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.55
+    },
+    "read-01": {
+      "input_units": 1711,
+      "usage": {
+        "input_tokens": 22325,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.35
+    }
+  }
+}

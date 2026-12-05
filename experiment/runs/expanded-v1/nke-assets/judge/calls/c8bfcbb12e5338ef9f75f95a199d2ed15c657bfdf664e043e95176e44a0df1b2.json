@@ -1,0 +1,31 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1d6649a1d9f296de65968858daea6a6a6966d650599931b15ee1051615833138",
+  "seconds": 7.14,
+  "usage": {
+    "input_tokens": 21852,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 235,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "No pair passes every field. The prediction for FY2025 Q2 has the same value of 37959 as the gold entries for FY2025 H1 and FY2024 Q2, but its data_period differs from both. The prediction for FY2024 has the same value of 38110 as the gold entry for FY2024 H2, but its data_period also differs. The schema provides no rule that treats these period labels as equivalent.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 H1, 37959 million USD",
+      "FY2024 Q2, 37959 million USD",
+      "FY2024 H2, 38110 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2, 37959 million USD",
+      "FY2024, 38110 million USD"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

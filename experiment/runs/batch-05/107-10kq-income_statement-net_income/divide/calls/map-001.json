@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "109246d41daf0422c174ed85fd770dbfdb12b56e2ec7547c46c9475ae5b217e4",
+  "seconds": 13.46,
+  "usage": {
+    "input_tokens": 24607,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 188,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. reported four actual consolidated net income values in millions of dollars (unit USD, scale 1000000, segment_type company, segment_name NA): FY2025 Q2 = 2428 and FY2025 H1 = 5139, both ended January 25, 2025. FY2024 Q2 = 2634 and FY2024 H1 = 6272, both ended January 27, 2024. PDF p. 4 shows all four values in the NET INCOME row, with column headers outside the supplied fragment. PDF p. 5 repeats the values and establishes their column order, dates, and scale. PDF p. 6 corroborates both H1 values, and PDF p. 7 corroborates the FY2025 Q2 and H1 values. No conflicts or guidance appear in the fragment."
+  },
+  "tool_actions": []
+}

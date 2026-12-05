@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a82acb58f39b9ca4e318f077dd801dc59facdc013cc6caff8c48400ee092b657",
+  "seconds": 12.39,
+  "usage": {
+    "input_tokens": 22527,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 41 lists Cisco Systems, Inc. Inventories in the Other Key Financial Measures table, with company-level actual balances in USD millions (scale 1000000). The columns are January 25, 2025 (FY2025 Q2) and July 27, 2024 (FY2024 fiscal year-end). The fragment ends at the dollar sign on the Inventories row, so both amounts are unavailable in the supplied evidence."
+  },
+  "tool_actions": []
+}

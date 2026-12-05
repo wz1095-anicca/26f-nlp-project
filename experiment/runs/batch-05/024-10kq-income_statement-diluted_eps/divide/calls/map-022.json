@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "93db4e8ca575fbc35cabb82db68fae652bcff8f15af7308d972ca46e85951c26",
+  "seconds": 12.58,
+  "usage": {
+    "input_tokens": 22478,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 136,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 44 (printed page 43) reports actual company-level diluted earnings per common share attributable to McKesson Corporation, in USD per share (scale 1, segment_name NA). Three months ended September 30: 2024 = 1.87, 2023 = 4.92. Six months ended September 30: 2024 = 8.89, 2023 = 11.95. The fragment gives exact period end dates and durations but does not establish fiscal-year or quarter labels. No segment diluted EPS, guidance, or conflicting EPS values appear in the supplied fragment."
+  },
+  "tool_actions": []
+}

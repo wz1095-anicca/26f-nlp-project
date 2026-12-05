@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "36aad466c410708bb0bcf476353316338d5f6ff27d9ada1ebefd5775c46fd1e5",
+  "seconds": 9.11,
+  "usage": {
+    "input_tokens": 23570,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 307,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson’s PDF p. 45 (printed p. 44) reports actual YoY revenue growth for the three and six months ended September 30, 2024 versus the corresponding 2023 periods. In FY2025 Q2 / FY2025 H1 order: consolidated 21% / 14%, U.S. Pharmaceutical 23% / 15%, Prescription Technology Solutions (RxTS) 11% / 5%, Medical-Surgical Solutions 4% / 3%, and International 7% / 7%. Use comparison_type Yoy, unit %, scale 1, and metric_type actual. Consolidated is company with segment_name NA. The four named entries are business segments, including International. PDF pp. 42 and 48–49 support the fiscal period labels. PDF p. 46 confirms Medical-Surgical Solutions H1 and both International rates. Canada and Norway have dollar changes only. Corporate shows dashes for both growth rates ($3M in each current period and dashes in both prior periods), and p. 46 describes both increases as immaterial. No numeric Corporate rate is supported. PDF p. 41 independently implies approximately 21% / 14% consolidated growth from rounded expense data. Its reported 26% / 19% changes refer to operating expenses, and 11 bp refers to the expense-to-revenue ratios. No revenue growth guidance or additional numeric revenue growth appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

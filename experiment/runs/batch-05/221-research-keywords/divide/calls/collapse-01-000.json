@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d7bf337617be20c8e35d72b36544a32b4f933087fe00c63ed2739c19363fc4c7",
+  "seconds": 14.28,
+  "usage": {
+    "input_tokens": 23922,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 572,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 1 lists six explicit Index Terms: Large Language Models; Emergent Abilities; Adaptation Tuning; Utilization; Alignment; Capacity Evaluation. The abstract also identifies Pre-training as a major topic. The outline on p. 4 uses both Capacity Evaluation and Capability Evaluation. No additional explicit keyword list appears on pp. 2–18.\nInferred tags by PDF page: pp. 2–5 — Pre-trained Language Models, Fine-tuning, Transformer Architecture, GPT-Series Models, Language Modeling, Scaling Laws (KM and Chinchilla), Compute-Optimal Training, Inverse Scaling, Data Scarcity, Prompt Design, LLM Applications. pp. 5–8 — In-Context Learning, Few-shot Learning, Instruction Following, Instruction Tuning, Chain-of-Thought Prompting, Evaluation Metrics, Distributed Training, Alignment Tuning, Reinforcement Learning with/from Human Feedback (RLHF), Tool Use. pp. 7–13 — Generative Pre-training, Decoder-Only Transformers, Model Scaling, Supervised Fine-Tuning, Zero-shot Learning, Code Pre-training, ChatGPT, InstructGPT, GPT-4, Multimodal Models, Long Context Windows, Function Calling, Safety Alignment, Red Teaming, Open-Source LLMs, Public Model Checkpoints and APIs, LLaMA, Continual Pre-training, Parameter-Efficient Fine-Tuning, LoRA, Mixture of Experts. pp. 13–16 — Pre-training Corpora (web, books, academic, multilingual, code, and mixed sources), Data Cleaning and Deduplication, Instruction Datasets (task, chat, and synthetic), Self-Instruct, Human Preferences, Helpfulness, Honesty, Harmlessness, LLM Feedback, LLM Inference and Serving. pp. 16–18 — Parallel Training, Training Optimization, Dataset Composition, Data Quality, Tokenization, Data Preprocessing, Multilingual Understanding and Generation, Scientific Reasoning, Program Synthesis.\nUncertainties and conflicts: no agreed minimum parameter count defines an LLM, and lower language modeling loss can coincide with worse downstream performance (pp. 4–5). Emergence thresholds vary by model and task, and discontinuous metrics may contribute to apparent emergence (pp. 5–6). The link between code pre-training and stronger chain-of-thought ability is speculative (pp. 10, 18). InstructGPT is dated March 2022 in the table (p. 8) and described as proposed in January 2022 in the prose (p. 10). Table 3 lists 160K HH-RLHF examples and Table 4 lists 169K, with no explanation in the supplied evidence (p. 14)."
+  },
+  "tool_actions": []
+}

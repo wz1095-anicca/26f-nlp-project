@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "366306e9dd335cfc07677155999b068c0b71c956d1005b5e104692961873aac1",
+  "seconds": 13.77,
+  "usage": {
+    "input_tokens": 24556,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 179,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 60, Consolidated Results, reports Dell Technologies’ actual company-level Total net revenue in USD millions (scale 1000000, segment_name NA): FY2025 Q2 = 25026 (three months ended August 2, 2024), FY2024 Q2 = 22934 (three months ended August 4, 2023), FY2025 H1 = 47270 (six months ended August 2, 2024), and FY2024 H1 = 43856 (six months ended August 4, 2023). PDF p. 61 confirms the FY2025 period labels and year-over-year increases of 9% for Q2 and 8% for H1. The fragment contains no separate non-GAAP or pro forma revenue totals or revenue guidance."
+  },
+  "tool_actions": []
+}

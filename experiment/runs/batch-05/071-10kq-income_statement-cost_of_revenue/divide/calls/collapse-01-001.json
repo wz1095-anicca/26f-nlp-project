@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "12b7acc0516c1dcf8ba4b95fb482b65f2603fa2c3b32badcfe7595c3c75d692e",
+  "seconds": 10.97,
+  "usage": {
+    "input_tokens": 24241,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 416,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 60 provides Dell Technologies’ consolidated GAAP net revenue and gross margin in USD millions. Subtracting gross margin from net revenue gives these company-level actuals (segment_name NA, scale 1000000): FY2025 Q2 19,715 (25,026 − 5,311), FY2024 Q2 17,547 (22,934 − 5,387), FY2025 H1 37,153 (47,270 − 10,117), and FY2024 H1 33,451 (43,856 − 10,405). The amounts are derived. P. 57 confirms the gross margins. Pp. 60–61 and 64–65 identify Q2 and H1 as the three and six months ended Aug. 2, 2024 and Aug. 4, 2023, respectively for FY2025 and FY2024. P. 62 gives rounded inputs, so use p. 60 for extraction. P. 60 also implies product/services costs of 16,079/3,636, 14,002/3,545, 29,845/7,308, and 26,377/7,074 in the same period order. These are revenue categories with no established business-segment designation. Pp. 67–68 discuss ISG and CSG gross margin declines without enough data to derive costs. No geographic cost figures are supplied. P. 52 expects higher FY2025 H2 input costs due mainly to component inflation and gives no cost-of-revenue amount or range. P. 76 implies FY2025 H1 cost of net revenue of USD 2,023 million for the Obligor Group (3,906 − 1,883), including USD 522 million attributable to resale of solutions purchased from Non-Obligor Subsidiaries. The Obligor Group is narrower than consolidated Dell Technologies and has no matching schema reporting level."
+  },
+  "tool_actions": []
+}

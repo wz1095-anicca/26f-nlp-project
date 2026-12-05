@@ -1,0 +1,200 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2fece8839176b1ddc298926174f13b5bc7584e2204cc2d890c6beb5d67f0fdc0",
+  "seconds": 31.18,
+  "usage": {
+    "input_tokens": 22792,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1440,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "employer": "KAIST",
+        "jobTitle": "Professor",
+        "startDate": 2020,
+        "endDate": null,
+        "isCurrent": true,
+        "category": "Academic Appointments",
+        "description": "School of Mechanical Engineering."
+      },
+      {
+        "employer": "KAIST",
+        "jobTitle": "Associate Professor",
+        "startDate": 2015,
+        "endDate": 2020,
+        "isCurrent": false,
+        "category": "Academic Appointments"
+      },
+      {
+        "employer": "KAIST",
+        "jobTitle": "Assistant Professor",
+        "startDate": 2011,
+        "endDate": 2015,
+        "isCurrent": false,
+        "category": "Academic Appointments"
+      },
+      {
+        "employer": "MIT CSAIL",
+        "jobTitle": "Postdoctoral Research Associate",
+        "startDate": 2009,
+        "endDate": 2011,
+        "isCurrent": false,
+        "category": "Academic Appointments",
+        "description": "Advisor: Prof. Daniela Rus."
+      },
+      {
+        "employer": "Stanford",
+        "jobTitle": "Visiting Professor",
+        "startDate": "Summer 2019",
+        "endDate": "Summer 2019",
+        "isCurrent": false,
+        "category": "Academic Appointments",
+        "description": "CHARM Lab."
+      },
+      {
+        "employer": "ETH Zurich",
+        "jobTitle": "Visiting Researcher",
+        "startDate": 2017,
+        "endDate": 2017,
+        "isCurrent": false,
+        "category": "Academic Appointments",
+        "description": "Three-month visit to the Multi-Scale Robotics Lab."
+      },
+      {
+        "employer": "Carnegie Mellon",
+        "jobTitle": "Visiting Scholar",
+        "startDate": 2014,
+        "endDate": 2014,
+        "isCurrent": false,
+        "category": "Academic Appointments",
+        "description": "Robotics Institute."
+      },
+      {
+        "employer": "KAIST",
+        "jobTitle": "Instructor",
+        "startDate": 2011,
+        "endDate": null,
+        "isCurrent": true,
+        "category": "Teaching Experience",
+        "description": "Course instruction and development, workshop teaching, and student supervision."
+      },
+      {
+        "employer": "Center for Intelligent Soft Robotics",
+        "jobTitle": "Director",
+        "startDate": 2020,
+        "description": "Directorship listed under a 2020–2027 grant."
+      },
+      {
+        "employer": "IEEE Transactions on Robotics",
+        "jobTitle": "Associate Editor",
+        "startDate": 2021,
+        "endDate": null,
+        "isCurrent": true,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "Soft Robotics",
+        "jobTitle": "Associate Editor",
+        "startDate": 2019,
+        "endDate": null,
+        "isCurrent": true,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "International Journal of Robotics Research",
+        "jobTitle": "Editorial Board Member",
+        "startDate": 2020,
+        "endDate": null,
+        "isCurrent": true,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "IEEE Robotics & Automation Magazine",
+        "jobTitle": "Guest Editor",
+        "startDate": 2022,
+        "endDate": 2022,
+        "isCurrent": false,
+        "category": "Professional Service",
+        "description": "Special issue on Soft Robotics."
+      },
+      {
+        "employer": "IEEE International Conference on Soft Robotics (RoboSoft)",
+        "jobTitle": "Program Chair",
+        "startDate": 2025,
+        "endDate": 2025,
+        "isCurrent": false,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "IEEE ICRA",
+        "jobTitle": "Area Chair",
+        "startDate": 2020,
+        "endDate": 2024,
+        "isCurrent": false,
+        "category": "Professional Service",
+        "description": "Served in 2020, 2021, 2022, 2023, and 2024."
+      },
+      {
+        "employer": "IEEE/RSJ IROS",
+        "jobTitle": "Area Chair",
+        "startDate": 2019,
+        "endDate": 2024,
+        "isCurrent": false,
+        "category": "Professional Service",
+        "description": "Served in 2019, 2020, 2021, 2022, 2023, and 2024."
+      },
+      {
+        "employer": "RSS Workshop on Soft Robotics",
+        "jobTitle": "Co-organizer",
+        "startDate": 2019,
+        "endDate": 2023,
+        "isCurrent": false,
+        "category": "Professional Service",
+        "description": "Co-organized the 2019, 2021, and 2023 workshops."
+      },
+      {
+        "employer": "Korean Robotics Society Annual Conference",
+        "jobTitle": "General Chair",
+        "startDate": 2023,
+        "endDate": 2023,
+        "isCurrent": false,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "Korean Robotics Society",
+        "jobTitle": "Vice President",
+        "startDate": 2022,
+        "endDate": 2024,
+        "isCurrent": false,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "IEEE RAS Technical Committee on Soft Robotics",
+        "jobTitle": "Member",
+        "startDate": 2017,
+        "endDate": null,
+        "isCurrent": true,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "IEEE RAS Technical Committee on Human-Robot Interaction",
+        "jobTitle": "Member",
+        "startDate": 2015,
+        "endDate": null,
+        "isCurrent": true,
+        "category": "Professional Service"
+      },
+      {
+        "employer": "SoftRobot Inc.",
+        "jobTitle": "Co-founder and Technical Advisor",
+        "startDate": 2020,
+        "category": "Technology Transfer & Commercialization",
+        "description": "Startup commercializing soft gripper technology."
+      }
+    ]
+  },
+  "tool_actions": []
+}

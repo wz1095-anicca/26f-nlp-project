@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7be01bea5506d4a6c8a44484420b3ffdff5dc861109aa8a443bbdf06cfa6e607",
+  "seconds": 3.6,
+  "usage": {
+    "input_tokens": 23995,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate agreement date: 2000-08-09. Exhibit A, paragraph 1 (PDF page 77), and Exhibit B, paragraph 1 (PDF page 78), both describe the Credit Agreement as dated as of August 9, 2000. The fragment contains no conflicting agreement date and does not independently establish when the agreement became binding."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6231c98489dfcaf0012359fd861040e5144a500a006c6a023dda898803867c84",
+  "seconds": 11.67,
+  "usage": {
+    "input_tokens": 24511,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 11–12 identify the work as FlashAttention-3 but do not state its publication venue. Venue names on pp. 12–14 appear in references to other works, including the original FlashAttention paper (Advances in Neural Information Processing Systems, 2022, p. 13, ref. [17]). The venue remains undetermined from this fragment."
+  },
+  "tool_actions": []
+}

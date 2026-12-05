@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30c81165b735516a553335409bdce6735abfdba05275bd19a270e1d1534a6361",
+  "seconds": 6.04,
+  "usage": {
+    "input_tokens": 24148,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 190,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 reports Cisco’s consolidated effective tax rates in the “Income tax percentage” row. Actual values are FY2025 Q2 (three months ended January 25, 2025) 15.9%, FY2024 Q2 (three months ended January 27, 2024) 16.7%, FY2025 H1 (six months ended January 25, 2025) 0.3%, and FY2024 H1 (six months ended January 27, 2024) 17.5%. For all four entries, use segment_type company, segment_name NA, metric_type actual, unit %, and scale 1. The table’s −0.8 and −17.2 percentage points are year-over-year changes. PDF pp. 40–41 confirm the fiscal-period labels and provide no additional tax rates or guidance."
+  },
+  "tool_actions": []
+}

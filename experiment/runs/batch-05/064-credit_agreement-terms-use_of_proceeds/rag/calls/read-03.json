@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f607f95104ceff02529a0d3a9bd0938aecf69974925db1dbf953f41f33d63da8",
+  "seconds": 4.11,
+  "usage": {
+    "input_tokens": 23930,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Use of Proceeds\"",
+    "notes": "Prior results on PDF pp. 38, 43, 50, 62, 69, 71, 73, 84, 89, 97–99, and 105 do not establish permitted uses. Look for the covenant heading or its table-of-contents entry."
+  },
+  "tool_actions": []
+}

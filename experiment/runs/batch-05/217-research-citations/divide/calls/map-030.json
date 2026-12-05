@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2166afb441a22c3f95b93f8e3dea6be440e1fa80f4b4edf724c8fc033233da18",
+  "seconds": 5.45,
+  "usage": {
+    "input_tokens": 24012,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 160,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 47 cites [413, 458–461] for gradient-based discrete prompt optimization. It identifies [413] as Auto-Prompt and describes [458] as an improved gradient method using continuous embeddings. PDF p. 48 credits [447, 457] as sources for the example instructions in Table 13. It cites [462–465] for reinforcement learning approaches and identifies [462] as RLPrompt, [463] as TEMPERA, and [465] as PRewrite. PDF p. 49 identifies [466] as GPS in the discussion of edit-based approaches. The fragment contains no full bibliography entries. The circled numerals on p. 47 have no supplied legend or bibliographic mapping."
+  },
+  "tool_actions": []
+}

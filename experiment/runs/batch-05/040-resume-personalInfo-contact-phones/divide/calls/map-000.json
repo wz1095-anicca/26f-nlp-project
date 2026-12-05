@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8a109a98cfda7d97e54868f09b745d82e6c0a171595dfe8bf0c1e9539104d021",
+  "seconds": 8.74,
+  "usage": {
+    "input_tokens": 22437,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 53,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 lists one contact phone number, 617-555-0276. The source renders it as “€617) 555-0276) =”. The digits are clear despite the garbled punctuation."
+  },
+  "tool_actions": []
+}

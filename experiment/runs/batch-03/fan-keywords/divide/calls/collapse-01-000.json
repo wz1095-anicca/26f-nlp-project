@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2e8be6710a3817f97187bd68e76e80ae4f65a3d19d185a7f2fe952802f164a59",
+  "seconds": 6.41,
+  "usage": {
+    "input_tokens": 23851,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 212,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 1 explicitly lists six author keywords: Retrieval-Augmented Generation (RAG), Large Language Model (LLM), Pre-training, Fine-tuning, In-context Learning, and Prompting. No conflicting keyword list appears in the supplied evidence for pp. 2–17. The survey title and discussion support Retrieval-Augmented Large Language Models (RA-LLMs) and Information Retrieval as inferred tags. Other inferred topics include RAG architectures and pipelines, retriever training, sparse and dense retrieval, retrieval granularity, and pre- and post-retrieval techniques (pp. 2–7); retrieval integration, adaptive retrieval, and training strategies (pp. 7–11); and applications in question answering, fact verification, recommendation, software engineering, science, and finance, along with robustness, explainability, privacy, and hallucinations (pp. 11–14). Bibliography entries (pp. 14–17) support additional inferred topics but do not establish author keywords."
+  },
+  "tool_actions": []
+}

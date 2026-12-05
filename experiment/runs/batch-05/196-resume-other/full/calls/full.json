@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "651b5f92f64cf056a9732c4c3c000969d91159c883c4fe3c5b38e4e86493045d",
+  "seconds": 4.97,
+  "usage": {
+    "input_tokens": 22455,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "sectionTitle": "RESEARCH & PUBLICATIONS",
+        "content": "Principal Investigator for a government-funded study on novel antiplatelet therapy (2020–2024). Author of 42 peer-reviewed publications in major cardiology journals. H-index: 28. Selected publications: Rodriguez A, et al., “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and Rodriguez A, et al., “Novel Biomarkers in Heart Failure,” Cardiovascular Medicine (2021)."
+      }
+    ]
+  },
+  "tool_actions": []
+}

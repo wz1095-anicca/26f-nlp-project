@@ -1,0 +1,146 @@
+{
+  "fa": {
+    "1": {
+      "page": 6,
+      "first_line": "Figure 1: Pingpong scheduling for 2 warpgroups to overlap softmax and GEMMs: the softmax of one warpgroup should be",
+      "context": "Figure 1: Pingpong scheduling for 2 warpgroups to overlap softmax and GEMMs: the softmax of one warpgroup should be scheduled when the GEMMs of another warpgroup are running. The same color denotes the same iteration. Attention variants For multi-query attention [51] and grouped query attention [3], we follow the approach in FlashAttention-2 and adjust the tensor indexing to avoid duplicating K and V in HBM. 3.2"
+    },
+    "2": {
+      "page": 6,
+      "first_line": "Figure 2: 2-stage WGMMA-softmax pipelining",
+      "context": "Figure 2: 2-stage WGMMA-softmax pipelining 6Note that the number of stages of the overlapping scheme is bounded by, but need not equal, the number 𝑠of stages in the circular SMEM buffer. 6"
+    },
+    "3": {
+      "page": 8,
+      "first_line": "Figure 3: FP32 accumulator register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7.",
+      "context": "Figure 3: FP32 accumulator register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7. T0 {a0, a1} T0 {a2, a3} T1 {a0, a1} T1 {a2, a3} T2 {a0, a1} T2 {a2, a3} T3 {a0, a1} T3 {a2, a3} T0 {a4, a5} T0 {a6, a7} T1 {a4, a5} T1 {a6, a7} T2 {a4, a5} T2 {a6, a7} T3 {a4, a5} T3 {a6, a7} Figure 4: FP8 operand A register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7. First, we note that the input tensors Q, K, and V are typically given as contiguous in the head dimension, while to satisfy the k-major constraint on FP8 WGMMA for the second GEMM we need V, or rather the tiles of V"
+    },
+    "4": {
+      "page": 8,
+      "first_line": "Figure 4: FP8 operand A register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7.",
+      "context": "Figure 4: FP8 operand A register WGMMA layout – rows 0 and 8, threads 0-3, entries 0-7. First, we note that the input tensors Q, K, and V are typically given as contiguous in the head dimension, while to satisfy the k-major constraint on FP8 WGMMA for the second GEMM we need V, or rather the tiles of V loaded into SMEM, to be contiguous in the sequence length dimension. Since the TMA load itself cannot change the contiguous dimension, we then need to either (1) transpose V in GMEM as a pre-processing step, or (2) do an in-kernel transpose of tiles of V after loading them into SMEM. To implement option (1), we can either (1a) fuse the"
+    },
+    "5": {
+      "page": 10,
+      "first_line": "Figure 5: Attention forward speed (FP16/BF16) on H100 GPU",
+      "context": "Figure 5: Attention forward speed (FP16/BF16) on H100 GPU 4.3 Numerical Error Validation As there has been interest in the numerical error [21] of FlashAttention, we compare FlashAttention-2, FlashAttention-3, and a standard implementation of attention against a reference implementation in FP64. To simulate outlier features and activations in LLMs [20, 54], we generate the entries of Q, K, V with the following"
+    },
+    "6": {
+      "page": 11,
+      "first_line": "Figure 6: Attention backward speed (FP16/BF16) on H100 GPU",
+      "context": "Figure 6: Attention backward speed (FP16/BF16) on H100 GPU 512 1k 2k 4k 8k"
+    },
+    "7": {
+      "page": 11,
+      "first_line": "Figure 7: Attention forward speed (FP8) on H100 GPU",
+      "context": "Figure 7: Attention forward speed (FP8) on H100 GPU Table 2: Pipelining ablation measurements Configuration Time TFLOPs/s FlashAttention-3"
+    },
+    "8": {
+      "page": 20,
+      "first_line": "Figure 8: 3-Stage Pipelining",
+      "context": "Figure 8: 3-Stage Pipelining Algorithm 4 FlashAttention 3-stage pipelining consumer warpgroup forward pass Require: Matrices Q, K, V ∈R𝑁×𝑑in HBM, block sizes 𝐵𝑐, 𝐵𝑟. Each warpgroup reads 1 block Qi of size 𝐵𝑟× 𝑑, 𝑇𝑐= l 𝑁"
+    },
+    "9": {
+      "page": 22,
+      "first_line": "Figure 9: Attention forward speed (FP8) on H100 GPU",
+      "context": "Figure 9: Attention forward speed (FP8) on H100 GPU 22"
+    }
+  },
+  "dr": {
+    "1": {
+      "page": 3,
+      "first_line": "Figure 1.Example of the use of a vector quantization. Black circles represent the input data,",
+      "context": "Figure 1.Example of the use of a vector quantization. Black circles represent the input data, n x ; red squares represent class representatives,  x ."
+    },
+    "2": {
+      "page": 5,
+      "first_line": "Figure 2. Graphical representation of a PCA transformation in only two dimensions.",
+      "context": "Figure 2. Graphical representation of a PCA transformation in only two dimensions. 1  is the first principal component and it goes in the direction of most variance, 2  is the second principal component, it is orthogonal to the first and it goes in the second direction with most variance (in"
+    },
+    "3": {
+      "page": 6,
+      "first_line": "Figure 3. Projection of the vector x onto the subspace spanned by the vectors",
+      "context": "Figure 3. Projection of the vector x onto the subspace spanned by the vectors i w (rows of t W ). The components of x represent the frequency of each word in a given scientific article. The vectors"
+    },
+    "4": {
+      "page": 9,
+      "first_line": "Figure 4. Mixed dataset composed by the red and blue points that can be decomposed in two smaller datasets,",
+      "context": "Figure 4. Mixed dataset composed by the red and blue points that can be decomposed in two smaller datasets, which can effectively be described using two dimensional linear subspaces. The term Localized PCA has been used several times through literature to refer to different algorithms. Here we will refer to the most successful ones. [Fukunaga1971] proposed an extension of the K‐means algorithm which we will refer to as Cluster‐PCA. In K‐means, a cluster is represented by its centroid. In Cluster‐PCA, a cluster is represented by a centroid plus an orthogonal basis defining a subspace that embeds locally the cluster. An"
+    },
+    "5": {
+      "page": 10,
+      "first_line": "Figure 5. Dataset that lie in a curved structure (left) and transformed dataset (right)",
+      "context": "Figure 5. Dataset that lie in a curved structure (left) and transformed dataset (right) In Fig. 5 we show a dataset following a curved structured and therefore this dataset will not be conveniently described using the PCA method. Note that in the case of the data shown in Fig. 5, it will be needed at least three principal components to describe the data precisely. In Fig. 5 we show the same dataset after transforming it. Note that this data does no longer follow a curved a structured and in this case, it follows a linear one. Therefore, the data shown on the right of Fig. 5 can be conveniently described using PCA approach and using only one principal"
+    },
+    "6": {
+      "page": 11,
+      "first_line": "Figure 6. Example of data distributed along two principal surfaces.",
+      "context": "Figure 6. Example of data distributed along two principal surfaces."
+    },
+    "7": {
+      "page": 12,
+      "first_line": "Figure 7. Example of Generative Topographic Mapping. The observed data (right) is assumed to be generated by",
+      "context": "Figure 7. Example of Generative Topographic Mapping. The observed data (right) is assumed to be generated by mapping points in a lower dimensional space. 2.5 Self‐Organizing Maps In fact, GTM has been proposed as a generalization of Self‐Organizing Maps, which in their turn are generalizations of the vector quantization approaches presented at the beginning. Self‐Organizing Maps (SOM)"
+    },
+    "8": {
+      "page": 13,
+      "first_line": "Figure 8. Original data lies in a ring, vector representatives calculated by SOM are represented as red points. The",
+      "context": "Figure 8. Original data lies in a ring, vector representatives calculated by SOM are represented as red points. The output map topology has been represented by linking each representative vector to its neighbors with a blue edge. Note that because of the topological constraint there might be representative vectors that are not actually representing any input point (e.g., the vector in the center of the ring). Kohonen’s SOMs [Kohonen1990, Kohonen1993, Kohonen2001] are the most famous SOMs. They work pretty well in most contexts, they are very simple to understand and implement, but they lack from a solid mathematical"
+    },
+    "9": {
+      "page": 14,
+      "first_line": "Figure 9. Example of Neural Gas network. Note that the network has been able to learn the 2D topology present",
+      "context": "Figure 9. Example of Neural Gas network. Note that the network has been able to learn the 2D topology present at the left points, and the 1D topology of the right points. 2.6 Elastic maps, nets, principal graphs and principal trees Elastic maps and nets [Gorban2004, Gorban2007] are half‐way between SOMs and GTM. Like these two methods, the elastic map can be thought of as a net of nodes in a low‐dimensional space. For each node, there is a"
+    },
+    "10": {
+      "page": 15,
+      "first_line": "Figure 10. Input dataset (red circles) lying in a curved structure and its corresponding first principal component",
+      "context": "Figure 10. Input dataset (red circles) lying in a curved structure and its corresponding first principal component using standard PCA method (black dashed line) (a). Transformed dataset by function Φ (blue points) and its corresponding first principal component of the expanded dataset (red line) (b) Making use of the relationship between MDS and PCA, we do not need to compute the covariance of the Φ vectors, but we can compute their inner products instead. We will do so through a Mercer kernel which defines a valid inner product in the space of Φ making use of the input vectors,"
+    },
+    "11": {
+      "page": 17,
+      "first_line": "Figure 11. Comparison between Robust PCA (a) and Standard PCA (b).",
+      "context": "Figure 11. Comparison between Robust PCA (a) and Standard PCA (b). An obvious modification to deal with univariate outliers is to change l2‐norm of the PCA objective function,   2 PCA"
+    },
+    "12": {
+      "page": 19,
+      "first_line": "Figure 12. a) Example of PCA results for a given input distribution. b) ICA results for the same distribution.",
+      "context": "Figure 12. a) Example of PCA results for a given input distribution. b) ICA results for the same distribution. Different ICA methods differ in the way they measure the independence of the estimates of the source variables, resulting in different estimates of the mixing matrix W and source variables ˆχ . The following are different options commonly adopted: "
+    },
+    "13": {
+      "page": 20,
+      "first_line": "Figure 13. a) Sample distribution in which the first PCA component maximizes the explained variance but",
+      "context": "Figure 13. a) Sample distribution in which the first PCA component maximizes the explained variance but projections onto this direction are normally distributed (b). ICA first component is also shown on the sample data, data projection onto this direction clearly shows a non‐Gaussian distribution.  Maximum‐likelihood (ML): Let us assume that we know the a priori distribution of each of the components ˆχ . Then, we could find the matrix W simply by maximizing the likelihood of all the observations"
+    },
+    "14": {
+      "page": 21,
+      "first_line": "Figure 14. Dictionary decomposition of a set of documents (see Fig. 3). Each document is decomposed as the linear",
+      "context": "Figure 14. Dictionary decomposition of a set of documents (see Fig. 3). Each document is decomposed as the linear combination given by the weights in U of the topics (atoms) contained in W. If X is made only of positive values, it might be interesting to constrain the atoms to be positive as well ( 0 W  )."
+    },
+    "15": {
+      "page": 24,
+      "first_line": "Figure 15. Tensor decomposition as the sum of a series of outer vector products. The figure corresponds to the",
+      "context": "Figure 15. Tensor decomposition as the sum of a series of outer vector products. The figure corresponds to the more general Tucker model, which is simplified to PARAFAC or NTF. 3.3 Generalized SVD According to the SVD decomposition, X WDU"
+    },
+    "16": {
+      "page": 28,
+      "first_line": "Fig.16. Distances in the original space are mapped onto the lowest dimensional space trying to find projection",
+      "context": "Fig.16. Distances in the original space are mapped onto the lowest dimensional space trying to find projection points that keep the set of distances as faithful as possible. Figure 17. Geodesic versus Euclidean distance. The geodesic distance between two points is the length of the path belonging to a given manifold that joins the two points, while the Euclidean distance is the length of the linear path joining the two points."
+    },
+    "17": {
+      "page": 28,
+      "first_line": "Figure 17. Geodesic versus Euclidean distance. The geodesic distance between two points is the length of the",
+      "context": "Figure 17. Geodesic versus Euclidean distance. The geodesic distance between two points is the length of the path belonging to a given manifold that joins the two points, while the Euclidean distance is the length of the linear path joining the two points. Laplacian eigenmaps [Belkin2001, Belkin2002] start from an adjacency graph similar to that of Isomap for the computation of the geodesic distances. The neighbor similarity graph G is calculated as was done in GNMF. Then, the generalized eigenvalues and eigenvectors of the Laplacian of the graph G are computed, i.e., we solve the"
+    },
+    "18": {
+      "page": 29,
+      "first_line": "Figure 18. Schematic representation of the transformations involved in LTSA.",
+      "context": "Figure 18. Schematic representation of the transformations involved in LTSA."
+    },
+    "19": {
+      "page": 30,
+      "first_line": "Figure 19. Comparison of the results of LLE, Hessian LLE and ISOMAP for the Swiss roll input data.",
+      "context": "Figure 19. Comparison of the results of LLE, Hessian LLE and ISOMAP for the Swiss roll input data. Latent Tangent Space Alignment (LTSA) [Zhang2004, Zhang2012] is another technique locally learning the manifold structure. As in LLE, we look for the local neighbors of a point. However, we now compute the local coordinates, nχ , of all the input points in the PCA subspace associated to this neighborhood. Next, we need to"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8b4624136b1c3e294378a05cc433d1fcefa04f2a9c806e789ea8e8ca4ba22dfe",
+  "seconds": 13.1,
+  "usage": {
+    "input_tokens": 23959,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 97,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency cannot be determined from PDF pp. 45–47. Section 6.01(a) references loan principal and payments without specifying a currency (p. 45). The $5,000,000 cross-default threshold (p. 46) and $10,000,000 judgments threshold (p. 47) use the $ symbol but do not identify an ISO 4217 code or establish the commitment currency."
+  },
+  "tool_actions": []
+}

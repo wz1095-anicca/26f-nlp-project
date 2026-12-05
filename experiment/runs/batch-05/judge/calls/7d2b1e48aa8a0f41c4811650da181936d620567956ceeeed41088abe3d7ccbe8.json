@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7d2b1e48aa8a0f41c4811650da181936d620567956ceeeed41088abe3d7ccbe8",
+  "seconds": 8.97,
+  "usage": {
+    "input_tokens": 23404,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 262,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both records match one-to-one across all seven fields. FY2025 Q2 reports 31,038 million USD and FY2024 reports 30,962 million USD. Both records also match exactly on metric type, segment type, segment name, unit, and scale. Object key order does not affect matching.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 31038
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 30962
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

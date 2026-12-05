@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2bb08b9cbd5db0f26dcfa8c7e9259d8527264ccfffe83a5ae03303f5516a30ec",
+  "seconds": 14.7,
+  "usage": {
+    "input_tokens": 22531,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 254,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. consolidated company-level actuals in USD millions (scale 1000000, segment_name NA) are 8,297 for FY2025 Q2 (January 25, 2025, confirmed on PDF p. 5) and 10,346 for FY2024 year-end (July 27, 2024). The unaudited balance sheet reports these amounts under current assets as ‘Investments’ (PDF p. 3). MD&A classifies available-for-sale debt investments and marketable equity securities as short-term (PDF p. 54). Their respective balances sum to the reported line in both periods (7,958 + 339 and 9,865 + 481), although MD&A does not print the subtotal. The investment notes corroborate the component balances (PDF pp. 22–25). The 3,207 fair value of debt maturing contractually within one year is only a maturity subset (p. 24). The combined cash and investments balances (p. 41), investment cash flows (p. 6), and gains or losses (pp. 5, 36, 53) are outside the requested balance."
+  },
+  "tool_actions": []
+}

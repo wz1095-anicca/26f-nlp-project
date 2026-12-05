@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "04cdca54c9cf7e0018c676d207773a9ad8492a3e8263f2466169f0cd172c3995",
+  "seconds": 12.82,
+  "usage": {
+    "input_tokens": 22328,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.95,
+    "reasoning": "The prediction captures the signed Borrowing Request, the parties responsible for submitting and receiving it, all three 11:00 a.m. Local Time deadlines, and the written same-day exception for ABR Term Borrowings. It omits the explicit Revolving Borrowing scope and adds details about irrevocability, the Agent’s identity, the approved form, and the proposed date that the gold reference does not establish. These differences leave the core notice periods and submission method intact."
+  },
+  "tool_actions": []
+}

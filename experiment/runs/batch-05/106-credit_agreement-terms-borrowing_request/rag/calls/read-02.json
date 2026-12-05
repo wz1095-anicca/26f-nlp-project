@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2fa962640e27f60098381ab85988d9b25396c83acddf67181347dd43019708af",
+  "seconds": 11.21,
+  "usage": {
+    "input_tokens": 24304,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "124500",
+    "notes": "Section 2.03 governs drawdown requests. PDF p. 40 at offset 127456 shows the end of Section 2.03 and the start of Section 2.04. Read the preceding text for submission method and deadlines by borrowing type."
+  },
+  "tool_actions": []
+}

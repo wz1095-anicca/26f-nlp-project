@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7a34d8a15f44ae731f7d793dc8e0fb49f4dfdbf13c47389c948ecf61450d928d",
+  "seconds": 11.25,
+  "usage": {
+    "input_tokens": 25572,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 104–106 contain bibliography entries only. The venues listed there, including ICLR 2021 (p. 104), EMNLP 2021, ICML 2022, and Science (p. 105), and ACL 2020 (p. 106), belong to cited works. The fragment does not identify the containing paper’s publication venue."
+  },
+  "tool_actions": []
+}

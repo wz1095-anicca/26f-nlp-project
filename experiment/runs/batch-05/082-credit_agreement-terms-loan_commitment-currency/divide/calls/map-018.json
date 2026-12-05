@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "49998a71dff06dbce19df32b4997f943cb46c228f202a9379d884a40f50743db",
+  "seconds": 3.66,
+  "usage": {
+    "input_tokens": 24097,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 83–86 show “$2.5 Billion” in the credit agreement’s running title. This suggests USD, but the $ symbol alone does not establish the ISO 4217 code. The supplied clauses on pp. 83–87 refer to Commitments without expressly naming their currency."
+  },
+  "tool_actions": []
+}

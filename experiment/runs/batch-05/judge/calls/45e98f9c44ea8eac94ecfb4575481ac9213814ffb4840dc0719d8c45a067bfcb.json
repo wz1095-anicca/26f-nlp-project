@@ -1,0 +1,31 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "45e98f9c44ea8eac94ecfb4575481ac9213814ffb4840dc0719d8c45a067bfcb",
+  "seconds": 15.93,
+  "usage": {
+    "input_tokens": 23695,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 312,
+    "reasoning_output_tokens": 46
+  },
+  "values": {
+    "reasoning": "All three predictions agree with the gold records on employer, job title, start date, end date, and current status. With no field-specific metric assigned, I evaluated the descriptions by meaning. CloudFlow Systems preserves all responsibilities and metrics. VentureSpace Digital preserves the testing scope and 85% coverage, with only the qualitative modifier 'comprehensive' omitted. NexaTech Solutions changes '2M+ daily active users' to '2M+ daily users,' omitting the qualification that defines the reported usage metric. That description fails, so the full pair is a mismatch. The additional null category supplies no conflicting value.",
+    "matched_items": [
+      "CloudFlow Systems — Software Developer",
+      "VentureSpace Digital — Junior Developer"
+    ],
+    "missed_gold_items": [
+      "NexaTech Solutions — Senior Software Engineer (gold description specifies 2M+ daily active users)"
+    ],
+    "spurious_pred_items": [
+      "NexaTech Solutions — Senior Software Engineer (predicted description specifies 2M+ daily users)"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

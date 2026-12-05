@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "64865d431632f58a7f35b28a9f73b4505281ba6c73f797b9de7be01b958af550",
+  "seconds": 12.42,
+  "usage": {
+    "input_tokens": 24081,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "fiscal year ends on the Friday closest fiscal 2025 2024 June fiscal year basis of presentation",
+    "notes": "PDF pp. 7–8 establish consolidated USD millions. Page 8 reports net income of 594 and -287 for the three months ended Dec. 27, 2024 and Dec. 29, 2023, and 1087 and -972 for the corresponding six months. Confirm the fiscal-year labels from the fiscal calendar disclosure."
+  },
+  "tool_actions": []
+}

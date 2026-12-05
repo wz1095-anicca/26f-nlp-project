@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b5aad18f1b95a754f17e4690eeb69f293abf89bce5a27373f907a5b5bfce38b8",
+  "seconds": 8.16,
+  "usage": {
+    "input_tokens": 24124,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 306,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Actual net revenue amounts in USD millions (scale 1000000). Values are ordered FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. FY2025 periods ended August 2, 2024, and FY2024 comparative periods ended August 4, 2023. PDF p. 67: Infrastructure Solutions Group (ISG), a reportable business segment, totaled 11,646; 8,461; 20,873; 16,054. Its component rows are Servers and networking (7,672; 4,274; 13,138; 8,111) and Storage (3,974; 4,187; 7,735; 7,943). PDF p. 68: Client Solutions Group (CSG), a reportable business segment, totaled 12,414; 12,942; 24,381; 24,925. Its component rows are Commercial (10,556; 10,554; 20,710; 20,416) and Consumer (1,858; 2,388; 3,671; 4,509). The component rows are breakdowns of the respective segment totals. Consolidated revenue amounts are unavailable in this fragment. Page 67 points to Note 16 for the reconciliation to consolidated net revenue. Geographic commentary gives directional changes only. No revenue guidance appears."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3925ba42d6c69b710345467a7846bb70dd61d3a9bd8d2da3d64c93c42c12fb20",
+  "seconds": 5.25,
+  "usage": {
+    "input_tokens": 22955,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 158,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5, Automatic Data Processing, Inc. and Subsidiaries, Unaudited Consolidated Balance Sheets. The ‘Long-term debt’ row reports 2,982.0 as of December 31, 2024 (FY2025 Q2, inferred from the June 30 comparative year-end), and 2,991.3 as of June 30, 2024 (FY2024). Both are consolidated actuals in USD millions (scale 1000000, segment_type company, segment_name NA). The separate ‘Short-term debt’ row reports 1,000.5 and 1.1, respectively. PDF p. 6 reports debt issuance proceeds and repayments as cash flows."
+  },
+  "tool_actions": []
+}

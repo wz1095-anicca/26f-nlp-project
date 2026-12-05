@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c82e7cc3abcc2e160c4f5205c3e2e6c7785064546032228f49eadf323fed1b99",
+  "seconds": 12.45,
+  "usage": {
+    "input_tokens": 23198,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 113,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 77 begins mid-sentence and says certain shares excluded from the preceding repurchase table are treated as common stock repurchases in Cisco’s financial statements because they reduce the number of shares that would have been issued upon vesting. The preceding table and any count of common shares repurchased and retired are absent from this fragment. The 313,907 gross shares on p. 77 refer to an executive’s planned sales under a Rule 10b5-1 trading arrangement and should be excluded from this metric."
+  },
+  "tool_actions": []
+}

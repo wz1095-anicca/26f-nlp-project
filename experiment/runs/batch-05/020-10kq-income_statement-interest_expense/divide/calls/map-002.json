@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "136455088b81b738c58cf9896c4914e4bdcc7eadb8f332b2a324bea50f6024f2",
+  "seconds": 5.47,
+  "usage": {
+    "input_tokens": 22495,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 169,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 11 (printed page 9), Note 3, identifies the consolidated income statement caption “Interest expense (income), net.” It discloses only the investment portfolio interest income included in that caption, in USD millions: FY2025 Q2 97, FY2024 Q2 92, FY2025 H1 217, and FY2024 H1 191. These are actual interest income amounts. The fragment provides neither gross interest expense nor the net caption amount. PDF page 10 (printed page 8) establishes the May 31 fiscal year-end and the current three- and six-month periods ended November 30, 2024. PDF page 12 reports a $36 million interest rate swap asset at fair value, a balance sheet amount."
+  },
+  "tool_actions": []
+}

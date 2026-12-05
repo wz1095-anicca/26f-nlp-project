@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e01a03c7945ac04ffe7a71b5430466affe5cca4ed79dba4ccf312481e76c5969",
+  "seconds": 4.2,
+  "usage": {
+    "input_tokens": 24083,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 79–82 use the $ symbol for blank principal and portion amounts in the Term Loan Borrowing, Interest Period Selection, and Term Loan Conversion notices. PDF p. 82 leaves the Commitment amount blank in the New Lender Joinder, with no currency shown in the supplied fragment. The $ symbol provides a currency clue, but the fragment does not establish a three-letter ISO 4217 code for the loan commitment."
+  },
+  "tool_actions": []
+}

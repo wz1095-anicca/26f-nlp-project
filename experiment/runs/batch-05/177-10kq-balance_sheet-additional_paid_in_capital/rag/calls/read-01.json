@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "67302c7324f69a2664a1daf95928bca1229b8adae7d04a814e61167220938188",
+  "seconds": 11.44,
+  "usage": {
+    "input_tokens": 23997,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 55,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "capital in excess of par value",
+    "notes": "The initial search returned unrelated passages on PDF pages 14–17 and 37–38. Look for the equivalent stockholders’ equity line in the consolidated balance sheets."
+  },
+  "tool_actions": []
+}

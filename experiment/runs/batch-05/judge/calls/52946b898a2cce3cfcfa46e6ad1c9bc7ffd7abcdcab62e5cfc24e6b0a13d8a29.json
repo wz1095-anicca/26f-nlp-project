@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "52946b898a2cce3cfcfa46e6ad1c9bc7ffd7abcdcab62e5cfc24e6b0a13d8a29",
+  "seconds": 13.0,
+  "usage": {
+    "input_tokens": 22395,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 147,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.72,
+    "reasoning": "The prediction captures the general corporate purposes limitation, the acquisition and Section 10.1(j) restrictions, and the broad anti-corruption and sanctions restrictions, including the U.S. authorization exception. It adds a margin-stock and related credit restriction absent from the gold reference. It also narrows the acquisition restriction to using proceeds to acquire businesses, whereas the gold covers any use in connection with an acquisition. The summary omits the knowledge qualifier for use, the commercially reasonable efforts obligation covering subsidiaries and representatives, and the specific anti-corruption standards, including the materiality threshold for violations of other AntiCorruption Laws."
+  },
+  "tool_actions": []
+}

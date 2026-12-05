@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b61366ffc075454f5ad74404bbc9eb3fe5c1822bc9eaaa1034d9b7fcbcc40c21",
+  "seconds": 5.24,
+  "usage": {
+    "input_tokens": 24000,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 156,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 46–48 provide no reported income statement interest expense for debt financing. Page 47 mentions a $30 million net decrease in the liability for unrecognized tax benefits for the six months ended December 29, 2023. That amount includes interest and offsetting tax benefits, with no separate interest amount disclosed. Page 48 reports IRS settlement cash payments during the six months ended December 27, 2024 of $130 million in interest for tax years 2008–2012 and $32 million in combined tax and interest for tax years 2013–2015. The $65 million on page 48 is a deferred tax asset from interest deductions. None of these amounts supplies the requested metric."
+  },
+  "tool_actions": []
+}

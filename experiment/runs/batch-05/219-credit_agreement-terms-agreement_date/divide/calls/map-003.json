@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2822dc660cf02e12d4f07941e00c54f967c65d71b17253d78105723f282e8367",
+  "seconds": 11.42,
+  "usage": {
+    "input_tokens": 24036,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 20 defines “Effective Date” by reference to Section 5.1. Section 5.1 is absent from the supplied fragment, so the agreement’s effective date cannot be determined. The repeated “1/27/26, 3:27 PM” timestamp on PDF pages 19–22 appears in the webpage footer and is not identified as the agreement’s effective date."
+  },
+  "tool_actions": []
+}

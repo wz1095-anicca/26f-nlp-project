@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "345db1dda4a29d7901e88930ec7258adcbb822daa582b7ecf3f3c202313d1de9",
+  "seconds": 14.92,
+  "usage": {
+    "input_tokens": 23382,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 199,
+    "reasoning_output_tokens": 57
+  },
+  "values": {
+    "tool": "search",
+    "argument": "operating income earnings before interest and taxes EBIT fiscal 2025 second quarter segment",
+    "notes": "PDF p. 3 shows consolidated pretax earnings of 1261.3, 1143.8, 2497.5, and 2236.6 and interest expense of 129.6, 104.9, 267.4, and 196.5, respectively, for the three and six months ended December 31, 2024 and 2023, in millions. PDF pp. 33–34 present Adjusted EBIT. Check for directly reported unadjusted EBIT and fiscal period labels."
+  },
+  "tool_actions": []
+}

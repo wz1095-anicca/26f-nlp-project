@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ec4541c3919a1cb11558988b712503d3eccd89afb37d083442f58903628bb46f",
+  "seconds": 12.22,
+  "usage": {
+    "input_tokens": 23981,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17 defines each lender’s Commitment as capped at the “Dollar amount” specified in Schedule 2.01 or the applicable Assignment and Assumption, supporting USD as the commitment currency. The supplied fragment does not include the definition of “Dollar.” PDF p. 15 refers to Eurocurrency Rate Loans denominated in currencies other than Dollars or Euro. That provision concerns loan denomination and does not conflict with the Dollar-denominated commitment cap."
+  },
+  "tool_actions": []
+}

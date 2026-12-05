@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c4921ef40071ac308ce28e64d77c6573a7f82ba69b46e4922711b20024b68c13",
+  "seconds": 4.07,
+  "usage": {
+    "input_tokens": 24021,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 27, Section 2.1 identifies the Aggregate Commitment Amount as the cap on Aggregate Outstandings under the revolving credit facility. Advances in a Committed Currency count toward the cap at their Dollar equivalent on the date the borrowing request is delivered. Each Bank is also subject to its own Commitment. The fragment gives no numerical Aggregate Commitment Amount or individual Commitment amounts."
+  },
+  "tool_actions": []
+}

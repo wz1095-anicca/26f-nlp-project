@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c402365698bb408f3e8eb2a744caf97f39f8e2626bce302781baaeb8fe731bd8",
+  "seconds": 13.23,
+  "usage": {
+    "input_tokens": 24136,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 176,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from the fragment. No explicit keyword list appears. PDF p. 16: Large Language Models (LLMs), Parallel Training, Pre-training, Pre-training Corpora, Data Quality, Model Architectures, Training Acceleration, and Training Optimization. PDF p. 17: Data Collection and Preparation, Pre-training Data Sources, Dataset Composition (Fig. 6), General Text Data (Webpages, Conversational Text, Books), and Specialized Text Data (Multilingual Text, Scientific Text, Code). PDF p. 18: Multilingual Understanding and Generation, Scientific Reasoning, Tokenization, Code Corpora, Program Synthesis, and Data Preprocessing (removal of noisy, redundant, irrelevant, and potentially toxic data). The link between code training and chain-of-thought ability is presented as speculation."
+  },
+  "tool_actions": []
+}

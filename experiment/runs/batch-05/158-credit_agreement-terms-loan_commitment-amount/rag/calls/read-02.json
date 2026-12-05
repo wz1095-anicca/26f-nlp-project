@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a359c23665f628c094b967e81f4adea44287c8691f26bcd860e8794d59af77f7",
+  "seconds": 4.4,
+  "usage": {
+    "input_tokens": 22310,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"SCHEDULE I\" \"PART A\" \"PROPORTIONATE SHARE\" \"TOTAL\"",
+    "notes": "PDF pp. 18, 20: revolving loans capped by Total Commitment; term loans convert outstanding revolvers. PDF p. 6: lender commitments listed in Schedule I Part A. Locate the schedule total."
+  },
+  "tool_actions": []
+}

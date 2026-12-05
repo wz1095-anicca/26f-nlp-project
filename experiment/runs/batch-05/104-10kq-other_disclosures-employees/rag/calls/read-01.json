@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8666faec6bb8da06f4abffb648c427dbdf32da62209e4285d6b9f00fce2a8a78",
+  "seconds": 5.35,
+  "usage": {
+    "input_tokens": 24610,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 45,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "employees",
+    "notes": "PDF p. 49 discusses headcount-related costs without reporting a count. The other passages in the prior lookup do not establish employee headcount."
+  },
+  "tool_actions": []
+}

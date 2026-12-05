@@ -1,0 +1,399 @@
+{
+  "case": "152-10kq-other_disclosures-notional_forwards_value",
+  "judge": "gpt-6.2-sol",
+  "field": "other_disclosures.notional_forwards_value",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "GBP",
+      "scale": 1000000,
+      "value": 27
+    },
+    {
+      "data_period": "FY2024 Q4",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "GBP",
+      "scale": 1000000,
+      "value": 39
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.notional_forwards_value",
+      "normalized_path": "notional_forwards_value",
+      "metric_id": "array_llm",
+      "score": 0.5,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 27
+        },
+        {
+          "data_period": "FY2024 Q4",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 39
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 27
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 34
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 39
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 50
+        }
+      ],
+      "reasoning": "The FY2025 Q2 prediction of GBP 27 million matches every gold field. The FY2024 prediction of GBP 39 million agrees on currency, scale, and value but fails the data_period criterion because the gold i...",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 1,
+        "spurious_pred": 3,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333333333333333,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 27
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2024 Q4",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 39
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 34
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 39
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 50
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "6661f6c8612a230519500344d73ff581aa7446507539ae87e12e51b35996cc93"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.notional_forwards_value",
+      "normalized_path": "notional_forwards_value",
+      "metric_id": "array_llm",
+      "score": 0.5,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 27
+        },
+        {
+          "data_period": "FY2024 Q4",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 39
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 27
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 39
+        }
+      ],
+      "reasoning": "The FY2025 Q2 prediction matches every gold field. The GBP 39 million prediction differs from the corresponding gold item in data_period. FY2024 identifies the fiscal year, while FY2024 Q4 specifies i...",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 27
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2024 Q4",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 39
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 39
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "75a89d7488db03e41520c36695b59f31140856969e1c6c3eb8170d6f00513620"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.notional_forwards_value",
+      "normalized_path": "notional_forwards_value",
+      "metric_id": "array_llm",
+      "score": 0.5,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 27
+        },
+        {
+          "data_period": "FY2024 Q4",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 39
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 27
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 34
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "GBP",
+          "scale": 1000000,
+          "value": 39
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 50
+        }
+      ],
+      "reasoning": "The FY2025 Q2 prediction of GBP 27 million matches every gold field. The FY2024 prediction of GBP 39 million agrees on currency, scale, and value but fails the data_period criterion because the gold i...",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 1,
+        "spurious_pred": 3,
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333333333333333,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 27
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2024 Q4",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 39
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 34
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "GBP",
+            "scale": 1000000,
+            "value": 39
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 50
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "6661f6c8612a230519500344d73ff581aa7446507539ae87e12e51b35996cc93"
+      ]
+    }
+  }
+}

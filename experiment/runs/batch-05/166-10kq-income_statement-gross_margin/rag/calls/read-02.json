@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4cfbb1cc728b77616bed14a1d6cf138586a239a9e12c6d0f2ac3b528c006db6d",
+  "seconds": 12.3,
+  "usage": {
+    "input_tokens": 23488,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Gross Profit Gross profit as a percentage of revenues Overview of Consolidated Results",
+    "notes": "PDF p. 37 identifies September 2024 as FY2025. PDF p. 38 confirms second quarter and three- and six-month periods ended September 30, 2024 but does not report gross margin."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2fa98cd20d3f0c42c4e317bc48247085c291e008cdd67e5af87ae812aaaac473",
+  "seconds": 6.54,
+  "usage": {
+    "input_tokens": 23741,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 219,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All three records match one-to-one. The gold year strings coerce to the same integers as the predicted years under integer_exact. The PhD record identifies the same institution despite omitting the country, and its reworded description preserves the dissertation title and both supervisors. The Laurea record matches on institution, qualification, honors, and thesis topic. The diploma record matches on institution and qualification, and both versions omit the optional description.",
+    "matched_items": [
+      "Dottorato di Ricerca (PhD) in Art History, 1978–1982",
+      "Laurea in Lettere (MA equivalent), 1973–1978",
+      "Liceo Classico Diploma, 1968–1973"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 3,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

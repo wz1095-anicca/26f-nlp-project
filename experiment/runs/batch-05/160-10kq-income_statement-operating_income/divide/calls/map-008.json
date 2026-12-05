@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dedc50c02b2306c787a48dd3a971824cfabc03518d0d6e28572c8b97756064b1",
+  "seconds": 15.27,
+  "usage": {
+    "input_tokens": 24989,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 261,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 20–25 do not report operating income (EBIT). Note 17 on p. 24 reports earnings before income taxes (EBT). In order of three months ended Dec. 31, 2024 and 2023, then six months ended Dec. 31, 2024 and 2023, EBT is 1,261.3, 1,143.8, 2,497.5, and 2,236.6 consolidated; 1,183.0, 1,061.9, 2,347.3, and 2,070.4 for Employer Services; 251.7, 255.0, 477.3, and 477.9 for PEO Services; and -173.4, -173.1, -327.1, and -311.7 for Other. Page 23 says Other includes interest expense and corporate interest income. The fragment provides neither total interest amounts nor an EBIT reconciliation. The interest-expense reclassifications on p. 23 are partial amounts. Page 25 identifies the company as Automatic Data Processing, Inc. (ADP) and specifies that MD&A tabular dollars are in millions."
+  },
+  "tool_actions": []
+}

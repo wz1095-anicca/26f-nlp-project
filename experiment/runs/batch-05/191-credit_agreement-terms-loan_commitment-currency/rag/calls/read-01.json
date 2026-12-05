@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3f99c2a3b7c78ec1a290d45336756866a17d48d4ba6e43210a2e4c6791bd167e",
+  "seconds": 11.79,
+  "usage": {
+    "input_tokens": 24017,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Commitment” “Dollars” lawful currency of the United States Schedule 1 Commitments",
+    "notes": "PDF pp. 49 and 51 show aggregate Commitments measured against Dollar-equivalent outstandings and reduced in $10 million increments. PDF p. 44 permits advances in other currencies. Confirm the Commitment and Dollars definitions."
+  },
+  "tool_actions": []
+}

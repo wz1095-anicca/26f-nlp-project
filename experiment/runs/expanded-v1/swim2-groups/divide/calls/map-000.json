@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "21429520901b932f4ef60c8b5b71420acf689b677a34936691f4f9700b15c3ec",
+  "seconds": 11.67,
+  "usage": {
+    "input_tokens": 22792,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 471,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Event No. 33, MEN 50m Backstroke, SEIKO Swimming Results System. Each supplied PDF page is labeled Page 1 in the source footer. Results below are listed as rank | time | athlete | country | year_birth | team. All results have records = null. The WR and CR values are age-group benchmarks shown in the headers.\n\nPDF page 1, age_group 95-99 (WR 55.90, CR 1:02.35):\n1 | 1:12.15 | Kazuo YASUIKE | JPN | 1928 | OISO MSC\n\nPDF page 2, age_group 90-94 (WR 46.82, CR 47.63):\n1 | 51.78 | Fritz ILGEN | GER | 1933 | TSV Lindau\n2 | 55.97 | Fusao TAKAHASHI | JPN | 1933 | JUMP\n3 | 1:05.93 | Chen-I LIN | TPE | 1933 | Chinese Taipei Master Swim\n4 | 1:15.23 | Adelson LEITE JULIAO | BRA | 1933 | CIRCULO MILITAR DE FORTALEZA\nNA | DQ | Itaru YANAGAWA | JPN | 1930 | ITOMAN NAGAZUMI\nNA | DNS | Carlos SALAZAR FLORES | MEX | 1933 | CLUB BANCARIO DE GUADALAJARA\nNA | DNS | Takashi MASAMURA | JPN | 1931 | TAC\nThe source marks Itaru YANAGAWA as DSQ and gives the reason “BaF:Did not finish on back”. Use DQ for the requested schema. The DSQ and DNS rows have blank ranks in the source.\n\nPDF page 3, age_group 85-89 (WR 39.89, CR 44.52):\n1 | 56.14 | Tatsuro ONO | JPN | 1937 | JAPAN SS\n2 | 1:02.01 | Yoshinobu OKADA | JPN | 1937 | PAL OTA"
+  },
+  "tool_actions": []
+}

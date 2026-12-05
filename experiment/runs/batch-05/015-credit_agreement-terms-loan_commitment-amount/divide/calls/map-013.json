@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "03228fef6279ebc393cb0aee1438f9bfe4c6504e096e2bc85feb245bc4390f89",
+  "seconds": 12.51,
+  "usage": {
+    "input_tokens": 24041,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The total aggregate principal amount available for borrowing cannot be determined from PDF pages 72–78. PDF page 73 (§11.9) refers to each Bank’s Commitment and Advances without stating amounts. PDF pages 75–77 (§11.11) discuss assignments of individual Bank Commitments. Page 77 generally caps assigned Credit Exposure at 60% of a Bank’s original Commitment as reduced under §6.4 and sets a $10,000,000 minimum for partial assignments, subject to exceptions. Page 76 states a $3,500 assignment transfer fee. These figures do not establish the aggregate borrowing commitment."
+  },
+  "tool_actions": []
+}

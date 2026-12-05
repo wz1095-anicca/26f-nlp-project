@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.index/
+/work/
+/sources/contriever/pytorch_model.bin
+
+# Paper PDFs are kept locally only (publisher copyright); see papers/README.md for links
+/papers/core/*.pdf

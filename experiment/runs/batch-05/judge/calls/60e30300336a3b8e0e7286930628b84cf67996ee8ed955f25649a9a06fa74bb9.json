@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "60e30300336a3b8e0e7286930628b84cf67996ee8ed955f25649a9a06fa74bb9",
+  "seconds": 16.9,
+  "usage": {
+    "input_tokens": 23761,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 293,
+    "reasoning_output_tokens": 48
+  },
+  "values": {
+    "reasoning": "Each prediction agrees with its corresponding gold item on employer, job title, current status, and the substance of the description. Whitestone also agrees on the null end date. However, Whitestone's start date and both dates for Silverbridge and Crestview are month-and-year strings, while the gold values are UTC timestamps. The predicted months are consistent with interpreting the timestamps in a positive UTC offset, but no timezone or month-level normalization rule is specified. Under a conservative date comparison, each pair therefore fails at least one required field.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Whitestone & Associates LLP — Partner",
+      "Silverbridge Legal Group — Senior Associate",
+      "Crestview & Partners — Associate Attorney"
+    ],
+    "spurious_pred_items": [
+      "Whitestone & Associates LLP — Partner",
+      "Silverbridge Legal Group — Senior Associate",
+      "Crestview & Partners — Associate Attorney"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

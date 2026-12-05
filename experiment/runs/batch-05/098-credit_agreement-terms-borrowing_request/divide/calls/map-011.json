@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "76352d332b2cdac789a5f16243684ff868b8edced4f10e42814161592806b699",
+  "seconds": 6.55,
+  "usage": {
+    "input_tokens": 23927,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 220,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 30–32 do not specify the notice period, recipient, or submission method for an initial drawdown request. PDF p. 31 (§ 2.08(b)(v)) confirms that the Borrower may revoke a pending borrowing request for Term SOFR, EURIBOR, TIBOR, or RFR Advances upon receiving notice of a Benchmark Unavailability Period if the borrowing is scheduled during that period. If the Borrower does not revoke the request, a Dollar Term SOFR borrowing request is treated as a request for Daily Simple SOFR or Base Rate Advances, as applicable, and a Foreign Currency request is ineffective. PDF p. 32 (§ 2.09(a)) requires notice to the Designated Agent by 11:00 A.M. New York City time on the same Business Day for specified Conversions into Base Rate Advances, or by noon New York City time on the third Business Day before specified Conversions into Term SOFR Advances or Continuations. Those deadlines apply to Conversions and Continuations."
+  },
+  "tool_actions": []
+}

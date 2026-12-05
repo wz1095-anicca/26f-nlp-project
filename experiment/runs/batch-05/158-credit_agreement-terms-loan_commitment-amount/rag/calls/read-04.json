@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "80dcba8493d42a82a5d91de804d6de2dbe9fe48a49f08c80c4875b0962bac904",
+  "seconds": 12.14,
+  "usage": {
+    "input_tokens": 23947,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"PART A\" \"COMMITMENTS\" \"SCHEDULE I\" \"TOTAL\"",
+    "notes": "PDF pp. 18 and 20 establish that Total Commitment caps revolving borrowing and term loans convert outstanding revolvers. PDF p. 6 identifies Schedule I Part A as the source of lender commitments. PDF p. 23 gives $100 million as the threshold for increases requiring unanimous consent. Seek the original schedule total."
+  },
+  "tool_actions": []
+}

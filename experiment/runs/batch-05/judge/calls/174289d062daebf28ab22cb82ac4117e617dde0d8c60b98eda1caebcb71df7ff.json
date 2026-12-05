@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "174289d062daebf28ab22cb82ac4117e617dde0d8c60b98eda1caebcb71df7ff",
+  "seconds": 3.39,
+  "usage": {
+    "input_tokens": 22010,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 46,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction restores the missing space in 'ASurvey' and matches the rest of the full title exactly."
+  },
+  "tool_actions": []
+}

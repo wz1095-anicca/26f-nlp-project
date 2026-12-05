@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b326f7dfb24edd1b59cb3ca10ef78b810686a3506bd7b640080e211584980041",
+  "seconds": 19.28,
+  "usage": {
+    "input_tokens": 23955,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 388,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 42: [46] is cited for RLHF reducing hallucinations in GPT-4. Footnote 31 cites [99] for LLaMA 2 initializing reward models from pretrained chat checkpoints.\nPDF p. 43: [369] concerns efficient and reliable annotation, and [391] concerns simplified optimization. Parameter-efficient fine-tuning is introduced with [149, 404, 405]. [406] is cited for adapter tuning, [406, 407] for bottleneck adapters, and [408] for parallel adapters. [404] is prefix tuning and its reparameterization method. [409] is p-tuning v2. [405, 410] are cited for input-layer prompt tuning, with [405] describing prefix-form soft prompts and [410] free-form P-tuning. [412, 413] concern discrete prompting. Footnote 32 also cites [411] as a prompt-tuning example. [149] is Low-Rank Adaptation (LoRA), [414] concerns importance-score-based rank allocation, and [415] concerns search-free optimal rank selection.\nPDF p. 44: [408, 416] are cited for broader discussion of efficient tuning. [149] is LoRA, [148] is Alpaca-LoRA, [146] is Alpaca, and [417] is LLaMA-Adapter. [407] is an empirical comparison that cites [406] for serial adapters, [408, 418] for parallel adapters, and [149] for LoRA. Footnote marker 33 points to an Alpaca-LoRA collection page, but its text is absent from the fragment.\nThe fragment contains no bibliography entries. Method and model names above are contextual identifications, and full titles, authors, and publication details cannot be confirmed from these pages."
+  },
+  "tool_actions": []
+}

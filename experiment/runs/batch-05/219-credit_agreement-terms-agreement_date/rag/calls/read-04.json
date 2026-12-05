@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4d6ca0cd221435e2d4c950846198f2f11ceac3d2280507c7664dbc0e836651eb",
+  "seconds": 4.95,
+  "usage": {
+    "input_tokens": 23987,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Termination Date\" \"364 days after the Effective Date\" \"July 16, 2020\" \"notice of the Effective Date\"",
+    "notes": "PDF p. 164 gives July 18, 2019 as the agreement’s as-of date in a form. PDF p. 76 §5.1 ties the Effective Date to satisfaction or waiver of conditions. PDF p. 114 §11.22 identifies who is bound and supplies no date. Seek a dated effectiveness notice or a fixed termination date expressly tied to the Effective Date."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ef429aabd53f08c66887e22fd7f4fff714a00fab510ddeda1418e786c170ef1a",
+  "seconds": 11.83,
+  "usage": {
+    "input_tokens": 23959,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 79,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 46 (§ 2.11(a)) refers to requests for Term SOFR, SONIA, and EURIBOR Borrowings and permits Borrowers to revoke certain pending requests after receiving an alternate-rate notice from the Administrative Agent. The fragment does not state the required advance notice period, submission method, or recipient for the original borrowing request."
+  },
+  "tool_actions": []
+}

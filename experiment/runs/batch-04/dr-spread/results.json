@@ -1,0 +1,62 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 1,
+        "description": "An example of vector quantization in which black circles represent input data and red squares represent class representatives."
+      },
+      {
+        "figure": 17,
+        "description": "A comparison of geodesic distance, measured along a manifold between two points, and Euclidean distance, measured along the straight line joining them."
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 134022,
+    "usage": {
+      "input_tokens": 79437,
+      "cached_input_tokens": 19328,
+      "output_tokens": 94
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 1,
+        "description": "An example of vector quantization, with black circles representing input data and red squares representing class representatives."
+      },
+      {
+        "figure": 17,
+        "description": "A comparison of the geodesic distance along a manifold and the straight-line Euclidean distance between the same two points."
+      }
+    ],
+    "completed_calls": 9,
+    "max_input_units": 9954,
+    "usage": {
+      "input_tokens": 218233,
+      "cached_input_tokens": 166528,
+      "output_tokens": 599
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 1,
+        "description": "An example of vector quantization, with black circles representing input data and red squares representing class representatives."
+      },
+      {
+        "figure": 17,
+        "description": "A comparison of geodesic distance, measured along a manifold between two points, and Euclidean distance, measured along the straight line between them."
+      }
+    ],
+    "completed_calls": 16,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 407253,
+      "cached_input_tokens": 291584,
+      "output_tokens": 341
+    }
+  }
+}

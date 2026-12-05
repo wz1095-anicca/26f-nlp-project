@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ea65c7ebfedf49dbad2fe850538825e499859f36b9bb90879921cf3ae771ecd5",
+  "seconds": 15.72,
+  "usage": {
+    "input_tokens": 24099,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 255,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 33, Cisco Systems, Inc., Note 15(a), reports company-level actual stock repurchases under its program on a trade-date basis. The reported counts are in shares with a scale of 1000000. FY2025 Q2 (Jan. 25, 2025) 21, FY2025 Q1 (Oct. 26, 2024) 40, FY2024 Q4 (July 27, 2024) 43, FY2024 Q3 (Apr. 27, 2024) 26, FY2024 Q2 (Jan. 27, 2024) 25, and FY2024 Q1 (Oct. 28, 2023) 23. The displayed quarters sum to 61 million for FY2025 H1, 48 million for FY2024 H1, and 117 million for FY2024. These are sums of rounded quarterly counts. The fragment does not explicitly confirm retirement or provide a cash flow statement share count. Pending settlements of $21 million at Jan. 25, 2025 and $25 million at July 27, 2024 are dollar amounts."
+  },
+  "tool_actions": []
+}

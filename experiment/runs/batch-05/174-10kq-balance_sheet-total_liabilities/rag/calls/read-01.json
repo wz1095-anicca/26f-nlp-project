@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "90ba9a892e97135c8f01102a8c934c3b3addf1a63ce50a714903a4a10ac00a18",
+  "seconds": 11.65,
+  "usage": {
+    "input_tokens": 23981,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 62,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "3",
+    "notes": "Prior search surfaced notes on PDF pages 13–16 and discussion on pages 40–48, with no consolidated total liabilities. Inspect the balance sheet near the start of the filing for both reporting dates and the stated scale."
+  },
+  "tool_actions": []
+}

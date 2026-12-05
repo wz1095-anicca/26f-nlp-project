@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e83d170762e2aee96dae33ceb65f98596cb33b405cfe6435d0b5499dc3394233",
+  "seconds": 3.16,
+  "usage": {
+    "input_tokens": 22578,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "total assets consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

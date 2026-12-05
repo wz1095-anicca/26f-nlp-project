@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30d66d2557404523a25f120f68251e3558c9de075786be105fba5a668c0a77da",
+  "seconds": 12.31,
+  "usage": {
+    "input_tokens": 23898,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 21–22 report no income-statement interest expense amount. Page 21 lists USD floating interest rate swap notionals of 750 million at September 30, 2024 and 1,250 million at March 31, 2024. It also reports no commercial paper notes outstanding at either date. Neither disclosure measures interest expense. Page 22 states that fair value changes on the derivatives and hedged notes were recorded in earnings and largely offset each other, but gives no amounts."
+  },
+  "tool_actions": []
+}

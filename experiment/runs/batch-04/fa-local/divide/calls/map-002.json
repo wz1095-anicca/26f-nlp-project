@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fc9e536f0eb741d83ffa162a362292344f4b967d3ef438feab599a30ef958412",
+  "seconds": 8.04,
+  "usage": {
+    "input_tokens": 24611,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 101,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Both captions are on PDF page 6. Figure 1 shows pingpong scheduling for two warpgroups, with one warpgroup’s softmax running during the other’s GEMMs. The same color denotes the same iteration. Figure 2 shows 2-stage WGMMA-softmax pipelining. PDF page 7 explains that the second WGMMA of one iteration overlaps with softmax operations from the next. No appendix figure captions appear in this fragment."
+  },
+  "tool_actions": []
+}

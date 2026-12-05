@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "19cfe2061242ca9f5c1ae2a4c619594f812919e8ecbc8e3efa2fb3c2c576061f",
+  "seconds": 10.35,
+  "usage": {
+    "input_tokens": 21919,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 19,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "as Administrative Agent",
+    "notes": ""
+  },
+  "tool_actions": []
+}

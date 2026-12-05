@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b9d6b60cd03abd9b46b01cf95e424f97a9e1424e43c20a8328fcedfbf918f69e",
+  "seconds": 11.02,
+  "usage": {
+    "input_tokens": 21986,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 40,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction contains the full title with identical wording and differs only in capitalization."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,71 @@
+{
+  "case": "144-credit_agreement-terms-use_of_proceeds",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.use_of_proceeds",
+  "gold_present": true,
+  "gold": "Use the proceeds of the Credit Extensions for (a) Permitted Acquisitions, (b) repurchases of\r\nEquity Interests of the Borrower (not in violation of Regulation U of the FRB) or (c) working capital,\r\ncapital expenditures, and other general corporate purposes not in contravention of any Law or of\r\nany Loan Document.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Use the proceeds of the Credit Extensions for (a) Permitted Acquisitions, (b) repurchases of\r\nEquity Interests of the Borrower (not in violation of Regulation U of the FRB) or (c) working capital,\r\ncapital expenditures, and other general corporate purposes not in contravention of any Law or of\r\nany Loan Document.",
+      "extracted_value": "Permitted Acquisitions, repurchases of the Borrower’s Equity Interests in compliance with Regulation U of the FRB, and working capital, capital expenditures, and other general corporate purposes consistent with applicable Law and the Loan Documents.",
+      "reasoning": "The prediction preserves all permitted uses and their conditions. The schema supplies the context that these are uses of borrowed funds, so omitting the introductory reference to Credit Extensions doe...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "5f82d9dedb41ae61d6206d365769bae3837606c3e183c92a32a1d78e8c7af3e8"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Use the proceeds of the Credit Extensions for (a) Permitted Acquisitions, (b) repurchases of\r\nEquity Interests of the Borrower (not in violation of Regulation U of the FRB) or (c) working capital,\r\ncapital expenditures, and other general corporate purposes not in contravention of any Law or of\r\nany Loan Document.",
+      "extracted_value": "Permitted Acquisitions, repurchases of the Borrower’s Equity Interests that comply with Regulation U of the FRB, and working capital, capital expenditures, and other general corporate purposes that comply with applicable Law and the Loan Documents.",
+      "reasoning": "The prediction preserves all permitted uses and their corresponding restrictions. Its affirmative compliance language is equivalent to the gold reference's prohibitions on violating Regulation U or co...",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "1440de544f0b2515e51f2b861ae1e9fe89e714c7a2503d4ffa9f7407189ab9c9"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.use_of_proceeds",
+      "normalized_path": "use_of_proceeds",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Use the proceeds of the Credit Extensions for (a) Permitted Acquisitions, (b) repurchases of\r\nEquity Interests of the Borrower (not in violation of Regulation U of the FRB) or (c) working capital,\r\ncapital expenditures, and other general corporate purposes not in contravention of any Law or of\r\nany Loan Document.",
+      "extracted_value": "Credit Extension proceeds may be used for (a) Permitted Acquisitions, (b) repurchases of the Borrower’s Equity Interests that do not violate Regulation U of the FRB, or (c) working capital, capital expenditures, and other general corporate purposes that do not contravene any Law or any Loan Document.",
+      "reasoning": "The prediction preserves all permitted uses and the applicable restrictions under Regulation U, Law, and the Loan Documents. The wording changes do not alter the meaning.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "8b9fe29fb4176dbffb1f5cb8d96c3572de9120a7c5bb3f64f90188e86332feaf"
+      ]
+    }
+  }
+}

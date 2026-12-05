@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c5dcbe2203aa1f0c6fd7d9ecca2eb3c7a357582fc5fbf33555ff147f27e8df30",
+  "seconds": 6.02,
+  "usage": {
+    "input_tokens": 24110,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The full paper title does not appear on PDF pages 5–7. Page 5 shows the section heading “4. Benchmarks and Evaluation.” Pages 5–7 indicate that the paper surveys vision-language models (VLMs), with these pages focusing on benchmark categories, dataset collection, and evaluation practices. The fragment does not establish the title’s wording."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,865 @@
+{
+  "case": "198-10kq-balance_sheet-inventories",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.inventories",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 7981
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 7519
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "North America",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 3414
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "North America",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 3134
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Europe, Middle East & Africa",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 1921
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Europe, Middle East & Africa",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 2028
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Greater China",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 1255
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Greater China",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 1070
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Asia Pacific & Latin America",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 907
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Asia Pacific & Latin America",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 810
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Converse",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 306
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Converse",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 296
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Corporate",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 12
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Corporate",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 15
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.inventories",
+      "normalized_path": "inventories",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7981
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7519
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3414
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3134
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1921
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2028
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1255
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1070
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 907
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 810
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 306
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 296
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 15
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7981,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7519,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3414,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3134,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1921,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2028,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1255,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1070,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 907,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 810,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Global Brand Divisions",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 166,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "business_segment",
+          "segment_name": "Global Brand Divisions",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 166,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Total NIKE Brand",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7663,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "business_segment",
+          "segment_name": "Total NIKE Brand",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7208,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 306,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 296,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 15,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All 14 gold items have a unique prediction that agrees exactly on all seven fields. The matches cover the company total, all four geographic segments, Converse, and Corporate for both FY2025 Q2 and FY...",
+      "array_breakdown": {
+        "matched": 14,
+        "missed_gold": 0,
+        "spurious_pred": 4,
+        "precision": 0.7777777777777778,
+        "recall": 1.0,
+        "f1": 0.8750000000000001,
+        "matched_items": [
+          "FY2025 Q2 | company | NA | 7981",
+          "FY2024 | company | NA | 7519",
+          "FY2025 Q2 | geographic_segment | North America | 3414",
+          "FY2024 | geographic_segment | North America | 3134",
+          "FY2025 Q2 | geographic_segment | Europe, Middle East & Africa | 1921",
+          "FY2024 | geographic_segment | Europe, Middle East & Africa | 2028",
+          "FY2025 Q2 | geographic_segment | Greater China | 1255",
+          "FY2024 | geographic_segment | Greater China | 1070",
+          "FY2025 Q2 | geographic_segment | Asia Pacific & Latin America | 907",
+          "FY2024 | geographic_segment | Asia Pacific & Latin America | 810",
+          "FY2025 Q2 | business_segment | Converse | 306",
+          "FY2024 | business_segment | Converse | 296",
+          "FY2025 Q2 | business_segment | Corporate | 12",
+          "FY2024 | business_segment | Corporate | 15"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "FY2025 Q2 | business_segment | Global Brand Divisions | 166",
+          "FY2024 | business_segment | Global Brand Divisions | 166",
+          "FY2025 Q2 | business_segment | Total NIKE Brand | 7663",
+          "FY2024 | business_segment | Total NIKE Brand | 7208"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "da2cb6eaac0bf03bbbbe2803812bba87cd5d322e2f4b6c51c0269ff1c012cd5f"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.inventories",
+      "normalized_path": "inventories",
+      "metric_id": "array_llm",
+      "score": 0.14285714285714285,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7981
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7519
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3414
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3134
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1921
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2028
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1255
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1070
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 907
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 810
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 306
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 296
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 15
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7981
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7519
+        }
+      ],
+      "reasoning": "Both predicted company totals match their gold entries exactly across all seven fields. The prediction omits all eight geographic segment entries and all four business segment entries. Every predicted...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 12,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25,
+        "matched_items": [
+          "FY2025 Q2 company total, 7,981 million USD",
+          "FY2024 company total, 7,519 million USD"
+        ],
+        "missed_gold_items": [
+          "FY2025 Q2 North America, 3,414 million USD",
+          "FY2024 North America, 3,134 million USD",
+          "FY2025 Q2 Europe, Middle East & Africa, 1,921 million USD",
+          "FY2024 Europe, Middle East & Africa, 2,028 million USD",
+          "FY2025 Q2 Greater China, 1,255 million USD",
+          "FY2024 Greater China, 1,070 million USD",
+          "FY2025 Q2 Asia Pacific & Latin America, 907 million USD",
+          "FY2024 Asia Pacific & Latin America, 810 million USD",
+          "FY2025 Q2 Converse, 306 million USD",
+          "FY2024 Converse, 296 million USD",
+          "FY2025 Q2 Corporate, 12 million USD",
+          "FY2024 Corporate, 15 million USD"
+        ],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "163be1ac4a912b965dfd0398b19482e3e7172ef6f7b172e58a1b83f30efa3d38"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.inventories",
+      "normalized_path": "inventories",
+      "metric_id": "array_llm",
+      "score": 0.14285714285714285,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7981
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7519
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3414
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3134
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1921
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2028
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1255
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1070
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 907
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 810
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 306
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 296
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "business_segment",
+          "segment_name": "Corporate",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 15
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7981
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7519
+        }
+      ],
+      "reasoning": "Both company-level inventory records match every field exactly: FY2025 Q2 at 7,981 million USD and FY2024 at 7,519 million USD. The predictions omit all eight geographic-segment records and all four b...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 12,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25,
+        "matched_items": [
+          "FY2025 Q2 | Company (NA) | 7,981 million USD",
+          "FY2024 | Company (NA) | 7,519 million USD"
+        ],
+        "missed_gold_items": [
+          "FY2025 Q2 | North America | 3,414 million USD",
+          "FY2024 | North America | 3,134 million USD",
+          "FY2025 Q2 | Europe, Middle East & Africa | 1,921 million USD",
+          "FY2024 | Europe, Middle East & Africa | 2,028 million USD",
+          "FY2025 Q2 | Greater China | 1,255 million USD",
+          "FY2024 | Greater China | 1,070 million USD",
+          "FY2025 Q2 | Asia Pacific & Latin America | 907 million USD",
+          "FY2024 | Asia Pacific & Latin America | 810 million USD",
+          "FY2025 Q2 | Converse | 306 million USD",
+          "FY2024 | Converse | 296 million USD",
+          "FY2025 Q2 | Corporate | 12 million USD",
+          "FY2024 | Corporate | 15 million USD"
+        ],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3160514a464f1f80ce76a6c3fcc3e7c0824487150fe4e02f2dc29ea59b1e11a4"
+      ]
+    }
+  }
+}

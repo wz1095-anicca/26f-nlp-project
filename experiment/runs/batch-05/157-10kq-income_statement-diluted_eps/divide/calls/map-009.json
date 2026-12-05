@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0357eb35084977536ce6d0bb32327b27f7d5e9a638fd360363957f8722cc877e",
+  "seconds": 5.9,
+  "usage": {
+    "input_tokens": 24523,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 26 (printed page 24), Results of Operations, reports consolidated NIKE, Inc. diluted earnings per common share. All four entries are actual, with segment_type=company, segment_name=NA, unit=USD, and scale=1 because per-share data are excepted from the millions scale. FY2025 Q2: 0.78 and FY2024 Q2: 1.03 for the three months ended November 30, 2024 and 2023, respectively. FY2025 H1: 1.48 and FY2024 H1: 1.97 for the six months ended on those same dates. PDF page 27 confirms the fiscal Q2 labels. The row also shows year-over-year changes of -24% for the quarter and -25% for the half year."
+  },
+  "tool_actions": []
+}

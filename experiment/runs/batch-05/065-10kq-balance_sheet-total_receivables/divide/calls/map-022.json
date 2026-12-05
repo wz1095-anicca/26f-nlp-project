@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "abcf07044b16d503572f8c0d9d49b111e71fa4ac90d88bcd50928da9dbb675be",
+  "seconds": 3.44,
+  "usage": {
+    "input_tokens": 24257,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 59 mentions financing receivables in the adjusted free cash flow definition but gives no receivables balance. PDF pp. 56–58 contain no receivables figures. Total balance-sheet receivables cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

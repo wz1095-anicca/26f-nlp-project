@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bc3f4578c8fe11d28cfefc34be1ca4ac44f0e9154ba035c55da1e77811ff4706",
+  "seconds": 10.55,
+  "usage": {
+    "input_tokens": 24801,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 54,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD. PDF page 1 identifies the facility as a “U.S. $2.5 Billion 364-Day Credit Agreement.” PDF page 8 lists Schedule I (Commitments), but its contents are outside the supplied fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2b30c599a34d6ddfdc52977199cc10851e543c2c820609f5bf2c77e0e9b10d99",
+  "seconds": 3.45,
+  "usage": {
+    "input_tokens": 25559,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 52,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Figure 17.\"",
+    "notes": "The previous combined search did not locate either requested caption. Figure 2 appears on PDF page 5, so Figure 1 can be sought on earlier pages."
+  },
+  "tool_actions": []
+}

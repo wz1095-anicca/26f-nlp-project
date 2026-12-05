@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7313d11ebf3cfc482ec1d4c5e241ee8ef659435da3fb1bcaf94f6b079b65c306",
+  "seconds": 9.7,
+  "usage": {
+    "input_tokens": 22493,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 172,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52, Cisco Systems, Inc., “Restructuring and Other Charges.” Company-level actual charges for the restructuring plan announced in FY2025 Q1 were USD 10 million in FY2025 Q2 and USD 675 million in FY2025 H1, both periods ended January 25, 2025. Use unit USD, scale 1000000, segment_type company, and segment_name NA. The implied FY2025 Q1 amount is USD 665 million (675 minus 10), which is derived. Cisco estimated approximately USD 1 billion in total pre-tax charges for the plan and expected substantial completion by the end of FY2025. The estimate is plan-wide guidance with no explicit fiscal-period allocation. The fragment gives no FY2024 restructuring charge amounts."
+  },
+  "tool_actions": []
+}

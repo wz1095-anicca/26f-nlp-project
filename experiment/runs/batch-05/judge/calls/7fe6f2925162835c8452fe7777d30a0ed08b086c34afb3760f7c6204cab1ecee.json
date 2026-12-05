@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7fe6f2925162835c8452fe7777d30a0ed08b086c34afb3760f7c6204cab1ecee",
+  "seconds": 11.75,
+  "usage": {
+    "input_tokens": 22802,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both entries represent the same phone number, 6175550276. The punctuation and spacing differ, and the schema specifies no required format.",
+    "matched_items": [
+      "(617) 555-0276"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

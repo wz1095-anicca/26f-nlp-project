@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b7cade197e9dfed8746d6e48c4746c7ea87e65487d23737b86016b2a0493b2fb",
+  "seconds": 11.02,
+  "usage": {
+    "input_tokens": 22476,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 438,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3 directly reports McKesson’s consolidated cost of revenue as “Cost of sales” in the unaudited Condensed Consolidated Statements of Operations. Reported actuals in USD millions (scale=1000000), preserving the negative expense signs: FY2025 Q2 −90,403, FY2024 Q2 −74,146, FY2025 H1 −166,534, FY2024 H1 −145,607. All entries have segment_type=company, segment_name=NA, and metric_type=actual. PDF pp. 9 and 36 confirm the March 31 fiscal year-end. Q2 and H1 are the three and six months ended September 30, 2024 for FY2025 and September 30, 2023 for FY2024. PDF p. 40 corroborates all four magnitudes through revenue minus gross profit, which expresses expenses as positive values. Use the signs on p. 3.\nNo segment-level cost-of-sales totals or guidance appear in the supplied evidence. U.S. Pharmaceutical components already included in consolidated Cost of sales are a USD 63 million inventory impairment in FY2025 Q2, also included in FY2025 H1 (PDF pp. 13–14, 41), and antitrust settlement gains of USD 63m, 79m, 153m, and 197m in FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively (PDF pp. 29, 34, 38, 40). PDF p. 34 also reports LIFO credits of USD 2m and 4m in FY2025 Q2 and H1 and charges of USD 55m and 87m in FY2024 Q2 and H1. Segment revenue and operating profit cannot establish segment cost of sales (PDF pp. 33–34). The USD 643m Canadian retail remeasurement charge is classified in selling, distribution, general, and administrative expenses (PDF p. 11)."
+  },
+  "tool_actions": []
+}

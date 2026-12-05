@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0e5b4b1f4f807f4b0bb5c802c7ef5249beef06a4d9312a4ac160c7ddeecff0d3",
+  "seconds": 6.58,
+  "usage": {
+    "input_tokens": 23937,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 189,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from the supplied fragment. PDF pp. 42–43: Large Language Models (LLMs), Supervised Fine-Tuning (SFT), RLHF, Human Preference Annotation, Reward Modeling, PPO Training, Hallucination Mitigation, Instruction Tuning, Alignment Tuning. PDF p. 43: Parameter-Efficient Model Adaptation, Parameter-Efficient Fine-Tuning, Transformer Language Models, Adapter Tuning, Prefix Tuning, Prompt Tuning, Low-Rank Adaptation (LoRA). Footnote 32 classifies p-tuning v2 under Prefix Tuning because it uses layer-wise prompts and uses Prompt Tuning for input-layer prompts. PDF p. 44: Lightweight Downstream Task Adaptation, LLaMA, BLOOM, Alpaca-LoRA. The fragment ends mid-sentence on p. 44 and contains no explicit author keyword list."
+  },
+  "tool_actions": []
+}

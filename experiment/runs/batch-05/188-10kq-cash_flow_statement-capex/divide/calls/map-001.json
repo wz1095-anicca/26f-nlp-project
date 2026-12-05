@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "292ece88f18c23a31da90f472f22a6b0163c89b8f1f8455c718b2cf217bdb9e6",
+  "seconds": 6.16,
+  "usage": {
+    "input_tokens": 24573,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 190,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 6, ADP Statements of Consolidated Cash Flows, investing activities. The consolidated actual ‘Capital expenditures’ line reports USD millions (scale 1000000) of -98.2 for the six months ended December 31, 2024 (FY2025 H1) and -94.1 for the six months ended December 31, 2023 (FY2024 H1), preserving the reported cash-outflow signs. Fiscal labels are inferred from the June 30, 2024 year-end comparison on p. 5. Page 6 separately reports ‘Additions to intangibles’ of -175.7 and -165.7, respectively. If the field’s reference to other capitalised assets calls for including that line, the calculated combined outflows are -273.9 and -259.8, respectively. No combined total is explicitly reported."
+  },
+  "tool_actions": []
+}

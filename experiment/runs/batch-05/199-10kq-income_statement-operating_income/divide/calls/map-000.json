@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6511d8aaf168e620505c7dceb0d33a0ede12b9031170822e86f3a0bda7c1ef60",
+  "seconds": 14.88,
+  "usage": {
+    "input_tokens": 22854,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 184,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 1–2 identify Cisco Systems, Inc.’s Form 10-Q for the quarter ended January 25, 2025, and locate the unaudited Consolidated Statements of Operations on PDF p. 4. The p. 4 columns are FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, in that order. The comparative periods ended January 27, 2024. Amounts are in USD millions (scale 1000000). The fragment ends partway through General and administrative expenses, before total operating expenses or the operating income row. Gross margin is 9,111, 8,217, 18,232, and 17,774 in column order, but the incomplete expense rows prevent deriving EBIT. No operating income values are available in this fragment."
+  },
+  "tool_actions": []
+}

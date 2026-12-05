@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "94d0d30fc24519a2caa5ffd64d33b1c09e567b84cd1c7a385546c4b474146f68",
+  "seconds": 11.39,
+  "usage": {
+    "input_tokens": 24533,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 90,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "meta.report_period_end_date = 2024-11-30. PDF page 1 explicitly states that NIKE, Inc.'s Form 10-Q covers the quarterly period ended November 30, 2024. PDF pages 3–4 corroborate this date in the current-period financial statement headings. December 27, 2024 on PDF page 1 is the shares-outstanding measurement date."
+  },
+  "tool_actions": []
+}

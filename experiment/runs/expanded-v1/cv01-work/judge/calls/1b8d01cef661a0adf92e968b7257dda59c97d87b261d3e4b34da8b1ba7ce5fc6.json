@@ -1,0 +1,72 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "434486c12d401f34fa71077bbbb7fe9bbe8450d2f1ac98b95e3c99d5368697b9",
+  "seconds": 20.21,
+  "usage": {
+    "input_tokens": 26450,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 894,
+    "reasoning_output_tokens": 45
+  },
+  "values": {
+    "reasoning": "Four of 18 gold items match, leaving 14 gold items unmatched and 27 of 31 predictions spurious under one-to-one matching. With no per-field metrics assigned, I treated numeric and string representations of the same year as equivalent, required each gold field to appear under the same key with equivalent content, and allowed supplemental prediction fields. The four matches preserve employer, title, dates, and current status. Six other academic appointments move a department or location from the employer field into the description. The Sapienza and Bologna teaching histories are folded into appointment descriptions, and the general teaching entry has no standalone prediction. All five curatorial predictions use jobTitle in place of qualificationTitle. The Scientific Director and Guest Curator predictions also leave employer blank, and the Guest Curator prediction replaces the gold endDate value \"NA\" with null. The remaining 16 predictions have no corresponding gold entry.",
+    "matched_items": [
+      "Sapienza University of Rome — Full Professor of Art History, 1998–2020",
+      "University of Florence — Assistant Professor, 1986–1991",
+      "University of Siena — Lecturer, 1982–1986",
+      "The Courtauld Institute of Art, University of London — Visiting Professor, 1999–2000"
+    ],
+    "missed_gold_items": [
+      "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts — Professor Emerita of Art History",
+      "University of Bologna, Department of the Arts — Associate Professor",
+      "Getty Research Institute, Los Angeles — Visiting Professor",
+      "Princeton University, Department of Art and Archaeology — Visiting Professor",
+      "Yale University, Department of the History of Art — Visiting Professor",
+      "Harvard University, Department of History of Art and Architecture — Visiting Professor",
+      "Sapienza University of Rome — standalone teaching history, 1998–2020",
+      "University of Bologna — standalone teaching history, 1991–1998",
+      "General teaching entry covering Italian Renaissance and Baroque art, iconography, and historiography",
+      "Galleria Borghese / Louvre / Met Museum — Lead Curator",
+      "Metropolitan Museum of Art — Co-Curator",
+      "Artemisia Gentileschi Retrospective — Scientific Director",
+      "Uffizi Gallery — Curatorial Advisor",
+      "Various Museums Worldwide — Guest Curator"
+    ],
+    "spurious_pred_items": [
+      "Sapienza University of Rome — Professor Emerita of Art History",
+      "University of Bologna — Associate Professor",
+      "Getty Research Institute — Visiting Professor",
+      "Princeton University — Visiting Professor",
+      "Yale University — Visiting Professor",
+      "Harvard University — Visiting Professor",
+      "Institute for Advanced Study — Member",
+      "Galleria Borghese / Louvre / Metropolitan Museum of Art — Lead Curator",
+      "Metropolitan Museum of Art — Co-Curator",
+      "Scientific Director — employer blank",
+      "Uffizi Gallery — Curatorial Advisor",
+      "Guest Curator — employer blank",
+      "Arte Lombarda — Editor-in-Chief",
+      "Art Bulletin — Editorial Board",
+      "Renaissance Studies — Editorial Board",
+      "Journal of the History of Collections — Editorial Board",
+      "Burlington Magazine — Advisory Editor",
+      "Artibus et Historiae — Editorial Advisory Board",
+      "International Association of Art Historians (CIHA) — President",
+      "Comité International d’Histoire de l’Art — Vice President",
+      "College Art Association — Board Member",
+      "Renaissance Society of America — President",
+      "Prix Balzan Selection Committee for Art History — Chair",
+      "Getty Foundation Council — Member",
+      "Kress Foundation Board of Trustees — Member",
+      "BBC — Consultant and on-screen expert",
+      "RAI — Regular contributor"
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 14,
+      "spurious_pred": 27
+    }
+  },
+  "tool_actions": []
+}

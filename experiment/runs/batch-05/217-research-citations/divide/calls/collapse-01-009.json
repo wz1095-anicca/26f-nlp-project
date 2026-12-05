@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "abadd1e270d9768add02a6a9e70f576d2c73d6ab8c030b0430c5b73d251f637e",
+  "seconds": 17.62,
+  "usage": {
+    "input_tokens": 22804,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 738,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Map 64 covers PDF pp. 98–100. REFERENCES starts on p. 99. Entries [1]–[15] are complete and [16] is partial.\nPDF p. 99: [1] Bengio, Ducharme, Vincent & Janvin, “A neural probabilistic language model,” J. Mach. Learn. Res. 3, 1137–1155 (2003).\nPDF pp. 99–100: [2] Collobert, Weston, Bottou, Karlen, Kavukcuoglu & Kuksa, “Natural language processing (almost) from scratch,” J. Mach. Learn. Res. 12, 2493–2537 (2011).\nPDF p. 100:\n[3] Pinker, The Language Instinct: How the Mind Creates Language, Brilliance Audio, unabridged (2014).\n[4] Hauser, Chomsky & Fitch, “The faculty of language: what is it, who has it, and how did it evolve?” Science 298(5598), 1569–1579 (2002).\n[5] Turing, “Computing machinery and intelligence,” Mind LIX(236), 433–460 (1950).\n[6] Jelinek, Statistical Methods for Speech Recognition, MIT Press (1998).\n[7] Gao & Lin, “Introduction to the special issue on statistical language modeling,” ACM Trans. Asian Lang. Inf. Process. 3(2), 87–93 (2004).\n[8] Rosenfeld, “Two decades of statistical language modeling: Where do we go from here?” Proceedings of the IEEE 88(8), 1270–1278 (2000).\n[9] Stolcke, “Srilm-an extensible language modeling toolkit,” Seventh International Conference on Spoken Language Processing (2002).\n[10] Liu & Croft, “Statistical language modeling for information retrieval,” Annu. Rev. Inf. Sci. Technol. 39(1), 1–31 (2005).\n[11] Zhai, Statistical Language Models for Information Retrieval, Synthesis Lectures on Human Language Technologies, Morgan & Claypool (2008).\n[12] Thede & Harper, “A second-order hidden markov model for part-of-speech tagging,” 27th Annual Meeting of the Association for Computational Linguistics, eds. Dale & Church, ACL, 175–182 (1999).\n[13] Bahl, Brown, de Souza & Mercer, “A tree-based statistical language model for natural language speech recognition,” IEEE Transactions on Acoustics, Speech, and Signal Processing 37(7), 1001–1008 (1989).\n[14] Brants, Popat, Xu, Och & Dean, “Large language models in machine translation,” EMNLP-CoNLL 2007, ed. Eisner, ACL, 858–867 (2007).\n[15] Katz, “Estimation of probabilities from sparse data for the language model component of a speech recognizer,” IEEE Trans. Acoust. Speech Signal Process. 35(3), 400–401 (1987).\n[16] Gale & Sampson, “Good-turing frequency estimation without tears,” J. Quant. Linguistics 2(3), 217–237. The fragment cuts off after the comma following the page range. Year unavailable."
+  },
+  "tool_actions": []
+}

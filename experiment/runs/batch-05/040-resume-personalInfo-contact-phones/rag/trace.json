@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:2684; next_offset=2684]\n[PDF page 1]\nDr. Amanda\nRodriguez, MD\nBoard-certified cardiologist with 16+ years of experience in interventional cardiology, clinical research, and patient care.\nMEDICAL EXPERIENCE\nDirector of Interventional Cardiology - Westfield Heart Institute\nJuly 2019 - Present\n• Oversee cardiac catheterization laboratory performing 800+ procedures annually\n• Lead multidisciplinary team of 12 physicians, nurses, and technicians\n• Perform complex interventional procedures including angioplasty, stent placement, and TAVR\n• Serve on hospital quality improvement committee reducing post-procedure complications by 23%\nAttending Physician - Riverstone Medical Center Cardiology\nDepartment\nAugust 2014 - June 2019\n• Provided comprehensive cardiovascular care to 2,000• patients annually\nPerformed diagnostic procedures including echocardiograms and stress tests\n• Supervised cardiology fellows and medical residents during clinical rotations\n• Participated in on-call rotation for acute cardiac emergencies\nCardiology Fellow - Northbridge University Medical Center\nJuly 2011 - June 2014\n• Completed advanced training in interventional cardiology and cardiac imaging\nManaged inpatient cardiology service and intensive care unit\nParticipated in multi-center clinical trial for novel anticoagulation therapy\nPublished 8 peer-reviewed articles in leading cardiology journals\nEDUCATION\nFellowship - Interventional Cardiology, Clearwater Medical Institute\nJuly 2011 - June 2014\nResidency - Internal Medicine, Pinewood General Hospital\nJuly 2008 - June 2011\nChief Resident (2010-2011)\nDoctor of Medicine (MD) - Bayshore Medical College\nAugust 2004 - May 2008\nHonor Society for Medical Excellence\nBS - Biology, Springdale University\nSeptember 2000 - May 2004\nSumma Cum Laude (GPA: 3.98/4.0)\n• Lakewood, MA\n€617) 555-0276) =\n• a.rodriguez@hospexample.org\nSKILLS\n• Legal research and analysis\n• Contract negotiation and drafting\n• Risk assessment and management\n• Client relationship development\n• Team leadership and mentoring\nBOARD CERTIFICATIONS\n• National Board of Internal Medicine\n- Cardiology (2011)\n• National Board of Internal Medicine\n- Interventional Cardiology (2014)\n• Advanced Cardiac Life Support\n(ACLS)\nRESEARCH & PUBLICATIONS\n• Principal Investigator:\nGovernment-funded study on novel antiplatelet therapy (2020-2024)\n• Author of 42 peer-reviewed publications in major cardiology journals\n• H-index: 28\nSelected Publications:\n• Rodriguez A, et al. \"Outcomes of TAVR in High-Risk Patients\" - Journal of Cardiology (2023)\n• Rodriguez A, et al. \"Novel Biomarkers in Heart FailureạẠồi-Cardiovascular Medicine (2021)\nLANGUAGES\nEnglish (Native)\nSpanish (Native)\nPortuguese (Professional working proficiency)"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 909,
+      "usage": {
+        "input_tokens": 21905,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 29,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.66
+    },
+    "read-01": {
+      "input_units": 3724,
+      "usage": {
+        "input_tokens": 22552,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 17,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.61
+    }
+  }
+}

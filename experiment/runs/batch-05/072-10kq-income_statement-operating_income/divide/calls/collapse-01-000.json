@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "02b09807f892b20d2492660566d373ace87cb391a1bd09134d53492183cde976",
+  "seconds": 14.08,
+  "usage": {
+    "input_tokens": 24190,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 209,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s unaudited Condensed Consolidated Statements of Operations (PDF p. 7) report operating income (loss) in USD millions (scale 1000000): FY2025 Q2 852, FY2024 Q2 -210, FY2025 H1 1594, FY2024 H1 -806. All four are actuals with segment_type company and segment_name NA. Q2 and H1 cover three and six months, respectively, ended Dec. 27, 2024 for FY2025 and Dec. 29, 2023 for FY2024. PDF p. 12 confirms the fiscal calendar. One excerpt clips the operating income row, but subtracting signed total interest and other expense, net from pretax income on p. 7 independently reproduces all four values in the same order. No segment operating income or guidance appears in the supplied evidence. HDD and Flash disclosures cover segment gross profit (pp. 12–14)."
+  },
+  "tool_actions": []
+}

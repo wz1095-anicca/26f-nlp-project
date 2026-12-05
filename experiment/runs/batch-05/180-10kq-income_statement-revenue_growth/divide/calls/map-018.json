@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "807e7365fefc756a8952ee50c6a7d14673ab81f7c1e3db331c8101fb333e1420",
+  "seconds": 5.31,
+  "usage": {
+    "input_tokens": 23979,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 37 (printed page 36), Executive Summary: McKesson Corporation reported consolidated revenue growth of 21% for the three months ended September 30, 2024 (FY2025 Q2) and 14% for the six months ended September 30, 2024 (FY2025 H1), each versus the corresponding prior-year period. Both entries use metric_type=actual, segment_type=company, segment_name=NA, unit=%, scale=1, and comparison_type=Yoy. PDF page 38 (printed page 37) identifies the quarter as the second quarter of fiscal 2025."
+  },
+  "tool_actions": []
+}

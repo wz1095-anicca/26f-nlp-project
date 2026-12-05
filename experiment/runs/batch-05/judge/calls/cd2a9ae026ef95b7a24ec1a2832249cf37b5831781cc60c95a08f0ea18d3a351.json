@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cd2a9ae026ef95b7a24ec1a2832249cf37b5831781cc60c95a08f0ea18d3a351",
+  "seconds": 13.81,
+  "usage": {
+    "input_tokens": 23635,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 171,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold item has one prediction with exactly the same period, metric type, segment type, segment name, unit, scale, and effective tax rate. All four pairs match, with zero unmatched gold items and zero spurious predictions.",
+    "matched_items": [
+      "FY2025 Q2 (15.9%)",
+      "FY2024 Q2 (16.7%)",
+      "FY2025 H1 (0.3%)",
+      "FY2024 H1 (17.5%)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

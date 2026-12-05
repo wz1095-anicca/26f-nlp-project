@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e986396430f4f81194c35261a01231bb90a754a2c47756b87478cd47f9cd6b86",
+  "seconds": 3.76,
+  "usage": {
+    "input_tokens": 24763,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "headcount workforce personnel number of employees full-time team members employed",
+    "notes": "The initial search and search for “employees” returned financial excerpts on PDF pp. 2–7, 16, and 47–48 with no employee count. The filing covers the period ended January 31, 2025."
+  },
+  "tool_actions": []
+}

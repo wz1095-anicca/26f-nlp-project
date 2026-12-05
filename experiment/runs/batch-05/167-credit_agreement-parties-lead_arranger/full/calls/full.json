@@ -1,0 +1,21 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7a5f128dd1cce0e2eb8121c933b3c3fc64038aac2e420c0984f0cb403aec7bf7",
+  "seconds": 11.09,
+  "usage": {
+    "input_tokens": 92099,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 49,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      "CITIBANK, N.A.",
+      "JPMORGAN CHASE BANK, N.A.",
+      "BNP PARIBAS SECURITIES CORP.",
+      "DEUTSCHE BANK SECURITIES INC."
+    ]
+  },
+  "tool_actions": []
+}

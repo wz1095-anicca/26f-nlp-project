@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30eca3c6367379589037b11c8d9ce895f79f20840faa961d9b61c9e182df0d9d",
+  "seconds": 16.0,
+  "usage": {
+    "input_tokens": 23517,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 298,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four institution names match, and all three descriptions present in the gold array are reproduced exactly. The qualification titles convey the same credentials, with differences in dash characters or trailing whitespace. Every predicted start and end date gives only a month and year, and each is one calendar month later than the corresponding UTC month in the gold timestamp. No field rule authorizes a timezone conversion or a reduction to month-level precision, so both date fields fail for every pair. This leaves four unmatched gold items and four spurious predictions.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Clearwater Medical Institute — Fellowship in Interventional Cardiology",
+      "Pinewood General Hospital — Residency in Internal Medicine",
+      "Bayshore Medical College — Doctor of Medicine (MD)",
+      "Springdale University — BS in Biology"
+    ],
+    "spurious_pred_items": [
+      "Clearwater Medical Institute — July 2011 to June 2014",
+      "Pinewood General Hospital — July 2008 to June 2011",
+      "Bayshore Medical College — August 2004 to May 2008",
+      "Springdale University — September 2000 to May 2004"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d836d9ef8f95840dd53dc2e8d850a233c0c47fc9587fdc42e90bac695eed9905",
+  "seconds": 12.5,
+  "usage": {
+    "input_tokens": 24497,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Commitments\" \"Domestic Lending Office\" \"Total\"",
+    "notes": "PDF p. 8 lists Schedule I as Commitments. PDF pp. 16–17 say Schedule I lists lenders and their offices. PDF pp. 53–55 identify the Agent’s Register as the record of actual assignees, with none named in the passages retrieved so far."
+  },
+  "tool_actions": []
+}

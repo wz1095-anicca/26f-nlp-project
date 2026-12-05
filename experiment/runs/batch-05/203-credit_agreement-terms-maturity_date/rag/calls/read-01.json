@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ab0964741b2f1e94ba19e9f883322b0f9a66a7089c73c2971fcc3b3b82d82ae8",
+  "seconds": 11.64,
+  "usage": {
+    "input_tokens": 24015,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Term Loan Maturity Date” shall mean “Revolving Loan Maturity Date” shall mean",
+    "notes": "PDF pp. 21 and 23 require full term principal and accrued interest at maturity. PDF p. 20 allows conversion at revolving maturity and conditional extensions. Locate the definitions to establish the scheduled final date."
+  },
+  "tool_actions": []
+}

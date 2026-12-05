@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30b7aff8abadbd3f85c45375992de34f15fc07a09cf027bb35d2ca2eb3293640",
+  "seconds": 5.33,
+  "usage": {
+    "input_tokens": 22562,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 146,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 34 reports company-level actual GAAP diluted EPS in USD per share (scale 1): FY2025 Q2 2.35 and FY2024 Q2 2.13 (three months ended December 31, 2024 and 2023, respectively), and FY2025 H1 4.69 and FY2024 H1 4.20 (six months ended on those dates). Page 33 distinguishes GAAP diluted EPS from adjusted diluted EPS. Both rows display the same four values on p. 34, although the reconciliation shows a 0.01 adjustment in both 2023 columns. Use the reported GAAP row directly."
+  },
+  "tool_actions": []
+}

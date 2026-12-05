@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "Dell Technologies Inc.",
+    "completed_calls": 1,
+    "max_input_units": 221399,
+    "usage": {
+      "input_tokens": 73083,
+      "cached_input_tokens": 19328,
+      "output_tokens": 12
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "Dell Technologies Inc.",
+    "completed_calls": 2,
+    "max_input_units": 3824,
+    "usage": {
+      "input_tokens": 44535,
+      "cached_input_tokens": 38656,
+      "output_tokens": 30
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Dell Technologies Inc.",
+    "completed_calls": 25,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 596111,
+      "cached_input_tokens": 479616,
+      "output_tokens": 1548
+    }
+  }
+}

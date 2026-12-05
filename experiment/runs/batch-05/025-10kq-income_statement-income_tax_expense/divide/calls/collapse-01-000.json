@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "31c5f77a34b668847ddd49faca04635343e52ed736bae8e8c5cf5b55e8e2c12d",
+  "seconds": 12.99,
+  "usage": {
+    "input_tokens": 24280,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 221,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3 directly reports THOR Industries, Inc. and subsidiaries’ positive consolidated income tax provision in USD thousands (scale 1000, Part I heading on p. 2). FY2025 Q2: 1,489. FY2024 Q2: 1,568. FY2025 H1: 1,206. FY2024 H1: 19,117. Q2 and H1 are the three and six months ended January 31 of the respective years. Apply metric_type actual, segment_type company, and segment_name NA to all four entries. The pretax results on p. 8 less consolidated net income (loss) on pp. 4–6 reconcile to all four amounts. Estimates based on rounded effective tax rates (pp. 15, 31–32, 40) differ slightly in some periods, so use the directly reported values. Exclude deferred tax expense and cash taxes paid (p. 4), net-of-tax OCI, and segment pretax changes."
+  },
+  "tool_actions": []
+}

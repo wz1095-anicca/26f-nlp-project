@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ada4cddf43c151aea9de6262b232cfeeda40e5af06d44b9c4685e6d23b1252ab",
+  "seconds": 7.39,
+  "usage": {
+    "input_tokens": 22997,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 253,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7 reports Western Digital Corporation’s consolidated actual interest expense as (95), (108), (194), and (206), left to right. Preserve the reported signs as -95, -108, -194, and -206. The p. 7 header is missing from the fragment. Matching its net income row to p. 8 identifies the columns as FY2025 Q2 (three months ended December 27, 2024), FY2024 Q2 (three months ended December 29, 2023), FY2025 H1 (six months ended December 27, 2024), and FY2024 H1 (six months ended December 29, 2023), respectively. The fiscal labels are inferred from the June and September balance dates on pp. 10–11. Use company level, segment_name NA, and scale 1000000, inferred from the matching statement on p. 8. The fragment shows dollar signs without an explicit currency code, so USD is inferred. The p. 9 cash-flow figures of 177 and 182 are cash paid for interest. Use the dedicated p. 7 Interest expense row for extraction."
+  },
+  "tool_actions": []
+}

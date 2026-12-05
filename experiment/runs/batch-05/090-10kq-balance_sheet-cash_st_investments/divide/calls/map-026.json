@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "08d6708be56e914f3b35dec8874f44a19ae0d610190ad1ad5fcc03eaa5cc9468",
+  "seconds": 5.9,
+  "usage": {
+    "input_tokens": 23968,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52 (printed p. 51), McKesson’s Selected Measures of Liquidity and Capital Resources reports consolidated actual cash, cash equivalents, and restricted cash of 2,511 USD million at September 30, 2024 (FY2025 Q2) and 4,585 USD million at March 31, 2024 (FY2024). Both figures include restricted cash. The fragment provides neither a separate restricted-cash amount nor a standalone short-term investments balance, so the requested balance-sheet metric cannot be determined from these figures alone. The approximately 1.7 billion and 1.6 billion USD held by subsidiaries outside the U.S. are subsets of cash and cash equivalents at those respective dates. The discussion of money market funds, short-term deposits, and commercial paper describes holdings classified as cash equivalents."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30a660e508010772a37e2d6e97dde897bdebb095d0ed64e5e2927669b40e7e83",
+  "seconds": 5.95,
+  "usage": {
+    "input_tokens": 22628,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 194,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 18–20 do not report consolidated net cash provided by or used in financing activities. PDF p. 18 reports share repurchases of 0.9 million and 1.1 million shares for the three months ended December 31, 2024 and 2023, respectively, and 2.4 million and 2.1 million shares for the corresponding six-month periods. These are share counts. The debt table on p. 18 reports balances. PDF p. 20 reports equity movements for the three months ended December 31, 2024, including treasury stock acquired of (273.9), issuances relating to stock compensation plans of 27.3, and dividends declared of (628.8), or $1.54 per share. These equity entries do not establish cash paid or received, so no financing cash flow value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

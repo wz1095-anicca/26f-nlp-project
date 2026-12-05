@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bc852c4afa390a273db2d5ad60a009cb4bcd02bda7a973d9131ac06f87289cca",
+  "seconds": 15.2,
+  "usage": {
+    "input_tokens": 22491,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 257,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s consolidated actual provision for income taxes was 247 for FY2025 Q2, 213 for FY2024 Q2, 371 for FY2025 H1, and 307 for FY2024 H1. All amounts are in USD millions (scale 1000000, segment_type company, segment_name NA, metric_type actual). Q2 and H1 are the three and six months ended September 30, 2024 for FY2025 and September 30, 2023 for FY2024 (PDF p. 9). Note 4 (PDF p. 15) confirms the positive provision amounts. The statements of operations (PDF p. 3) and consolidated results table (PDF p. 40) show the same amounts in parentheses because they are deductions from pretax income. Exclude deferred tax balances and cash-flow adjustments (PDF pp. 5, 8), tax rates and discrete tax items (PDF pp. 15–16, 38), share repurchase excise taxes (PDF p. 30), hedge taxes in other comprehensive income (PDF pp. 31–33), and pretax income (PDF p. 34)."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,53 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fc92c49a4a9a8db5eb673397c0f3f1868e9438d02fc91f01180afd50d5b416a0",
+  "seconds": 15.85,
+  "usage": {
+    "input_tokens": 24522,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 277,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling across two warpgroups overlaps softmax with GEMMs. Matching colors mark operations from the same iteration."
+      },
+      {
+        "figure": 2,
+        "description": "Two-stage pipelining of WGMMA and softmax."
+      },
+      {
+        "figure": 3,
+        "description": "FP32 accumulator register layout for WGMMA, showing rows 0 and 8, threads 0–3, and entries 0–7."
+      },
+      {
+        "figure": 4,
+        "description": "FP8 operand A register layout for WGMMA, showing rows 0 and 8, threads 0–3, and entries 0–7."
+      },
+      {
+        "figure": 5,
+        "description": "FP16/BF16 attention forward speed on an H100 GPU."
+      },
+      {
+        "figure": 6,
+        "description": "FP16/BF16 attention backward speed on an H100 GPU."
+      },
+      {
+        "figure": 7,
+        "description": "FP8 attention forward speed on an H100 GPU."
+      },
+      {
+        "figure": 8,
+        "description": "Three-stage pipelining."
+      },
+      {
+        "figure": 9,
+        "description": "FP8 attention forward speed on an H100 GPU."
+      }
+    ]
+  },
+  "tool_actions": []
+}

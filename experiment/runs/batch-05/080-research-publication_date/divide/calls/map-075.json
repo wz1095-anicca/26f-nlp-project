@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2343c8774a5902e09ec7340b28f3cd5912086de3024b0b143a1d4bfb13897762",
+  "seconds": 11.37,
+  "usage": {
+    "input_tokens": 25432,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 90,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 115–117 contain bibliography entries and give no publication date for the document itself. The latest explicit year among the cited works shown is 2024 (p. 116, refs. [378], [380], [381]; p. 117, refs. [392], [393]). This is indirect evidence only and does not establish the document’s publication year, month, or day."
+  },
+  "tool_actions": []
+}

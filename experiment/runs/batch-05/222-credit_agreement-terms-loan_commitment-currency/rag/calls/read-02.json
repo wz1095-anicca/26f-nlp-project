@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d6bc4ab626c574e748dc401e0e4937c852f7e613bf07c37e8b60e6a1fa3455d3",
+  "seconds": 3.21,
+  "usage": {
+    "input_tokens": 24069,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"United States dollars\"",
+    "notes": "PDF pp. 23–24 state Total Commitment and reductions in dollars. The prior search did not locate a currency definition. Look for an explicit U.S. dollar denomination in the loan or payment provisions."
+  },
+  "tool_actions": []
+}

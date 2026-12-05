@@ -1,0 +1,138 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "employer": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "jobTitle": "Professor",
+      "startDate": 2020,
+      "endDate": null,
+      "isCurrent": true,
+      "category": "Academic Appointments",
+      "description": "School of Mechanical Engineering, South Korea."
+    },
+    {
+      "employer": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "jobTitle": "Associate Professor",
+      "startDate": 2015,
+      "endDate": 2020,
+      "isCurrent": false,
+      "category": "Academic Appointments"
+    },
+    {
+      "employer": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "jobTitle": "Assistant Professor",
+      "startDate": 2011,
+      "endDate": 2015,
+      "isCurrent": false,
+      "category": "Academic Appointments"
+    },
+    {
+      "employer": "Massachusetts Institute of Technology",
+      "jobTitle": "Postdoctoral Research Associate",
+      "startDate": 2009,
+      "endDate": 2011,
+      "isCurrent": false,
+      "category": "Academic Appointments",
+      "description": "Computer Science and Artificial Intelligence Laboratory (CSAIL), USA. Advised by Prof. Daniela Rus."
+    },
+    {
+      "employer": "Stanford University",
+      "jobTitle": "Visiting Professor",
+      "startDate": "Summer 2019",
+      "endDate": "Summer 2019",
+      "isCurrent": false,
+      "category": "Visiting Appointments",
+      "description": "CHARM Lab."
+    },
+    {
+      "employer": "ETH Zurich",
+      "jobTitle": "Visiting Researcher",
+      "startDate": 2017,
+      "endDate": 2017,
+      "isCurrent": false,
+      "category": "Visiting Appointments",
+      "description": "Three-month appointment in the Multi-Scale Robotics Lab."
+    },
+    {
+      "employer": "Carnegie Mellon University",
+      "jobTitle": "Visiting Scholar",
+      "startDate": 2014,
+      "endDate": 2014,
+      "isCurrent": false,
+      "category": "Visiting Appointments",
+      "description": "Robotics Institute."
+    },
+    {
+      "employer": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "startDate": 2011,
+      "endDate": null,
+      "isCurrent": true,
+      "category": "Teaching",
+      "description": "Taught Introduction to Robotics (undergraduate, 80–100 students), Advanced Robotics (graduate, 40–50), Soft Robotics: Design and Control (graduate seminar, 15–20), Human-Robot Interaction (graduate, 25–30), Capstone Design Project - Robotics (undergraduate, 8–10 teams supervised annually), and PhD Advanced Seminar in Robotics Research. Developed Soft Robotics, described as the first such course in Korea, in 2016 and Machine Learning for Robotics in 2020. Received the KAIST Outstanding Teaching Award in 2019 and 2022."
+    },
+    {
+      "jobTitle": "Tutorial Organizer",
+      "startDate": 2019,
+      "endDate": 2019,
+      "isCurrent": false,
+      "category": "Short Courses & Workshops",
+      "description": "Organized the ICRA tutorial “Soft Robotics: From Design to Control.”"
+    },
+    {
+      "jobTitle": "Tutorial Organizer",
+      "startDate": 2022,
+      "endDate": 2022,
+      "isCurrent": false,
+      "category": "Short Courses & Workshops",
+      "description": "Organized the ICRA tutorial “Soft Robotics: From Design to Control.”"
+    },
+    {
+      "jobTitle": "Instructor",
+      "startDate": 2018,
+      "endDate": 2018,
+      "isCurrent": false,
+      "category": "Short Courses & Workshops",
+      "description": "International Summer School on Soft Robotics."
+    },
+    {
+      "jobTitle": "Instructor",
+      "startDate": 2021,
+      "endDate": 2021,
+      "isCurrent": false,
+      "category": "Short Courses & Workshops",
+      "description": "International Summer School on Soft Robotics."
+    },
+    {
+      "jobTitle": "Instructor",
+      "startDate": 2023,
+      "endDate": 2023,
+      "isCurrent": false,
+      "category": "Short Courses & Workshops",
+      "description": "International Summer School on Soft Robotics."
+    },
+    {
+      "jobTitle": "Principal Investigator and Director of Center",
+      "category": "Research Grants",
+      "description": "Center for Intelligent Soft Robotics. The Ministry of Science and ICT funded the center through the Leading Research Center Program for 2020–2027 at KRW 3.5 billion."
+    },
+    {
+      "employer": "SoftRobot Inc.",
+      "jobTitle": "Co-founder and Technical Advisor",
+      "category": "Technology Transfer & Commercialization",
+      "description": "Startup commercializing soft gripper technology. The résumé lists 2020 for this role."
+    },
+    {
+      "jobTitle": "Consultant",
+      "category": "Technology Transfer & Commercialization",
+      "description": "Consulted for multiple robotics companies in Korea and internationally."
+    }
+  ],
+  "completed_calls": 3,
+  "max_input_units": 9999,
+  "usage": {
+    "input_tokens": 70549,
+    "cached_input_tokens": 52352,
+    "output_tokens": 2445,
+    "reasoning_output_tokens": 85
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "eb8295050a3da8d174f7213df4c8faca2972a5d8fb46108efb51b3a55cfb07f7",
+  "seconds": 11.1,
+  "usage": {
+    "input_tokens": 23229,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 9–12 identify the paper’s method as FlashAttention-3. Page 9 describes warp specialization, overlapping GEMM and softmax, and FP8 attention. The full paper title does not appear in the supplied pages (8–12)."
+  },
+  "tool_actions": []
+}

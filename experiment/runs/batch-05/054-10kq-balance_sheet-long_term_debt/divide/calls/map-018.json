@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b118ba9884040349f6c270373eb0ec0cb7a72be29eb7503bbb2eee57d4e16442",
+  "seconds": 5.89,
+  "usage": {
+    "input_tokens": 23977,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report McKesson’s consolidated long-term debt balance. PDF p. 38 (printed p. 37) identifies the quarter ended September 30, 2024 as FY2025 Q2 and reports two financing transactions. On September 10, McKesson issued $500 million principal of 4.25% notes due September 15, 2029, with approximately $496 million in net proceeds. During the same quarter, it used those proceeds and cash on hand to redeem the $500 million outstanding principal of its 5.25% notes due February 15, 2026. These amounts describe individual transactions and do not establish the period-end balance. The $371 million on PDF p. 37 (printed p. 36) is total liabilities held for sale for the Canadian retail disposal group."
+  },
+  "tool_actions": []
+}

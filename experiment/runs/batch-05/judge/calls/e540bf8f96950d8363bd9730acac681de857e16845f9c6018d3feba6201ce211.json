@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e540bf8f96950d8363bd9730acac681de857e16845f9c6018d3feba6201ce211",
+  "seconds": 5.52,
+  "usage": {
+    "input_tokens": 23476,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 164,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Every field matches for FY2025 H1 and FY2024 H1, including the USD scale of 1000000 and the respective values of -4109 and -3829. The prediction omits the FY2025 Q2 record, which has unit \"NA\" and null scale and value. Both predictions match gold records, leaving zero spurious predictions.",
+    "matched_items": [
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [
+      "FY2025 Q2"
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3c45ab0259baf61d6148de29f250f5f463ad3be0a623ee3dfc1a01a2c43035b8",
+  "seconds": 3.04,
+  "usage": {
+    "input_tokens": 22583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 36,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "consolidated balance sheet current liabilities short-term debt short-term borrowings current portion of long-term debt",
+    "notes": ""
+  },
+  "tool_actions": []
+}

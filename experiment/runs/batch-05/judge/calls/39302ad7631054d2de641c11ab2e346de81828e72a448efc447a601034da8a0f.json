@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "39302ad7631054d2de641c11ab2e346de81828e72a448efc447a601034da8a0f",
+  "seconds": 12.42,
+  "usage": {
+    "input_tokens": 22725,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed and no predictions were spurious.",
+    "matched_items": [
+      "marcus.chen@devmail.com"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7fa9b3b116d325f79597e5d8d34d2efac3903a98e4bfb9ee11411abdba6f215f",
+  "seconds": 13.4,
+  "usage": {
+    "input_tokens": 23655,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 167,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four gold items have exactly one prediction with identical values for every field. The operating expenses match for FY2025 Q2 (664), FY2025 H1 (1473), FY2024 Q2 (702), and FY2024 H1 (1397), all in USD millions. The arrays are evaluated without regard to order.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 Q2",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

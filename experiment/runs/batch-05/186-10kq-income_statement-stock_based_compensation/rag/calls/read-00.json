@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f8eeb087e0548d225e67e4fa93b875981c65c91fe9ba47ba60ef368b31161886",
+  "seconds": 3.21,
+  "usage": {
+    "input_tokens": 22579,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 33,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "stock-based compensation expense share-based compensation equity compensation",
+    "notes": "Locate reported expense, periods, and units."
+  },
+  "tool_actions": []
+}

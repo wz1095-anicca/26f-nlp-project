@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b9f34430c17b712f0aa3bc1438a1c4e7e2578ba1b5b999b31afb112fbbc06fcb",
+  "seconds": 15.57,
+  "usage": {
+    "input_tokens": 24316,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 664,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 6–7 contain inline citations and model labels, but no bibliography entries. The names below are author surnames, model names, or framework names as supplied. Full bibliographic titles are unverified.\n\nPDF p. 6: [98] Ma et al., Rewrite-Retrieve-Read. [146] Tan et al., query rewriting by decomposing a heuristic answer into claims. [183] Yu et al., query augmentation using preliminary generated outputs and mitigation of noise in retrieved documents. [173] Yang et al., Pluggable Reward-driven Context Adapter (PRCA). [44] Glass et al., Retrieve-Rerank-Generate (R2G). [159] Wang et al., noise in retrieved documents and mitigation. [5] Asai et al., noise mitigation (Self-RAG in Table 1 on p. 7). [166] Xiong et al., empirical study of dependence on LLM confidence. [155] Wang et al., BlendFilter, also cited for query augmentation performance. [130], [172], and [175] support iterative RAG with reasoning paths or plans ([130] is ITER-RETGEN in Table 1). [198] Zhu et al., reasoning approach for query and retrieved knowledge enhancement. [168] Xu et al., Retrieve, Compress, Prepend (RECOMP). [50] Hofstätter et al., lighter FiD with passage-vector compression and reranking. [98] and [100] are cited for closed- or open-source knowledge sources. [6], [46], [54], [72], [74], and [129] are cited for storing raw text as retrieval values. [74] is also cited for early RAG's Wikipedia chunks. [62] kNN-LM and [180] SPALM are cited for storing tokens. Footnote 1 associates [61] with DPR.\n\nPDF p. 7, Table 1 (years as printed): 2019 kNN-LM [62]. 2020 REALM [46], RAG [74]. 2021 FiD [54], SE-FiD [68], FiD-KD [53], RETRO [6], EPR [126]. 2022 OpenBook [70], DSP [63]. 2023 In-Context RALM [117], Atlas [55], FLARE [57], IRCoT [149], Self-RAG [5], REPLUG [135], UDR [80], ITER-RETGEN [130]. The table's unbracketed Cite-column numbers are distinct from the bracketed reference IDs.\n\nPDF p. 7, text below Table 1: [22], [39], [46], [62], [74], [117], [135], [168], and [180] are cited for billion-token-scale Wikipedia retrieval sets, and [6] for trillion-token scale. [185] Zan et al., APIretriever database built from public-library API information and code. [197] Zhou et al., frequently updated documentation pool for newly released libraries. The sentence for [197] is truncated, leaving the method name unspecified."
+  },
+  "tool_actions": []
+}

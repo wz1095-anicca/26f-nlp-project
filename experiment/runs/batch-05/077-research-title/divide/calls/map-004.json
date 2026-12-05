@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2fa7439e2b4ccbe7d17f056654bcf8cc8c48b49cffe7cb0a92268c3c459ca21b",
+  "seconds": 4.15,
+  "usage": {
+    "input_tokens": 25854,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 101,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The full paper title is absent from PDF pages 11–14. The fragment discusses dimensionality reduction and manifold learning, including principal curves and surfaces (p. 11), “2.4 Generative Topographic Mapping” and “2.5 Self-Organizing Maps” (p. 12), and “2.6 Elastic maps, nets, principal graphs and principal trees” (p. 14). These are topic clues and numbered section headings."
+  },
+  "tool_actions": []
+}

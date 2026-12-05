@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ea56846583e0319503fc048236aac4787808daed3aa58ce27be1d20f3a04a477",
+  "seconds": 12.2,
+  "usage": {
+    "input_tokens": 22255,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 115,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 66, Section 8.11(a)–(b), refers to sums due under the agreement in both “Dollars” and “Foreign Currency” for judgment conversion. Section 8.11(c) on PDF pages 66–67 uses “Primary Currency” for the currency in which a particular sum is due. PDF page 67, Section 8.13, addresses substitution of a Foreign Currency. The fragment gives no ISO code or express denomination for the loan commitment, so its currency remains undetermined."
+  },
+  "tool_actions": []
+}

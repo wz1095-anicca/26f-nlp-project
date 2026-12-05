@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "10020b501ecdb7589a5a7921bf521702f9f4b23f006115754db36670050e0826",
+  "seconds": 3.85,
+  "usage": {
+    "input_tokens": 23779,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 95, Attachment 1 Part A, uses '$' for all Commitment and Loan amount blanks, both assigned and after assignment. PDF p. 93, §10, also uses '$0' for the assignor’s remaining Commitments and Loans. The fragment indicates a dollar-denominated commitment but does not explicitly identify the ISO 4217 code. No conflicting currency appears."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "508d60a8ec091d89df5a938afaab601189a7bff9dbbc9b0ccf080f638eac363c",
+  "seconds": 4.23,
+  "usage": {
+    "input_tokens": 22961,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 89,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "CREDIT AGREEMENT dated as of Adobe Systems Incorporated",
+    "notes": "PDF p. 16 defines revolving maturity as 364 days after the agreement date, subject to extension under 2.02, and term maturity as two years after revolving maturity. PDF pp. 21 and 23 require full term principal and accrued interest at term maturity. Find the agreement date to calculate scheduled maturity."
+  },
+  "tool_actions": []
+}

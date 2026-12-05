@@ -1,0 +1,45 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "64935cad13874390276416b6d29502865933a2181f6aaf89cfd98eecafa1e0f0",
+  "seconds": 6.99,
+  "usage": {
+    "input_tokens": 22024,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 240,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "name": "Y. Le Cun",
+        "affiliation": "AT&T Bell Laboratories, Holmdel, N. J. 07733"
+      },
+      {
+        "name": "B. Boser",
+        "affiliation": "AT&T Bell Laboratories, Holmdel, N. J. 07733"
+      },
+      {
+        "name": "J. S. Denker",
+        "affiliation": "AT&T Bell Laboratories, Holmdel, N. J. 07733"
+      },
+      {
+        "name": "D. Henderson",
+        "affiliation": "AT&T Bell Laboratories, Holmdel, N. J. 07733"
+      },
+      {
+        "name": "R. E. Howard",
+        "affiliation": "AT&T Bell Laboratories, Holmdel, N. J. 07733"
+      },
+      {
+        "name": "W. Hubbard",
+        "affiliation": "AT&T Bell Laboratories, Holmdel, N. J. 07733"
+      },
+      {
+        "name": "L. D. Jackel",
+        "affiliation": "AT&T Bell Laboratories, Holmdel, N. J. 07733"
+      }
+    ]
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,102 @@
+{
+  "case": "146-resume-certificationsAndAwards",
+  "judge": "gpt-6.2-sol",
+  "field": "certificationsAndAwards",
+  "gold_present": true,
+  "gold": [],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.certificationsAndAwards",
+      "normalized_path": "certificationsAndAwards",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        {
+          "date": "July 2011",
+          "category": "Honor",
+          "description": "Distinction (Merit: 72%) in MSc Corporate Finance",
+          "organization": "Riverside School of Business"
+        },
+        {
+          "date": "June 2010",
+          "category": "Honor",
+          "description": "First Class Honours (GPA: 3.9/4.0) in BSc Economics and Accounting",
+          "organization": "Harborview University"
+        }
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.certificationsAndAwards",
+      "normalized_path": "certificationsAndAwards",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        {
+          "date": "July 2011",
+          "category": "Honor",
+          "description": "Distinction (Merit: 72%) in MSc Corporate Finance",
+          "organization": "Riverside School of Business"
+        },
+        {
+          "date": "June 2010",
+          "category": "Honor",
+          "description": "First Class Honours (GPA: 3.9/4.0) in BSc Economics and Accounting",
+          "organization": "Harborview University"
+        }
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.certificationsAndAwards",
+      "normalized_path": "certificationsAndAwards",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "gold_empty_array",
+      "gold_value": [],
+      "extracted_value": [
+        {
+          "category": "Honor",
+          "description": "Distinction (Merit: 72%) for the MSc in Corporate Finance",
+          "organization": "Riverside School of Business"
+        },
+        {
+          "category": "Honor",
+          "description": "First Class Honours (GPA: 3.9/4.0) for the BSc in Economics and Accounting",
+          "organization": "Harborview University"
+        }
+      ],
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

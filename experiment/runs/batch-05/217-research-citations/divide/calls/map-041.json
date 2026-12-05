@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fd80af3a87861ee657b55322fc9f58343e66ef4c6a6c81289b0c9868b9cf4a4e",
+  "seconds": 15.56,
+  "usage": {
+    "input_tokens": 22245,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 288,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 64: MMLU [362], C-Eval [713], GSM8K [645], BBH [363], MATH [362], OpenCompass [715], and Open LLM Leaderboard [709]. The fragment assigns [362] to both MMLU and MATH. PDF p. 65 cites [362] again for MMLU. Preserve both mappings as printed pending verification against the bibliography.\nPDF p. 65: HELM [522], Chatbot Arena and MT-bench [729], AlpacaEval [731], Vicuna [152], MultiMedQA and Med-PaLM [354], MMLU [362], FLUE [739], BBH [363], and BloombergGPT [358]. The page also cites [729, 731] for LLMs as surrogate evaluators, [729] for fine-tuning open-source evaluators and for evaluator biases, and [56, 740] for data contamination. The works behind [56] and [740] are unnamed here.\nPDF p. 66: [729] is cited again for prompt engineering and fine-tuning strategies to mitigate evaluator limitations.\nThe fragment contains 15 distinct citation numbers. Full bibliographic entries are absent, and names in the text may identify benchmarks, models, or platforms rather than formal work titles."
+  },
+  "tool_actions": []
+}

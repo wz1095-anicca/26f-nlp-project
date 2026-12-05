@@ -1,0 +1,341 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "983f6884dfc1e62ead84ad5783b4e0e5bbec9dccf3c93ce5bb0dea84d03c4c0c",
+  "seconds": 33.95,
+  "usage": {
+    "input_tokens": 59035,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1579,
+    "reasoning_output_tokens": 21
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4285
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3032
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 8380
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5782
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "HDD",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2409
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "HDD",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1367
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "HDD",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4620
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "HDD",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2561
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Flash",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1876
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Flash",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1665
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Flash",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3760
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Flash",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3221
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Cloud",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2346
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Cloud",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1071
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Cloud",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4554
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Cloud",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1943
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Client",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1168
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Client",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1122
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Client",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2377
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Client",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2269
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Consumer",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 771
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Consumer",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 839
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Consumer",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1449
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Consumer",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1570
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1995
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1699
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3832
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3250
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1428
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 804
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3118
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1466
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East and Africa",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 862
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East and Africa",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 529
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East and Africa",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1430
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East and Africa",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1066
+      }
+    ]
+  },
+  "tool_actions": []
+}

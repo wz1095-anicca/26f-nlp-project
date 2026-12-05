@@ -1,0 +1,30 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f64d1dc812163b243c7dce5fdc1acac60f5233cb5a8652d51d3e37224e58cfa1",
+  "seconds": 13.91,
+  "usage": {
+    "input_tokens": 23416,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2024 prediction matches the gold item across all fields. The FY2025 prediction agrees on every field except data_period. FY2025 H1 covers the first half of the fiscal year, while FY2025 Q2 identifies only the second quarter. The period difference makes the entire pair a mismatch despite the identical value.",
+    "matched_items": [
+      "FY2024 — 2406.9 million USD"
+    ],
+    "missed_gold_items": [
+      "FY2025 H1 — 2619.6 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2 — 2619.6 million USD"
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

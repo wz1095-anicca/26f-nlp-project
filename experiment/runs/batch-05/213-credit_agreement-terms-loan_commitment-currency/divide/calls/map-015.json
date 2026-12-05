@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fb7a6297102260f172eefbff26905b10b5d6dec4520d8f4f4b1cfc653fd3caaa",
+  "seconds": 12.17,
+  "usage": {
+    "input_tokens": 23871,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The repeated document header on PDF pages 79–82 identifies a “$2 Billion Revolving Credit Facility.” The $ symbol provides partial currency evidence, but the fragment gives no explicit currency name or ISO 4217 code for the commitment. PDF page 83 mentions U.S. tax documentation, which does not establish the commitment currency. No conflicting currency evidence appears."
+  },
+  "tool_actions": []
+}

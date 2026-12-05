@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b1e2ccd45b10dd3a6df7f840dd733381e955403daf060ee5f103ca1bf85e4f46",
+  "seconds": 2.97,
+  "usage": {
+    "input_tokens": 24753,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 42,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"employees\"",
+    "notes": "Initial broad search returned financial figures on PDF pp. 2–6 and 16, with no employee headcount."
+  },
+  "tool_actions": []
+}

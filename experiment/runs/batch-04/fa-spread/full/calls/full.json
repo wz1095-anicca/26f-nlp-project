@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f771eb63f69a11df53bc1332513b984fcc463cf0bb65d9049e2d0532813ba642",
+  "seconds": 4.36,
+  "usage": {
+    "input_tokens": 42817,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling for two warpgroups, with one warpgroup running softmax while the other runs GEMMs. Matching colors denote the same iteration."
+      },
+      {
+        "figure": 9,
+        "description": "FP8 attention forward-pass speed on an H100 GPU."
+      }
+    ]
+  },
+  "tool_actions": []
+}

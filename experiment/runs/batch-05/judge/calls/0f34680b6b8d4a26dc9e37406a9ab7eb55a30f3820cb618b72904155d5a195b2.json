@@ -1,0 +1,80 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0f34680b6b8d4a26dc9e37406a9ab7eb55a30f3820cb618b72904155d5a195b2",
+  "seconds": 20.73,
+  "usage": {
+    "input_tokens": 23539,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 509,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both H1 predictions agree with their corresponding gold items on every field except value. FY2025 H1 predicts −98.2 versus 98.2 in the gold, an absolute difference of 196.4. FY2024 H1 predicts −94.1 versus 94.1 in the gold, an absolute difference of 188.2. The schema specifies no tolerance or sign normalization, so both pairs fail. The FY2024 full-year actual and FY2025 full-year guidance also have no corresponding gold items.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 98.2
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 94.1
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -98.2
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -94.1
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 211.7
+      },
+      {
+        "data_period": "FY2025",
+        "metric_type": "guidance",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": "180–200"
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

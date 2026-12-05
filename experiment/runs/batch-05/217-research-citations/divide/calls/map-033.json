@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a88e4efe138ddf0531f3a2b303a50c61a44d9c1da4f5a02edbb3b55f72e6f411",
+  "seconds": 11.12,
+  "usage": {
+    "input_tokens": 23894,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 425,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment provides numbered in-text citations and some method names, with no bibliography entries. Method names and descriptions are clues to identify the works. PDF p. 51 contains no visible citation. PDF p. 52 cites [500] on learning linear functions and decision trees via in-context learning (ICL), [495] on task recognition versus task learning across model scales, [501] on flipped and semantically unrelated labels, [502] Meta-In-Context Learning, and [503] Symbol Tuning. It also cites [33, 504] on Chain-of-Thought (CoT) prompting, with [33] additionally credited for introducing CoT as an extension of ICL and for symbolic reasoning, [505] for arithmetic reasoning, and [506] for commonsense reasoning. Further p. 52 citations include [507] for the step-by-step prompt, [470] for the take-a-deep-breath prompt, [508, 509] for code-based CoTs, [510] for dynamically selecting text or code, [430] for diverse reasoning paths, [426] for complex reasoning paths and voting over the k most complex paths, [427] for automatically constructing CoTs via prompting, [429] for self-consistency, [511] for enhanced CoT generation, and [512] MCR. PDF p. 53 cites [33, 444] in Fig. 15 for the meaning of 'thought' as an intermediate reasoning step, [511] DIVERSE for solution-level and step-level verifiers, [513] for step-by-step self-verification, [514, 515] for backward reasoning to recover question conditions, [516] for backward reasoning to recover variables, [444, 517] Tree of Thoughts (ToT), [518] TouT, and [519, 520] Graph of Thoughts (GoT). Preserve distinct citation numbers even when the surrounding descriptions overlap, as with [427] and [507]. Full titles and authors remain unresolved from this fragment."
+  },
+  "tool_actions": []
+}

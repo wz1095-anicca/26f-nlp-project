@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "06d12d7210111a2f41c98f8a4365c1b81cd7297e5646c174cf3d7bb417c5451e",
+  "seconds": 4.51,
+  "usage": {
+    "input_tokens": 24605,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Automatic Data Processing, Inc.’s Form 10-Q covers the quarter ended December 31, 2024 (PDF p. 1). The table of contents (PDF p. 2) lists the Consolidated Balance Sheets at December 31, 2024 and June 30, 2024 on p. 5. This fragment ends on PDF p. 4, so the company-level total assets values, currency, and scale remain unverified."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e362be875463f281756913c461d1d30b65f16ed0635ad25f854dd509b8887f9c",
+  "seconds": 7.94,
+  "usage": {
+    "input_tokens": 23584,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 256,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 H1 and FY2024 H1 predictions agree with their gold counterparts on every field except value. The predictions give -652 and -545, while the gold values are 652 and 545. No rule permits ignoring the sign, so both pairs fail. The predictions also omit all three quarterly records, including the FY2025 Q2 record with null scale and value.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2 with unit NA, null scale, and null value",
+      "FY2025 H1 with value 652 million USD",
+      "FY2024 H1 with value 545 million USD",
+      "FY2025 Q2 with value 314 million USD",
+      "FY2024 Q2 with value 268 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 H1 with value -652 million USD",
+      "FY2024 H1 with value -545 million USD"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 5,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

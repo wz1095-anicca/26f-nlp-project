@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "125d4b2b506fbf1ce17720e5911276de762e1de1ce7124d88773790f3b76ca59",
+  "seconds": 17.97,
+  "usage": {
+    "input_tokens": 24261,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 393,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation. All revenue figures below are actual, in USD millions (scale 1000000). Column order: FY2025 Q2 (three months ended Dec 27, 2024), FY2024 Q2 (three months ended Dec 29, 2023), FY2025 H1 (six months ended Dec 27, 2024), FY2024 H1 (six months ended Dec 29, 2023). Fiscal labels are inferred from the June fiscal year-end evidence on pp. 13 and 15. Consolidated total net revenue (segment_type company, segment_name NA) is 4285, 3032, 8380, 5782 on p. 14. Both disaggregated tables on p. 15 repeat these same company totals. Reportable business segments on p. 14 (segment_type business_segment): HDD 2409, 1367, 4620, 2561; Flash 1876, 1665, 3760, 3221. Geographic revenue on p. 15 (segment_type geographic_segment): Asia 1995, 1699, 3832, 3250; Americas 1428, 804, 3118, 1466; Europe, Middle East and Africa 862, 529, 1430, 1066. End-market revenue on p. 15: Cloud 2346, 1071, 4554, 1943; Client 1168, 1122, 2377, 2269; Consumer 771, 839, 1449, 1570. The document identifies these as end markets and identifies HDD and Flash as reportable segments. The schema has no dedicated end-market type. No revenue guidance or separately labeled non-GAAP or pro-forma revenue appears in this fragment."
+  },
+  "tool_actions": []
+}

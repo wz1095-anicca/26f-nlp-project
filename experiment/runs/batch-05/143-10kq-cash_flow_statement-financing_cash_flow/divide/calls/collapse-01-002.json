@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "40b0ade0992419947e43d8380fc013e7f3db3c237be9e042767233c007acdef1",
+  "seconds": 16.4,
+  "usage": {
+    "input_tokens": 22865,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 270,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s Form 10-Q for the quarter ended September 30, 2024 (FY2025 Q2, based on the March 31 fiscal year-end on PDF p. 54) lists the Condensed Consolidated Statements of Cash Flows in Exhibit 101 (PDF p. 57, printed p. 56). The supplied PDF pp. 54–58 contain no consolidated net financing cash flow amount or cash flow statement period, currency, or scale. No metric entry can be populated. PDF p. 54 refers to Note 11 for repurchases in the three and six months ended September 30, 2024 and 2023. PDF p. 55 (printed p. 54) reports 2.9 million shares repurchased in FY2025 Q2 and gives rounded monthly share counts and average prices, with no aggregate repurchase cash outflow. Average prices exclude USD 15 million in excise taxes incurred during the quarter. USD 8,574 million remaining at September 30 and USD 4,000 million approved in July are repurchase authorization amounts. The credit agreement amendment (PDF p. 55) and 2029 Note exhibit listing (PDF p. 57) provide no financing cash flow amounts."
+  },
+  "tool_actions": []
+}

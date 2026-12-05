@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5e817b9cb0960c1f6d120a84581c71ab9ad81f2d52a05cecec83353678c74217",
+  "seconds": 14.01,
+  "usage": {
+    "input_tokens": 24574,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 195,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 6 (printed p. 4) reports NIKE, Inc. consolidated cash and equivalents of 7,979 at November 30, 2024 and 7,919 at November 30, 2023, in USD millions (scale 1000000). Beginning balances are 9,860 and 7,441, respectively. These are cash-only components of the requested metric. The short-term investment purchases, maturities, and sales on p. 6 are cash flows, so they do not establish period-end investment balances. PDF p. 5 shows only the equity and total liabilities and equity portion of the balance sheet. PDF p. 9 lists Note 3, Fair Value Measurements, on printed p. 9, but the note itself is absent from this fragment. The combined cash, cash equivalents, and short-term investments balance cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

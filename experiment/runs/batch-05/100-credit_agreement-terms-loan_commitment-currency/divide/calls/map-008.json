@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "54053c55015319fc4bc18ac05439e2c7d055af06ece974a6e56f8a30b98303e2",
+  "seconds": 11.54,
+  "usage": {
+    "input_tokens": 23972,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 101,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 25 lists US Dollars (USD), Euro (EUR), and other Alternative Currencies as possible denominations for Loans or Borrowings in the definition of Local Time. PDF p. 26 distinguishes USD from Alternative Currencies in the Overnight Bank Funding Rate definition. The US$ thresholds on PDF pp. 24–25 apply to the Leverage Ratio, Material Acquisition, and Material Disposition definitions. The fragment does not expressly state the loan commitment currency."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "77cbf9b0a30e432ab59ed10ab5329c3a64eb370ed49112e43ceb014359484e8c",
+  "seconds": 13.33,
+  "usage": {
+    "input_tokens": 23666,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 163,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All fields match exactly for FY2025 Q2 and FY2024, with additional paid-in capital of 13,778 and 13,409 million USD, respectively. Both gold items are accounted for. The four extra predictions have data_period values absent from the gold array.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "FY2025 Q1",
+      "FY2024 Q2",
+      "FY2024 Q1",
+      "FY2023"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

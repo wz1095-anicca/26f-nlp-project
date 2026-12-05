@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f56cc50c520fabb30069fd2f1f21b2c5222e31d8366bc3e2ce00701f1b507089",
+  "seconds": 5.18,
+  "usage": {
+    "input_tokens": 24632,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 151,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No explicit keyword list appears in this fragment. The survey title in the PDF p. 15 running header and reference [33] supports the candidate keywords “Retrieval-Augmented Generation (RAG),” “Large Language Models (LLMs),” and “Retrieval-Augmented Large Language Models.” Other topics appear in cited titles only. PDF p. 14 includes LLM hallucinations, RAG poisoning, entity mention attention, image retrieval, and retrieval-augmented recommender systems. PDF p. 15 includes dense retrieval, reranking, retrieval-augmented pre-training and text generation, open-domain question answering, in-context and few-shot learning, multimodal retrieval, and knowledge-grounded dialogue."
+  },
+  "tool_actions": []
+}

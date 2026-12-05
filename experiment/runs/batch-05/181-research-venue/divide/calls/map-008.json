@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4033c19b7ea465aed741cfde4c690d2061467fa915ebed3df4fc010153e838bf",
+  "seconds": 11.26,
+  "usage": {
+    "input_tokens": 24201,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 14 has the running header “Conference’17, July 2017, Washington, DC, USA.” It appears to be a placeholder, and the 2017 date conflicts with references dated 2024 on the same page. Those references describe other works. PDF page 13 gives no venue information. The paper’s publication venue cannot be confirmed from this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5e470c9b42e4ffda9faf0e6d26944bfcf061c93eace8ed993ac44e068685320a",
+  "seconds": 14.52,
+  "usage": {
+    "input_tokens": 24146,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 206,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7, Western Digital Corporation’s unaudited Condensed Consolidated Statements of Operations, reports amounts in USD millions (scale 1000000). For the three months ended Dec. 27, 2024 (FY2025 Q2), pretax income of 741 less income tax expense of 147 implies consolidated actual net income of 594. The net income row is outside the fragment. The other columns are FY2024 Q2 (three months ended Dec. 29, 2023), FY2025 H1 (six months ended Dec. 27, 2024), and FY2024 H1 (six months ended Dec. 29, 2023), with pretax losses or income of -259, 1369, and -941, respectively. Their tax expenses and net income figures are not visible. PDF p. 6 identifies June 28, 2024 as the FY2024 year-end balance-sheet date."
+  },
+  "tool_actions": []
+}

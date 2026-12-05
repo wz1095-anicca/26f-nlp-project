@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aa0090138e4f31bc0e2cc2cba322dde1e96c97e61276f3d372c86351fde60879",
+  "seconds": 13.04,
+  "usage": {
+    "input_tokens": 23959,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 22 (printed p. 21) gives USD notionals in millions as of September 30, 2024 and March 31, 2024 for cross-currency swaps, interest rate swaps, and foreign currency forwards. The table has no options row or options notional total. The statement that no derivatives outside hedge designation were outstanding does not establish a zero options notional. PDF p. 23 discusses fair values for the same instrument types and provides no options notional. No value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

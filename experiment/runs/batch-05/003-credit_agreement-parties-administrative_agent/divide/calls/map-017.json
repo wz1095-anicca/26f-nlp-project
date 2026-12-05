@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c9ec2d6e5b14e74a988f9b1276761c2ad26c471438912c0df982de652f988e1a",
+  "seconds": 12.3,
+  "usage": {
+    "input_tokens": 23985,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Section 2.20 identifies the role as “Designated Agent.” On PDF page 42, the Designated Agent receives the Borrower’s extension request, notifies the Lenders, receives their responses, and reports their decision to the Borrower. On PDF page 43, it receives and executes Assumption Agreements, receives commitment confirmations and Notes from replaced Lenders, and notifies the Borrower of extension consent. The fragment does not name the institution serving as Designated Agent."
+  },
+  "tool_actions": []
+}

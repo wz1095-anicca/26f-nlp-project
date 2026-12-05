@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a998a0939b13dc26f435a5098fade0a24667f96920e138fdb05721e8aee8d02a",
+  "seconds": 13.72,
+  "usage": {
+    "input_tokens": 23666,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 185,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four gold items have a unique prediction that matches every field. FY2025 Q2 matches at 298.1, FY2025 H1 at 578, FY2024 Q2 at 265.4, and FY2024 H1 at 498.8, all in millions of USD. The FY2025 H1 values 578 and 578.0 are numerically equal. Array order is ignored.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 Q2",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

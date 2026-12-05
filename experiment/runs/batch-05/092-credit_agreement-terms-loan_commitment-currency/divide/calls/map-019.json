@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "197851db2658e793c8527275b4a45aab88c05725875f57cfaebe5d7022401d25",
+  "seconds": 3.22,
+  "usage": {
+    "input_tokens": 23874,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 48, Section 5.01, refers to Lender Commitments and unpaid Advances without specifying a currency. PDF pages 46–47 discuss Borrowings and Advances without identifying a denomination. The loan commitment currency cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

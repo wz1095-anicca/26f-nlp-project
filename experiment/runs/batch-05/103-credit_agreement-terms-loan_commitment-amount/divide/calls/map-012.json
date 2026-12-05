@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2f7ab08a44a92386f95596919a628ca2b1fdc789efead45997523594c443f4dc",
+  "seconds": 11.13,
+  "usage": {
+    "input_tokens": 23851,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35 mentions revolving credit facilities and Letters of Credit but gives no commitment amounts. PDF p. 36 defines Required Lenders using more than 50% of total Credit Exposure, a voting threshold. The aggregate principal amount available for borrowing cannot be determined from PDF pp. 34–36."
+  },
+  "tool_actions": []
+}

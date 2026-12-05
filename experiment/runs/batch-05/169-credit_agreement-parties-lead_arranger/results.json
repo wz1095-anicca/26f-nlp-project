@@ -1,0 +1,41 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "Wells Fargo Securities, LLC"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 518955,
+    "usage": {
+      "input_tokens": 136282,
+      "cached_input_tokens": 19328,
+      "output_tokens": 15
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "WELLS FARGO SECURITIES, LLC"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 9981,
+    "usage": {
+      "input_tokens": 46014,
+      "cached_input_tokens": 38656,
+      "output_tokens": 62
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "Wells Fargo Securities, LLC"
+    ],
+    "completed_calls": 58,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 1378746,
+      "cached_input_tokens": 1108224,
+      "output_tokens": 1900
+    }
+  }
+}

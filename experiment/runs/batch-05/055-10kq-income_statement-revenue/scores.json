@@ -1,0 +1,619 @@
+{
+  "case": "055-10kq-income_statement-revenue",
+  "judge": "gpt-6.2-sol",
+  "field": "income_statement.revenue",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 12354
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 23943
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 13388
+    },
+    {
+      "data_period": "FY2024 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 26327
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.revenue",
+      "normalized_path": "revenue",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12354
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 23943
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13388
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 26327
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12354
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13388
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 23943
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 26327
+        }
+      ],
+      "reasoning": "Each gold item has exactly one predicted counterpart with identical values in all seven fields. The array is evaluated without regard to order, so all four items match.",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 — 12,354 million USD",
+          "FY2025 H1 — 23,943 million USD",
+          "FY2024 Q2 — 13,388 million USD",
+          "FY2024 H1 — 26,327 million USD"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "d441561934e2021becc82e8f4fcff61da9bdadc5e8b0edb09d516578c397590b"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.revenue",
+      "normalized_path": "revenue",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12354
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 23943
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13388
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 26327
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12354,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13388,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 23943,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 26327,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All seven fields match exactly for each of the four periods. The arrays are evaluated without regard to item order, and each gold item has one corresponding prediction. No gold items are missing, and ...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 — 12,354 million USD",
+          "FY2025 H1 — 23,943 million USD",
+          "FY2024 Q2 — 13,388 million USD",
+          "FY2024 H1 — 26,327 million USD"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b36a624d43d48f969c475845a64e10e5cfec0c48e91fff1a0011e2470806ac9c"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.revenue",
+      "normalized_path": "revenue",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12354
+        },
+        {
+          "data_period": "FY2025 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 23943
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13388
+        },
+        {
+          "data_period": "FY2024 H1",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 26327
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12354,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13388,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 23943,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 26327,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 5179,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 5625,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 10005,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "North America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 11048,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3303,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3567,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 6446,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe, Middle East & Africa",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 7177,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1711,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1863,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3377,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Greater China",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3598,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1744,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1805,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3206,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "geographic_segment",
+          "segment_name": "Asia Pacific & Latin America",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 3377,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 429,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 519,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 930,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Converse",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 1107,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Global Brand Divisions",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 13,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "business_segment",
+          "segment_name": "Global Brand Divisions",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 12,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Global Brand Divisions",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 27,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 H1",
+          "segment_type": "business_segment",
+          "segment_name": "Global Brand Divisions",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 25,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "All four company revenue predictions match the gold entries exactly across all seven fields. Array order does not affect matching. The 24 additional predictions cover four geographic segments and two ...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 0,
+        "spurious_pred": 24,
+        "precision": 0.14285714285714285,
+        "recall": 1.0,
+        "f1": 0.25,
+        "matched_items": [
+          "FY2025 Q2 — company revenue, 12,354 million USD",
+          "FY2025 H1 — company revenue, 23,943 million USD",
+          "FY2024 Q2 — company revenue, 13,388 million USD",
+          "FY2024 H1 — company revenue, 26,327 million USD"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "FY2025 Q2 — North America",
+          "FY2024 Q2 — North America",
+          "FY2025 H1 — North America",
+          "FY2024 H1 — North America",
+          "FY2025 Q2 — Europe, Middle East & Africa",
+          "FY2024 Q2 — Europe, Middle East & Africa",
+          "FY2025 H1 — Europe, Middle East & Africa",
+          "FY2024 H1 — Europe, Middle East & Africa",
+          "FY2025 Q2 — Greater China",
+          "FY2024 Q2 — Greater China",
+          "FY2025 H1 — Greater China",
+          "FY2024 H1 — Greater China",
+          "FY2025 Q2 — Asia Pacific & Latin America",
+          "FY2024 Q2 — Asia Pacific & Latin America",
+          "FY2025 H1 — Asia Pacific & Latin America",
+          "FY2024 H1 — Asia Pacific & Latin America",
+          "FY2025 Q2 — Converse",
+          "FY2024 Q2 — Converse",
+          "FY2025 H1 — Converse",
+          "FY2024 H1 — Converse",
+          "FY2025 Q2 — Global Brand Divisions",
+          "FY2024 Q2 — Global Brand Divisions",
+          "FY2025 H1 — Global Brand Divisions",
+          "FY2024 H1 — Global Brand Divisions"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "d525fae74b4474eda11f0b431975d0ba9e4484a36c7f0d4d522a60ea4d95320a"
+      ]
+    }
+  }
+}

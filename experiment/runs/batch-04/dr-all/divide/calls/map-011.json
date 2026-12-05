@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "73d9c84c30809252ce70ce199de23f3e44aed76f26190585c5e74881a3ff4a78",
+  "seconds": 6.33,
+  "usage": {
+    "input_tokens": 25611,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 29, Figure 18: Schematic representation of the transformations involved in LTSA. PDF p. 30, Figure 19: Comparison of LLE, Hessian LLE, and ISOMAP results for the Swiss roll input data. The LTSA discussion on p. 30 also cites Fig. 19, but the printed captions identify Figure 18 as the LTSA schematic and Figure 19 as the Swiss roll comparison. No other numbered figure captions appear in this fragment (PDF pp. 29–32)."
+  },
+  "tool_actions": []
+}

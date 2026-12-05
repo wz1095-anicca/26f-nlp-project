@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "de49522e4660bbd5858ce15b50470ccd2b179c98ef3b05002da1eeae680805c8",
+  "seconds": 5.35,
+  "usage": {
+    "input_tokens": 24570,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 154,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3 reports THOR Industries, Inc. and subsidiaries’ consolidated Income tax provision. Actual values in USD thousands (scale 1000, per the Part I heading on PDF page 2): FY2025 Q2 1,489, FY2024 Q2 1,568, FY2025 H1 1,206, and FY2024 H1 19,117. The Q2 values are for the three months ended January 31, 2025 and 2024, respectively. The H1 values are for the six months ended on those dates. All four values are positive. For each entry use segment_type company, segment_name NA, and metric_type actual."
+  },
+  "tool_actions": []
+}

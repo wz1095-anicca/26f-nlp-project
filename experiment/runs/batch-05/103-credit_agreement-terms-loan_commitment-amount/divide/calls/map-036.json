@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "976426dc14a848c93b6c23d1b677d688b9135308402549482970d021c790dada",
+  "seconds": 5.59,
+  "usage": {
+    "input_tokens": 23846,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 59,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 83 refers to Loans, Letters of Credit, and an Incremental Increase under Section 5.13(g), but gives no facility amounts or aggregate commitment. PDF page 82 provides no amount. The total cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

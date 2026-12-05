@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b9f5c923c0ce5ee96b9c147288fdb7629474279c00e7b2abe4ceca8f627fc81f",
+  "seconds": 5.74,
+  "usage": {
+    "input_tokens": 24090,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 178,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35, Western Digital Corporation, Note 13, reports consolidated basic net income (loss) per common share. Three months ended December 27, 2024: 1.68 (inferred FY2025 Q2). Three months ended December 29, 2023: -0.93 (inferred FY2024 Q2). Six months ended December 27, 2024: 3.08 (inferred FY2025 H1). Six months ended December 29, 2023: -3.09 (inferred FY2024 H1). Fiscal labels are inferred from the period dates and durations. All four entries are actual, segment_type company, segment_name NA, unit USD (table uses $), scale 1 (per-share data are explicitly excepted from the millions scale)."
+  },
+  "tool_actions": []
+}

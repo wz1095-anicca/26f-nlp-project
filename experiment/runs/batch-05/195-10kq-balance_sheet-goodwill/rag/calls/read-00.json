@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cdc8b756b1cfa1a8736c2066a4f4da88849419ef0c73ddeb8ef637543d475c4e",
+  "seconds": 2.8,
+  "usage": {
+    "input_tokens": 22586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Goodwill consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

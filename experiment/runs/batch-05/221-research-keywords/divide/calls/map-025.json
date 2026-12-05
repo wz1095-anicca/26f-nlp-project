@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e4473823d0a74b5b101a12fe24936eaeeb2adb974157d610278ff24ed729a68",
+  "seconds": 13.9,
+  "usage": {
+    "input_tokens": 23822,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 194,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 40 keyword candidates: Large Language Models (LLMs), RLHF, Process Supervision, Outcome Supervision, Process-Supervised Reward Models (PRMs), PRM800k, MATH Dataset, Mathematical Reasoning, Step-Level Rewards, Monte Carlo Tree Search, Expert Iteration, Policy Distillation, Answer Reranking, Alignment without RLHF, Human Preferences, Alignment Data Collection, Reward Model-Based Response Selection, Supervised Fine-Tuning. Named methods include RLMEC, RAFT, Quark, and ILF. PDF p. 41 keyword candidates: Synthetic Alignment Data, Constitutional AI, Self-Align, FIGA, Contrastive Learning, Stable Alignment, Multi-Agent Feedback, Supervised Alignment Tuning, Sequence-to-Sequence Learning, Cross-Entropy Loss, Auxiliary Losses. These are inferred topic tags. The fragment does not contain an explicit author keyword list."
+  },
+  "tool_actions": []
+}

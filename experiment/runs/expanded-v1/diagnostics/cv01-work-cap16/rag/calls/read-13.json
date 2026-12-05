@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dfd1daf2425bae1fd8c82a295660839390ea92a62b6e0eaa6eac828c6e4a81db",
+  "seconds": 6.52,
+  "usage": {
+    "input_tokens": 24303,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 211,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "9788",
+    "notes": "Need pp6–7 for dated professional service and media roles. p1 lists five academic appointments and five visiting entries; Getty 2015–2016 is also identified on p4 as Residential Scholar. p4 includes IAS Member 2019–2020 and Villa I Tatti fellowship 2005–2006. p5 gives courses for Sapienza and Bologna, earlier teaching, graduate supervision, and curatorial work: Lead Curator, Caravaggio and His Legacy, Galleria Borghese/Louvre/Met Museum 2020–2022, 850,000+ visitors; Co-Curator, The Age of Caravaggio, Metropolitan Museum of Art 2018; Scientific Director, Artemisia Gentileschi Retrospective, multiple venues 2015–2016; Curatorial Advisor, Uffizi Gallery permanent collection reinstallation 2010–2012; Guest Curator at major museums worldwide 1985–present."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "54ef1e3d19396802d1f159ea42abb5c8fbe0710b75fca6b300dd85060c6bc31e",
+  "seconds": 9.0,
+  "usage": {
+    "input_tokens": 23958,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 326,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 69 has no explicit numbered citations. PDF p. 70 cites 28 distinct references. In order of first appearance: [750] word clustering; [751] word sense disambiguation; [752] sentence matching; [753] sentiment classification; [23, 39] strong performance from fine-tuning small language models on word- and sentence-level tasks; [55, 754] few-shot in-context learning by LLMs on these tasks; [755, 756] full-data fine-tuned small models often outperforming in-context LLMs on classic NLP tasks; [757] named entity recognition; [758] part-of-speech tagging; [759, 760] early neural sequence tagging with CRFs; [755] also cited for LLM sequence-tagging difficulties; [761] relation extraction; [762] event extraction; [763, 764] full-data fine-tuning outperforming in-context LLMs on information extraction; [764, 765] collaboration between LLMs and small models; [766] two-stage zero-shot information extraction; [626] machine translation; [550] automatic summarization; [309, 767] deployed text-generation products or systems based on fine-tuned small models; [629] comparison with commercial products; [630] comparison with humans; [768, 769] prompting for text generation. The fragment gives citation numbers and contexts but no bibliography entries, author names, or work titles. Figure 18 and footnote 43 are internal references."
+  },
+  "tool_actions": []
+}

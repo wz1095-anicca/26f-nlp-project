@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8ef586529b3a0aa56ff08aff337b11b30f05440f043aa637f7d78bf2985ded98",
+  "seconds": 6.27,
+  "usage": {
+    "input_tokens": 23654,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 196,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four records match one-to-one. The basic EPS values match exactly for FY2025 Q2 (0.78), FY2025 H1 (1.48), FY2024 Q2 (1.04), and FY2024 H1 (1.99). Every other field also matches exactly. Array order does not affect the result.",
+    "matched_items": [
+      "FY2025 Q2 (0.78 USD)",
+      "FY2025 H1 (1.48 USD)",
+      "FY2024 Q2 (1.04 USD)",
+      "FY2024 H1 (1.99 USD)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

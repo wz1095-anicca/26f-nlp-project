@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "be82e1f21a555517ffdaee24b9fc80599d61bb6a1f2faa0ae65831c9e78a530f",
+  "seconds": 15.4,
+  "usage": {
+    "input_tokens": 23914,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 274,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Section 2.03 (PDF p. 39) requires the applicable Borrower, or the Company on its behalf, to submit an irrevocable Borrowing Request signed by its Authorized Officer to the Administrative Agent, Bank of America, N.A. (PDF pp. 1, 6–7, 40). The deadline is 11:00 a.m. Local Time two Business Days before a US Dollar Term SOFR Borrowing, four Business Days before a SONIA, EURIBOR, or other Alternative Currency Borrowing, and on the proposed date for an ABR Borrowing. For an ABR Term Borrowing, the Administrative Agent may agree in writing to a later time that same day. The proposed borrowing date must be a Business Day. Local Time is New York City for US Dollars, Frankfurt for Euro, and London for other Alternative Currencies (PDF p. 25). Use Exhibit B or another form approved by the Administrative Agent (PDF p. 12). PDF p. 4 lists Exhibit B and Section 10.01 (Notices), and PDF pp. 14 and 28 refer to electronic communications or the Platform. The delivery channel for the signed request remains unverified. PDF p. 14 identifies borrowing-request timing as subject to possible Conforming Changes."
+  },
+  "tool_actions": []
+}

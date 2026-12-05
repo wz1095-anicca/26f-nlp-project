@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7344db5bcfb05e9bce5dce317eea118adbf71a7cd9bb522fe09ac0b60ae02adb",
+  "seconds": 3.71,
+  "usage": {
+    "input_tokens": 24024,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 72,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency is undetermined from PDF pages 35–42. Page 40 mentions binding loan commitments in a general regulatory definition. Page 41 uses $500,000 as a threshold for loans to other commercial borrowers, so it does not establish this facility’s commitment currency. No competing currency codes are stated."
+  },
+  "tool_actions": []
+}

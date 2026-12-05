@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "figure": 16,
+      "description": "Projects points into the lowest-dimensional space while preserving their original distances as closely as possible."
+    },
+    {
+      "figure": 17,
+      "description": "Compares geodesic distance along a manifold with Euclidean distance along the straight line between two points."
+    }
+  ],
+  "completed_calls": 3,
+  "max_input_units": 9707,
+  "usage": {
+    "input_tokens": 70915,
+    "cached_input_tokens": 57984,
+    "output_tokens": 185
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6ba0e0e5b22b30c78d51eddbe35aeee940de512ba3ba74cbcb81bad74453eaa1",
+  "seconds": 14.12,
+  "usage": {
+    "input_tokens": 23964,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 219,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from the fragment: Large Language Models (LLMs), Pre-training, Tokenization, Pre-training Data Quality, Data Preprocessing, Data Scheduling, Data Mixture, Data Curriculum, Continual Pre-training, Curriculum Learning. PDF pp. 19–20 cover customized tokenizers for diverse corpora, including SentencePiece, Byte-level BPE, Unigram tokenization, NFKC normalization, and multilingual tokenization. PDF p. 20 covers quality filtering, toxic filtering, deduplication, and the effects of duplicate data on training and in-context learning. Section 4.1.3 and Figure 8 (PDF pp. 20–21) distinguish data mixture (source proportions) from data curriculum (source order and changes in proportions across training stages). More specific tags include data source diversity, data mixture optimization (DoReMi), mathematical reasoning, coding, and long-context LLMs. The fragment begins and ends mid-discussion and contains no explicit author-supplied keyword list. No conflicts are apparent."
+  },
+  "tool_actions": []
+}

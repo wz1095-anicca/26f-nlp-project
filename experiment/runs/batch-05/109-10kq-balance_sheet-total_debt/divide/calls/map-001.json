@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "400def861f4f99a0e66e89685ab84be0e75f84470b6bde6f77553f20031c27d1",
+  "seconds": 5.7,
+  "usage": {
+    "input_tokens": 24560,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5, ADP's unaudited Consolidated Balance Sheets, provides consolidated actual debt balances in USD millions (scale 1000000). Total debt is calculated from the Short-term debt and Long-term debt rows. December 31, 2024 (FY2025 Q2): 1,000.5 + 2,982.0 = 3,982.5. June 30, 2024 (FY2024): 1.1 + 2,991.3 = 2,992.4. The fiscal labels are inferred from the June 30 comparative balance-sheet date. Both entries are company-level (segment_name NA). Reverse repurchase obligations are presented separately (zero and 385.4, respectively) and are excluded from these sums."
+  },
+  "tool_actions": []
+}

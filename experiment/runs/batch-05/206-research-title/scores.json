@@ -1,0 +1,71 @@
+{
+  "case": "206-research-title",
+  "judge": "gpt-6.2-sol",
+  "field": "title",
+  "gold_present": true,
+  "gold": "ASurvey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "ASurvey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+      "extracted_value": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+      "reasoning": "The prediction restores the missing space in 'ASurvey' and matches the rest of the full title exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "174289d062daebf28ab22cb82ac4117e617dde0d8c60b98eda1caebcb71df7ff"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "ASurvey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+      "extracted_value": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+      "reasoning": "The prediction restores the missing space in 'ASurvey' and matches the rest of the full title exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "174289d062daebf28ab22cb82ac4117e617dde0d8c60b98eda1caebcb71df7ff"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "ASurvey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+      "extracted_value": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+      "reasoning": "The prediction restores the missing space in 'ASurvey' and matches the rest of the full title exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "174289d062daebf28ab22cb82ac4117e617dde0d8c60b98eda1caebcb71df7ff"
+      ]
+    }
+  }
+}

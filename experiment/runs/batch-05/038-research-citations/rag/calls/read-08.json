@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "68413949fef256d5e754232abf6c68234aa60b11a5450577043bb8018b9456e1",
+  "seconds": 11.29,
+  "usage": {
+    "input_tokens": 24419,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "14",
+    "notes": "References start on p. 14 at offset 78392. The search showed [1]–[6] in full and the start of [7]. Read p. 14 to recover the rest of its bibliography entries. The bibliography ends at [200] on p. 18."
+  },
+  "tool_actions": []
+}

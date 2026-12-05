@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "124da4781534ac079dc0fdc7832c221155524403119a509601ffa838eaf8bdb0",
+  "seconds": 11.36,
+  "usage": {
+    "input_tokens": 23994,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 69,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No balance-sheet inventory values are reported in this fragment. PDF pages 32 and 34 mention higher inventory obsolescence reserves as a driver of higher costs. Page 34 discusses Greater China for FY2025 Q2 and FY2025 H1. These disclosures provide no inventory balance or reserve amount."
+  },
+  "tool_actions": []
+}

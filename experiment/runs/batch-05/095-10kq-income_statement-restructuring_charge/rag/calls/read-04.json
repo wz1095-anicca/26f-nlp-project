@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6b3ed94f3cf7709c0e7acc3696276c92abf6b7a7c6f4b019eaf775d83e2f30ec",
+  "seconds": 12.04,
+  "usage": {
+    "input_tokens": 24303,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "40225",
+    "notes": "PDF p.4 gives consolidated USD millions of 10 (FY2025 Q2), 12 (FY2024 Q2), 675 (FY2025 H1), and 135 (FY2024 H1). PDF p.15 confirms FY2025 actuals and an estimated plan ceiling of USD 1 billion. Read the continuation for the plan timing and any additional explicitly reported period charges."
+  },
+  "tool_actions": []
+}

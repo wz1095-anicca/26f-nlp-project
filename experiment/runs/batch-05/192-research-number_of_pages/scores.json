@@ -1,0 +1,65 @@
+{
+  "case": "192-research-number_of_pages",
+  "judge": "gpt-6.2-sol",
+  "field": "number_of_pages",
+  "gold_present": true,
+  "gold": 35,
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "integer_exact"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.number_of_pages",
+      "normalized_path": "number_of_pages",
+      "metric_id": "integer_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": 35,
+      "extracted_value": 35,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.number_of_pages",
+      "normalized_path": "number_of_pages",
+      "metric_id": "integer_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": 35,
+      "extracted_value": 35,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.number_of_pages",
+      "normalized_path": "number_of_pages",
+      "metric_id": "integer_exact",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": 35,
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5000299d3a894c1b1045a17c102a5d3738b361ea8fd1e35f931f8903be913c73",
+  "seconds": 13.51,
+  "usage": {
+    "input_tokens": 23958,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 193,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 44 reports actual company-level net income attributable to McKesson Corporation in USD: FY2025 Q2 (three months ended September 30, 2024), 241 at scale 1000000; FY2024 Q2 (three months ended September 30, 2023), 664 at scale 1000000; FY2025 H1 (six months ended September 30, 2024), 1.2 at scale 1000000000; FY2024 H1 (six months ended September 30, 2023), 1.6 at scale 1000000000. The half-year amounts are rounded as reported. Page 44 identifies the September 2024 quarter as FY2025 Q2. The fragment discusses net income attributable to noncontrolling interests without giving amounts and does not directly report consolidated net income inclusive of those interests."
+  },
+  "tool_actions": []
+}

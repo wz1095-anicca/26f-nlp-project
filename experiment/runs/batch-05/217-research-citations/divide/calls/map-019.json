@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bbad8c8d1d7ff2082de4b99a1c5aa914d14f7b1d3a11d549040f846b0ff04d0d",
+  "seconds": 16.31,
+  "usage": {
+    "input_tokens": 23872,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 342,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 30 contains only the fragment “raining” and no identifiable citations. PDF p. 31 links [46] to GPT-4, [66] to InstructGPT, [153] to ShareGPT, [185] to Dolly, [186] to OpenAssistant, [335] to WizardLM (which introduces Evol-Instruct), and [336] to Self-Align. The synthetic-data discussion cites [147] immediately before describing Self-Instruct, but does not explicitly attach the number to the method name. Other references on p. 31 are [28], [181], and [334] for inverting input-output pairs, [337] for synthesizing instructions from human-written outputs using ICL examples, and [28], [67], [69], and [88] for instruction scaling or diversity. PDF p. 32 links [187] to Alpaca, [335] to WizardLM, [340] to Orca, and [344] to JiuZhang3.0. Other references on p. 32 are [67] and [69] for instances per task, [338] and [339] for fine-tuning with small amounts of high-quality instruction data, [341] for instruction-data scaling, [67], [69], [88], [95], and [179] for formatting or chain-of-thought examples, [342] for knowledge key points, [343] for a human-AI conversation topic taxonomy, and [345] for heuristic instruction-selection metrics. The fragment contains no bibliography entries, so these names and reference numbers are partial identifications."
+  },
+  "tool_actions": []
+}

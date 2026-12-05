@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "211fb24b2af7b8c35b311733f2c02747b9afbd410df74662aef7eff0a7b8a43f",
+  "seconds": 5.76,
+  "usage": {
+    "input_tokens": 24679,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 166,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 15–16 contain bibliography entries and provide no explicit document-level keyword list. The strongest candidate keywords from recurring reference titles are \"Retrieval-Augmented Generation\", \"Large Language Models\", \"Information Retrieval\", \"Dense Retrieval\", \"Question Answering\", and \"In-Context Learning\". Page 15 supports dense passage retrieval, open-domain and ambiguous question answering, retrieval-augmented generation for knowledge-intensive NLP, few-shot prompting, and internet-augmented language models and dialogue. Page 16 supports dense retrieval on structured data, demonstration retrieval for in-context learning, retrieval-augmented instruction tuning, query rewriting, and applications in financial analysis and medical question answering. These are inferred topic tags. The references alone do not establish the authors’ exact keywords."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1ef8cdd73cf76c1a65e31ada07e918622f9cca5a84f79cd7cddaa34ed5c9d2c8",
+  "seconds": 14.29,
+  "usage": {
+    "input_tokens": 24313,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 191,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The abstract is absent from PDF pp. 6–7. The running title on p. 7 is “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models.” The fragment shows that the survey covers pre-retrieval query rewriting and augmentation, post-retrieval reranking, filtering and compression, iterative retrieval and generation, and external knowledge sources (pp. 6–7). It discusses retrieved noise, the risk that low-quality retrieval and generation outputs undermine each other, and input length and inference latency constraints (p. 6). Table 1 compares high-impact RAG and RA-LLM models by retriever, generator, retriever training, augmentation stage and method, pre-/post-retrieval techniques, and evaluation tasks (p. 7). These details describe the survey body. The abstract’s wording and full scope cannot be recovered from this fragment."
+  },
+  "tool_actions": []
+}

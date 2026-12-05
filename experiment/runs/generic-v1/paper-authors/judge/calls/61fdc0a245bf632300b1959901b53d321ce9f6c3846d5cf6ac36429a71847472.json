@@ -1,0 +1,59 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e36c0fc9ee6cb5df31f260d3b1c853767e69bba182c56d517051fd7a4ff8875a",
+  "seconds": 7.82,
+  "usage": {
+    "input_tokens": 23215,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 288,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Six authors match exactly on both name and affiliation. The prediction 'Y. Le Cun' adds an initial to the gold name 'Le Cun'. With no field-specific rule allowing that variation, the name differs and the pair fails despite the identical affiliation.",
+    "matched_items": [
+      {
+        "name": "B. Boser",
+        "affiliation": "AT&T Bell Laboratories"
+      },
+      {
+        "name": "J. S. Denker",
+        "affiliation": "AT&T Bell Laboratories"
+      },
+      {
+        "name": "D. Henderson",
+        "affiliation": "AT&T Bell Laboratories"
+      },
+      {
+        "name": "R. E. Howard",
+        "affiliation": "AT&T Bell Laboratories"
+      },
+      {
+        "name": "W. Hubbard",
+        "affiliation": "AT&T Bell Laboratories"
+      },
+      {
+        "name": "L. D. Jackel",
+        "affiliation": "AT&T Bell Laboratories"
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "name": "Le Cun",
+        "affiliation": "AT&T Bell Laboratories"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "name": "Y. Le Cun",
+        "affiliation": "AT&T Bell Laboratories"
+      }
+    ],
+    "matches_summary": {
+      "matched": 6,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

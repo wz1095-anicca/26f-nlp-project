@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6d997ef51f8fcde55553efc786fee4661a6b5821f86a7bd4881d18a0cfe022fa",
+  "seconds": 5.29,
+  "usage": {
+    "input_tokens": 24080,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 54, Cisco Systems, Inc. MD&A free cash flow reconciliation, reports company-level actual net cash provided by operating activities in USD millions (scale 1000000, segment_name NA): FY2025 H1 (six months ended January 25, 2025) = 5902, and FY2024 H1 (six months ended January 27, 2024) = 3179. The $5.9 billion figure in the same page’s narrative is a rounded restatement of FY2025 H1. The fragment gives no standalone quarterly operating cash flow or quantified guidance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4676d7e96828e49d25a751562111673cf1b497ee923d90a58dfdb437e16a134f",
+  "seconds": 14.86,
+  "usage": {
+    "input_tokens": 23886,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 239,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 60–61. No explicit keyword list appears in the fragment.\nPDF p. 60: Large language models (LLMs), knowledge recency, external knowledge augmentation, parametric knowledge, knowledge editing, EasyEdit, complex reasoning, knowledge reasoning, commonsense reasoning, scientific reasoning, chain-of-thought (CoT) prompting, symbolic reasoning, out-of-domain generalization, scratchpad strategies, code generation, and external interpreters.\nPDF pp. 60–61: Mathematical reasoning, math problem solving, automated theorem proving (ATP), and mathematical pretraining.\nPDF p. 61: Multilingual mathematical reasoning, interactive theorem provers (ITPs), formal proofs, reasoning inconsistency, Tree of Thoughts (ToT), Self-Refine, process-based supervision, and self-consistency. The discussion of self-consistency is cut off.\nThe fragment identifies effective updates to intrinsic LLM knowledge as an open problem. It also describes reasoning inconsistency in both directions: an invalid reasoning path can yield a correct answer, and a correct reasoning path can yield a wrong answer."
+  },
+  "tool_actions": []
+}

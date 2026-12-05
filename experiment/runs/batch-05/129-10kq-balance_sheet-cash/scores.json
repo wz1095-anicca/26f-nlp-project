@@ -1,0 +1,428 @@
+{
+  "case": "129-10kq-balance_sheet-cash",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.cash",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000,
+      "value": 373819
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000,
+      "value": 501316
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.cash",
+      "normalized_path": "cash",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373819
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 501316
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373819,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "U.S.",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 284969,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 88850,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 501316,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "U.S.",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373031,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 128285,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 340192,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2023",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 441232,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "Both gold items match a prediction on every field, including the company-level values of 373819 for FY2025 Q2 and 501316 for FY2024, each in USD at a scale of 1000. The four U.S. and Europe prediction...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 6,
+        "precision": 0.25,
+        "recall": 1.0,
+        "f1": 0.4,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 373819
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 501316
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          "FY2025 Q2 U.S. geographic segment (284969)",
+          "FY2025 Q2 Europe geographic segment (88850)",
+          "FY2024 U.S. geographic segment (373031)",
+          "FY2024 Europe geographic segment (128285)",
+          "FY2024 Q2 company (340192)",
+          "FY2023 company (441232)"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "bfaac0723133f8195ac287db360f2f19c342b23181668c383bb7af8d29f81538"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.cash",
+      "normalized_path": "cash",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373819
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 501316
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373819
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 501316
+        }
+      ],
+      "reasoning": "Both predictions match their corresponding gold items exactly across all seven fields. The company-level actual cash and cash equivalents values are 373819 for FY2025 Q2 and 501316 for FY2024, both in...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 373819
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 501316
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "dbc15a4562d54805bceb092aca5dbe831424857ac4f7fc988384b72197ece9e3"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.cash",
+      "normalized_path": "cash",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373819
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 501316
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373819
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 501316
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "U.S.",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 284969
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 88850
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "U.S.",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 373031
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "Europe",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000,
+          "value": 128285
+        }
+      ],
+      "reasoning": "The FY2025 Q2 and FY2024 company-level predictions match their gold items in every field, including values of 373819 and 501316, respectively. Both gold items are accounted for. The four U.S. and Euro...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 0,
+        "spurious_pred": 4,
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "matched_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 373819
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 501316
+          }
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "geographic_segment",
+            "segment_name": "U.S.",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 284969
+          },
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "geographic_segment",
+            "segment_name": "Europe",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 88850
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "geographic_segment",
+            "segment_name": "U.S.",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 373031
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "geographic_segment",
+            "segment_name": "Europe",
+            "unit": "USD",
+            "scale": 1000,
+            "value": 128285
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "bedb7aec0f8deefecf3152a1505b7230839909e3eaf0b4175ab4a9379a2ce427"
+      ]
+    }
+  }
+}

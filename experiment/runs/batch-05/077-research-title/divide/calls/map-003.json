@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "eabf85287c3778d3bc1314d92317a7849174d140e56da7e24397a80bf8d39f1a",
+  "seconds": 4.15,
+  "usage": {
+    "input_tokens": 25822,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 102,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The full paper title does not appear on PDF pages 8–11. The fragment discusses dimensionality reduction methods, including sparse PCA and sparse variable PCA (p. 8), section 2.2.5 “Localized PCA and Subspace segmentation” (p. 9), and section 2.3 “Principal curves, surfaces and manifolds” (pp. 9–11). These are topic clues and section headings, with no confirmed title wording."
+  },
+  "tool_actions": []
+}

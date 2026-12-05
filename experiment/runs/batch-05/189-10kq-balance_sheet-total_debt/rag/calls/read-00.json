@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bb5b46cd3a4f0febb63a3a20282f9652b4216c837809bef4a3ba7651295be214",
+  "seconds": 2.68,
+  "usage": {
+    "input_tokens": 22582,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 27,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "total debt short-term debt long-term debt consolidated balance sheet",
+    "notes": ""
+  },
+  "tool_actions": []
+}

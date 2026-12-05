@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "68ea306216e6cff913b2805b9086fc7bef6794619ba3a65099826c193cb7262a",
+  "seconds": 13.22,
+  "usage": {
+    "input_tokens": 23656,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 164,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four gold items have a one-to-one predicted match. Each pair agrees exactly on every field, including the signed EPS value. All gold items and predictions are accounted for.",
+    "matched_items": [
+      "FY2025 Q2, 1.68 USD",
+      "FY2025 H1, 3.08 USD",
+      "FY2024 Q2, -0.93 USD",
+      "FY2024 H1, -3.09 USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

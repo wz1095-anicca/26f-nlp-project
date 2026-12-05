@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ecf9a3efb0881e207ca62c77ddc9ab0086136d6819ca2f1e5916483a38ceb09a",
+  "seconds": 5.51,
+  "usage": {
+    "input_tokens": 24159,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s unaudited Condensed Consolidated Balance Sheets (PDF p. 6), Total assets row, reports 25,456 as of December 27, 2024 (FY2025 Q2) and 24,188 as of June 28, 2024 (FY2024 year-end). Both are actual consolidated company values in USD millions (scale 1000000, segment_type company, segment_name NA). PDF pp. 12 and 39 confirm the FY2024 year-end, and pp. 41–42 confirm the FY2025 Q2 period. No conflicting figures or segment total assets appear in the supplied evidence. The recurring fair-value asset subtotal on PDF p. 19 covers only financial instruments measured at recurring fair value."
+  },
+  "tool_actions": []
+}

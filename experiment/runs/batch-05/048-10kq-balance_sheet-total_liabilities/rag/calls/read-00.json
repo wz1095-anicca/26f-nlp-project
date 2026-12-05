@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "95b796b98665f608656e570fa945c47a56fe76681618f99f197077914615aa1e",
+  "seconds": 11.17,
+  "usage": {
+    "input_tokens": 22583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 18,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Total liabilities",
+    "notes": ""
+  },
+  "tool_actions": []
+}

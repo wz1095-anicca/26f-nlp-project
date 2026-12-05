@@ -1,0 +1,41 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "(617) 555-0276"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 3145,
+    "usage": {
+      "input_tokens": 22418,
+      "cached_input_tokens": 19328,
+      "output_tokens": 17
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "(617) 555-0276"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3724,
+    "usage": {
+      "input_tokens": 44457,
+      "cached_input_tokens": 38656,
+      "output_tokens": 46
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "617-555-0276"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3222,
+    "usage": {
+      "input_tokens": 44304,
+      "cached_input_tokens": 38656,
+      "output_tokens": 68
+    }
+  }
+}

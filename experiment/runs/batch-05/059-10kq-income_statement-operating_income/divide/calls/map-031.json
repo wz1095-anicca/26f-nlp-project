@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "14f2c2761038adcf54b34a753e15c96d858ec0a70d8283015f4009ddcf2e6a5a",
+  "seconds": 13.66,
+  "usage": {
+    "input_tokens": 23961,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 76 reports actual operating income of USD 48 million (scale 1000000) for the six months ended August 2, 2024. The amount covers the combined Obligor Group (issuers and guarantors) under Regulation S-X Rule 13-01. This reporting scope falls outside the schema’s consolidated company, business segment, and geographic segment categories. Footnote (c) states that the amount includes USD 246 million of operating expenses for shared services provided by Non-Guarantor Subsidiaries. PDF p. 78 identifies February 2, 2024 as the preceding fiscal year-end, but the fragment does not explicitly label the fiscal year for the August 2024 period. No consolidated or segment operating income or guidance appears on PDF pp. 75–79."
+  },
+  "tool_actions": []
+}

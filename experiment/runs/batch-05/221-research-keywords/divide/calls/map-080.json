@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f3d258834d2025c2d3f7a20c868e1aca027cf63dc121f0b6b5004d0650d1ffd6",
+  "seconds": 6.81,
+  "usage": {
+    "input_tokens": 24914,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 229,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 123–125 contain references only. Candidate keywords are inferred from citation titles, and the document’s official keyword list is unverified. Page 123 [551–555]: extreme summarization, cross-lingual abstractive summarization, topic-aware convolutional neural networks, explainable conversational reasoning, knowledge graphs, and data science code generation. The title of [555] spans pp. 123–124 and supports execution-based evaluation of open-domain code generation. Page 124 [556–574]: question answering benchmarks, reading comprehension, model truthfulness, factual accuracy of generated text, semantic parsing, physical commonsense reasoning, knowledge base question answering, compositional reasoning, generalization, multilingual open-domain question answering, scholarly article question answering, open-book question answering, and knowledge base and text inference. Page 125 [575–582]: graph databases, knowledge graph embeddings, lexical databases, language models as knowledge bases, multilingual knowledge bases, explainable multi-hop question answering, and yes/no question answering. The BoolQ citation [582] is truncated after its title."
+  },
+  "tool_actions": []
+}

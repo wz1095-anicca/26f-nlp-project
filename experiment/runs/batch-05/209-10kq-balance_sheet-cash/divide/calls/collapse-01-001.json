@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "51d265f8921e7bf5c22fd696c3173af8082f6a6fa305a688cfd27a3eca4c8d5b",
+  "seconds": 14.6,
+  "usage": {
+    "input_tokens": 23103,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 235,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52 (printed p. 51) reports McKesson’s consolidated cash, cash equivalents, and restricted cash of USD 2,511 million at September 30, 2024 (FY2025 Q2) and USD 4,585 million at March 31, 2024 (FY2024). Both are actual company-level balances (scale 1000000). The page gives no separate restricted cash amount, so the requested cash and cash equivalents balances cannot be determined. The same page reports approximately USD 1.7 billion and USD 1.6 billion in cash and cash equivalents held by non-U.S. subsidiaries, respectively. These are subsets. PDF p. 50 reports six-month decreases of USD 2,074 million (FY2025 H1) and USD 2,155 million (FY2024 H1) in cash, cash equivalents, and restricted cash. These are period changes. PDF pp. 51 and 53–58 provide no requested balance. PDF p. 57 lists the Condensed Consolidated Balance Sheets in Exhibit 101."
+  },
+  "tool_actions": []
+}

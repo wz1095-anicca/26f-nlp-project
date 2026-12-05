@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "211188625868c54070e2600b75f34fd3f08043b0c28064eeb2b6ae8ccd336e35",
+  "seconds": 11.26,
+  "usage": {
+    "input_tokens": 23142,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 49,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Figure 1:",
+    "notes": "PDF p. 22 establishes Figure 9: Attention forward speed (FP8) on H100 GPU. Locate the printed Figure 1 caption."
+  },
+  "tool_actions": []
+}

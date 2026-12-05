@@ -1,0 +1,161 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f067aa939251b65f24768ffb9c6c5001acde5df661d3ff683e29c8e57c869a54",
+  "seconds": 25.51,
+  "usage": {
+    "input_tokens": 23348,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 777,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 9111,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 8217,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 18232,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 17774,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5545,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4932,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 11285,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Americas",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 10901,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East, and Africa (EMEA)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2750,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East, and Africa (EMEA)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2373,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East, and Africa (EMEA)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5272,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East, and Africa (EMEA)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4919,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific, Japan, and China (APJC)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1320,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific, Japan, and China (APJC)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1226,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific, Japan, and China (APJC)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2648,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific, Japan, and China (APJC)",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2554,
+        "metric_type": "actual"
+      }
+    ]
+  },
+  "tool_actions": []
+}

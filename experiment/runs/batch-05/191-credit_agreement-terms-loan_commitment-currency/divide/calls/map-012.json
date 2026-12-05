@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "27ef4470adf7340a90558c4ed6069ca731193eee04de2ede1c06791c86cd064c",
+  "seconds": 13.14,
+  "usage": {
+    "input_tokens": 24005,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 69, §11.2(a), distinguishes Advances denominated in “Dollars” from Advances denominated in “Committed Currencies” when setting interest on refunds of anticipated payments. PDF p. 72, §11.6(iv), refers to increases in Commitment amounts without specifying a currency. The fragment provides no ISO code and does not establish the denomination of the loan commitment."
+  },
+  "tool_actions": []
+}

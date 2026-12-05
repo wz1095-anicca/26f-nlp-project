@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "30ef938aed72081cd1f05acf1f4abc2524279a0a0bc8e09bb50724bc40b477e4",
+  "seconds": 19.55,
+  "usage": {
+    "input_tokens": 25672,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 464,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All 16 gold records have a one-to-one prediction that agrees on every field. This covers the company, Americas, EMEA, and APJC across all four periods. The eight additional predictions report Product or Services as business_segment records, and neither segment has a corresponding gold record.",
+    "matched_items": [
+      "FY2025 Q2 company (NA) 65.1%",
+      "FY2024 Q2 company (NA) 64.2%",
+      "FY2025 H1 company (NA) 65.5%",
+      "FY2024 H1 company (NA) 64.7%",
+      "FY2025 Q2 Americas 67.6%",
+      "FY2024 Q2 Americas 65.7%",
+      "FY2025 H1 Americas 68.6%",
+      "FY2024 H1 Americas 65.9%",
+      "FY2025 Q2 EMEA 71.3%",
+      "FY2024 Q2 EMEA 68.1%",
+      "FY2025 H1 EMEA 70.8%",
+      "FY2024 H1 EMEA 68.8%",
+      "FY2025 Q2 APJC 68.3%",
+      "FY2024 Q2 APJC 68.2%",
+      "FY2025 H1 APJC 67.3%",
+      "FY2024 H1 APJC 67.6%"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "FY2025 Q2 Product 63.7%",
+      "FY2024 Q2 Product 62.7%",
+      "FY2025 H1 Product 64.4%",
+      "FY2024 H1 Product 63.7%",
+      "FY2025 Q2 Services 68.9%",
+      "FY2024 Q2 Services 68.2%",
+      "FY2025 H1 Services 68.5%",
+      "FY2024 H1 Services 67.8%"
+    ],
+    "matches_summary": {
+      "matched": 16,
+      "missed_gold": 0,
+      "spurious_pred": 8
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4b04bbf3c64364017b7d59afbd2eaa03443218f8561251accf324bd2a6666863",
+  "seconds": 5.37,
+  "usage": {
+    "input_tokens": 23979,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 169,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52 (printed p. 51), McKesson's Selected Measures of Liquidity and Capital Resources table reports consolidated cash, cash equivalents, and restricted cash of USD 2,511 million at September 30, 2024 (FY2025 Q2) and USD 4,585 million at March 31, 2024 (FY2024). Both are actual company-level balances with scale 1000000, but the line includes restricted cash. The fragment gives no separate restricted cash amount or exact cash and cash equivalents balance for either date. The same page states that cash and cash equivalents included approximately USD 1.7 billion and USD 1.6 billion held by subsidiaries outside the U.S., respectively. These are subsets of the consolidated balances."
+  },
+  "tool_actions": []
+}

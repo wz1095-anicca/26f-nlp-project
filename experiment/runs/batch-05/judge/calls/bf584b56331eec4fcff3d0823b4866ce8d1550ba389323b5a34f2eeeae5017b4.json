@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bf584b56331eec4fcff3d0823b4866ce8d1550ba389323b5a34f2eeeae5017b4",
+  "seconds": 14.57,
+  "usage": {
+    "input_tokens": 23657,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 200,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each of the four gold items has exactly one prediction with identical field values. The predicted diluted EPS values are 1.87 for FY2025 Q2, 8.89 for FY2025 H1, 4.92 for FY2024 Q2, and 11.95 for FY2024 H1. All four predictions also match the corresponding metric type, segment type, segment name, unit, and scale. Array order does not affect the result.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 Q2",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

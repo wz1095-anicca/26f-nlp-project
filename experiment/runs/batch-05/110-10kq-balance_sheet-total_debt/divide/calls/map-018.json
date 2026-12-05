@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0546eeccdfee8453e34a53ba3be5045e40c22ec0258c890dca576da9a62b68e9",
+  "seconds": 3.59,
+  "usage": {
+    "input_tokens": 23953,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No total debt balance or short-term and long-term debt balances are reported in this fragment. PDF page 46 reports approximately $855,000 of unused revolving asset-based credit facility availability as of January 31, 2025. This is undrawn capacity and does not establish outstanding debt."
+  },
+  "tool_actions": []
+}

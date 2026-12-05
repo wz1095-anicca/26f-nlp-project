@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e95246c913f0ec9f872d88052bc67c1877e2b1c29fc655589d7dd805aa543f26",
+  "seconds": 15.45,
+  "usage": {
+    "input_tokens": 24022,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 210,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords supported by PDF pp. 32–33 (the fragment contains no explicit keyword list): Large Language Models (LLMs), Instruction Tuning, Instruction Selection, Instruction Data Quality and Diversity, Synthetic Instruction Data, Data Distribution Balancing, Pre-Training, Multi-Stage Instruction Tuning, Multi-Turn Chat Fine-Tuning, LLM Self-Identification, LoRA, Quantization, Training and Inference Efficiency. Page 32 covers LLM-based judging, perplexity, IFD, diversity-aware sampling, gradient similarity (LESS), supervised sequence-to-sequence training, and examples-proportional mixing. Page 33 covers mixing task, chat, and synthetic datasets, combining instruction tuning with pre-training, staged tuning, response-only loss masking, and performance improvements. Table 9 benchmarks LLaMA full tuning, LoRA tuning, and 16-bit and 8-bit inference using Alpaca-52K for tuning. The discussion of instruction tuning effects continues beyond the fragment."
+  },
+  "tool_actions": []
+}

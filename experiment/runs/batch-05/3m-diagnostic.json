@@ -1,0 +1,94 @@
+{
+  "targets": {
+    "0": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "83": [
+      100,
+      101,
+      102
+    ]
+  },
+  "searches": [
+    {
+      "step": 1,
+      "origin": "original",
+      "query": "aggregate principal amount of the Facilities total commitments made available term loan revolving facility",
+      "ranks": {
+        "0": 47,
+        "83": 37
+      }
+    },
+    {
+      "step": 2,
+      "origin": "original",
+      "query": "\"Aggregate Commitment Amount\" means",
+      "ranks": {
+        "0": 88,
+        "83": 66
+      }
+    },
+    {
+      "step": 5,
+      "origin": "original",
+      "query": "Schedule 1.1 Commitments Bank Total Aggregate Commitment Amount",
+      "ranks": {
+        "0": 65,
+        "83": 35
+      }
+    },
+    {
+      "step": 6,
+      "origin": "original",
+      "query": "\"SCHEDULE I\" \"COMMITMENTS\" \"TOTAL\"",
+      "ranks": {
+        "0": 63,
+        "83": 51
+      }
+    },
+    {
+      "step": 8,
+      "origin": "original",
+      "query": "Schedule I commitments total aggregate principal amount revolving credit facility",
+      "ranks": {
+        "0": 41,
+        "83": 30
+      }
+    },
+    {
+      "origin": "post_hoc",
+      "query": "How much can 3M borrow under this credit agreement?",
+      "ranks": {
+        "0": 3,
+        "83": 42
+      }
+    },
+    {
+      "origin": "post_hoc",
+      "query": "What is the size of 3M's 364-day credit facility?",
+      "ranks": {
+        "0": 2,
+        "83": 19
+      }
+    },
+    {
+      "origin": "post_hoc_no_document_name",
+      "query": "Total aggregate principal amount available for borrowing across all facilities",
+      "ranks": {
+        "0": 57,
+        "83": 51
+      }
+    },
+    {
+      "origin": "post_hoc_no_document_name",
+      "query": "How much can the borrower borrow under this credit agreement?",
+      "ranks": {
+        "0": 34,
+        "83": 67
+      }
+    }
+  ]
+}

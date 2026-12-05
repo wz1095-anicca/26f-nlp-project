@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "427beb036b8c64ebfd554ae31852c7f9fd3c5d0966483a98f6b91fc88531eddf",
+  "seconds": 12.47,
+  "usage": {
+    "input_tokens": 23927,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No net PP&E balance is reported in the supplied fragment. PDF page 48 identifies June 28, 2024 as the FY2024 year-end. PDF page 49 reports capital expenditures net of asset disposal proceeds of $208 million for the six months ended December 27, 2024 and $81 million for the six months ended December 29, 2023. The latter includes proceeds from the Milpitas facility sale-leaseback. These are investing cash flows. PDF page 51 introduces a material cash requirements table that includes capital expenditures, but the fragment ends before the amounts."
+  },
+  "tool_actions": []
+}

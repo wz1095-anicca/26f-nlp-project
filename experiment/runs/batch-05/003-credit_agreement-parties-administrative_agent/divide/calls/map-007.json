@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ac567ea480c496c84b91936e25a072921ec034ab84d8a56989973a5af1e25adb",
+  "seconds": 5.14,
+  "usage": {
+    "input_tokens": 22226,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 23 refers to the Administrative Agent in the definition of Statutory Reserve Rate, which describes reserve requirements applicable to the agent for EURIBO Rate or TIBO Rate funding. The fragment does not name the institution. The TARGET definition on p. 23 separately refers to a Designated Agent without establishing whether it is the same party. NYFRB and the Bank of England are identified only as benchmark administrators on pp. 21–22."
+  },
+  "tool_actions": []
+}

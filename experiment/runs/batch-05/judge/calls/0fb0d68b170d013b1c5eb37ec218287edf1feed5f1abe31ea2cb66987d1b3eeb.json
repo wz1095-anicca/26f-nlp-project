@@ -1,0 +1,62 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0fb0d68b170d013b1c5eb37ec218287edf1feed5f1abe31ea2cb66987d1b3eeb",
+  "seconds": 20.64,
+  "usage": {
+    "input_tokens": 23399,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 499,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Using unordered, one-to-one semantic matching, 32 gold items match predictions. Spacing, capitalization, and the apparent typo in Banco Bilbao Vizcaya Argentaria preserve lender identity. The Credit Suisse wording identifies the same Cayman Islands Branch, and the added article and PLC suffix identify the same Royal Bank of Scotland in this list. The full Australia and New Zealand Banking Group Limited name corresponds to two adjacent gold fragments. Neither fragment individually identifies the full lender, so both gold strings are missed and the combined prediction is spurious under the one-to-one rule.",
+    "matched_items": [
+      "ABN AmroBank, N.V.",
+      "Banco Bilbao Vizcaya Argerntaria",
+      "Bank One, NA",
+      "Bank of America,N.A.",
+      "The Bank ofTokyo-Mitsubishi, Ltd.",
+      "Barclays Bank PLC",
+      "Bayerische Landesbank, Cayman Island Branch",
+      "BMO Nesbitt Burns Financing, Inc.",
+      "BNP Paribas",
+      "Citibank, N.A.",
+      "Credit Lyonnais New YorkBranch",
+      "Credit Suisse First BostonCayman Islands Branch",
+      "Deutsche Bank AG NewYork Branch",
+      "JPMorgan Chase Bank",
+      "KBC Bank, N.V.",
+      "Keybank NationalAssociation",
+      "Lloyds TSB Bank Plc",
+      "Merrill Lynch Bank USA",
+      "Mizuho Corporate Bank,Ltd.",
+      "Morgan Stanley Bank",
+      "The Northern TrustCompany",
+      "PNC Bank, NationalAssociation",
+      "Royal Bank of Scotland",
+      "SANPAOLO IMI S.p.a.",
+      "Societe Generale",
+      "Standard CharteredBank",
+      "Sumitomo Mitsui Banking Corporation",
+      "UBS Loan Finance LLC",
+      "U.S. Bank National Association",
+      "Wachovia Bank, National Association",
+      "Westpac Banking Corporation",
+      "William Street Commitment Corporation"
+    ],
+    "missed_gold_items": [
+      "Australia andNew Zealand",
+      "Banking GroupLimited"
+    ],
+    "spurious_pred_items": [
+      "Australia and New Zealand Banking Group Limited"
+    ],
+    "matches_summary": {
+      "matched": 32,
+      "missed_gold": 2,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

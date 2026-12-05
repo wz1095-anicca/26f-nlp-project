@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5aecc9dfd935d2aa4bc843a0ba62c2a8b66846ef93b2868d8c4d5ab72bb88744",
+  "seconds": 6.67,
+  "usage": {
+    "input_tokens": 23655,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 222,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All six other fields agree within each same-period pair. Every predicted value reverses the sign of its gold counterpart, and the schema supplies no sign normalization or numeric tolerance. Each pair therefore fails on the value field.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2: 95 million USD",
+      "FY2025 H1: 194 million USD",
+      "FY2024 Q2: 108 million USD",
+      "FY2024 H1: 206 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2: -95 million USD",
+      "FY2025 H1: -194 million USD",
+      "FY2024 Q2: -108 million USD",
+      "FY2024 H1: -206 million USD"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,39 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "88759675d32fa4a010871184e7be1eb4ef7aba81f15c10f444c0fce526e101f4",
+  "seconds": 17.29,
+  "usage": {
+    "input_tokens": 24607,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 364,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Two pairs match on both fields. RESEARCH AREAS preserves all eight research topics, and PEER REVIEW & MANUSCRIPT EVALUATION preserves the review count, publisher list, journal coverage, and international doctoral examining at 25+ universities. Three predictions have matching titles but omit substantive content. GRADUATE SUPERVISION omits the completion dates, dissertation titles, and subsequent appointments. SERVICE TO PROFESSION omits most role titles and terms, the Balzan committee chair role, and the named grant review panels. CONFERENCE PRESENTATIONS & KEYNOTES omits the dates and repeat years for the keynote appearances. EXHIBITION CATALOGUES and BOOK CHAPTERS & ENCYCLOPEDIA ENTRIES have no counterparts. CURATORIAL WORK and MEDIA APPEARANCES & PUBLIC ENGAGEMENT have no corresponding gold sections.",
+    "matched_items": [
+      "RESEARCH AREAS",
+      "PEER REVIEW & MANUSCRIPT EVALUATION"
+    ],
+    "missed_gold_items": [
+      "EXHIBITION CATALOGUES",
+      "BOOK CHAPTERS & ENCYCLOPEDIA ENTRIES",
+      "GRADUATE SUPERVISION",
+      "SERVICE TO PROFESSION",
+      "CONFERENCE PRESENTATIONS & KEYNOTES"
+    ],
+    "spurious_pred_items": [
+      "GRADUATE SUPERVISION",
+      "CURATORIAL WORK",
+      "SERVICE TO PROFESSION",
+      "CONFERENCE PRESENTATIONS & KEYNOTES",
+      "MEDIA APPEARANCES & PUBLIC ENGAGEMENT"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 5,
+      "spurious_pred": 5
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "85c294cefeb2cf6a3a244481f68ad5104da5190e9f30476d7ec578fed3893d26",
+  "seconds": 12.79,
+  "usage": {
+    "input_tokens": 24089,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No swap notional amount is disclosed in the supplied fragment. PDF p. 1 identifies Western Digital Corporation’s Form 10-Q for the quarter ended December 27, 2024. The index on PDF p. 3 lists comparative balance sheet dates of December 27, 2024 and June 28, 2024, and points to the financial statement notes on report p. 12 and market risk disclosures on report p. 56. Those sections are outside the supplied fragment."
+  },
+  "tool_actions": []
+}

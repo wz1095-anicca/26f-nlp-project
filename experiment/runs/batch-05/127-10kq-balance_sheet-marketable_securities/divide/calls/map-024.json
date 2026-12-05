@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2fe61278a7feb35b95dd4fd0c780d8093cd925624742ddb036bd32fdc5f740b2",
+  "seconds": 13.0,
+  "usage": {
+    "input_tokens": 23955,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 157,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 54, Cisco Systems, Inc., MD&A “Balance Sheet and Cash Flows,” reports available-for-sale debt investments of 7,958 and marketable equity securities of 339 as of January 25, 2025 (FY2025 Q2), and 9,865 and 481, respectively, as of July 27, 2024 (FY2024). The text classifies these investments as short-term. The implied company-level actual marketable securities balances are 8,297 and 10,346, respectively (USD, scale 1000000), calculated by adding the two investment rows and excluding cash and cash equivalents. The table does not explicitly print the combined securities balance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8c94099a742a171fbd81b26fbb60ddd1f9b4ff5c7e413e34906eed5bbbf713ca",
+  "seconds": 8.81,
+  "usage": {
+    "input_tokens": 23415,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 335,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2024 H1 item matches on every field. The FY2025 prediction has the same value and other fields as the gold item, but its data_period is FY2025 H1 while the gold period is FY2025 Q2. The half-year and quarter are distinct reporting periods, so the entire pair fails.",
+    "matched_items": [
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -3151
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -3070
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -3070
+      }
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

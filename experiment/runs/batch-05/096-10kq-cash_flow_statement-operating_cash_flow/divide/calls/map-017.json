@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4811280384aa0f230ec756dddb599da6a2e1bf93fe02d9d2e01cefe19c477f0c",
+  "seconds": 13.84,
+  "usage": {
+    "input_tokens": 23746,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 41 reports Cisco Systems, Inc.’s consolidated actual cash provided by operating activities of $5,902 for FY2025 H1 (six months ended January 25, 2025) and $3,179 for FY2024 H1 (six months ended January 27, 2024). Both are company-level entries with segment_name NA. The row uses the $ symbol, consistent with USD. The table’s scale is absent from the fragment, so use null unless confirmed elsewhere in the document."
+  },
+  "tool_actions": []
+}

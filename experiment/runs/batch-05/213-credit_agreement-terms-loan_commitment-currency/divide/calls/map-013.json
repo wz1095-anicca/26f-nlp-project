@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6bfc1c0e3e8540a36ab6550fa9fe6a1f5e5a1957dbab9f4d72f921cac4c52c0e",
+  "seconds": 11.43,
+  "usage": {
+    "input_tokens": 24013,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 69–73 display the title “Credit Agreement for $2 Billion Revolving Credit Facility,” which identifies the facility amount with a $ symbol. USD is a possible answer, but the fragment does not specify the dollar currency or provide an ISO 4217 code. The operative Commitment and Aggregate Commitments provisions on pages 69–71 do not state a currency."
+  },
+  "tool_actions": []
+}

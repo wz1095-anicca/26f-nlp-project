@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "00130858b5ab38767dc1c1f92f81b829fb03f99cdbae5eb36d244e8ab86340a6",
+  "seconds": 5.13,
+  "usage": {
+    "input_tokens": 21791,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 146,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both records match field by field. For FY2025 Q2, 2982 and 2982.0 are numerically equal. For FY2024, both values are 2991.3. The period, metric type, segment type, segment name, unit, and scale also match for each record.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4a9c0e87c3b5023e2cd2b69e1df983ae0f85fb32efff31e5758ae1a5b14afb98",
+  "seconds": 11.92,
+  "usage": {
+    "input_tokens": 24282,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "LENDERS PART A COMMITMENTS TOTAL 100.000000%",
+    "notes": "PDF p. 6 identifies Schedule I Part A as the lender commitment schedule. PDF pp. 18 and 20 show that term conversion shares the revolving cap. PDF p. 23's $100 million is an increase-consent threshold, and p. 95 is a blank assignment form. PDF p. 3 lists Schedule I as Lenders. Seek the populated commitment table following the signatures."
+  },
+  "tool_actions": []
+}

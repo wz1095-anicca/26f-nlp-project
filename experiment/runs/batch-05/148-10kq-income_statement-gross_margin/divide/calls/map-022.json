@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1d0256963c447a38327659946e6b3bba55e4ff6f4e018e48652f286cc44de832",
+  "seconds": 15.32,
+  "usage": {
+    "input_tokens": 24133,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 285,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 50, Cisco Systems, Inc., Gross Margin by Segment. Reported actual percentages are listed in this order: FY2025 Q2 (three months ended January 25, 2025), FY2024 Q2 (three months ended January 27, 2024), FY2025 H1 (six months ended January 25, 2025), FY2024 H1 (six months ended January 27, 2024). Consolidated Total (company, segment_name NA): 65.1%, 64.2%, 65.5%, 64.7%. Geographic segments: Americas 67.6%, 65.7%, 68.6%, 65.9%; EMEA 71.3%, 68.1%, 70.8%, 68.8%; APJC 68.3%, 68.2%, 67.3%, 67.6%. Use unit '%' and scale 1 for these unscaled percentages. Segment total is a subtotal before unallocated corporate items (68.7%, 66.7%, 69.0%, 66.9%). PDF p. 49 reports a 0.7 percentage-point year-over-year increase in Services gross margin for FY2025 H1, with no absolute Services gross margin percentage in the fragment."
+  },
+  "tool_actions": []
+}

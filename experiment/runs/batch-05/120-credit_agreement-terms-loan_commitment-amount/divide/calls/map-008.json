@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "437f44ffe5a96827d1de8c4ead27fa0e35a80e88646cbd557b8fd58e575d92bb",
+  "seconds": 6.31,
+  "usage": {
+    "input_tokens": 23894,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not state the total aggregate principal amount available for borrowing. PDF p. 24 references aggregate Commitments in the definition of Termination Date and cites Sections 2.04 and 6.01, with no amount given. PDF p. 26 begins Section 2.01 (The Advances), where each Lender severally agrees to make Advances to the Borrower, but the fragment ends mid-sentence before any borrowing limit is stated."
+  },
+  "tool_actions": []
+}

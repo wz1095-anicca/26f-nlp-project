@@ -1,0 +1,42 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9f874e66d2c2b86b750b3071b1f132c86863f4c90708ef2b7544cfff04be7081",
+  "seconds": 18.48,
+  "usage": {
+    "input_tokens": 24471,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 439,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for the four company-level records. The prediction omits all 12 geographic segment records, covering Americas, EMEA, and APJC across FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1. Every predicted item has a gold match. The array score is 4/16 = 0.25.",
+    "matched_items": [
+      "Company, FY2025 Q2, USD 9,111 million",
+      "Company, FY2024 Q2, USD 8,217 million",
+      "Company, FY2025 H1, USD 18,232 million",
+      "Company, FY2024 H1, USD 17,774 million"
+    ],
+    "missed_gold_items": [
+      "Americas, FY2025 Q2, USD 5,545 million",
+      "Americas, FY2024 Q2, USD 4,932 million",
+      "Americas, FY2025 H1, USD 11,285 million",
+      "Americas, FY2024 H1, USD 10,901 million",
+      "EMEA, FY2025 Q2, USD 2,750 million",
+      "EMEA, FY2024 Q2, USD 2,373 million",
+      "EMEA, FY2025 H1, USD 5,272 million",
+      "EMEA, FY2024 H1, USD 4,919 million",
+      "APJC, FY2025 Q2, USD 1,320 million",
+      "APJC, FY2024 Q2, USD 1,226 million",
+      "APJC, FY2025 H1, USD 2,648 million",
+      "APJC, FY2024 H1, USD 2,554 million"
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 12,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

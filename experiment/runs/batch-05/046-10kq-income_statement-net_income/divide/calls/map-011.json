@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7778f0fb4bde472763359ac4789c8b9a068b48535cad0cb6dd667fc1f41353ef",
+  "seconds": 6.68,
+  "usage": {
+    "input_tokens": 23977,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 226,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 33 reports company-level pretax income (loss) and income tax expense in USD millions. Subtracting tax expense yields implied actual net income (loss) of 594 for FY2025 Q2 (three months ended Dec. 27, 2024: 741 − 147), -287 for FY2024 Q2 (three months ended Dec. 29, 2023: -259 − 28), 1087 for FY2025 H1 (six months ended Dec. 27, 2024: 1369 − 282), and -972 for FY2024 H1 (six months ended Dec. 29, 2023: -941 − 31). Use unit USD, scale 1000000, segment_type company, and segment_name NA. The fiscal period labels are inferred from the dates and fiscal-year context. Confirm the derived values against a directly reported net income line if available elsewhere. PDF p. 34 identifies the company as Western Digital Corporation and provides no direct net income figures."
+  },
+  "tool_actions": []
+}

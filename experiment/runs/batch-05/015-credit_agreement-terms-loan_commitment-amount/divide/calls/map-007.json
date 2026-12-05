@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "98dfa7c955520145227d4357705b894ab98a61fae0e80fa3df0d463abba9e0b1",
+  "seconds": 4.46,
+  "usage": {
+    "input_tokens": 24085,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 44 (§6.1) states that each Borrowing consists of Advances made by the Banks ratably according to their respective Commitments. The requested aggregate amount is for an individual Borrowing, and the Borrowing Minimum is a per-Borrowing threshold. PDF p. 43 (§5.5) refers to each Bank’s Commitment without stating an amount. The total aggregate principal available for borrowing cannot be determined from PDF pp. 42–46."
+  },
+  "tool_actions": []
+}

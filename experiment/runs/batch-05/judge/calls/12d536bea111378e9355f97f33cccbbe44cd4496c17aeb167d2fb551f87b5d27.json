@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "12d536bea111378e9355f97f33cccbbe44cd4496c17aeb167d2fb551f87b5d27",
+  "seconds": 17.06,
+  "usage": {
+    "input_tokens": 24565,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 356,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Seven pairs match on every field. No field-specific rule authorizes semantic matching or acronym removal, so the added '(RxTS)' causes both Prescription Technology Solutions predictions to fail the segment_name comparison despite matching the other fields. FY2025 Q2 Corporate is missing, and FY2025 H1 International has no gold counterpart. Adding Corporate, using the gold segment name for both Prescription Technology Solutions entries, and removing FY2025 H1 International would resolve all discrepancies.",
+    "matched_items": [
+      "FY2025 Q2 company (NA), 21%",
+      "FY2025 H1 company (NA), 14%",
+      "FY2025 Q2 U.S. Pharmaceutical, 23%",
+      "FY2025 H1 U.S. Pharmaceutical, 15%",
+      "FY2025 Q2 Medical-Surgical Solutions, 4%",
+      "FY2025 H1 Medical-Surgical Solutions, 3%",
+      "FY2025 Q2 International, 7%"
+    ],
+    "missed_gold_items": [
+      "FY2025 Q2 Prescription Technology Solutions, 11%",
+      "FY2025 H1 Prescription Technology Solutions, 5%",
+      "FY2025 Q2 Corporate, 0%"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2 Prescription Technology Solutions (RxTS), 11%",
+      "FY2025 H1 Prescription Technology Solutions (RxTS), 5%",
+      "FY2025 H1 International, 7%"
+    ],
+    "matches_summary": {
+      "matched": 7,
+      "missed_gold": 3,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

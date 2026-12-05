@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d5bb578c6a78c8568c8ba979400202a9c43e2a90d5c47f1ff652d5de85a321b8",
+  "seconds": 16.63,
+  "usage": {
+    "input_tokens": 24017,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 318,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains numbered in-text citations only. Names and topics below come from the surrounding text. Full bibliographic titles and authors are unavailable. PDF p. 32: [346] IFD; [347] diversity-aware sampling of instruction data; [348] LESS; [349] influence functions; [338] instruction diversity and quality when scaling the number of instances; [69] instruction-tuning optimization and effects of sampling high-quality collections; [82] examples-proportional mixing and dataset size caps; [67] FLAN; [180] P3; [95] effects of sampling high-quality collections and dataset size caps. PDF p. 33: [67, 69] dataset size caps; [350] limitations of individual instruction datasets; [351] FLAN v2; [153] ShareGPT; [352] GPT4-Alpaca; [95] OPT-IML; [82] joint pre-training and instruction tuning through multi-task learning; [93] GLM-130B; [35] Galactica; [341] multi-stage instruction tuning; [152] Vicuna; [353] concatenating multiple training examples into one sequence; [69, 334] instruction-tuning gains across model sizes. PDF p. 34: [94] improved performance as parameter count increases; [28, 69] smaller instruction-tuned models outperforming some larger models without fine-tuning; [69] improvements across architectures, pre-training objectives, and adaptation methods."
+  },
+  "tool_actions": []
+}

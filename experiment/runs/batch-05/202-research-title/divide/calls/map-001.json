@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "521dfee789c2ab3f452f93542e022f9926280f49cab17920aa3632bddb4a9283",
+  "seconds": 11.06,
+  "usage": {
+    "input_tokens": 24576,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 53,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 4–5 identify the paper’s algorithm as FlashAttention-3. Page 4 has the section heading “FlashAttention-3: Algorithm.” The full paper title is not shown in the supplied fragment."
+  },
+  "tool_actions": []
+}

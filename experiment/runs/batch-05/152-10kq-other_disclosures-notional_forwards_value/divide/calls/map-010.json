@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9f02a38117f5e98798aaea2cd734aa590740aa1e797c175900a33985875ec53f",
+  "seconds": 11.71,
+  "usage": {
+    "input_tokens": 23895,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 23 (printed page 22) refers to Financial Note 8, “Hedging Activities,” for derivative fair values and other derivative information. Note 8 is outside the supplied fragment. PDF pages 23–25 provide no forward contract notional amounts, so the requested total cannot be extracted from this fragment."
+  },
+  "tool_actions": []
+}

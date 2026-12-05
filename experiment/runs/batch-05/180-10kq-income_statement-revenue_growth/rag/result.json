@@ -1,0 +1,112 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": null,
+      "value": 21,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "%",
+      "scale": null,
+      "value": 14,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "U.S. Pharmaceutical",
+      "unit": "%",
+      "scale": null,
+      "value": 23,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "U.S. Pharmaceutical",
+      "unit": "%",
+      "scale": null,
+      "value": 15,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Prescription Technology Solutions",
+      "unit": "%",
+      "scale": null,
+      "value": 11,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Prescription Technology Solutions",
+      "unit": "%",
+      "scale": null,
+      "value": 5,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Medical-Surgical Solutions",
+      "unit": "%",
+      "scale": null,
+      "value": 4,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "Medical-Surgical Solutions",
+      "unit": "%",
+      "scale": null,
+      "value": 3,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "International",
+      "unit": "%",
+      "scale": null,
+      "value": 7,
+      "comparison_type": "Yoy"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "metric_type": "actual",
+      "segment_type": "business_segment",
+      "segment_name": "International",
+      "unit": "%",
+      "scale": null,
+      "value": 7,
+      "comparison_type": "Yoy"
+    }
+  ],
+  "completed_calls": 3,
+  "max_input_units": 9978,
+  "usage": {
+    "input_tokens": 69946,
+    "cached_input_tokens": 57984,
+    "output_tokens": 596
+  }
+}

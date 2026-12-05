@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "50f1b57460779e76f537de948a4e83a2c4230e70614ff68644d0d62f15ed0311",
+  "seconds": 12.0,
+  "usage": {
+    "input_tokens": 21182,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 115,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The predicted phone number (503) 555-0891 exactly matches the sole gold item. Both arrays contain one item, so there are no missed or spurious items.",
+    "matched_items": [
+      "(503) 555-0891"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

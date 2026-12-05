@@ -1,0 +1,68 @@
+{
+  "case": "076-credit_agreement-parties-administrative_agent",
+  "judge": "gpt-6.2-sol",
+  "field": "parties.administrative_agent",
+  "gold_present": true,
+  "gold": "JPMORGAN CHASE BANK, N.A.",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_fuzzy",
+        "params": {
+          "threshold": 0.8
+        }
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.administrative_agent",
+      "normalized_path": "administrative_agent",
+      "metric_id": "string_fuzzy",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "jpmorgan chase bank, n.a.",
+      "extracted_value": "jpmorgan chase bank, n.a.",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.administrative_agent",
+      "normalized_path": "administrative_agent",
+      "metric_id": "string_fuzzy",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "jpmorgan chase bank, n.a.",
+      "extracted_value": "jpmorgan chase bank, n.a.",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.administrative_agent",
+      "normalized_path": "administrative_agent",
+      "metric_id": "string_fuzzy",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "jpmorgan chase bank, n.a.",
+      "extracted_value": "jpmorgan chase bank, n.a.",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

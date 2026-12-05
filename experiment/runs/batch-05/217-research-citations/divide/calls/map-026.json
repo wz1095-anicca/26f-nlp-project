@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e3b9a7ee7361e9f929f23061b62a3f443317cc2e71bc5bd3c3b6a869d15507a4",
+  "seconds": 40.19,
+  "usage": {
+    "input_tokens": 23850,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 363,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment provides in-text citation numbers and descriptions, but no bibliography entries. PDF p. 41: [391] Direct Preference Optimization (DPO), which reparameterizes rewards using the policy model; [392] separates optimization of positive and negative responses; [393] removes the reference-model probability from the objective; [388] FIGA, with a token-level contrastive loss; [394] analyzes DPO's difficulty balancing positive and negative instances; [395] discusses weak reference models and the benefit of a well-trained policy model; [396] proposes improved learning strategies; [397] RRHF, which uses ranking loss; [398] SLiC-HF, which uses calibration and regularization losses; [399] constructs regularization loss from reward differences between positive and negative responses; [400] contrasts the target instruction with irrelevant instructions, with the discussion continuing on p. 42. PDF p. 42: [67] early instruction data from NLP tasks; [66] supervised fine-tuning (SFT) and RLHF for InstructGPT; [401] behavior cloning and imitation learning; [401, 402] theoretical literature on imitation learning and reinforcement learning; [67, 69, 152, 187] SFT benchmark performance; [403] John Schulman's talk on RLHF, cited for a viewpoint about hallucinations from distillation; [99] instruction-data quality and LLaMA 2's RLHF helpfulness and harmlessness results; [79] early RLHF in deep RL; [129] RLHF for language-model summarization; [99, 369] evidence on RLHF's effectiveness. Full titles, author lists, and publication details cannot be recovered from this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b34cfce2fd084ae27fa76dbc239931f374a0d55a3da95b7dd3d77f7b8005dbf5",
+  "seconds": 15.62,
+  "usage": {
+    "input_tokens": 24246,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 270,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 8–9 provide revenue amounts from which YoY growth can be calculated. The fragment does not explicitly report growth percentages. The Total Segment Revenues row on p. 8 gives Employer Services 6,649.5, PEO 3,237.8, Other −6.2, and consolidated total 9,881.1. The p. 8 period heading is cropped, but the surrounding evidence indicates six months ended December 31, 2024 (FY2025 H1, inferred from the July 1, 2024 fiscal-year opening balance on p. 9). The comparable row on p. 9 explicitly covers six months ended December 31, 2023 and gives Employer Services 6,171.6, PEO 3,015.7, Other −7.0, and consolidated total 9,180.3. Calculated FY2025 H1 actual YoY growth is approximately 7.63% consolidated, 7.74% Employer Services, and 7.36% PEO. Other is a negative reconciliation column. Global appears as a revenue category on p. 9, and the fragment lacks its current-period amount. No quarterly or guidance revenue growth is supported by this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9ef00c78ba0eec1bda650170af96e8435079a68d2045428470e0614626b3f711",
+  "seconds": 6.83,
+  "usage": {
+    "input_tokens": 23914,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 241,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 51–53: Large Language Models (LLMs), In-Context Learning (ICL), Task Recognition, Task Learning, Implicit Fine-Tuning, Gradient Descent, Attention Mechanisms, Algorithm Learning, Model Scaling, Meta-In-Context Learning, Symbol Tuning, Chain-of-Thought (CoT) Prompting, Arithmetic Reasoning, Commonsense Reasoning, Symbolic Reasoning, Prompt Design, Self-Consistency, Sampling-Based CoT, Verification-Based CoT, Backward Reasoning, Tree of Thoughts (ToT), Graph-Structured Reasoning (GoT in Fig. 15). Pages 51–52 cover ICL mechanisms and task recognition versus task learning. The 350M and 66B parameter figures are findings attributed to study [495]. Page 52 covers basic CoT, text and code reasoning formats, prompt design, and sampling multiple reasoning paths. Page 53 covers step- and solution-level verification, self-verification, backward reasoning, and tree and graph extensions. The fragment ends mid-discussion of ToT and contains no explicit author-provided keyword list."
+  },
+  "tool_actions": []
+}

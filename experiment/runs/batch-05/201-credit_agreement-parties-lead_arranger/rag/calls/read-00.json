@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4bc7588f8eb06bacbc6806164e2d7dd083ab87ffa00ec8df816f81ecb0d46206",
+  "seconds": 2.74,
+  "usage": {
+    "input_tokens": 21929,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 25,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "lead arranger joint lead arrangers bookrunners",
+    "notes": ""
+  },
+  "tool_actions": []
+}

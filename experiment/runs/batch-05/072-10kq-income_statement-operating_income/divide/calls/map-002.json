@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f0fcf07a82937399661259f11942d7b7284c0f939a37445784b4e83bcf1af2e6",
+  "seconds": 6.36,
+  "usage": {
+    "input_tokens": 24622,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 206,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation consolidated actual operating income (loss), in USD millions (scale 1000000), is implied by PDF p. 7. Subtracting signed total interest and other expense, net (−111, −49, −225, −135) from income (loss) before taxes (741, −259, 1369, −941) yields FY2025 Q2: 852, FY2024 Q2: −210, FY2025 H1: 1594, and FY2024 H1: −806. The operating income row is clipped on p. 7, so these figures are derived. Matching net income figures on p. 8 confirm the column order: three months ended December 27, 2024 and December 29, 2023, followed by six months ended on those same dates. The June and September balances on pp. 10–11 support the Q2 and H1 period labels."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "469b51003297c78bd9b111bac26f061f001091f4d89b6ebbed97b74695c34286",
+  "seconds": 3.68,
+  "usage": {
+    "input_tokens": 23867,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment amount cannot be determined from PDF pages 66–68. Section 3.13 (PDF p. 67) refers to the Tranche A Funding Date, and Section 3.20 (PDF p. 68) refers to Loan proceeds and other extensions of credit. Neither section states a facility commitment amount or an aggregate borrowing limit."
+  },
+  "tool_actions": []
+}

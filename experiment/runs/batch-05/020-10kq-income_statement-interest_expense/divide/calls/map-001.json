@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d0e9a8e2c01394c48eda5eea5a628b26f6f007c4fef112eb1c583027dc2f3e5b",
+  "seconds": 4.47,
+  "usage": {
+    "input_tokens": 24574,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No income-statement interest expense is reported in this fragment. PDF page 6 shows NIKE, Inc.’s consolidated cash flows in dollars in millions for the six months ended November 30, 2024 and 2023. The net change in notes payable (43 million in 2024 and a dash in 2023) is a financing cash flow and does not establish interest expense. PDF pages 5 and 7–10 provide no interest expense amount."
+  },
+  "tool_actions": []
+}

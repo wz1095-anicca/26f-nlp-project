@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "969384d354e7ddc2ebf4f0d789ffa8ced178709b75d7e5c7157f2ea8b03ab8af",
+  "seconds": 10.85,
+  "usage": {
+    "input_tokens": 22006,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 43,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The predicted repayment date exactly matches the gold reference and uses the required YYYY-MM-DD format."
+  },
+  "tool_actions": []
+}

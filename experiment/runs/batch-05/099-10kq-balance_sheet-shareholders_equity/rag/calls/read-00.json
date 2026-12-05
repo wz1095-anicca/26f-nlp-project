@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b342e6157176b2a06a7c99d8b2bee9ced551df68dce319ef73e049db8657d310",
+  "seconds": 3.02,
+  "usage": {
+    "input_tokens": 22583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "total shareholders' equity total equity attributable to owners consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

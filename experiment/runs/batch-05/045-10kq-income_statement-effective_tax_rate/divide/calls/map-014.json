@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7a5f02b97b22e013ba072679a073da7e15c984c790f44d8691cceb3849bd1b22",
+  "seconds": 5.94,
+  "usage": {
+    "input_tokens": 24285,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 172,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 37, Note 18 (Income Taxes), provides Cisco’s consolidated actual income before taxes and tax provision. The effective tax rate row is outside the supplied fragment. Calculated as provision divided by pre-tax income, rounded to one decimal place: FY2025 Q2 15.9% (459/2,887), FY2024 Q2 16.7% (527/3,161), FY2025 H1 0.3% (15/5,154), and FY2024 H1 17.5% (1,331/7,603). The underlying amounts are in millions and cancel in the calculation. Entries are company-level, segment_name NA, unit %, scale 1, metric_type actual. No guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

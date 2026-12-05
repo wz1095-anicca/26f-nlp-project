@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d46068afee5c61592062f4c63505d8cff25d05d2c035adf62ae049d9cd9c4ef0",
+  "seconds": 6.17,
+  "usage": {
+    "input_tokens": 24278,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 188,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment reports year-over-year gross margin changes for geographic segments but gives no absolute gross margin percentages. North America FY2025 Q2 was flat versus FY2024 Q2 (PDF p. 31). North America FY2025 H1 expanded 80 basis points versus FY2024 H1 (PDF p. 32, continuing p. 31). Europe, Middle East & Africa FY2025 Q2 expanded 100 basis points versus FY2024 Q2 (PDF p. 32). The three- and six-month periods ended November 30, 2024 for FY2025 and November 30, 2023 for FY2024. The segment tables give revenue and EBIT but no gross profit, so absolute gross margin cannot be calculated from this fragment. PDF p. 30 refers to EBIT margin. No consolidated gross margin or gross margin guidance appears."
+  },
+  "tool_actions": []
+}

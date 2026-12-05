@@ -1,0 +1,309 @@
+{
+  "case": "117-resume-skills",
+  "judge": "gpt-6.2-sol",
+  "field": "skills",
+  "gold_present": true,
+  "gold": {
+    "Financial Expertise": [
+      "Financial modeling and forecasting",
+      "Risk management and mitigation",
+      "M&A analysis and valuation",
+      "Budget planning and cost control",
+      "Regulatory compliance"
+    ],
+    "Technical Skills": [
+      "Advanced Excel (VBA, Power Query)",
+      "Financial software platforms",
+      "SAP Financial Suite",
+      "Tableau",
+      "Power BI",
+      "Python for financial analysis"
+    ],
+    "Soft Skills": [
+      "Strategic thinking and planning",
+      "Stakeholder management",
+      "Cross-functional collaboration",
+      "Presentation and reporting"
+    ]
+  },
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.skills",
+      "normalized_path": "skills",
+      "metric_id": "array_llm",
+      "score": 0.7333333333333333,
+      "passed": true,
+      "reason": null,
+      "gold_value": {
+        "Financial Expertise": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance"
+        ],
+        "Technical Skills": [
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Tableau",
+          "Power BI",
+          "Python for financial analysis"
+        ],
+        "Soft Skills": [
+          "Strategic thinking and planning",
+          "Stakeholder management",
+          "Cross-functional collaboration",
+          "Presentation and reporting"
+        ]
+      },
+      "extracted_value": {
+        "Financial Expertise": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance"
+        ],
+        "Technical Skills": [
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Tableau, Power BI",
+          "Python for financial analysis"
+        ],
+        "Soft Skills": [
+          "Strategic thinking and planning",
+          "Stakeholder management",
+          "Cresentationand colatiaton"
+        ]
+      },
+      "reasoning": "I compared skill entries one-to-one within each category, ignoring order. All five Financial Expertise entries, four Technical Skills entries, and two Soft Skills entries matched. The combined predict...",
+      "array_breakdown": {
+        "matched": 11,
+        "missed_gold": 4,
+        "spurious_pred": 2,
+        "precision": 0.8461538461538461,
+        "recall": 0.7333333333333333,
+        "f1": 0.7857142857142856,
+        "matched_items": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance",
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Python for financial analysis",
+          "Strategic thinking and planning",
+          "Stakeholder management"
+        ],
+        "missed_gold_items": [
+          "Tableau",
+          "Power BI",
+          "Cross-functional collaboration",
+          "Presentation and reporting"
+        ],
+        "spurious_pred_items": [
+          "Tableau, Power BI",
+          "Cresentationand colatiaton"
+        ]
+      },
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a5959b6f400a9e7f7b2419130f2308665560297f28667de25dd6a049348aadf3"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.skills",
+      "normalized_path": "skills",
+      "metric_id": "array_llm",
+      "score": 0.7333333333333333,
+      "passed": true,
+      "reason": null,
+      "gold_value": {
+        "Financial Expertise": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance"
+        ],
+        "Technical Skills": [
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Tableau",
+          "Power BI",
+          "Python for financial analysis"
+        ],
+        "Soft Skills": [
+          "Strategic thinking and planning",
+          "Stakeholder management",
+          "Cross-functional collaboration",
+          "Presentation and reporting"
+        ]
+      },
+      "extracted_value": {
+        "Financial Expertise": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance"
+        ],
+        "Technical Skills": [
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Tableau, Power BI",
+          "Python for financial analysis"
+        ],
+        "Soft Skills": [
+          "Strategic thinking and planning",
+          "Stakeholder management",
+          "Cresentationand colatiaton"
+        ]
+      },
+      "reasoning": "I compared skill entries one-to-one within each category, ignoring order. All five Financial Expertise entries, four Technical Skills entries, and two Soft Skills entries matched. The combined predict...",
+      "array_breakdown": {
+        "matched": 11,
+        "missed_gold": 4,
+        "spurious_pred": 2,
+        "precision": 0.8461538461538461,
+        "recall": 0.7333333333333333,
+        "f1": 0.7857142857142856,
+        "matched_items": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance",
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Python for financial analysis",
+          "Strategic thinking and planning",
+          "Stakeholder management"
+        ],
+        "missed_gold_items": [
+          "Tableau",
+          "Power BI",
+          "Cross-functional collaboration",
+          "Presentation and reporting"
+        ],
+        "spurious_pred_items": [
+          "Tableau, Power BI",
+          "Cresentationand colatiaton"
+        ]
+      },
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a5959b6f400a9e7f7b2419130f2308665560297f28667de25dd6a049348aadf3"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.skills",
+      "normalized_path": "skills",
+      "metric_id": "array_llm",
+      "score": 0.8666666666666667,
+      "passed": true,
+      "reason": null,
+      "gold_value": {
+        "Financial Expertise": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance"
+        ],
+        "Technical Skills": [
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Tableau",
+          "Power BI",
+          "Python for financial analysis"
+        ],
+        "Soft Skills": [
+          "Strategic thinking and planning",
+          "Stakeholder management",
+          "Cross-functional collaboration",
+          "Presentation and reporting"
+        ]
+      },
+      "extracted_value": {
+        "Financial Expertise": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance"
+        ],
+        "Technical Skills": [
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Tableau",
+          "Power BI",
+          "Python for financial analysis"
+        ],
+        "Soft Skills": [
+          "Strategic thinking and planning",
+          "Stakeholder management",
+          "Cresentationand colatiaton"
+        ]
+      },
+      "reasoning": "All five Financial Expertise entries and all six Technical Skills entries match exactly. In Soft Skills, Strategic thinking and planning and Stakeholder management also match exactly. The garbled pred...",
+      "array_breakdown": {
+        "matched": 13,
+        "missed_gold": 2,
+        "spurious_pred": 1,
+        "precision": 0.9285714285714286,
+        "recall": 0.8666666666666667,
+        "f1": 0.896551724137931,
+        "matched_items": [
+          "Financial modeling and forecasting",
+          "Risk management and mitigation",
+          "M&A analysis and valuation",
+          "Budget planning and cost control",
+          "Regulatory compliance",
+          "Advanced Excel (VBA, Power Query)",
+          "Financial software platforms",
+          "SAP Financial Suite",
+          "Tableau",
+          "Power BI",
+          "Python for financial analysis",
+          "Strategic thinking and planning",
+          "Stakeholder management"
+        ],
+        "missed_gold_items": [
+          "Cross-functional collaboration",
+          "Presentation and reporting"
+        ],
+        "spurious_pred_items": [
+          "Cresentationand colatiaton"
+        ]
+      },
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "dd695ae280c76a530a4508f4e1bbec433ae6137a5d78e184db79d598c0f1a3a1"
+      ]
+    }
+  }
+}

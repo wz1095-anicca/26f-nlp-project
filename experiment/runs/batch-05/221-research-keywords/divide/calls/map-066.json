@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3f3173cdce6e785225402dcc05052c19a0a49ff13fb039577fa7ed15210a6d30",
+  "seconds": 9.01,
+  "usage": {
+    "input_tokens": 25625,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 318,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains bibliography entries. Candidate keywords come from reference titles, and the document’s own keyword list is unavailable here.\nPDF p. 101: Large language models, perception–language alignment, embodied multimodal language models, visual foundation models, AI-generated content (AIGC), generative AI, GANs, ChatGPT, GPT-4, emergent abilities, pretrained language models, text generation, mathematical reasoning, in-context learning, language model reasoning, and prompting.\nPDF p. 102: ChatGPT capabilities and limitations (ref. [53] starts on p. 101), dense text retrieval, few-shot learning, foundation language models, language model scaling, autoregressive scaling laws, pretraining data mixtures, dataset scaling limits, data-constrained scaling, inverse scaling, phase transitions in AI systems, in-context learning as meta-optimization, instruction following with human feedback, zero-shot learning, fine-tuning, and dialogue applications. Named models include PaLM, LLaMA, Gopher, and LaMDA.\nPDF p. 103: Scaling instruction-finetuned language models (ref. [69] starts on p. 102), quantifying and extrapolating language model capabilities, emergent abilities, and predictable scaling. Ref. [71] questions whether emergent abilities are a mirage, while ref. [72] links emergent abilities to predictable scaling. The titles alone do not establish whether their findings conflict. Ref. [73] is cut off before its title."
+  },
+  "tool_actions": []
+}

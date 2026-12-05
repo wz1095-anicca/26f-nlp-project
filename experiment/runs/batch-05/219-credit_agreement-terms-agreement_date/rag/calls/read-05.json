@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6b81dec924d80aaf9abafd2ed09743041894853b49cce156887994241d626167",
+  "seconds": 11.69,
+  "usage": {
+    "input_tokens": 24161,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Termination Date\":",
+    "notes": "PDF pp. 156 and 164 give July 18, 2019 as the agreement’s as-of date. PDF p. 76 §5.1 makes effectiveness conditional, and p. 114 §11.22 supplies no date. Prior search surfaced a fee provision on p. 51. Check the defined Termination Date for a fixed date expressly linked to effectiveness."
+  },
+  "tool_actions": []
+}

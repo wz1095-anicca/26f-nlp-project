@@ -1,0 +1,167 @@
+{
+  "full": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "full": {
+        "input": "full/requests/full.json",
+        "output": "full/calls/full.json",
+        "input_units": 13617,
+        "source": "All pages in document.json"
+      }
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "read-00": {
+        "input": "rag/requests/read-00.json",
+        "output": "rag/calls/read-00.json",
+        "input_units": 1333,
+        "reader_notes_from": null,
+        "visible_lookups": [],
+        "executed_lookup": {
+          "index_in_trace": 0,
+          "tool": "search",
+          "argument": "skills technical skills competencies research interests tools platforms expertise",
+          "returned_offsets": [
+            [
+              "12226",
+              "12654"
+            ],
+            [
+              "7740",
+              "9385"
+            ],
+            [
+              "10020",
+              "11662"
+            ],
+            [
+              "5612",
+              "7257"
+            ],
+            [
+              "0",
+              "1648"
+            ]
+          ]
+        }
+      },
+      "read-01": {
+        "input": "rag/requests/read-01.json",
+        "output": "rag/calls/read-01.json",
+        "input_units": 8753,
+        "reader_notes_from": "read-00",
+        "visible_lookups": [
+          0
+        ],
+        "executed_lookup": {
+          "index_in_trace": 1,
+          "tool": "search",
+          "argument": "\"RESEARCH INTERESTS\" \"LANGUAGES\"",
+          "returned_offsets": [
+            [
+              "12226",
+              "12654"
+            ],
+            [
+              "0",
+              "1615"
+            ],
+            [
+              "7740",
+              "9352"
+            ],
+            [
+              "10020",
+              "11642"
+            ],
+            [
+              "5612",
+              "7224"
+            ]
+          ]
+        }
+      },
+      "read-02": {
+        "input": "rag/requests/read-02.json",
+        "output": "rag/calls/read-02.json",
+        "input_units": 8785,
+        "reader_notes_from": "read-01",
+        "visible_lookups": [
+          1
+        ],
+        "executed_lookup": {
+          "index_in_trace": 2,
+          "tool": "read_page",
+          "argument": "7",
+          "returned_offsets": [
+            [
+              "11653",
+              "12655"
+            ]
+          ]
+        }
+      },
+      "read-03": {
+        "input": "rag/requests/read-03.json",
+        "output": "rag/calls/read-03.json",
+        "input_units": 9882,
+        "reader_notes_from": "read-02",
+        "visible_lookups": [
+          1,
+          2
+        ]
+      }
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "map-000": {
+        "input": "divide/requests/map-000.json",
+        "output": "divide/calls/map-000.json",
+        "input_units": 9995,
+        "source": {
+          "id": 0,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": 0,
+          "end": 8982
+        }
+      },
+      "map-001": {
+        "input": "divide/requests/map-001.json",
+        "output": "divide/calls/map-001.json",
+        "input_units": 4810,
+        "source": {
+          "id": 1,
+          "pages": [
+            5,
+            6,
+            7
+          ],
+          "start": 8832,
+          "end": 12655
+        }
+      },
+      "supervisor": {
+        "input": "divide/requests/supervisor.json",
+        "output": "divide/calls/supervisor.json",
+        "input_units": 2864,
+        "sources": [
+          "map-000",
+          "map-001"
+        ]
+      }
+    }
+  }
+}

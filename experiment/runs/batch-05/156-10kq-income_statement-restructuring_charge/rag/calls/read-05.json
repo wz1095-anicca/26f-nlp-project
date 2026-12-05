@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "79081930d99b5081a09b4e7f9d45d8d2156e736f0cc8af62b922c6cbf0e02e64",
+  "seconds": 12.22,
+  "usage": {
+    "input_tokens": 24035,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "restructuring reorganization severance plant closure workforce reduction consolidation charges costs",
+    "notes": "PDF p. 3 has no separate restructuring line. Prior checks of pp. 22–23 and 47–50 did not quantify a charge. SG&A and overhead excerpts on pp. 31, 38, 40–41, 44 and 46 do not identify a restructuring amount."
+  },
+  "tool_actions": []
+}

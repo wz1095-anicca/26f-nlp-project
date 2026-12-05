@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b829c3ea92785e9b78487a486b2cf97a8e5341674ddf85d3603dfb20d56cbce5",
+  "seconds": 13.44,
+  "usage": {
+    "input_tokens": 25043,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 182,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 20 reports 1.1 million shares repurchased for the three months ended December 31, 2023 (FY2024 Q2). PDF p. 21 reports 2.4 million for the six months ended December 31, 2024 (FY2025 H1) and 2.1 million for the six months ended December 31, 2023 (FY2024 H1). These are company-level actuals with unit shares and scale 1000000. Fiscal labels are inferred from the June 30 opening balances. The equity tables describe the shares as treasury stock acquired. Retirement is unconfirmed, and the cash flow statement is absent from this fragment. The repurchase count for the three months ended December 31, 2024 is missing from the visible portion of p. 20."
+  },
+  "tool_actions": []
+}

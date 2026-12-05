@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4be2177ce7707ebcc34ed140623e5a448945f8fd6c6e0dabf9aaa11b48cb3341",
+  "seconds": 7.71,
+  "usage": {
+    "input_tokens": 23729,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 265,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains 16 distinct numbered references. No bibliography entries, authors, or titles are visible. PDF p. 90, RAG: [777] prompt- or example-based reranking (the opening sentence is truncated), [1037] token-level compression, [662] confidence-based stopping for iterative retrieval, [1038] adaptive retrieval augmentation, [1039] prompts for query generation and retrieval-result processing, [1040] instruction tuning for retrieval-context use, [949] positional bias and placement of relevant documents, [1041] training with irrelevant context, [657] and [1042] retrieval-enhanced pre-training, [1043] document reconstruction using retrieval results. PDF p. 90, §9.7: [1044] factual hallucination and its six types, [1045] intrinsic versus extrinsic hallucination defined relative to input, [1046] open-domain factual hallucination (cited with [1044]). PDF p. 91: [558] imitative falsehoods, [1044] inaccuracies on long-tail knowledge, [949] declining attention over longer sequences, [1047] exposure bias from the teacher-forcing mismatch (the sentence is truncated at the end of the fragment)."
+  },
+  "tool_actions": []
+}

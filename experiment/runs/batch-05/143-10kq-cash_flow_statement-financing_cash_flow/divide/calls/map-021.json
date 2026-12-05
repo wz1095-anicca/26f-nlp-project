@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2baaa54d1932c963ac9f69f2bfbb0ad0e703afa1892e14b99954d71dc8b273df",
+  "seconds": 11.65,
+  "usage": {
+    "input_tokens": 23920,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 43 (printed page 42) refers to Financial Note 7, “Debt and Financing Activities,” and discusses term debt repayments, new term debt issuance, and financing fees without quantifying those cash flows. The $9 million figure is a prior-year gain on debt extinguishment reported in the interest expense discussion. The fragment contains no consolidated financing cash flow total."
+  },
+  "tool_actions": []
+}

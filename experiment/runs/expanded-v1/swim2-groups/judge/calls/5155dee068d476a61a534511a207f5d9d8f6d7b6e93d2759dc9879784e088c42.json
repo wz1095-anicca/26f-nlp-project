@@ -1,0 +1,31 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "976d15d3f6e026eb9e14c5e730f751a49db49564c4ff35d64ed4de1ae4814b0a",
+  "seconds": 6.45,
+  "usage": {
+    "input_tokens": 24692,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 189,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The 95-99 and 85-89 groups match on every reference field. In the 90-94 group, six of seven results match on every reference field. Itaru YANAGAWA's predicted time is \"DQ\" and the gold value is \"DSQ\". No rule authorizes treating those strings as equivalent, so the entire 90-94 group fails. The extra \"records\": null fields were ignored because the reference does not define a value to compare for that field.",
+    "matched_items": [
+      "95-99",
+      "85-89"
+    ],
+    "missed_gold_items": [
+      "90-94"
+    ],
+    "spurious_pred_items": [
+      "90-94"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

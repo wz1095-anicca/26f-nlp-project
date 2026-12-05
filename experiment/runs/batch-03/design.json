@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "case": "swim-category",
+      "pdf": "ma_2023_sw_M-table3.pdf",
+      "field": "event_details.category",
+      "domain": "sport/swimming"
+    },
+    {
+      "case": "swim-groups",
+      "pdf": "ma_2023_sw_M-table3.pdf",
+      "field": "age_groups",
+      "domain": "sport/swimming"
+    },
+    {
+      "case": "wdc-assets",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_assets",
+      "domain": "finance/10kq"
+    },
+    {
+      "case": "wdc-eps",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.basic_eps",
+      "domain": "finance/10kq"
+    },
+    {
+      "case": "fan-authors",
+      "pdf": "[fan24] rag survey.pdf",
+      "field": "authors",
+      "domain": "academic/research"
+    },
+    {
+      "case": "fan-keywords",
+      "pdf": "[fan24] rag survey.pdf",
+      "field": "keywords",
+      "domain": "academic/research"
+    }
+  ],
+  "reader_source_sha256": {
+    "study.py": "3f86ee4958ad774837d85d27958b5421d28cdc5d25e04e49988537f72e9f4a33",
+    "reading.py": "8b5315476dbc96f7d6e79589f1cdee90572a3e014ab838d58257d828e80c7a60",
+    "passages.py": "aadf28dd7542d0dbf6747d1335b07e56e175724457f76bafb82b1de313790604",
+    "headless.py": "028ba85df4155d98aa49d3bf353becdac725efd5b33b4892d98c950247f9510c"
+  },
+  "unit_trial": {
+    "case": "wdc-assets-rule",
+    "control": "wdc-assets",
+    "instruction": "Preserve the document's units, scale and technical terms. When the requested schema explicitly requires a canonical form, use that form if the document establishes the intended meaning. Do not infer a currency from an ambiguous symbol alone or silently change magnitudes."
+  },
+  "selection": "Three PDFs unseen by generic-v1 and expanded-v1. Two source fields per PDF fixed before inspecting answers or gold. Non-random.",
+  "review": "Two independent readings of every anonymous set (including groups with identical answers): semantic agreement, source support and schema compliance recorded separately. Compare full lists, units, scales, periods and denominators; ambiguous context stays unresolved. Compare gold only after initial adjudications. Reviewer blind to method identities, scores and primary conclusions.",
+  "plan": [
+    "Batch 3: positive controls, lists and financial measurements, plus one paired instruction trial.",
+    "Next batch: prospectively replicate whichever substantive discrepancy survives on other documents.",
+    "Subsequent batch: if repeatable, test transfer with analogous questions in another domain."
+  ]
+}

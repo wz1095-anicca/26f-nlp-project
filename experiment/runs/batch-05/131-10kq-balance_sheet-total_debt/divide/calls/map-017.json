@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cafcb685e46d4478ca56f69e10643368facb28ad72fb2bb44d3f4ddc5b19ceb5",
+  "seconds": 4.82,
+  "usage": {
+    "input_tokens": 23771,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 126,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 41 reports Cisco Systems, Inc. consolidated actual total debt of $31,038 in the first column and $30,962 as of July 27, 2024 (FY2024, confirmed on PDF page 42). The first column’s date is clipped to ‘5, 2025’; the nearby six-month table ends January 25, 2025, supporting January 25, 2025 (FY2025 Q2, inferred). The dollar symbol is visible, but the currency code and scale are not explicitly shown in this fragment."
+  },
+  "tool_actions": []
+}

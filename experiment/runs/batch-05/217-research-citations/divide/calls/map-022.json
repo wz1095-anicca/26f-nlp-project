@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "51a55fce98bce711dd3393f171d0e89ef7466c4cbabba554fdf284e0b09abc2f",
+  "seconds": 6.22,
+  "usage": {
+    "input_tokens": 23966,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 186,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35 identifies YuLan-Chat [341], AlpacaFarm [361] (cited twice), MMLU [362], and BBH [363]. PDF p. 36 identifies the Alpaca repository [187] and cites [33, 55] for larger models’ knowledge utilization and reasoning, [55, 56, 67, 90] for LLM capabilities across NLP tasks, [66, 364] for unintended model behaviors, [66, 365] for human alignment, [366] for alignment tax, and [66, 366] for helpfulness, honesty, and harmlessness as alignment criteria. PDF p. 37 cites [364] for behavior, intent, incentive, and inner alignment criteria and [116] for substituting correctness for honesty. Full bibliographic entries are absent from the fragment."
+  },
+  "tool_actions": []
+}

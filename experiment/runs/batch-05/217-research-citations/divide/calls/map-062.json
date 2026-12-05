@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d7f57cd34dd676f28f0ca03ed98edd1193a48767dd1396199cfb3213997ff075",
+  "seconds": 6.94,
+  "usage": {
+    "input_tokens": 23768,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 232,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 95: Footnote 56 cites OpenAI (https://openai.com/index/learning-to-reason-with-llms/) for test-time scaling. Footnote 56 is distinct from the bracketed bibliography numbers. PDF p. 96: [429] Self-Consistency; [1070] test-time scaling and RL training, including DeepSeek-R1-Zero; [1080] test-time scaling and performance ceilings; [1067] performance ceilings; [31], [55], [64] scaling and LLM capacity; [740] data contamination; [270], [271] improved model architectures for large-scale pre-training; [303] FlashAttention. PDF p. 97: [283], [943] long-context modeling; [949] limitations in processing information within the context window; [78], [93] pre-training challenges; [46] predictable scaling; [59] proxy model training. The fragment contains no full bibliography entries for the bracketed citations. Topic and method labels are identification clues, and exact titles and authors remain unverified."
+  },
+  "tool_actions": []
+}

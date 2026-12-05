@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3d1569b6ed17a43e803dc96452554d713d5279a70aff1b4bd003766a72c26329",
+  "seconds": 13.25,
+  "usage": {
+    "input_tokens": 24309,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 161,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords supported by PDF pp. 2–4: Retrieval-Augmented Generation (RAG), Retrieval-Augmented Large Language Models (RA-LLMs), Large Language Models (LLMs), Information Retrieval, Prompt Learning, In-Context Learning (ICL), Retriever Learning, RAG Learning, and Pre- and Post-Retrieval Techniques. Page 2 identifies architecture, training paradigms, and applications as survey focuses. Page 3, Figure 2, groups methods by RAG Framework/Pipeline, Retriever Learning, RAG Learning, and Pre-/Post-Retrieval Technique. Page 4 adds retrieval granularity, database construction, sparse retrieval, and dense retrieval as subtopics. The fragment does not show an explicit author-provided keyword list."
+  },
+  "tool_actions": []
+}

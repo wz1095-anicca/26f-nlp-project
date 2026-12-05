@@ -1,0 +1,1597 @@
+{
+  "field": "workExperience",
+  "gold": [
+    {
+      "employer": "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts",
+      "endDate": null,
+      "jobTitle": "Professor Emerita of Art History",
+      "isCurrent": true,
+      "startDate": "2020"
+    },
+    {
+      "employer": "Sapienza University of Rome",
+      "endDate": "2020",
+      "jobTitle": "Full Professor of Art History",
+      "isCurrent": false,
+      "startDate": "1998"
+    },
+    {
+      "employer": "University of Bologna, Department of the Arts",
+      "endDate": "1998",
+      "jobTitle": "Associate Professor",
+      "isCurrent": false,
+      "startDate": "1991"
+    },
+    {
+      "employer": "University of Florence",
+      "endDate": "1991",
+      "jobTitle": "Assistant Professor",
+      "isCurrent": false,
+      "startDate": "1986"
+    },
+    {
+      "employer": "University of Siena",
+      "endDate": "1986",
+      "jobTitle": "Lecturer",
+      "isCurrent": false,
+      "startDate": "1982"
+    },
+    {
+      "employer": "Getty Research Institute, Los Angeles",
+      "endDate": "2016",
+      "jobTitle": "Visiting Professor",
+      "isCurrent": false,
+      "startDate": "2015",
+      "description": "full year"
+    },
+    {
+      "employer": "Princeton University, Department of Art and Archaeology",
+      "endDate": "Spring 2010",
+      "jobTitle": "Visiting Professor",
+      "isCurrent": false,
+      "startDate": "Spring 2010"
+    },
+    {
+      "employer": "Yale University, Department of the History of Art",
+      "endDate": "Fall 2004",
+      "jobTitle": "Visiting Professor",
+      "isCurrent": false,
+      "startDate": "Fall 2004"
+    },
+    {
+      "employer": "The Courtauld Institute of Art, University of London",
+      "endDate": "2000",
+      "jobTitle": "Visiting Professor",
+      "isCurrent": false,
+      "startDate": "1999"
+    },
+    {
+      "employer": "Harvard University, Department of History of Art and Architecture",
+      "endDate": "Spring 1995",
+      "jobTitle": "Visiting Professor",
+      "isCurrent": false,
+      "startDate": "Spring 1995"
+    },
+    {
+      "employer": "Sapienza University of Rome",
+      "endDate": 2020,
+      "isCurrent": false,
+      "startDate": 1998,
+      "description": "Italian Renaissance Art (undergraduate survey, 150–200 students); Baroque Art in Europe (undergraduate, 80–100 students); Caravaggio and Caravaggism (graduate seminar, 15–20 students); Methods and Theories in Art History (graduate, 20–25 students); Dissertation Seminars for PhD students; Museum Studies Practicum (graduate)"
+    },
+    {
+      "employer": "University of Bologna",
+      "endDate": 1998,
+      "isCurrent": false,
+      "startDate": 1991,
+      "description": "History of Italian Painting 1400–1600; Women Artists in Early Modern Europe; Patronage and Collecting Practices"
+    },
+    {
+      "description": "Taught courses in Italian Renaissance and Baroque art, iconography, historiography"
+    },
+    {
+      "employer": "Galleria Borghese / Louvre / Met Museum",
+      "qualificationTitle": "Lead Curator",
+      "endDate": 2022,
+      "isCurrent": false,
+      "startDate": 2020,
+      "description": "Caravaggio and His Legacy – Visited by 850,000+ people"
+    },
+    {
+      "employer": "Metropolitan Museum of Art",
+      "qualificationTitle": "Co-Curator",
+      "endDate": 2018,
+      "isCurrent": false,
+      "startDate": 2018,
+      "description": "The Age of Caravaggio"
+    },
+    {
+      "employer": "Artemisia Gentileschi Retrospective",
+      "qualificationTitle": "Scientific Director",
+      "endDate": 2016,
+      "isCurrent": false,
+      "startDate": 2015,
+      "description": "multiple venues"
+    },
+    {
+      "employer": "Uffizi Gallery",
+      "qualificationTitle": "Curatorial Advisor",
+      "endDate": 2012,
+      "isCurrent": false,
+      "startDate": 2010,
+      "description": "Permanent collection reinstallation"
+    },
+    {
+      "employer": "Various Museums Worldwide",
+      "qualificationTitle": "Guest Curator",
+      "endDate": "NA",
+      "isCurrent": true,
+      "startDate": 1985,
+      "description": "Numerous exhibitions at major museums worldwide"
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.workExperience",
+      "normalized_path": "workExperience",
+      "metric_id": "array_llm",
+      "score": 0.2222222222222222,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "employer": "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts",
+          "endDate": null,
+          "jobTitle": "Professor Emerita of Art History",
+          "isCurrent": true,
+          "startDate": "2020"
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "endDate": "2020",
+          "jobTitle": "Full Professor of Art History",
+          "isCurrent": false,
+          "startDate": "1998"
+        },
+        {
+          "employer": "University of Bologna, Department of the Arts",
+          "endDate": "1998",
+          "jobTitle": "Associate Professor",
+          "isCurrent": false,
+          "startDate": "1991"
+        },
+        {
+          "employer": "University of Florence",
+          "endDate": "1991",
+          "jobTitle": "Assistant Professor",
+          "isCurrent": false,
+          "startDate": "1986"
+        },
+        {
+          "employer": "University of Siena",
+          "endDate": "1986",
+          "jobTitle": "Lecturer",
+          "isCurrent": false,
+          "startDate": "1982"
+        },
+        {
+          "employer": "Getty Research Institute, Los Angeles",
+          "endDate": "2016",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "2015",
+          "description": "full year"
+        },
+        {
+          "employer": "Princeton University, Department of Art and Archaeology",
+          "endDate": "Spring 2010",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Spring 2010"
+        },
+        {
+          "employer": "Yale University, Department of the History of Art",
+          "endDate": "Fall 2004",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Fall 2004"
+        },
+        {
+          "employer": "The Courtauld Institute of Art, University of London",
+          "endDate": "2000",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "1999"
+        },
+        {
+          "employer": "Harvard University, Department of History of Art and Architecture",
+          "endDate": "Spring 1995",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Spring 1995"
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "endDate": 2020,
+          "isCurrent": false,
+          "startDate": 1998,
+          "description": "Italian Renaissance Art (undergraduate survey, 150–200 students); Baroque Art in Europe (undergraduate, 80–100 students); Caravaggio and Caravaggism (graduate seminar, 15–20 students); Methods and Theories in Art History (graduate, 20–25 students); Dissertation Seminars for PhD students; Museum Studies Practicum (graduate)"
+        },
+        {
+          "employer": "University of Bologna",
+          "endDate": 1998,
+          "isCurrent": false,
+          "startDate": 1991,
+          "description": "History of Italian Painting 1400–1600; Women Artists in Early Modern Europe; Patronage and Collecting Practices"
+        },
+        {
+          "description": "Taught courses in Italian Renaissance and Baroque art, iconography, historiography"
+        },
+        {
+          "employer": "Galleria Borghese / Louvre / Met Museum",
+          "qualificationTitle": "Lead Curator",
+          "endDate": 2022,
+          "isCurrent": false,
+          "startDate": 2020,
+          "description": "Caravaggio and His Legacy – Visited by 850,000+ people"
+        },
+        {
+          "employer": "Metropolitan Museum of Art",
+          "qualificationTitle": "Co-Curator",
+          "endDate": 2018,
+          "isCurrent": false,
+          "startDate": 2018,
+          "description": "The Age of Caravaggio"
+        },
+        {
+          "employer": "Artemisia Gentileschi Retrospective",
+          "qualificationTitle": "Scientific Director",
+          "endDate": 2016,
+          "isCurrent": false,
+          "startDate": 2015,
+          "description": "multiple venues"
+        },
+        {
+          "employer": "Uffizi Gallery",
+          "qualificationTitle": "Curatorial Advisor",
+          "endDate": 2012,
+          "isCurrent": false,
+          "startDate": 2010,
+          "description": "Permanent collection reinstallation"
+        },
+        {
+          "employer": "Various Museums Worldwide",
+          "qualificationTitle": "Guest Curator",
+          "endDate": "NA",
+          "isCurrent": true,
+          "startDate": 1985,
+          "description": "Numerous exhibitions at major museums worldwide"
+        }
+      ],
+      "extracted_value": [
+        {
+          "employer": "Sapienza University of Rome",
+          "jobTitle": "Professor Emerita of Art History",
+          "startDate": 2020,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Academic Appointments",
+          "description": "Department of History, Anthropology, Religions, Art and Performing Arts, Italy."
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "jobTitle": "Full Professor of Art History",
+          "startDate": 1998,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Taught Italian Renaissance Art (undergraduate survey, 150–200 students), Baroque Art in Europe (undergraduate, 80–100 students), Caravaggio and Caravaggism (graduate seminar, 15–20 students), Methods and Theories in Art History (graduate, 20–25 students), dissertation seminars for PhD students, and a graduate Museum Studies Practicum."
+        },
+        {
+          "employer": "University of Bologna",
+          "jobTitle": "Associate Professor",
+          "startDate": 1991,
+          "endDate": 1998,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Department of the Arts, Italy. Taught History of Italian Painting 1400–1600, Women Artists in Early Modern Europe, and Patronage and Collecting Practices."
+        },
+        {
+          "employer": "University of Florence",
+          "jobTitle": "Assistant Professor",
+          "startDate": 1986,
+          "endDate": 1991,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Italy."
+        },
+        {
+          "employer": "University of Siena",
+          "jobTitle": "Lecturer",
+          "startDate": 1982,
+          "endDate": 1986,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Italy."
+        },
+        {
+          "employer": "Getty Research Institute",
+          "jobTitle": "Visiting Professor",
+          "startDate": 2015,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Full-year appointment in Los Angeles. Also listed as Getty Research Institute Residential Scholar for the same period."
+        },
+        {
+          "employer": "Princeton University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Spring 2010",
+          "endDate": "Spring 2010",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of Art and Archaeology."
+        },
+        {
+          "employer": "Yale University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Fall 2004",
+          "endDate": "Fall 2004",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of the History of Art."
+        },
+        {
+          "employer": "The Courtauld Institute of Art, University of London",
+          "jobTitle": "Visiting Professor",
+          "startDate": 1999,
+          "endDate": 2000,
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": ""
+        },
+        {
+          "employer": "Harvard University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Spring 1995",
+          "endDate": "Spring 1995",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of History of Art and Architecture."
+        },
+        {
+          "employer": "Institute for Advanced Study",
+          "jobTitle": "Member",
+          "startDate": 2019,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Grants & Fellowships",
+          "description": "Fellowship in Princeton."
+        },
+        {
+          "employer": "Villa I Tatti, Harvard University Center for Italian Renaissance Studies",
+          "jobTitle": "Fellow",
+          "startDate": 2005,
+          "endDate": 2006,
+          "isCurrent": false,
+          "category": "Grants & Fellowships",
+          "description": ""
+        },
+        {
+          "employer": "Galleria Borghese/Louvre/Met Museum",
+          "jobTitle": "Lead Curator",
+          "startDate": 2020,
+          "endDate": 2022,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Led Caravaggio and His Legacy, an exhibition visited by more than 850,000 people."
+        },
+        {
+          "employer": "Metropolitan Museum of Art",
+          "jobTitle": "Co-Curator",
+          "startDate": 2018,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Co-curated The Age of Caravaggio."
+        },
+        {
+          "jobTitle": "Scientific Director",
+          "startDate": 2015,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Artemisia Gentileschi Retrospective, held at multiple venues."
+        },
+        {
+          "employer": "Uffizi Gallery",
+          "jobTitle": "Curatorial Advisor",
+          "startDate": 2010,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Advised on the permanent collection reinstallation."
+        },
+        {
+          "jobTitle": "Guest Curator",
+          "startDate": 1985,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Curatorial Work",
+          "description": "Guest curated numerous exhibitions at major museums worldwide."
+        },
+        {
+          "employer": "Arte Lombarda",
+          "jobTitle": "Editor-in-Chief",
+          "startDate": 2010,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Art Bulletin",
+          "jobTitle": "Editorial Board Member",
+          "startDate": 2005,
+          "endDate": 2015,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Renaissance Studies",
+          "jobTitle": "Editorial Board Member",
+          "startDate": 2000,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Journal of the History of Collections",
+          "jobTitle": "Editorial Board Member",
+          "startDate": 1998,
+          "endDate": 2010,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Burlington Magazine",
+          "jobTitle": "Advisory Editor",
+          "startDate": 2012,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Artibus et Historiae",
+          "jobTitle": "Editorial Advisory Board Member",
+          "startDate": 1995,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "International Association of Art Historians (CIHA)",
+          "jobTitle": "President",
+          "startDate": 2012,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Comité International d'Histoire de l'Art",
+          "jobTitle": "Vice President",
+          "startDate": 2008,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "College Art Association",
+          "jobTitle": "Board Member",
+          "startDate": 2004,
+          "endDate": 2010,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Renaissance Society of America",
+          "jobTitle": "President",
+          "startDate": 2002,
+          "endDate": 2004,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Prix Balzan Selection Committee for Art History",
+          "jobTitle": "Chair",
+          "startDate": 2018,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "Getty Foundation Council",
+          "jobTitle": "Member",
+          "startDate": 2014,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "Kress Foundation Board of Trustees",
+          "jobTitle": "Member",
+          "startDate": 2010,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "BBC",
+          "jobTitle": "Consultant and On-Screen Expert",
+          "startDate": 2023,
+          "endDate": 2023,
+          "isCurrent": false,
+          "category": "Media Appearances & Public Engagement",
+          "description": "Worked on the documentary series The Art of Italy."
+        },
+        {
+          "employer": "RAI",
+          "jobTitle": "Regular Contributor",
+          "startDate": 2000,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Media Appearances & Public Engagement",
+          "description": "Regular contributor to Italian cultural programs."
+        }
+      ],
+      "reasoning": "Four one-to-one matches satisfy every gold field. No field-level metrics are assigned, so I compared standalone years by integer value, compared other text within the same named field, and checked boo...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 14,
+        "spurious_pred": 28,
+        "precision": 0.125,
+        "recall": 0.2222222222222222,
+        "f1": 0.16,
+        "matched_items": [
+          "Sapienza University of Rome — Full Professor of Art History",
+          "University of Florence — Assistant Professor",
+          "University of Siena — Lecturer",
+          "The Courtauld Institute of Art, University of London — Visiting Professor"
+        ],
+        "missed_gold_items": [
+          "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts — Professor Emerita of Art History",
+          "University of Bologna, Department of the Arts — Associate Professor",
+          "Getty Research Institute, Los Angeles — Visiting Professor",
+          "Princeton University, Department of Art and Archaeology — Visiting Professor",
+          "Yale University, Department of the History of Art — Visiting Professor",
+          "Harvard University, Department of History of Art and Architecture — Visiting Professor",
+          "Sapienza University of Rome — separate teaching record, 1998–2020",
+          "University of Bologna — separate teaching record, 1991–1998",
+          "Taught courses in Italian Renaissance and Baroque art, iconography, historiography",
+          "Galleria Borghese / Louvre / Met Museum — Lead Curator",
+          "Metropolitan Museum of Art — Co-Curator",
+          "Artemisia Gentileschi Retrospective — Scientific Director",
+          "Uffizi Gallery — Curatorial Advisor",
+          "Various Museums Worldwide — Guest Curator"
+        ],
+        "spurious_pred_items": [
+          "Sapienza University of Rome — Professor Emerita of Art History",
+          "University of Bologna — Associate Professor",
+          "Getty Research Institute — Visiting Professor",
+          "Princeton University — Visiting Professor",
+          "Yale University — Visiting Professor",
+          "Harvard University — Visiting Professor",
+          "Institute for Advanced Study — Member",
+          "Villa I Tatti, Harvard University Center for Italian Renaissance Studies — Fellow",
+          "Galleria Borghese/Louvre/Met Museum — Lead Curator",
+          "Metropolitan Museum of Art — Co-Curator",
+          "Scientific Director — Artemisia Gentileschi Retrospective mentioned in description",
+          "Uffizi Gallery — Curatorial Advisor",
+          "Guest Curator — no employer supplied",
+          "Arte Lombarda — Editor-in-Chief",
+          "Art Bulletin — Editorial Board Member",
+          "Renaissance Studies — Editorial Board Member",
+          "Journal of the History of Collections — Editorial Board Member",
+          "Burlington Magazine — Advisory Editor",
+          "Artibus et Historiae — Editorial Advisory Board Member",
+          "International Association of Art Historians (CIHA) — President",
+          "Comité International d'Histoire de l'Art — Vice President",
+          "College Art Association — Board Member",
+          "Renaissance Society of America — President",
+          "Prix Balzan Selection Committee for Art History — Chair",
+          "Getty Foundation Council — Member",
+          "Kress Foundation Board of Trustees — Member",
+          "BBC — Consultant and On-Screen Expert",
+          "RAI — Regular Contributor"
+        ]
+      }
+    },
+    "rag": {
+      "path": "$.properties.workExperience",
+      "normalized_path": "workExperience",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "employer": "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts",
+          "endDate": null,
+          "jobTitle": "Professor Emerita of Art History",
+          "isCurrent": true,
+          "startDate": "2020"
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "endDate": "2020",
+          "jobTitle": "Full Professor of Art History",
+          "isCurrent": false,
+          "startDate": "1998"
+        },
+        {
+          "employer": "University of Bologna, Department of the Arts",
+          "endDate": "1998",
+          "jobTitle": "Associate Professor",
+          "isCurrent": false,
+          "startDate": "1991"
+        },
+        {
+          "employer": "University of Florence",
+          "endDate": "1991",
+          "jobTitle": "Assistant Professor",
+          "isCurrent": false,
+          "startDate": "1986"
+        },
+        {
+          "employer": "University of Siena",
+          "endDate": "1986",
+          "jobTitle": "Lecturer",
+          "isCurrent": false,
+          "startDate": "1982"
+        },
+        {
+          "employer": "Getty Research Institute, Los Angeles",
+          "endDate": "2016",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "2015",
+          "description": "full year"
+        },
+        {
+          "employer": "Princeton University, Department of Art and Archaeology",
+          "endDate": "Spring 2010",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Spring 2010"
+        },
+        {
+          "employer": "Yale University, Department of the History of Art",
+          "endDate": "Fall 2004",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Fall 2004"
+        },
+        {
+          "employer": "The Courtauld Institute of Art, University of London",
+          "endDate": "2000",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "1999"
+        },
+        {
+          "employer": "Harvard University, Department of History of Art and Architecture",
+          "endDate": "Spring 1995",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Spring 1995"
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "endDate": 2020,
+          "isCurrent": false,
+          "startDate": 1998,
+          "description": "Italian Renaissance Art (undergraduate survey, 150–200 students); Baroque Art in Europe (undergraduate, 80–100 students); Caravaggio and Caravaggism (graduate seminar, 15–20 students); Methods and Theories in Art History (graduate, 20–25 students); Dissertation Seminars for PhD students; Museum Studies Practicum (graduate)"
+        },
+        {
+          "employer": "University of Bologna",
+          "endDate": 1998,
+          "isCurrent": false,
+          "startDate": 1991,
+          "description": "History of Italian Painting 1400–1600; Women Artists in Early Modern Europe; Patronage and Collecting Practices"
+        },
+        {
+          "description": "Taught courses in Italian Renaissance and Baroque art, iconography, historiography"
+        },
+        {
+          "employer": "Galleria Borghese / Louvre / Met Museum",
+          "qualificationTitle": "Lead Curator",
+          "endDate": 2022,
+          "isCurrent": false,
+          "startDate": 2020,
+          "description": "Caravaggio and His Legacy – Visited by 850,000+ people"
+        },
+        {
+          "employer": "Metropolitan Museum of Art",
+          "qualificationTitle": "Co-Curator",
+          "endDate": 2018,
+          "isCurrent": false,
+          "startDate": 2018,
+          "description": "The Age of Caravaggio"
+        },
+        {
+          "employer": "Artemisia Gentileschi Retrospective",
+          "qualificationTitle": "Scientific Director",
+          "endDate": 2016,
+          "isCurrent": false,
+          "startDate": 2015,
+          "description": "multiple venues"
+        },
+        {
+          "employer": "Uffizi Gallery",
+          "qualificationTitle": "Curatorial Advisor",
+          "endDate": 2012,
+          "isCurrent": false,
+          "startDate": 2010,
+          "description": "Permanent collection reinstallation"
+        },
+        {
+          "employer": "Various Museums Worldwide",
+          "qualificationTitle": "Guest Curator",
+          "endDate": "NA",
+          "isCurrent": true,
+          "startDate": 1985,
+          "description": "Numerous exhibitions at major museums worldwide"
+        }
+      ],
+      "extracted_value": [
+        {
+          "employer": "Sapienza University of Rome",
+          "jobTitle": "Professor Emerita of Art History",
+          "startDate": 2020,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Academic Appointments",
+          "description": "Department of History, Anthropology, Religions, Art and Performing Arts, Italy."
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "jobTitle": "Full Professor of Art History",
+          "startDate": 1998,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Taught Italian Renaissance Art (undergraduate survey, 150–200 students), Baroque Art in Europe (undergraduate, 80–100 students), Caravaggio and Caravaggism (graduate seminar, 15–20 students), Methods and Theories in Art History (graduate, 20–25 students), dissertation seminars for PhD students, and a graduate Museum Studies Practicum."
+        },
+        {
+          "employer": "University of Bologna",
+          "jobTitle": "Associate Professor",
+          "startDate": 1991,
+          "endDate": 1998,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Department of the Arts, Italy. Taught History of Italian Painting 1400–1600, Women Artists in Early Modern Europe, and Patronage and Collecting Practices."
+        },
+        {
+          "employer": "University of Florence",
+          "jobTitle": "Assistant Professor",
+          "startDate": 1986,
+          "endDate": 1991,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Italy."
+        },
+        {
+          "employer": "University of Siena",
+          "jobTitle": "Lecturer",
+          "startDate": 1982,
+          "endDate": 1986,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Italy."
+        },
+        {
+          "employer": "Getty Research Institute",
+          "jobTitle": "Visiting Professor / Residential Scholar",
+          "startDate": 2015,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Full-year appointment in Los Angeles. The document also lists the title Residential Scholar for this period."
+        },
+        {
+          "employer": "Princeton University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Spring 2010",
+          "endDate": "Spring 2010",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of Art and Archaeology."
+        },
+        {
+          "employer": "Yale University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Fall 2004",
+          "endDate": "Fall 2004",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of the History of Art."
+        },
+        {
+          "employer": "The Courtauld Institute of Art, University of London",
+          "jobTitle": "Visiting Professor",
+          "startDate": 1999,
+          "endDate": 2000,
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": ""
+        },
+        {
+          "employer": "Harvard University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Spring 1995",
+          "endDate": "Spring 1995",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of History of Art and Architecture."
+        },
+        {
+          "employer": "Institute for Advanced Study",
+          "jobTitle": "Member",
+          "startDate": 2019,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": null,
+          "description": ""
+        },
+        {
+          "employer": "Villa I Tatti",
+          "jobTitle": "Fellow",
+          "startDate": 2005,
+          "endDate": 2006,
+          "isCurrent": false,
+          "category": null,
+          "description": ""
+        },
+        {
+          "employer": "Galleria Borghese / Louvre / Met Museum",
+          "jobTitle": "Lead Curator",
+          "startDate": 2020,
+          "endDate": 2022,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Curated Caravaggio and His Legacy, which drew more than 850,000 visitors."
+        },
+        {
+          "employer": "Metropolitan Museum of Art",
+          "jobTitle": "Co-Curator",
+          "startDate": 2018,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Co-curated The Age of Caravaggio."
+        },
+        {
+          "employer": "Multiple venues",
+          "jobTitle": "Scientific Director",
+          "startDate": 2015,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Artemisia Gentileschi Retrospective."
+        },
+        {
+          "employer": "Uffizi Gallery",
+          "jobTitle": "Curatorial Advisor",
+          "startDate": 2010,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Advised on the permanent collection reinstallation."
+        },
+        {
+          "employer": "Major museums worldwide",
+          "jobTitle": "Guest Curator",
+          "startDate": 1985,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Curatorial Work",
+          "description": "Guest-curated numerous exhibitions."
+        },
+        {
+          "employer": "Arte Lombarda",
+          "jobTitle": "Editor-in-Chief",
+          "startDate": 2010,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Art Bulletin",
+          "jobTitle": "Editorial Board Member",
+          "startDate": 2005,
+          "endDate": 2015,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Renaissance Studies",
+          "jobTitle": "Editorial Board Member",
+          "startDate": 2000,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Journal of the History of Collections",
+          "jobTitle": "Editorial Board Member",
+          "startDate": 1998,
+          "endDate": 2010,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Burlington Magazine",
+          "jobTitle": "Advisory Editor",
+          "startDate": 2012,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Artibus et Historiae",
+          "jobTitle": "Editorial Advisory Board Member",
+          "startDate": 1995,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "International Association of Art Historians (CIHA)",
+          "jobTitle": "President",
+          "startDate": 2012,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Comité International d'Histoire de l'Art",
+          "jobTitle": "Vice President",
+          "startDate": 2008,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "College Art Association",
+          "jobTitle": "Board Member",
+          "startDate": 2004,
+          "endDate": 2010,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Renaissance Society of America",
+          "jobTitle": "President",
+          "startDate": 2002,
+          "endDate": 2004,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Prix Balzan Selection Committee for Art History",
+          "jobTitle": "Chair",
+          "startDate": 2018,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "Getty Foundation",
+          "jobTitle": "Council Member",
+          "startDate": 2014,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "Kress Foundation",
+          "jobTitle": "Member, Board of Trustees",
+          "startDate": 2010,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "BBC",
+          "jobTitle": "Consultant and On-Screen Expert",
+          "startDate": 2023,
+          "endDate": 2023,
+          "isCurrent": false,
+          "category": "Media Appearances & Public Engagement",
+          "description": "Documentary series The Art of Italy."
+        },
+        {
+          "employer": "RAI",
+          "jobTitle": "Regular Contributor",
+          "startDate": 2000,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Media Appearances & Public Engagement",
+          "description": "Contributes to Italian cultural programs."
+        }
+      ],
+      "reasoning": "I compared records one-to-one without regard to order. The metric definitions do not assign a metric to any field, so I used strict JSON equality for field names, types, and values, including field pr...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 18,
+        "spurious_pred": 32,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts — Professor Emerita of Art History",
+          "Sapienza University of Rome — Full Professor of Art History",
+          "University of Bologna, Department of the Arts — Associate Professor",
+          "University of Florence — Assistant Professor",
+          "University of Siena — Lecturer",
+          "Getty Research Institute, Los Angeles — Visiting Professor",
+          "Princeton University, Department of Art and Archaeology — Visiting Professor",
+          "Yale University, Department of the History of Art — Visiting Professor",
+          "The Courtauld Institute of Art, University of London — Visiting Professor",
+          "Harvard University, Department of History of Art and Architecture — Visiting Professor",
+          "Sapienza University of Rome — Teaching experience, 1998–2020",
+          "University of Bologna — Teaching experience, 1991–1998",
+          "Taught courses in Italian Renaissance and Baroque art, iconography, historiography",
+          "Galleria Borghese / Louvre / Met Museum — Lead Curator",
+          "Metropolitan Museum of Art — Co-Curator",
+          "Artemisia Gentileschi Retrospective — Scientific Director",
+          "Uffizi Gallery — Curatorial Advisor",
+          "Various Museums Worldwide — Guest Curator"
+        ],
+        "spurious_pred_items": [
+          "Sapienza University of Rome — Professor Emerita of Art History",
+          "Sapienza University of Rome — Full Professor of Art History",
+          "University of Bologna — Associate Professor",
+          "University of Florence — Assistant Professor",
+          "University of Siena — Lecturer",
+          "Getty Research Institute — Visiting Professor / Residential Scholar",
+          "Princeton University — Visiting Professor",
+          "Yale University — Visiting Professor",
+          "The Courtauld Institute of Art, University of London — Visiting Professor",
+          "Harvard University — Visiting Professor",
+          "Institute for Advanced Study — Member",
+          "Villa I Tatti — Fellow",
+          "Galleria Borghese / Louvre / Met Museum — Lead Curator",
+          "Metropolitan Museum of Art — Co-Curator",
+          "Multiple venues — Scientific Director",
+          "Uffizi Gallery — Curatorial Advisor",
+          "Major museums worldwide — Guest Curator",
+          "Arte Lombarda — Editor-in-Chief",
+          "Art Bulletin — Editorial Board Member",
+          "Renaissance Studies — Editorial Board Member",
+          "Journal of the History of Collections — Editorial Board Member",
+          "Burlington Magazine — Advisory Editor",
+          "Artibus et Historiae — Editorial Advisory Board Member",
+          "International Association of Art Historians (CIHA) — President",
+          "Comité International d'Histoire de l'Art — Vice President",
+          "College Art Association — Board Member",
+          "Renaissance Society of America — President",
+          "Prix Balzan Selection Committee for Art History — Chair",
+          "Getty Foundation — Council Member",
+          "Kress Foundation — Member, Board of Trustees",
+          "BBC — Consultant and On-Screen Expert",
+          "RAI — Regular Contributor"
+        ]
+      }
+    },
+    "divide": {
+      "path": "$.properties.workExperience",
+      "normalized_path": "workExperience",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "employer": "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts",
+          "endDate": null,
+          "jobTitle": "Professor Emerita of Art History",
+          "isCurrent": true,
+          "startDate": "2020"
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "endDate": "2020",
+          "jobTitle": "Full Professor of Art History",
+          "isCurrent": false,
+          "startDate": "1998"
+        },
+        {
+          "employer": "University of Bologna, Department of the Arts",
+          "endDate": "1998",
+          "jobTitle": "Associate Professor",
+          "isCurrent": false,
+          "startDate": "1991"
+        },
+        {
+          "employer": "University of Florence",
+          "endDate": "1991",
+          "jobTitle": "Assistant Professor",
+          "isCurrent": false,
+          "startDate": "1986"
+        },
+        {
+          "employer": "University of Siena",
+          "endDate": "1986",
+          "jobTitle": "Lecturer",
+          "isCurrent": false,
+          "startDate": "1982"
+        },
+        {
+          "employer": "Getty Research Institute, Los Angeles",
+          "endDate": "2016",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "2015",
+          "description": "full year"
+        },
+        {
+          "employer": "Princeton University, Department of Art and Archaeology",
+          "endDate": "Spring 2010",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Spring 2010"
+        },
+        {
+          "employer": "Yale University, Department of the History of Art",
+          "endDate": "Fall 2004",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Fall 2004"
+        },
+        {
+          "employer": "The Courtauld Institute of Art, University of London",
+          "endDate": "2000",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "1999"
+        },
+        {
+          "employer": "Harvard University, Department of History of Art and Architecture",
+          "endDate": "Spring 1995",
+          "jobTitle": "Visiting Professor",
+          "isCurrent": false,
+          "startDate": "Spring 1995"
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "endDate": 2020,
+          "isCurrent": false,
+          "startDate": 1998,
+          "description": "Italian Renaissance Art (undergraduate survey, 150–200 students); Baroque Art in Europe (undergraduate, 80–100 students); Caravaggio and Caravaggism (graduate seminar, 15–20 students); Methods and Theories in Art History (graduate, 20–25 students); Dissertation Seminars for PhD students; Museum Studies Practicum (graduate)"
+        },
+        {
+          "employer": "University of Bologna",
+          "endDate": 1998,
+          "isCurrent": false,
+          "startDate": 1991,
+          "description": "History of Italian Painting 1400–1600; Women Artists in Early Modern Europe; Patronage and Collecting Practices"
+        },
+        {
+          "description": "Taught courses in Italian Renaissance and Baroque art, iconography, historiography"
+        },
+        {
+          "employer": "Galleria Borghese / Louvre / Met Museum",
+          "qualificationTitle": "Lead Curator",
+          "endDate": 2022,
+          "isCurrent": false,
+          "startDate": 2020,
+          "description": "Caravaggio and His Legacy – Visited by 850,000+ people"
+        },
+        {
+          "employer": "Metropolitan Museum of Art",
+          "qualificationTitle": "Co-Curator",
+          "endDate": 2018,
+          "isCurrent": false,
+          "startDate": 2018,
+          "description": "The Age of Caravaggio"
+        },
+        {
+          "employer": "Artemisia Gentileschi Retrospective",
+          "qualificationTitle": "Scientific Director",
+          "endDate": 2016,
+          "isCurrent": false,
+          "startDate": 2015,
+          "description": "multiple venues"
+        },
+        {
+          "employer": "Uffizi Gallery",
+          "qualificationTitle": "Curatorial Advisor",
+          "endDate": 2012,
+          "isCurrent": false,
+          "startDate": 2010,
+          "description": "Permanent collection reinstallation"
+        },
+        {
+          "employer": "Various Museums Worldwide",
+          "qualificationTitle": "Guest Curator",
+          "endDate": "NA",
+          "isCurrent": true,
+          "startDate": 1985,
+          "description": "Numerous exhibitions at major museums worldwide"
+        }
+      ],
+      "extracted_value": [
+        {
+          "employer": "Sapienza University of Rome",
+          "jobTitle": "Professor Emerita of Art History",
+          "startDate": 2020,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Academic Appointments",
+          "description": "Department of History, Anthropology, Religions, Art and Performing Arts, Italy."
+        },
+        {
+          "employer": "Sapienza University of Rome",
+          "jobTitle": "Full Professor of Art History",
+          "startDate": 1998,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Taught Italian Renaissance Art (undergraduate survey, 150–200 students), Baroque Art in Europe (undergraduate, 80–100 students), Caravaggio and Caravaggism (graduate seminar, 15–20 students), Methods and Theories in Art History (graduate, 20–25 students), Dissertation Seminars for PhD students, and Museum Studies Practicum (graduate)."
+        },
+        {
+          "employer": "University of Bologna",
+          "jobTitle": "Associate Professor",
+          "startDate": 1991,
+          "endDate": 1998,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Department of the Arts, Italy. Taught History of Italian Painting 1400–1600, Women Artists in Early Modern Europe, and Patronage and Collecting Practices."
+        },
+        {
+          "employer": "University of Florence",
+          "jobTitle": "Assistant Professor",
+          "startDate": 1986,
+          "endDate": 1991,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Italy."
+        },
+        {
+          "employer": "University of Siena",
+          "jobTitle": "Lecturer",
+          "startDate": 1982,
+          "endDate": 1986,
+          "isCurrent": false,
+          "category": "Academic Appointments",
+          "description": "Italy."
+        },
+        {
+          "employer": "Getty Research Institute",
+          "jobTitle": "Visiting Professor",
+          "startDate": 2015,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Full-year appointment in Los Angeles. The Grants & Fellowships section also lists a Residential Scholar role at the institute for 2015–2016."
+        },
+        {
+          "employer": "Princeton University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Spring 2010",
+          "endDate": "Spring 2010",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of Art and Archaeology."
+        },
+        {
+          "employer": "Yale University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Fall 2004",
+          "endDate": "Fall 2004",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of the History of Art."
+        },
+        {
+          "employer": "The Courtauld Institute of Art, University of London",
+          "jobTitle": "Visiting Professor",
+          "startDate": 1999,
+          "endDate": 2000,
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": ""
+        },
+        {
+          "employer": "Harvard University",
+          "jobTitle": "Visiting Professor",
+          "startDate": "Spring 1995",
+          "endDate": "Spring 1995",
+          "isCurrent": false,
+          "category": "Visiting Professorships",
+          "description": "Department of History of Art and Architecture."
+        },
+        {
+          "employer": "Institute for Advanced Study",
+          "jobTitle": "Member",
+          "startDate": 2019,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Grants & Fellowships",
+          "description": "Fellowship in Princeton."
+        },
+        {
+          "employer": "Galleria Borghese / Louvre / Metropolitan Museum of Art",
+          "jobTitle": "Lead Curator",
+          "startDate": 2020,
+          "endDate": 2022,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Led the exhibition Caravaggio and His Legacy, which drew more than 850,000 visitors. Edited the 2021 Galleria Borghese/Louvre exhibition catalogue."
+        },
+        {
+          "employer": "Metropolitan Museum of Art",
+          "jobTitle": "Co-Curator",
+          "startDate": 2018,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Co-curated The Age of Caravaggio and co-authored the exhibition catalogue."
+        },
+        {
+          "employer": "",
+          "jobTitle": "Scientific Director",
+          "startDate": 2015,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Artemisia Gentileschi Retrospective, presented at multiple venues."
+        },
+        {
+          "employer": "Uffizi Gallery",
+          "jobTitle": "Curatorial Advisor",
+          "startDate": 2010,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Curatorial Work",
+          "description": "Advised on the permanent collection reinstallation."
+        },
+        {
+          "employer": "",
+          "jobTitle": "Guest Curator",
+          "startDate": 1985,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Curatorial Work",
+          "description": "Guest-curated numerous exhibitions at major museums worldwide."
+        },
+        {
+          "employer": "Arte Lombarda",
+          "jobTitle": "Editor-in-Chief",
+          "startDate": 2010,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Art Bulletin",
+          "jobTitle": "Editorial Board",
+          "startDate": 2005,
+          "endDate": 2015,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Renaissance Studies",
+          "jobTitle": "Editorial Board",
+          "startDate": 2000,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Journal of the History of Collections",
+          "jobTitle": "Editorial Board",
+          "startDate": 1998,
+          "endDate": 2010,
+          "isCurrent": false,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Burlington Magazine",
+          "jobTitle": "Advisory Editor",
+          "startDate": 2012,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "Artibus et Historiae",
+          "jobTitle": "Editorial Advisory Board",
+          "startDate": 1995,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Editorial Boards",
+          "description": ""
+        },
+        {
+          "employer": "International Association of Art Historians (CIHA)",
+          "jobTitle": "President",
+          "startDate": 2012,
+          "endDate": 2016,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Comité International d’Histoire de l’Art",
+          "jobTitle": "Vice President",
+          "startDate": 2008,
+          "endDate": 2012,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "College Art Association",
+          "jobTitle": "Board Member",
+          "startDate": 2004,
+          "endDate": 2010,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Renaissance Society of America",
+          "jobTitle": "President",
+          "startDate": 2002,
+          "endDate": 2004,
+          "isCurrent": false,
+          "category": "Professional Leadership",
+          "description": ""
+        },
+        {
+          "employer": "Prix Balzan Selection Committee for Art History",
+          "jobTitle": "Chair",
+          "startDate": 2018,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "Getty Foundation Council",
+          "jobTitle": "Member",
+          "startDate": 2014,
+          "endDate": 2020,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "Kress Foundation Board of Trustees",
+          "jobTitle": "Member",
+          "startDate": 2010,
+          "endDate": 2018,
+          "isCurrent": false,
+          "category": "Committee Service",
+          "description": ""
+        },
+        {
+          "employer": "BBC",
+          "jobTitle": "Consultant and on-screen expert",
+          "startDate": 2023,
+          "endDate": 2023,
+          "isCurrent": false,
+          "category": "Media Appearances & Public Engagement",
+          "description": "BBC documentary series The Art of Italy."
+        },
+        {
+          "employer": "RAI",
+          "jobTitle": "Regular contributor",
+          "startDate": 2000,
+          "endDate": null,
+          "isCurrent": true,
+          "category": "Media Appearances & Public Engagement",
+          "description": "Contributes to Italian cultural programs."
+        }
+      ],
+      "reasoning": "Under a conservative field-by-field comparison, all 18 gold items are unmatched and all 31 predictions are spurious. The schema assigns no per-field metrics, so the listed coercion and semantic matchi...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 18,
+        "spurious_pred": 31,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Sapienza University of Rome, Department of History, Anthropology, Religions, Art and Performing Arts — Professor Emerita of Art History",
+          "Sapienza University of Rome — Full Professor of Art History",
+          "University of Bologna, Department of the Arts — Associate Professor",
+          "University of Florence — Assistant Professor",
+          "University of Siena — Lecturer",
+          "Getty Research Institute, Los Angeles — Visiting Professor",
+          "Princeton University, Department of Art and Archaeology — Visiting Professor",
+          "Yale University, Department of the History of Art — Visiting Professor",
+          "The Courtauld Institute of Art, University of London — Visiting Professor",
+          "Harvard University, Department of History of Art and Architecture — Visiting Professor",
+          "Sapienza University of Rome — Teaching record, 1998–2020",
+          "University of Bologna — Teaching record, 1991–1998",
+          "Taught courses in Italian Renaissance and Baroque art, iconography, historiography",
+          "Galleria Borghese / Louvre / Met Museum — Lead Curator",
+          "Metropolitan Museum of Art — Co-Curator",
+          "Artemisia Gentileschi Retrospective — Scientific Director",
+          "Uffizi Gallery — Curatorial Advisor",
+          "Various Museums Worldwide — Guest Curator"
+        ],
+        "spurious_pred_items": [
+          "Sapienza University of Rome — Professor Emerita of Art History",
+          "Sapienza University of Rome — Full Professor of Art History",
+          "University of Bologna — Associate Professor",
+          "University of Florence — Assistant Professor",
+          "University of Siena — Lecturer",
+          "Getty Research Institute — Visiting Professor",
+          "Princeton University — Visiting Professor",
+          "Yale University — Visiting Professor",
+          "The Courtauld Institute of Art, University of London — Visiting Professor",
+          "Harvard University — Visiting Professor",
+          "Institute for Advanced Study — Member",
+          "Galleria Borghese / Louvre / Metropolitan Museum of Art — Lead Curator",
+          "Metropolitan Museum of Art — Co-Curator",
+          "Scientific Director — empty employer",
+          "Uffizi Gallery — Curatorial Advisor",
+          "Guest Curator — empty employer",
+          "Arte Lombarda — Editor-in-Chief",
+          "Art Bulletin — Editorial Board",
+          "Renaissance Studies — Editorial Board",
+          "Journal of the History of Collections — Editorial Board",
+          "Burlington Magazine — Advisory Editor",
+          "Artibus et Historiae — Editorial Advisory Board",
+          "International Association of Art Historians (CIHA) — President",
+          "Comité International d’Histoire de l’Art — Vice President",
+          "College Art Association — Board Member",
+          "Renaissance Society of America — President",
+          "Prix Balzan Selection Committee for Art History — Chair",
+          "Getty Foundation Council — Member",
+          "Kress Foundation Board of Trustees — Member",
+          "BBC — Consultant and on-screen expert",
+          "RAI — Regular contributor"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3ad4cd8a9df2efca1a00c18fb17f7ab8f1cb83edf54d79c00f5e1a39100d3640",
+  "seconds": 11.5,
+  "usage": {
+    "input_tokens": 24050,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 15 (agreement page 8) defines each Lender’s “Commitment” as the Tranche A Commitments or the Tranche B Commitments, individually or collectively as context requires. The fragment gives neither tranche amount nor the aggregate commitment, so the total cannot be determined. The $500,000,000 on PDF page 13 is a minimum portfolio asset threshold for eligible money market funds."
+  },
+  "tool_actions": []
+}

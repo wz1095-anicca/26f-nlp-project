@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1a9fd07a05d356a57c6de8ed45bf504f7a56a491249ce0897a9d9e3e3c84081e",
+  "seconds": 12.14,
+  "usage": {
+    "input_tokens": 22085,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment cannot be determined from PDF pages 92–95. Page 93, Section 10, refers to individual lenders’ post-assignment commitments and loans in Attachment 1. The $0 figure applies only if the assignor’s commitments and loans are fully reduced. Page 95 shows blank fields for assigned and post-assignment commitments and loans."
+  },
+  "tool_actions": []
+}

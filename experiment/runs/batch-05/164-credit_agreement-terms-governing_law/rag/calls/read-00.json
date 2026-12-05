@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e640d6c2c2de43f864f0feb401fadd12a98a1af8a0bc75bda510649f205eebf6",
+  "seconds": 10.87,
+  "usage": {
+    "input_tokens": 21930,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 33,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "governing law governed by and construed in accordance with the laws",
+    "notes": "No page evidence yet."
+  },
+  "tool_actions": []
+}

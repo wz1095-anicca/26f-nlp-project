@@ -1,0 +1,46 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f04b1a2ba5bc4b55afa92e1171669523b519a6758892ee550794d678be305204",
+  "seconds": 12.62,
+  "usage": {
+    "input_tokens": 24271,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 524,
+    "reasoning_output_tokens": 65
+  },
+  "values": {
+    "reasoning": "Six predictions match all four fields after treating terminal title periods and author-list separators as formatting differences. No field-specific exact-match rule was configured. Four predictions fail on authors: Self-healing soft robotic actuators adds Kang, M.J.; Machine learning for adaptive control adds Kang, M.J. as an explicitly listed author before et al.; Bio-inspired climbing robots lists different coauthors and changes the author order; and Soft robotic grippers omits the second occurrence of Kang, M.J. recorded in the gold reference. Five other gold publications have no corresponding prediction. This leaves nine unmatched gold items and four spurious predictions.",
+    "matched_items": [
+      "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+      "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+      "Soft wearable exosuits for gait assistance and rehabilitation.",
+      "Multi-modal sensing in soft robotics: Integration and applications.",
+      "Origami-inspired soft robots with programmable morphology.",
+      "Human-robot physical interaction: Safety, comfort, and performance metrics."
+    ],
+    "missed_gold_items": [
+      "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+      "Machine learning for adaptive control of soft robotic manipulators.",
+      "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+      "Soft robotic grippers with tactile sensing for delicate object manipulation.",
+      "Design principles for compliant robotic mechanisms.",
+      "Untethered soft robots powered by liquid metal-elastomer conductors.",
+      "Model-based control of soft robotic manipulators: A survey.",
+      "Variable stiffness actuators for adaptive robotic systems.",
+      "Pneumatic artificial muscles for soft robotic applications."
+    ],
+    "spurious_pred_items": [
+      "Self-healing soft robotic actuators with embedded liquid metal circuits",
+      "Machine learning for adaptive control of soft robotic manipulators",
+      "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+      "Soft robotic grippers with tactile sensing for delicate object manipulation"
+    ],
+    "matches_summary": {
+      "matched": 6,
+      "missed_gold": 9,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

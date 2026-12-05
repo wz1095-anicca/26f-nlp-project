@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b879f17659707392dba2453012bd9678dff09eb82609fe1fad6589f01eec0ec1",
+  "seconds": 6.54,
+  "usage": {
+    "input_tokens": 24130,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 136,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 51–53 contain no extractable gross profit amounts. PDF p. 52 says Cisco's gross margin percentage increased in FY2025 H1 versus FY2024 H1, without giving either percentage or gross profit in dollars. The same page reports operating income and operating income as a percentage of revenue for FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1. PDF p. 51 reports purchased intangible amortization included in cost of sales, without total cost of sales. The fragment does not provide the inputs needed to calculate gross profit."
+  },
+  "tool_actions": []
+}

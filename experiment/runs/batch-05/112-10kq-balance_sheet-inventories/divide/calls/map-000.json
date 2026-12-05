@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c828ce5dc33e2fd27d4b29b5ab21c9dab7189b4a740a492ba51e018afe68d4ea",
+  "seconds": 12.44,
+  "usage": {
+    "input_tokens": 22855,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, Cisco Systems, Inc. unaudited Consolidated Balance Sheets, Current assets → Inventories: 2,927 at January 25, 2025 (FY2025 Q2) and 3,373 at July 27, 2024 (FY2024). Both are company-level actual balances in USD millions (scale 1000000, segment_name NA). PDF pp. 1–2 confirm the quarter ended January 25, 2025. The fiscal period labels are inferred from the balance-sheet dates and the three- and six-month reporting periods shown on PDF pp. 2 and 4."
+  },
+  "tool_actions": []
+}

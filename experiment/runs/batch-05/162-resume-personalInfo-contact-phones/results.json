@@ -1,0 +1,41 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "987123456"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 2667,
+    "usage": {
+      "input_tokens": 22272,
+      "cached_input_tokens": 19328,
+      "output_tokens": 12
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "987123456"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3257,
+    "usage": {
+      "input_tokens": 44324,
+      "cached_input_tokens": 38656,
+      "output_tokens": 42
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "987123456"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 2744,
+    "usage": {
+      "input_tokens": 44164,
+      "cached_input_tokens": 38656,
+      "output_tokens": 65
+    }
+  }
+}

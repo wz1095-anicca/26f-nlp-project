@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d57c78f70defd3d3d7f312f55760ce2e3a79674461e20d4af20538c3a490a14b",
+  "seconds": 11.26,
+  "usage": {
+    "input_tokens": 21749,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Consolidated Balance Sheets Long-term debt December 31 2024 June 30 2024",
+    "notes": "PDF p. 3 is the earnings statement. PDF p. 36 gives $4.0 billion in senior unsecured notes. Locate the consolidated balance sheet row for carrying amounts and column dates."
+  },
+  "tool_actions": []
+}

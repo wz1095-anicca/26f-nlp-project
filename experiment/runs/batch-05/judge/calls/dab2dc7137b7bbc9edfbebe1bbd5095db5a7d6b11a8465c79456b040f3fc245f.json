@@ -1,0 +1,43 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dab2dc7137b7bbc9edfbebe1bbd5095db5a7d6b11a8465c79456b040f3fc245f",
+  "seconds": 15.81,
+  "usage": {
+    "input_tokens": 23408,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 259,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both company-level actual net PP&E records match exactly across all fields. FY2025 Q2 matches at 2,361 million USD, and FY2024 matches at 2,316 million USD. Each gold item has one corresponding prediction, leaving zero unmatched gold items and zero spurious predictions.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2361
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2316
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

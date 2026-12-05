@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c803883d085f5f90be228217e38c99240695fdfce0b6799b9bbb64e0534db6c0",
+  "seconds": 7.13,
+  "usage": {
+    "input_tokens": 24104,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 224,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 62–64 do not directly report operating income (EBIT). Using rounded GAAP product and services gross margins from pp. 62–63 and subtracting total GAAP operating expenses from p. 64 gives approximate consolidated actual operating income of $1,331 million for FY2025 Q2 ($2,900M + $2,400M − $3,969M) and $2,245 million for FY2025 H1 ($5,200M + $4,900M − $7,855M). These are estimates because the gross margins are rounded to the nearest $0.1 billion as displayed. The FY2025 periods ended August 2, 2024. Page 64 reports comparative FY2024 Q2 and H1 operating expenses of $4,222 million and $8,171 million for periods ended August 4, 2023, but the fragment does not provide exact comparative gross margins. ISG and CSG commentary supplies no segment operating income figures. No EBIT guidance appears."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,53 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b126721952c6ace0862e5d8f39251afdd3f0fc38a281a302f86a7a12509dcb4d",
+  "seconds": 16.56,
+  "usage": {
+    "input_tokens": 23474,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 320,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Every field matches for FY2025 Q2 (USD 2,509 million) and FY2024 (USD 4,583 million). The additional FY2024 Q2 prediction (USD 2,524 million) has a reporting period absent from the gold array.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2509
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 4583
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2524
+      }
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

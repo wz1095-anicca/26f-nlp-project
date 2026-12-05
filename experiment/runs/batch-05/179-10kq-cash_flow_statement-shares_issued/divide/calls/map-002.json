@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3063ed940204f0c3bc89bb9aed87fc44dc3c27d91b7f47400e7e5b70213b2f49",
+  "seconds": 5.21,
+  "usage": {
+    "input_tokens": 24100,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 155,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 6 supports a consolidated THOR actual of 515,398 newly issued common shares (unit: shares, scale: 1) for FY2024 H1, August 1, 2023 through January 31, 2024. The equity statement reports the increase under Restricted stock unit activity, and issued common shares reconcile from 66,344,340 to 66,859,738. The 177,287 treasury shares on the same row are separate from gross issuance. PDF p. 7 confirms that share data are excluded from the thousands convention and identifies the July 31 fiscal year-end. The supplied fragment contains no cash flow statement and provides no FY2025 issuance count."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3c073cfb97402fba712bd57003b4efddfd1fe3a7d04a819cb39910dcb4e4b5de",
+  "seconds": 13.08,
+  "usage": {
+    "input_tokens": 22440,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 125,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.87,
+    "reasoning": "The prediction captures the general corporate purpose limitation, both express exclusions, and the core anti-corruption and sanctions restrictions. It omits the Borrower’s obligation to use commercially reasonable efforts to prevent its Subsidiaries and its and their directors, officers, employees, and agents from knowingly misusing proceeds. It also leaves out express coverage of corrupt promises and authorizations involving money or anything else of value, and does not identify OFAC or the U.S. Department of State as the named licensing authorities."
+  },
+  "tool_actions": []
+}

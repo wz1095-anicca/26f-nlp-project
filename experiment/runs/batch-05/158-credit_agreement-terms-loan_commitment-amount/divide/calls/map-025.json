@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "19ea741c11f7b7702388bc99f3ddc4936f1bfd3add62ab15e946bd7ba976d3d4",
+  "seconds": 5.46,
+  "usage": {
+    "input_tokens": 23278,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 163,
+    "reasoning_output_tokens": 80
+  },
+  "values": {
+    "notes": "PDF page 60 (Schedule I, Part A – Commitments, printed page I-1) lists 14 lender commitments and states a Total of $91,532,846.72. The individual amounts sum to the stated total, supporting 91532846.72 for terms.loan_commitment.amount. The fragment shows no separate facility commitment or conflicting total."
+  },
+  "tool_actions": []
+}

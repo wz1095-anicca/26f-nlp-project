@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dd3521c200e373610d201ac8bf16448ca74cb57c21700cdb1b12b7378489c418",
+  "seconds": 16.79,
+  "usage": {
+    "input_tokens": 23579,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 292,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital consolidated actual total operating expenses (unit USD, scale 1000000, segment_type company, segment_name NA): PDF p. 41 reports FY2025 Q2 = 664 and FY2024 Q2 = 702, down 38 (5%) YoY. PDF p. 42 reports FY2025 H1 = 1473 and FY2024 H1 = 1397, up 76 (5%) YoY. The three- and six-month periods ended Dec. 27, 2024 and Dec. 29, 2023, respectively, for FY2025 and FY2024 (see fiscal dates on p. 39 and current-period identification on p. 56). No quantified guidance or segment operating-expense totals appear in the supplied evidence. P. 40 expects a modest, unquantified annual reduction after the SDSS sale. P. 38 reports MRT litigation charges only (0 for FY2025 Q2, 3 for FY2025 H1, and 291 for FY2024, recognized in Q4), and pp. 45–46 discuss individual expense components. P. 53 implies operating expenses of 886 for FY2025 H1 and 1929 for FY2024 for the combined Obligor Group, which excludes non-guarantor subsidiaries. No consolidated full-year total is supplied."
+  },
+  "tool_actions": []
+}

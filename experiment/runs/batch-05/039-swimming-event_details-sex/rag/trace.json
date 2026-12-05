@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:264; next_offset=264]\n[PDF page 1]\nEvent No. 37\nMEN\n  50m\nBreaststroke\nWR         1:10.05\nAge Group :95-99\nCR         1:17.55\nRank\nHT/LN\nName\nFed.\nYB\nTeam\nTime\n50m\n(R.T.)\n1\n1/2\nKazuo YASUIKE\nJPN\n1928\nOISO MSC\n1:29.46\n( -----)\n2023/08/11 13:33:06\nPage\n1\nSEIKO Swimming Results System\nResults Summary\n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 900,
+      "usage": {
+        "input_tokens": 21906,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 23,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 10.25
+    },
+    "read-01": {
+      "input_units": 1266,
+      "usage": {
+        "input_tokens": 22054,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.41
+    }
+  }
+}

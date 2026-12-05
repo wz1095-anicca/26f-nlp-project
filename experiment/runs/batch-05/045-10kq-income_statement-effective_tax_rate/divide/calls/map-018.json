@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "76bb130e499e1e84553b373bbea1cb4545b7da072f9174cef6d16789583071c6",
+  "seconds": 4.32,
+  "usage": {
+    "input_tokens": 23771,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 44, Income Taxes: Cisco Systems, Inc. reported actual company-level effective tax rates of 15.9% for FY2025 Q2, 16.7% for FY2024 Q2, 0.3% for FY2025 H1, and 17.5% for FY2024 H1. For all four entries, use segment_type \"company\", segment_name \"NA\", metric_type \"actual\", unit \"%\", and scale 1."
+  },
+  "tool_actions": []
+}

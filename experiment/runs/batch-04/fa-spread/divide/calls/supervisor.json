@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a842e55104af9f843d5f069d4321b2d5371e5a7523f0d1ccfd8f157ebdf423cf",
+  "seconds": 11.26,
+  "usage": {
+    "input_tokens": 22199,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling overlaps one warpgroup’s softmax with the other’s GEMMs. Matching colors indicate the same iteration."
+      },
+      {
+        "figure": 9,
+        "description": "FP8 attention forward speed on an H100 GPU."
+      }
+    ]
+  },
+  "tool_actions": []
+}

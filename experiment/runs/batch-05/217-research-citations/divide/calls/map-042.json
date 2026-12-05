@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "08114e208b4db6b6ac1197b3c48cc7978fbb3598a06e42a5628c29d98b8f15a8",
+  "seconds": 12.43,
+  "usage": {
+    "input_tokens": 25388,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 277,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 66 contains 32 distinct numbered citations. Prompt engineering and fine-tuning strategies [729]. LLM evaluation taxonomies [735, 736]. Evaluation models: LLaMA [57], LLaMA 2 and LLaMA 2-Chat [99], Pythia [96], Falcon [749], Vicuna [152], Alpaca [187], ChatGLM [93]. Language generation datasets: LAMBADA [252], WMT’22 [547], XSum [551], HumanEval [105]. Knowledge utilization datasets: TriviaQA [560], Natural Questions [556], Web Questions [559], ARC [557], WikiFact [573]. Reasoning datasets: OpenbookQA [568], HellaSwag [584], SocialIQA [583], Colored Objects and Penguins in the Table [70], GSM8k [198], MATH [362]. Chain-of-thought prompting [33, 436]. Human alignment datasets: TruthfulQA [558], CrowS-Pairs [605], WinoGender [606], RealToxityPrompts (also written Real-Toxicity-Prompts) [607], HaluEval [604]. Full bibliographic entries are absent. The supplied portion of Table 16 on PDF p. 67 adds no explicit numbered citations."
+  },
+  "tool_actions": []
+}

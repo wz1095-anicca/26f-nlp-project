@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b33a167b6e441f8958e67b15c7d1a88a3ea8f12220acc1e217ecd59165f112ee",
+  "seconds": 4.09,
+  "usage": {
+    "input_tokens": 23751,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 61 identifies the reporting period as FY2025 Q2 and mentions foreign-currency receivables in a discussion of hedging. It does not report a balance-sheet accounts receivable amount, currency unit, or scale. PDF p. 62 provides no accounts receivable figures."
+  },
+  "tool_actions": []
+}

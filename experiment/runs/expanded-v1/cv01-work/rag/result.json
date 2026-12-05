@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "reason": "Reader requested another lookup after 8 queries.",
+  "completed_calls": 9,
+  "max_input_units": 9711,
+  "usage": {
+    "input_tokens": 207282,
+    "cached_input_tokens": 123264,
+    "output_tokens": 1036
+  }
+}

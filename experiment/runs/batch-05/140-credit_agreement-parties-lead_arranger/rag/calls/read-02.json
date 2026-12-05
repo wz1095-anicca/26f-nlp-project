@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f87b53e6b40aa24b10a390cc75505d6cc1a8a8bb22296a35bbc9aa2a5be17b04",
+  "seconds": 11.31,
+  "usage": {
+    "input_tokens": 22151,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 73,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "arranger",
+    "notes": "The cover (p. 1) identifies ABN AMRO Bank N.V. as Administrative Agent. Fee language (pp. 4–5) and assignment forms (pp. 94–97) do not identify a lead arranger. Check for the standalone role term."
+  },
+  "tool_actions": []
+}

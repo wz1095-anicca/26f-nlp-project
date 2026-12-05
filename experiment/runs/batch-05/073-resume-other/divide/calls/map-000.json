@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c9500e8d8f7e0d9de2d5a9c87acfa2c45203cec36f539726a68ca997a9e441df",
+  "seconds": 4.51,
+  "usage": {
+    "input_tokens": 22353,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1: No standalone miscellaneous section appears. The unlabeled opening profile is a possible catch-all entry if there is no dedicated summary field: {\"sectionTitle\":\"Professional Summary\",\"content\":\"Full-stack software engineer with 8+ years of experience building scalable web applications and cloud-based solutions.\"} The title is inferred. Certifications and Languages are explicit section headings and are catch-all candidates only if no dedicated fields exist. Certifications: Cloud Solutions Architect - Professional Level; Database Administrator Certification. Languages: English (Native), French (Fluent), German (Intermediate)."
+  },
+  "tool_actions": []
+}

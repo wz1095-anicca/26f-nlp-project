@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a984271d00a22318aa02f5bad1322480e0ec3ae8788624cc29c06a503bb84ca6",
+  "seconds": 3.93,
+  "usage": {
+    "input_tokens": 23774,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Closing Date” means the date on which the conditions set forth in Section 4.01",
+    "notes": "PDF p. 1 dates the execution version as of May 4, 2020. PDF p. 71 §4.01 conditions effectiveness on satisfaction or waiver. Prior search returned uses of Closing Date but missed its definition."
+  },
+  "tool_actions": []
+}

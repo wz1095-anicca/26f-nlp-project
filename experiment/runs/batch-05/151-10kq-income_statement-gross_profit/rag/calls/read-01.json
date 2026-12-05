@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ae3bda656e979d330106d6eb74bfe54618af626a84bd8cf470adddc7c3616b73",
+  "seconds": 4.76,
+  "usage": {
+    "input_tokens": 23916,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Condensed Consolidated Statements of Income gross margin net revenue cost of net revenue August 2 2024 August 4 2023 in millions",
+    "notes": "PDF p. 62 identifies GAAP consolidated gross margin of about $5.3 billion for FY2025 Q2 and $10.1 billion for FY2025 H1. Locate exact statement values and comparative periods. Segment discussion on pp. 62 and 68 gives qualitative gross margin changes."
+  },
+  "tool_actions": []
+}

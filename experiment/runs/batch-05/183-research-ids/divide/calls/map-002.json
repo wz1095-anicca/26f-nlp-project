@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d44d72635a4ccb75252805bf3e86372edb132e9aaecc8df3cd6a000d071d7af6",
+  "seconds": 5.48,
+  "usage": {
+    "input_tokens": 24038,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 135,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No DOI, arXiv ID, or other unique paper identifier is visible on PDF pages 4–6. Page 5 shows the title “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models.” Page 6 lists Wenqi Fan, Yujuan Ding, Liangbo Ning, Shijie Wang, Hengyun Li, Dawei Yin, Tat-Seng Chua, and Qing Li. Pages 5–6 show the header “Conference’17, July 2017, Washington, DC, USA,” whose publication status is unverified. Bracketed numbers refer to cited works."
+  },
+  "tool_actions": []
+}

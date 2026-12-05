@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e03099a6437e9c47ce2654ced7cc8b59115552678393d1073e19869a2c8db245",
+  "seconds": 6.32,
+  "usage": {
+    "input_tokens": 23656,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 199,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Every field matches exactly in all four one-to-one pairs. Both arrays report actual company equity compensation expense of USD 63 million for FY2025 Q2, USD 119 million for FY2025 H1, USD 48 million for FY2024 Q2, and USD 91 million for FY2024 H1. Array order does not affect the result.",
+    "matched_items": [
+      "FY2025 Q2 — USD 63 million",
+      "FY2025 H1 — USD 119 million",
+      "FY2024 Q2 — USD 48 million",
+      "FY2024 H1 — USD 91 million"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

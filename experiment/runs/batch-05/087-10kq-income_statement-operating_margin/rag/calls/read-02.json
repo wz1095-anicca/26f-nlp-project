@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ef2f89b3368979b7427491dff90ce8fd188ed2d22f6ae727dcee6a872cadbc7a",
+  "seconds": 3.81,
+  "usage": {
+    "input_tokens": 23253,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "42",
+    "notes": "PDF p. 41 reports consolidated quarterly operating margins of 19.9% for the three months ended December 27, 2024 and −6.9% for the three months ended December 29, 2023. The Second Quarter and First Half Overview suggests the six-month margins follow on p. 42."
+  },
+  "tool_actions": []
+}

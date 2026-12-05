@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "964a30299fac48d2f6af69f73faaf4b7e7d3f331b529b82709724c4ff4a056f8",
+  "seconds": 10.95,
+  "usage": {
+    "input_tokens": 23518,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 63 mentions a year-over-year revenue decline in the first quarter of fiscal 2025. The fragment does not establish whether that quarter is the report’s reporting period or give its calendar end date. PDF page 64 gives no reporting-period end date."
+  },
+  "tool_actions": []
+}

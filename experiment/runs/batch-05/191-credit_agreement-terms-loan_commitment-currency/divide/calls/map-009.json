@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "149c6c41366a3168ec36b8d76811d91ea448dde86a01be7e86992182b63d96a2",
+  "seconds": 3.77,
+  "usage": {
+    "input_tokens": 24076,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 54, §6.6, refers to sums due in “Dollars or any alternative currency” for judgment conversion. PDF page 55, §6.7(a), mentions the unfunded portion of a Defaulting Bank’s Commitment without specifying its currency. The fragment contains no commitment denomination or ISO 4217 code, so the loan commitment currency remains undetermined."
+  },
+  "tool_actions": []
+}

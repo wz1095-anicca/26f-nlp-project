@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "276852c979db6df211d348887d41643d1b8e67814264a6d78e128591629d3251",
+  "seconds": 11.54,
+  "usage": {
+    "input_tokens": 22323,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      "JPMorgan Chase Bank, N.A.",
+      "Citibank, N.A.",
+      "Deutsche Bank AG New York Branch",
+      "Bank of America, N.A.",
+      "Barclays Bank PLC",
+      "BNP Paribas",
+      "Credit Suisse AG, Cayman Islands Branch",
+      "Goldman Sachs Bank USA",
+      "Morgan Stanley Bank, N.A.",
+      "Wells Fargo Bank, National Association"
+    ]
+  },
+  "tool_actions": []
+}

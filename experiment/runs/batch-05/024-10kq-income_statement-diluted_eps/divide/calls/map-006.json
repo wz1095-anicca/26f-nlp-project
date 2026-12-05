@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "97416ac2d21c530a731e74bf526d6b71a03ff5b29a2027994424ce7e87009283",
+  "seconds": 13.47,
+  "usage": {
+    "input_tokens": 22831,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 159,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 17 reports actual consolidated diluted earnings per common share attributable to McKesson Corporation, in USD per share (scale 1, segment_type company, segment_name NA). Three months ended September 30: FY2025 Q2 (2024) 1.87 and FY2024 Q2 (2023) 4.92. Six months ended September 30: FY2025 H1 (2024) 8.89 and FY2024 H1 (2023) 11.95. PDF p. 18 identifies the September 2024 quarter as fiscal 2025 Q2, supporting the fiscal-period mapping. PDF pp. 18–19 provide no additional diluted EPS figures. No conflicts identified."
+  },
+  "tool_actions": []
+}

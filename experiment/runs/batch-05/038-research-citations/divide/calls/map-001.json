@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2d656525cd4b757181d750e7741e5dfae45017120031253ae4d64c12eb3dd19e",
+  "seconds": 23.7,
+  "usage": {
+    "input_tokens": 24310,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 865,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "This fragment contains in-text reference numbers and Figure 2 author–year labels. Full bibliography entries are absent.\nPDF p. 2: Zhao et al. [193] review multimodal RAG, Zhao et al. [192] discuss RAG for AIGC, and Gao et al. [41] survey RAG for LLMs. Other references are [7, 37, 194] on LLM advances, [194, 195] on LLM applications, BERT [25], and [25, 169] on encoder-only applications.\nPDF p. 3 text: GPT [114], T5 [116], prompt learning [194, 195], manual prompt templates [7, 110], cloze prompts [20, 110], prefix prompts [7], soft prompt tuning [83, 150, 151], Prefix-Tuning [83], ICL [66, 89, 191], GPT-3 [7], and few-shot tasks [89].\nPDF p. 3 Figure 2: The caption says the model name, first author, and year can locate the corresponding reference. Distinct labels, deduplicated by model name, author, and year, are RAG (Lewis, 2020), REALM (Guu, 2020), kNN-LM (Khandelwal, 2019), FiD (Izacard, 2021), SE-FiD (Komeili, 2021), RETRO (Borgeaud, 2022), OpenBook (Lazaridou, 2022), IRCoT (Trivedi, 2023), DSP (Khattab, 2022), In-Context RALM (Ram, 2023), FLARE (Jiang, 2023), Self-RAG (Asai, 2023), REPLUG (Shi, 2023), AAR (Yu, 2023), SKR (Wang, 2023), REFEED (Yu, 2023), ITER-RETGEN (Shao, 2023), RADA (Xu, 2023), COMBO (Zhang, 2023), ToC (Kim, 2023), SlimPLM (Tan, 2024), DPR (Karpukhin, 2020), FiD-KD (Izacard, 2021), EPR (Rubin, 2021), Contriever (Gautier, 2022, as printed), FiD-Light (Hofstatter, 2023), CEIL (Ye, 2023), UPRISE (Cheng, 2023), RA-DIT (Lin, 2023), SAIL (Luo, 2023), REVEN (Huang, 2023), EMDR2 (Singh, 2021), Atlas (Izacard, 2023), RAG-end2end (siriwardhana, 2023, as printed), RETRO++ (Wang, 2023), PRCA (Yang, 2023), SPALM (Yogatama, 2021), Re2G (Glass, 2022), HyPE (Gao, 2022), R-BM25 (Agrawal, 2022), Query2doc (Wang, 2023), Dr.ICL (Luo, 2023), UDR (Li, 2023), RECOMP (Xu, 2023), LLM-R (Wang, 2023), BlendFilter (Wang, 2024), and QueryRewriter (Ma, 2023). The fragment does not map these labels to reference numbers.\nPDF p. 4: ICL demonstration quality has an uncertain citation printed as [143? ]. RAG studies are cited as [74, 117, 135], TF-IDF and BM25 jointly as [125, 142], and RAG studies using BM25 for passage retrieval as [10, 57, 117, 168, 196, 197]."
+  },
+  "tool_actions": []
+}

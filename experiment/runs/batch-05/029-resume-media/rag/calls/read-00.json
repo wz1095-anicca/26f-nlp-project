@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8857f14ae8c2341cd6d12891dc57b285e07d70b00f9ffd06391c5149ef910604",
+  "seconds": 3.0,
+  "usage": {
+    "input_tokens": 21904,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 40,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "media press news coverage featured appearances interviews publications podcast television radio",
+    "notes": "Inspect the PDF for named media mentions or appearances and their page locations."
+  },
+  "tool_actions": []
+}

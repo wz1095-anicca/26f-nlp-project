@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "baae646cd4807965dc4852682263dcef237e88025b21bc56aa7b6beaeeec68ee",
+  "seconds": 10.27,
+  "usage": {
+    "input_tokens": 23853,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 381,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment provides in-text reference numbers and some associated names, but no full bibliography entries. PDF p. 73 shows no citation. PDF p. 74 cites GPT-4 [154], GPT-4V [133], LLaVA-1.5 [834], POPE [847], HallusionBench [851], the VQA score [852], CIDEr [853], MMBench [841], LLaVA [854], LVLM-eHub [855], Reform-Eval [856], MME [842], SEED-Bench [857], and MM-Vet [858]. Other p. 74 references are [156] for reformulating vision-language datasets, [836, 860] for fine-grained visual instructions, [837] for instruction diversity and hallucination, [838] for complex visual reasoning instructions and data verification, [839, 840] within the perception dataset citation range [839–842], [843] for hallucination, [844, 845] for MLLM hallucination, [846] for object hallucination, [848] for spatial reasoning, [849] for general knowledge, [850] for scene text, [832] for human or LLM evaluators, and [859] alongside [834] for the effect of instruction quantity and quality. PDF p. 75 repeats [156] for connector-only tuning, [854] for tuning the connector and LLM together, [133] for GPT-4V safety issues, [847] for hallucination, and [837] for mitigation through specialized instructions. It also cites [66] for LLM safety and alignment, [861] for inducing harmful outputs, and [862] for post-hoc hallucination correction. The final sentence on RLHF is cut off before any citation appears."
+  },
+  "tool_actions": []
+}

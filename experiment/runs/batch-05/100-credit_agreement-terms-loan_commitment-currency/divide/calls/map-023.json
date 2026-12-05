@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b55f5bb7d5b949acd10a205608d3bc0907d0b8e22fd34510c2a35720fae9bf55",
+  "seconds": 13.46,
+  "usage": {
+    "input_tokens": 23937,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 156,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 61, § 2.18(a), caps aggregate Incremental Revolving Commitments at US$500,000,000 (USD). Section 2.18(b) on p. 61 treats those commitments as part of the Revolving Commitments on identical terms, and § 2.18(d) on p. 62 increases the Aggregate Revolving Commitment by the incremental amount. USD is explicit for the incremental cap. The fragment does not explicitly denominate the base Aggregate Revolving Commitment. Section 2.18(e) on p. 62 refers to payments in the applicable currency and preserves the currencies of existing borrowings, so the USD cap alone does not establish the currency of individual borrowings."
+  },
+  "tool_actions": []
+}

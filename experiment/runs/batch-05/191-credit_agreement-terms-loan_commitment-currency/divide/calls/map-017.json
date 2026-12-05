@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a2e72eae54cd1d32230b20ab054e6676182887fc1b22fe52d67c56d9ec5bcde0",
+  "seconds": 11.1,
+  "usage": {
+    "input_tokens": 24596,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Schedule I (PDF p. 101) lists all bank commitments with a $ symbol and gives a total of $1,250,000,000. USD is a candidate, but the fragment does not explicitly identify the dollar currency or give an ISO code. No conflicting currency is shown."
+  },
+  "tool_actions": []
+}

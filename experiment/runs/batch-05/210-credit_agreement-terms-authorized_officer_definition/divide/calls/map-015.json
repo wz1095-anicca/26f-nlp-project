@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b3997cf1b34a8b9c6236d61c1904033f528d3b5ad7bcc0d090a8a63f20963ef2",
+  "seconds": 12.09,
+  "usage": {
+    "input_tokens": 24085,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 103,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not define Authorized Officer or identify any Borrower roles or titles with signing or decision-making authority. PDF page 47, Section 2.01(d), requires the Borrower to deliver a Borrowing Request without identifying a signatory. PDF page 49, Section 2.05(b)(ii), requires the Borrower to execute and deliver a promissory note upon a Lender’s request without specifying who may sign on the Borrower’s behalf."
+  },
+  "tool_actions": []
+}

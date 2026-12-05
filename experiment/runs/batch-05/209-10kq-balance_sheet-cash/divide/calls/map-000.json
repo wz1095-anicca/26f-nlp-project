@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b04270e83ad22e496c1271cf2e63718ca7c2260607210c5509f966f93d59331c",
+  "seconds": 12.5,
+  "usage": {
+    "input_tokens": 24440,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 identifies McKesson Corporation’s Form 10-Q for the quarter ended September 30, 2024. The table of contents on PDF page 2 lists the Condensed Consolidated Balance Sheets on page 5, with balances as of September 30, 2024 and March 31, 2024. Page 5 is absent from the supplied fragment, so the consolidated cash and cash equivalents amounts, currency, and scale remain unverified."
+  },
+  "tool_actions": []
+}

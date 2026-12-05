@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "487f5320bf2b3d3bc3f814237078bf4fd4f42cf93fac3f2d5e220ed6f64ca0d4",
+  "seconds": 12.81,
+  "usage": {
+    "input_tokens": 22820,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s Form 10-Q covers the quarter ended September 30, 2024 (PDF p. 1). The table of contents (PDF p. 2) lists Condensed Consolidated Balance Sheets as of September 30, 2024 and March 31, 2024 on p. 5 and Condensed Consolidated Statements of Stockholders’ Deficit on p. 6. The supplied fragment ends on PDF p. 4 and contains no retained earnings or accumulated deficit balance. The amounts, scale, and fiscal period labels for this metric remain unverified."
+  },
+  "tool_actions": []
+}

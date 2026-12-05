@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6b1b5312cbffb35ae909e8f3a722614f5b338ce51154ce19652762b7269bc38d",
+  "seconds": 3.72,
+  "usage": {
+    "input_tokens": 24031,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 10 (printed p. 6) states that aggregate Commitments on the Effective Date are $5,250,000,000. USD is the likely code, but the excerpt gives only the $ symbol. The same page mentions Euro and Yen as Advance currencies, without identifying them as currencies of the aggregate Commitment."
+  },
+  "tool_actions": []
+}

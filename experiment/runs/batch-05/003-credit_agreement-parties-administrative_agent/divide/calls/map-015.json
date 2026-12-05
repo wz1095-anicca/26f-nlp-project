@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "090fce9ccfd324092df18f4ddada5835363f5ce9da4b3bd29f4b8214a23aaed2",
+  "seconds": 11.98,
+  "usage": {
+    "input_tokens": 23936,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 82,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 38 (printed page 34), Sections 2.14(e)(i)–(ii), refers to the “Designated Agent,” which receives and may request lender withholding-tax forms and FATCA documentation alongside the Borrower. This is a clue to the administrative agent role. The fragment does not identify the institution or explicitly equate the two titles."
+  },
+  "tool_actions": []
+}

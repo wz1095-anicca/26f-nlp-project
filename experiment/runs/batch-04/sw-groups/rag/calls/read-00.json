@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1b7cc723405e50510289fe67a303b60d89a7d87e41df9d5a2f5070962f093d43",
+  "seconds": 3.89,
+  "usage": {
+    "input_tokens": 22258,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 40,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "0",
+    "notes": "Read the supplied PDF text from the beginning to extract age brackets, ranked results, record markers, and athlete details."
+  },
+  "tool_actions": []
+}

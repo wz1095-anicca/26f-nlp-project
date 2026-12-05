@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "03982c724453672376f2c6a7b59c59a4f41136e0ee8e7835ede8d340a6df5469",
+  "seconds": 9.59,
+  "usage": {
+    "input_tokens": 22501,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 292,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s unaudited condensed consolidated balance sheets (PDF p. 6) report short-term debt under current liabilities as “Current portion of long-term debt.” The balances were 150 USD million at December 27, 2024 (FY2025 Q2, also the H1 closing balance per p. 7) and 1,750 USD million at June 28, 2024 (FY2024 year-end, pp. 4, 12, 39). For both entries, use unit USD, scale 1000000, metric_type actual, segment_type company, and segment_name NA. Page 6 shows no separate short-term borrowings line. Note 7 (p. 22) confirms both balances and displays them in parentheses because it deducts them to reconcile to long-term debt. Use positive values. The $150 million revolving credit draw was repaid by December period-end (p. 22). The 2028 Convertible Notes were classified as current in June 2024 and as long-term in December 2024 (p. 23). Keep debt proceeds and repayments (p. 9), current operating lease liabilities (45 and 42 USD million, respectively, p. 29), and supplier finance obligations classified as accounts payable (37 USD million at both dates, p. 37) separate from the reported debt balances."
+  },
+  "tool_actions": []
+}

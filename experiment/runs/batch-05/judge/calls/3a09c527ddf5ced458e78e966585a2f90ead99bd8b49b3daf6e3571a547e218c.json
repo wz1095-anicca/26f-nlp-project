@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3a09c527ddf5ced458e78e966585a2f90ead99bd8b49b3daf6e3571a547e218c",
+  "seconds": 4.5,
+  "usage": {
+    "input_tokens": 22329,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.93,
+    "reasoning": "The prediction preserves all three notice deadlines, the 11:00 a.m. Local Time cutoff, the signed Borrowing Request to the Administrative Agent, and the written exception for ABR Term Borrowings. It omits the opening reference to Revolving Borrowings and adds requirements about irrevocability and approved forms, along with delivery methods that the reference does not specify."
+  },
+  "tool_actions": []
+}

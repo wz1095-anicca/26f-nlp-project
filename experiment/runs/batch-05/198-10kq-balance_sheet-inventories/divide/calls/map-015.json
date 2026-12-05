@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fbee133b97e44fc412408da0b79d3ed77c77e1cdeefc2afed0f66724e8d9a415",
+  "seconds": 11.4,
+  "usage": {
+    "input_tokens": 22351,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 36 (printed page 34) cites inventory obsolescence reserves as a contributor to Converse’s FY2025 Q2 gross margin decline. It gives no reserve amount or inventory balance. Neither PDF page 36 nor 37 provides a value for balance_sheet.inventories."
+  },
+  "tool_actions": []
+}

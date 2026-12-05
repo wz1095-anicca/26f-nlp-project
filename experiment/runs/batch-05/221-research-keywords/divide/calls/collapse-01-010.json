@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "133a1d22b40f8b677350dca41c9f0f02a0af4cd349f0a9ef4efd24d18c2807e7",
+  "seconds": 13.69,
+  "usage": {
+    "input_tokens": 23591,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 568,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Maps 85–91 cover bibliography entries on PDF pp. 131–142. No explicit author-assigned keyword list is visible. Candidate topics below are inferred from cited titles.\n\nPp. 131–133: Large language models (LLMs), ChatGPT, evaluation and benchmarks, LLM-as-a-judge, instruction following, trustworthy AI, multi-agent debate, few-shot and zero-shot learning, benchmark cheating, language model pre-training, conditional generation, multilingual question answering (TyDi QA), core NLP and information extraction, text-to-SQL, math and scientific reasoning, clinical text mining, and machine translation.\n\nPp. 133–136: Prompting and prompt tuning, information retrieval, dense passage retrieval, ranking and reranking, query and document expansion, conversational search, open-domain question answering, recommender systems, collaborative filtering, CTR prediction, knowledge distillation, autonomous and generative agents, multimodal foundation models, vision-language pre-training, visual instruction tuning, speech-capable LLMs, visual question answering, image captioning, and multimodal evaluation.\n\nPp. 136–139: LLM and object hallucination, hallucination detection and mitigation, adversarial machine learning, knowledge graphs and editing, multi-hop question answering, graph reasoning, RLHF, RLAIF, multi-turn tool use, evaluator fairness and bias, and reasoning self-correction. Applications include healthcare and biomedical NLP, education and exam integrity, legal reasoning, financial NLP, ocean science, scientific and academic workflows, and software engineering. Other topics include societal bias, theory of mind, and affective computing.\n\nPp. 139–142: Long-context Transformers, context windows, positional encoding, length generalization, streaming models, attention sinks, Transformer memory, long-form generation, autonomous and multi-agent systems, agent safety, training and inference efficiency, GPU memory optimization, FlashAttention, Ring Attention, speculative decoding, model cascades, early exiting, compression, quantization, QLoRA, low-rank adaptation, pruning, and 8-bit optimizers. P. 142 covers retrieval-augmented generation (RAG), BM25, context compression, selective and iterative retrieval, question decomposition, query rewriting, and adaptive RAG.\n\nRefs. [907] and [911] duplicate a multilingual legal judgment prediction paper. Ref. [813] and the citation ending in ‘emotion-’ at the pp. 137–138 boundary are truncated. Ref. [993] is cut off before its title in map 90, while map 91 reports a clipped opening citation mentioning cost-efficient reasoning without tying that phrase to a specific reference. Ref. [1037] is cut off before its title."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b77c63577efdf64bdc6ecce145afedf5a17dcb078ea873a7d82403d8c9a01353",
+  "seconds": 8.27,
+  "usage": {
+    "input_tokens": 24574,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 300,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "NIKE, Inc. consolidated total shareholders’ equity, actual, company-level (segment_name NA), USD in millions (scale 1000000). PDF p. 5, printed p. 3, reports 14,037 and 14,430 on the balance sheet’s Total shareholders’ equity row. The column headings are missing from the fragment, but the matching totals and components on PDF p. 7, printed p. 5, identify them as November 30, 2024 (FY2025 Q2) and May 31, 2024 (FY2024), respectively. The consolidated statements of shareholders’ equity also report 13,944 at August 31, 2024 (FY2025 Q1), 13,971 at August 31, 2023 (FY2024 Q1), and 14,146 at November 30, 2023 (FY2024 Q2) on PDF p. 7. PDF p. 8, printed p. 6, confirms 14,146 at November 30, 2023 and reports 14,004 at May 31, 2023 (FY2023). Fiscal labels are inferred from the May 31 opening balances for the six-month periods ended November 30. Each date represents one point-in-time balance, including where repeated in the equity rollforwards. No conflicting totals appear in the fragment."
+  },
+  "tool_actions": []
+}

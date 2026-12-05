@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3e606ce4ed3b6649c62c58bf341865a295858ac9cf6d4e01437c424e42a350ed",
+  "seconds": 7.89,
+  "usage": {
+    "input_tokens": 23291,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "publications books book chapters articles papers DOI https",
+    "notes": "PDF pp. 2–3 establish 15 selected journal articles with titles, author strings, years, and journals. No URLs are shown for those entries. Conference publications are listed as aggregate counts, and patents are separately labeled. Check the remaining pages for additional publication entries or links."
+  },
+  "tool_actions": []
+}

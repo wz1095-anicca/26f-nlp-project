@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8994affea967dcfed2446c47ebca2543453715242f447b982163c025bef61eae",
+  "seconds": 11.67,
+  "usage": {
+    "input_tokens": 20485,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 81,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction captures every role authorized to act for the Borrower, including the requirement that any other appointed officer be designated in writing. The gold definition’s broader application to other persons and its presumption of due authorization fall outside the schema’s focus on the Borrower’s authorized roles."
+  },
+  "tool_actions": []
+}

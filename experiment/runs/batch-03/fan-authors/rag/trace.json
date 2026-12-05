@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:4951; next_offset=4951]\n[PDF page 1]\nA Survey on RAG Meeting LLMs: Towards Retrieval-Augmented\nLarge Language Models\nWenqi Fan\nwenqifan03@gmail.com\nThe Hong Kong Polytechnic\nUniversity, HK SAR\nYujuan Ding∗\ndingyujuan385@gmail.com\nThe Hong Kong Polytechnic\nUniversity, HK SAR\nLiangbo Ning\nBigLemon1123@gmail.com\nThe Hong Kong Polytechnic\nUniversity, HK SAR\nShijie Wang\nshijie.wang@connect.polyu.hk\nThe Hong Kong Polytechnic\nUniversity, HK SAR\nHengyun Li\nneilhengyun.li@polyu.edu.hk\nThe Hong Kong Polytechnic\nUniversity, HK SAR\nDawei Yin\nyindawei@acm.org\nBaidu Inc, China\nTat-Seng Chua\ndcscts@nus.edu.sg\nNational University of Singapore,\nSingapore\nQing Li\ncsqli@comp.polyu.edu.hk\nThe Hong Kong Polytechnic\nUniversity, HK SAR\nABSTRACT\nAs one of the most advanced techniques in AI, Retrieval-Augmented\nGeneration (RAG) can offer reliable and up-to-date external knowl-\nedge, providing huge convenience for numerous tasks. Particularly\nin the era of AI-Generated Content (AIGC), the powerful capac-\nity of retrieval in providing additional knowledge enables RAG\nto assist existing generative AI in producing high-quality outputs.\nRecently, Large Language Models (LLMs) have demonstrated revo-\nlutionary abilities in language understanding and generation, while\nstill facing inherent limitations, such as hallucinations and out-of-\ndate internal knowledge. Given the powerful abilities of RAG in\nproviding the latest and helpful auxiliary information, Retrieval-\nAugmented Large Language Models (RA-LLMs) have emerged to\nharness external and authoritative knowledge bases, rather than\nsolely relying on the model’s internal knowledge, to augment the\ngeneration quality of LLMs. In this survey, we comprehensively\nreview existing research studies in RA-LLMs, covering three pri-\nmary technical perspectives: architectures, training strategies, and\napplications. As the preliminary knowledge, we briefly introduce\nthe foundations and recent advances of LLMs. Then, to illustrate the\npractical significance of RAG for LLMs, we systematically review\nmainstream relevant work by their architectures, training strate-\ngies, and application areas, detailing specifically the challenges\nof each and the corresponding capabilities of RA-LLMs. Finally,\nto deliver deeper insights, we discuss current limitations and sev-\neral promising directions for future research. Updated information\nabout this survey can be found at https://advanced-recommender-\nsystems.github.io/RAG-Meets-LLMs/1.\nKEYWORDS\nRetrieval-Augmented Generation (RAG), Large Language Model\n(LLM), Pre-training, Fine-tuning, In-context Learning, Prompting.\n∗Corresponding author: Yujuan Ding\n1This is the long version of the survey to appear at KDD 2024 [33]\n1\nINTRODUCTION\nAs one of the most fundamental data mining techniques, retrieval\naims to understand the input query and extract relevant infor-\nmation from external data sources [24, 30, 67, 140]. It has found\nextensive application in various fields [8, 28, 106, 179], such as\nsearch, question answering, and recommender systems. For in-\nstance, search engines (e.g., Google, Bing, and Baidu) are the most\nsuccessful applications of retrieval in the industry; they can filter\nand retrieve the most relevant web pages or documents that can\nmatch a user’s query [19, 179], enabling users to find the desired\ninformation effectively. Meanwhile, retrieval models, through effec-\ntive data maintenance in external databases, can provide faithful\nand timely external knowledge, thereby serving vital functions in\nvarious knowledge-intensive tasks. Due to their powerful capaci-\nties, retrieval techniques have been successfully incorporated into\nadvanced generative models in the era of AI-Generated Content\n(AIGC) [77, 132, 163]. Notably, the integration of retrieval mod-\nels with language models has given rise to Retrieval-Augmented\nGeneration (RAG) [74], which has emerged as one of the most\nrepresentative techniques in the field of generative AI, aiming to\nenhance the quality of the generated text content with retrieved\ninformation [6, 74, 77].\nTo advance generation models and enhance the generated re-\nsults, RAG incorporates information or knowledge from external\ndata sources, which serves as supplementary for the input query or\nthe generated output [62, 103]. Specifically, RAG first invokes the\nretriever to search and extract the relevant documents from external\ndatabases, which are then leveraged as the context to enhance the\ngeneration process [54]. In practice, RAG techniques are feasible\nand efficient to apply in various generation tasks with simple adap-\ntation of the retrieval component, requiring minimal or even no ad-\nditional training [117]. Recent studies have demonstrated the great\npotential of RAG not only for knowledge-intensive tasks such as\nthe Open-domain Question Answering (OpenQA) [6, 46, 109, 133],\nbut also for general language tasks [48, 62, 170], and various down-\nstream applications [90, 163].\n1\narXiv:2405.06211v3  [cs.CL]  17 Jun 2024\n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 1322,
+      "usage": {
+        "input_tokens": 20375,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 34,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 3.01
+    },
+    "read-01": {
+      "input_units": 6421,
+      "usage": {
+        "input_tokens": 23183,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 300,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 8.26
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "976084f9b59e647bd2e10a8da31b32cf093c7d85dda50a551e0c89c9e1eeaa71",
+  "seconds": 5.28,
+  "usage": {
+    "input_tokens": 22653,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 150,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 98 records the survey’s first arXiv release as 2023-03-31 and major revisions on 2023-06-29, 2023-09-10, and 2023-11-23. The prose calls 2023-11-23 the latest version, but the update log on p. 99 continues with 2024-09-25, 2024-10-12, and 2025-03-11. Use 2023-03-31 for the original arXiv release. The latest listed update is 2025-03-11. The fragment gives no separate formal publication date for the survey."
+  },
+  "tool_actions": []
+}

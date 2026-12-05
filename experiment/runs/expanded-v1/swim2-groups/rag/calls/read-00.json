@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "594efd8bb95d622bf8d1a73aced867a83eb87e20cb8734ef5ababd84ceeec02c",
+  "seconds": 3.0,
+  "usage": {
+    "input_tokens": 20633,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "0",
+    "notes": "Read the results across the three PDF pages."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "82ea934e9865dffdddffdc8dbaacf4efd282aefdcef0cb681708160414847612",
+  "seconds": 6.79,
+  "usage": {
+    "input_tokens": 24179,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 201,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 34 reports consolidated actual U.S. GAAP provision for income taxes of $298.1 for the three months ended December 31, 2024 (FY2025 Q2), $265.4 for the three months ended December 31, 2023 (FY2024 Q2), $578.0 for the six months ended December 31, 2024 (FY2025 H1), and $498.8 for the six months ended December 31, 2023 (FY2024 H1). The same values appear twice on p. 34. Use segment_type company and segment_name NA. USD and scale 1000000 are inferred from context because the supplied table fragment shows dollar signs but omits an explicit currency and scale heading. PDF p. 33 identifies Provision for income taxes as the GAAP measure and Adjusted provision for income taxes as a separate non-GAAP measure."
+  },
+  "tool_actions": []
+}

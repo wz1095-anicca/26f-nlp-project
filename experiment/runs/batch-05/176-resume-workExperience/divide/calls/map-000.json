@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e0c749a12279a78bcda291b64bc6902efdc94962093b90ce2514fc4862b693e4",
+  "seconds": 15.26,
+  "usage": {
+    "input_tokens": 22496,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 278,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 lists three roles under WORK EXPERIENCE. No experience categories are specified, so leave category blank for all three.\n\nPartner, Whitestone & Associates LLP. Start date January 2020. End date null (listed as Present). isCurrent true. Leads M&A transactions valued at $50M–$500M across the technology and healthcare sectors. Advises C-suite executives and boards on corporate governance and compliance. Manages a team of 8 associates and paralegals on complex multi-jurisdictional deals. Negotiated and closed 35+ acquisition agreements with favorable terms.\n\nSenior Associate, Silverbridge Legal Group. Start date September 2015. End date December 2019. isCurrent false. Represented clients in commercial litigation cases with settlements exceeding $120M. Drafted and negotiated commercial contracts, licensing agreements, and joint ventures. Conducted legal due diligence for private equity transactions and IPO preparations. Provided regulatory compliance counsel to publicly traded companies.\n\nAssociate Attorney, Crestview & Partners. Start date August 2011. End date August 2015. isCurrent false. Assisted in preparing securities filings and regulatory compliance documentation. Researched complex legal issues and prepared memoranda for senior partners. Represented clients in arbitration and mediation. Managed document discovery for major litigation cases."
+  },
+  "tool_actions": []
+}

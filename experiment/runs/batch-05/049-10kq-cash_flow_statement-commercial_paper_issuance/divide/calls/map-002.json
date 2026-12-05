@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "abbca1390be9f51c97ba00973a3a38dc7ccd519337024dfc12de2ef108478692",
+  "seconds": 4.39,
+  "usage": {
+    "input_tokens": 24107,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 9 confirms Cisco Systems, Inc.'s unaudited consolidated cash flow statements cover the first six months of fiscal 2025 and fiscal 2024 (FY2025 H1 and FY2024 H1). The commercial paper issuance line, values, and scale are absent from this fragment. The issuance on PDF page 8 is common stock and is unrelated to the requested metric."
+  },
+  "tool_actions": []
+}

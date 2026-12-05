@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d46c00bb28d4f78ecaf37b84a8602c97baf374a401c4bcce6474175ed5935837",
+  "seconds": 15.33,
+  "usage": {
+    "input_tokens": 23662,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 250,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The schema specifies no numeric tolerance, so values were compared exactly. The FY2025 Q2 and FY2024 predictions agree with their gold counterparts on every field except value. FY2025 Q2 is 97 million USD below the gold value, and FY2024 is 95 million USD below it. Both pairs therefore fail. The other four predictions have no corresponding gold period.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2 (-2797 million USD)",
+      "FY2024 (-2309 million USD)"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2 (-2894 million USD)",
+      "FY2025 Q1 (-2822 million USD)",
+      "FY2024 (-2404 million USD)",
+      "FY2024 Q2 (-2772 million USD)",
+      "FY2024 Q1 (-3023 million USD)",
+      "FY2023 (-3122 million USD)"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 6
+    }
+  },
+  "tool_actions": []
+}

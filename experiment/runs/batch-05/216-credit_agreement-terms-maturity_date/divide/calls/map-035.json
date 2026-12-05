@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "270ac42403c5ce840a6878609a37c07c13efac8687f05ebdc9e337715a2f82f2",
+  "seconds": 12.01,
+  "usage": {
+    "input_tokens": 24238,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 101,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 183, Exhibit B (Form of Note), identifies the Credit Agreement as dated 2014-09-05 and refers to the Agreement for payment timing and acceleration of maturity. The agreement date alone does not establish maturity. PDF p. 184 says the lender may record loan maturities on schedules, but the schedule on p. 187 is blank. The fragment supplies neither a final repayment date nor a relative term from which to calculate one."
+  },
+  "tool_actions": []
+}

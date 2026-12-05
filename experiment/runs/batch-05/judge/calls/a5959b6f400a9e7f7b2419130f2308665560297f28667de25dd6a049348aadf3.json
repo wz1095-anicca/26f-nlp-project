@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a5959b6f400a9e7f7b2419130f2308665560297f28667de25dd6a049348aadf3",
+  "seconds": 15.33,
+  "usage": {
+    "input_tokens": 23011,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 286,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "I compared skill entries one-to-one within each category, ignoring order. All five Financial Expertise entries, four Technical Skills entries, and two Soft Skills entries matched. The combined prediction \"Tableau, Power BI\" covers both tools in one entry and fails to match either standalone gold entry as a complete item. The garbled prediction \"Cresentationand colatiaton\" does not clearly convey either \"Cross-functional collaboration\" or \"Presentation and reporting\".",
+    "matched_items": [
+      "Financial modeling and forecasting",
+      "Risk management and mitigation",
+      "M&A analysis and valuation",
+      "Budget planning and cost control",
+      "Regulatory compliance",
+      "Advanced Excel (VBA, Power Query)",
+      "Financial software platforms",
+      "SAP Financial Suite",
+      "Python for financial analysis",
+      "Strategic thinking and planning",
+      "Stakeholder management"
+    ],
+    "missed_gold_items": [
+      "Tableau",
+      "Power BI",
+      "Cross-functional collaboration",
+      "Presentation and reporting"
+    ],
+    "spurious_pred_items": [
+      "Tableau, Power BI",
+      "Cresentationand colatiaton"
+    ],
+    "matches_summary": {
+      "matched": 11,
+      "missed_gold": 4,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

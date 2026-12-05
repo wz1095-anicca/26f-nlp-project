@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "351cc98576b6e46403d140f263773ff50172a7f7b1fd4178026f2ff2a957157d",
+  "seconds": 10.53,
+  "usage": {
+    "input_tokens": 22197,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 360,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 91 cites [1047] (exposure bias), [1048] (reward-driven agreement at the expense of factual accuracy), [1044] (prompt design and statement-level hallucination detection, identified as HaluEval 2.0 on p. 92), [1049] (effects of instruction readability, format, and concreteness), [604] (HaluEval), [1050] (statement-level hallucination detection), and [1051] (output uncertainty, identified as SelfCheckGPT on p. 92). PDF p. 92 cites [1052] (token probability as a hallucination signal), [1051] (SelfCheckGPT), [1053] (question reconstruction and consistency checking), [1054] (FActScore), [1055] (FacTool), [1056] (HaluAgent), [1044] (HaluEval 2.0), [1057] (sycophancy and aggregation of human preferences), [1058] (fine-tuning with prompts whose factual truth is independent of user opinion), [1059] (RARR), [661] (LLM-Augmenter), [1060] (Verify-and-Edit), [1061] (IRCoT), [317] (DoLa), [1062] (ITI), [1063] (CAD), and [878] (KCTS). The fragment contains 22 distinct numbered references. It provides no bibliography entries, and the names shown in the text may be method or dataset names rather than full publication titles. The superscript 55 after long chain-of-thought reasoning on p. 92 is a footnote marker."
+  },
+  "tool_actions": []
+}

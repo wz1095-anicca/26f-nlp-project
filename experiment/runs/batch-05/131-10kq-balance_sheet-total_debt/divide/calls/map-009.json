@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4d7277b148ecc16ba5900610535657f432bcc09fd077ec14cf7e118d48ee9b84",
+  "seconds": 14.62,
+  "usage": {
+    "input_tokens": 24331,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 219,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. consolidated actuals. PDF p. 26, Note 12(a), reports short-term debt of USD 11,413 million at January 25, 2025 and USD 11,341 million at July 27, 2024. These amounts already include USD 496 million and USD 488 million in current portions of senior notes, respectively. PDF p. 27, Note 12(b), begins the long-term debt table in USD millions, but the fragment cuts off before the totals. To calculate total debt, add each short-term total to the corresponding long-term carrying amount after deducting any current portions included in the long-term table subtotal. PDF p. 26, Note 11(c), gives rounded senior-note carrying amounts of USD 20.1 billion at both dates and fair values of USD 20.2 billion and USD 20.4 billion, respectively. Those figures do not establish exact total debt. Exact totals and canonical fiscal-period labels are unconfirmed in this fragment."
+  },
+  "tool_actions": []
+}

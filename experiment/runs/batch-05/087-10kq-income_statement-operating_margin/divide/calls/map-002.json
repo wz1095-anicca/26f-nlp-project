@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a69b41634737fbc48111c65370ad59785328c66ca511bd0703a6e6d2a1f6a840",
+  "seconds": 14.87,
+  "usage": {
+    "input_tokens": 24614,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 247,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation. No operating margin or total revenue is visible in the supplied fragment. PDF p. 7 starts mid-statement. Its four columns match the consolidated net income figures on PDF p. 8, which identifies them as the three months ended Dec. 27, 2024 and Dec. 29, 2023, followed by the six months ended on those dates. On p. 7, pretax income (loss) of 741, −259, 1,369 and −941 less signed total interest and other expense, net, of −111, −49, −225 and −135 implies operating income (loss) of 852, −210, 1,594 and −806 million, respectively, assuming this is the only bridge from operating income to pretax income. These numerators are inferred because the operating income row is outside the fragment. The equity statement dates on pp. 10–11 support mapping the columns to FY2025 Q2, FY2024 Q2, FY2025 H1 and FY2024 H1, respectively. Consolidated revenue for the same periods is needed to calculate the margins."
+  },
+  "tool_actions": []
+}

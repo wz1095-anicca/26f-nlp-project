@@ -1,0 +1,62 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling for two warpgroups, with one warpgroup running softmax while the other runs GEMMs. Matching colors denote the same iteration."
+      },
+      {
+        "figure": 9,
+        "description": "FP8 attention forward-pass speed on an H100 GPU."
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 68977,
+    "usage": {
+      "input_tokens": 42817,
+      "cached_input_tokens": 19328,
+      "output_tokens": 87
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling for two warpgroups, where one runs softmax while the other runs GEMMs. Matching colors indicate the same iteration."
+      },
+      {
+        "figure": 9,
+        "description": "FP8 attention forward-pass speed on an H100 GPU."
+      }
+    ],
+    "completed_calls": 7,
+    "max_input_units": 9988,
+    "usage": {
+      "input_tokens": 166148,
+      "cached_input_tokens": 124032,
+      "output_tokens": 392
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling overlaps one warpgroup’s softmax with the other’s GEMMs. Matching colors indicate the same iteration."
+      },
+      {
+        "figure": 9,
+        "description": "FP8 attention forward speed on an H100 GPU."
+      }
+    ],
+    "completed_calls": 9,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 218545,
+      "cached_input_tokens": 151424,
+      "output_tokens": 406
+    }
+  }
+}

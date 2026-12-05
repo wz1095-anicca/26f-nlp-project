@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e816999adb7002b2cdeecdbf8763852f2c6a82bf56f95ea76fbd53c64195c307",
+  "seconds": 5.64,
+  "usage": {
+    "input_tokens": 23995,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 160,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment reports year-over-year gross margin changes for geographic segments but gives no absolute gross margin percentages. EMEA FY2025 H1 expanded 140 basis points versus FY2024 H1 (PDF page 33). Greater China FY2025 Q2 contracted approximately 490 basis points versus FY2024 Q2 (PDF pages 33–34), and FY2025 H1 contracted approximately 330 basis points versus FY2024 H1 (PDF page 34). PDF page 32 begins mid-sentence with a 100-basis-point expansion, likely EMEA FY2025 Q2 based on the following section, but the metric, segment, and period are clipped. No consolidated gross margin percentage or guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

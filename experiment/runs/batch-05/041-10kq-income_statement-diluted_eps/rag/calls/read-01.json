@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d06573da18581ac4f2e8362d4cddb49beaf9f40b7c3e6ac4b7db5da82a4cc903",
+  "seconds": 4.5,
+  "usage": {
+    "input_tokens": 24637,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 113,
+    "reasoning_output_tokens": 10
+  },
+  "values": {
+    "tool": "search",
+    "argument": "second quarter fiscal 2025 six months ended December 31 2024 fiscal year ending June 30 2025",
+    "notes": "PDF pp. 3 and 30 report consolidated diluted EPS of $2.35 and $2.13 for the three months ended Dec. 31, 2024 and 2023, and $4.69 and $4.20 for the corresponding six-month periods. Confirm fiscal-year labels."
+  },
+  "tool_actions": []
+}

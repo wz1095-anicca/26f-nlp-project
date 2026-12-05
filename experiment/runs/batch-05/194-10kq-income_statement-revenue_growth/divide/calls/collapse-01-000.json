@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9a7975d2df6d5166ce923b99733521a6cd032b98da0ffca5583ca8297975195d",
+  "seconds": 12.02,
+  "usage": {
+    "input_tokens": 24268,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 499,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "ADP’s FY2024 ended June 30, 2024 (PDF pp. 7, 25). The three and six months ended December 31, 2024 are FY2025 Q2 and FY2025 H1. The corresponding 2023 periods are FY2024 Q2 and FY2024 H1. Explicit as-reported revenue growth (actual, Yoy, unit %) on PDF p. 27: consolidated company (segment_name NA) 8% for FY2025 Q2, 8% for FY2025 H1, 6% for FY2024 Q2, and 7% for FY2024 H1. PDF p. 31 confirms the FY2025 company rates and reports FY2025 Q2/H1 growth of 8%/8% for Employer Services and 8%/7% for PEO Services, the two reportable business segments (p. 23). PDF p. 32 repeats the PEO Services rates. Use these rounded reported figures. The underlying revenues on pp. 3, 8–9, and 24 imply FY2025 Q2/H1 growth of roughly 8.15%/7.63% for the company, 8.43%/7.74% for Employer Services (one fragment gives 8.42% for Q2), and 7.58%/7.36% for PEO Services. Notes differ on scale (1 or null). The separate non-GAAP organic constant-currency rates (pp. 25–27, 31) are 8%/7% for FY2025 Q2/H1 and 6%/6% for FY2024 Q2/H1 at company level, and 7%/7% for Employer Services and 8%/7% for PEO Services in FY2025 Q2/H1. The schema has no field for the adjusted basis, so use the as-reported rows. Other is a corporate and elimination category marked n/m (pp. 23, 31). PDF p. 32 gives supplemental PEO growth excluding zero-margin benefits pass-throughs of 6% for FY2025 Q2, with H1 cut off, and pass-through growth of 9%/8% for Q2/H1. No revenue growth guidance appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

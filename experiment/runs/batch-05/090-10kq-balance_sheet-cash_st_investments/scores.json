@@ -1,0 +1,227 @@
+{
+  "case": "090-10kq-balance_sheet-cash_st_investments",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.cash_st_investments",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "NA",
+      "scale": null,
+      "value": null
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.cash_st_investments",
+      "normalized_path": "cash_st_investments",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2509
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 4583
+        }
+      ],
+      "reasoning": "The FY2025 Q2 prediction matches the gold item's period, metric type, segment type, and segment name. It fails on three fields: the gold unit is \"NA\" while the predicted unit is \"USD\", and the gold sc...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "NA",
+            "scale": null,
+            "value": null
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 2509
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 4583
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "c895327e7244afbd358eae8ce441774981a20356086b5e2cab2c9fb5ae77f72f"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.cash_st_investments",
+      "normalized_path": "cash_st_investments",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 2509
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 4583
+        }
+      ],
+      "reasoning": "The FY2025 Q2 prediction matches the gold item's period, metric type, segment type, and segment name. It fails on three fields: the gold unit is \"NA\" while the predicted unit is \"USD\", and the gold sc...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 1,
+        "spurious_pred": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "NA",
+            "scale": null,
+            "value": null
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 2509
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 4583
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "c895327e7244afbd358eae8ce441774981a20356086b5e2cab2c9fb5ae77f72f"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.cash_st_investments",
+      "normalized_path": "cash_st_investments",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_missing",
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "NA",
+          "scale": null,
+          "value": null
+        }
+      ],
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

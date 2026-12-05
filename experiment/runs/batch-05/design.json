@@ -1,0 +1,1592 @@
+{
+  "seed": "ExtractBench-current-readers-round-5-v1",
+  "selection_method": "Stable SHA256 rank per schema, largest-remainder proportional allocation. No gold values inspected.",
+  "total": 691,
+  "prior_original": 21,
+  "remaining": 670,
+  "selected": 223,
+  "unsampled": 447,
+  "pool_counts": {
+    "research": 56,
+    "10kq": 381,
+    "credit_agreement": 130,
+    "resume": 87,
+    "swimming": 16
+  },
+  "sample_counts": {
+    "research": 19,
+    "10kq": 127,
+    "credit_agreement": 43,
+    "resume": 29,
+    "swimming": 5
+  },
+  "reader_source_sha256": {
+    "study.py": "3f86ee4958ad774837d85d27958b5421d28cdc5d25e04e49988537f72e9f4a33",
+    "reading.py": "8b5315476dbc96f7d6e79589f1cdee90572a3e014ab838d58257d828e80c7a60",
+    "passages.py": "aadf28dd7542d0dbf6747d1335b07e56e175724457f76bafb82b1de313790604",
+    "headless.py": "028ba85df4155d98aa49d3bf353becdac725efd5b33b4892d98c950247f9510c"
+  },
+  "cases": [
+    {
+      "case": "001-swimming-championship",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "field": "championship",
+      "domain": "swimming",
+      "selection_hash": "000a666f720654414fad96a74c75e3920a50bdf614f284a7c9555d8dba021e16"
+    },
+    {
+      "case": "002-resume-skills",
+      "pdf": "Resume-Academic01.pdf",
+      "field": "skills",
+      "domain": "resume",
+      "selection_hash": "007ed149b6c36ea909bf8be7758c7082212c601c4c5287ec19a8ffe16d52af89"
+    },
+    {
+      "case": "003-credit_agreement-parties-administrative_agent",
+      "pdf": "dis_credit-agreement_2022-03-24.pdf",
+      "field": "parties.administrative_agent",
+      "domain": "credit_agreement",
+      "selection_hash": "00a9358d76a1dde5b97b284a4718b5235069160a03fcb56c7e6cbe91f3b22451"
+    },
+    {
+      "case": "004-swimming-championship",
+      "pdf": "ma_2023_sw_M-table1.pdf",
+      "field": "championship",
+      "domain": "swimming",
+      "selection_hash": "00cf0b3dd2ad1c647a81a8a4f8c2158a498fefc278dec8d46b5c20e459277efd"
+    },
+    {
+      "case": "005-10kq-cash_flow_statement-shares_repurchased",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.shares_repurchased",
+      "domain": "10kq",
+      "selection_hash": "02a668f1ed75a3abf71f525896ae27d2767818a6317d7a19dc1d0e605ec7135e"
+    },
+    {
+      "case": "006-10kq-cash_flow_statement-capex",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.capex",
+      "domain": "10kq",
+      "selection_hash": "0361fa6a7767bd75368d516eb25093411ea041675d43ff6b0e352e752893b550"
+    },
+    {
+      "case": "007-10kq-balance_sheet-current_liabilities",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.current_liabilities",
+      "domain": "10kq",
+      "selection_hash": "03aa2504e7564e3f1e5e96955c0d2ac1e0d6d5c4aef29eff822a684ce2811857"
+    },
+    {
+      "case": "008-10kq-balance_sheet-dividends_payable",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.dividends_payable",
+      "domain": "10kq",
+      "selection_hash": "0436ac9d1e2ab1d2b65e2fbe4b97a1bd34a6cf158266d658e811448888976fad"
+    },
+    {
+      "case": "009-10kq-cash_flow_statement-financing_cash_flow",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.financing_cash_flow",
+      "domain": "10kq",
+      "selection_hash": "05331600042831d6199e48a1eb643df991b96a6d1d2a1921395f59f5a38396fc"
+    },
+    {
+      "case": "010-credit_agreement-parties-borrower",
+      "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+      "field": "parties.borrower",
+      "domain": "credit_agreement",
+      "selection_hash": "05a14d5af1e2a7f905695442fa4cb9ce875f0a8e0cca527b764932baf74a2c93"
+    },
+    {
+      "case": "011-10kq-balance_sheet-inventories",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.inventories",
+      "domain": "10kq",
+      "selection_hash": "05c0ba41f55ac32fff703f05ba83ae9d075c158b5d270aae428a3ddc12164ea0"
+    },
+    {
+      "case": "012-10kq-income_statement-net_income_growth",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "income_statement.net_income_growth",
+      "domain": "10kq",
+      "selection_hash": "05cba9be3b49cbdf1be249f7d912eec44c10e7e131261a7540b831342793523a"
+    },
+    {
+      "case": "013-10kq-balance_sheet-cash_st_investments",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "balance_sheet.cash_st_investments",
+      "domain": "10kq",
+      "selection_hash": "066386324203b8740a56d2c8f6599900537231126e6e5a61ccd46e94d5cdcf08"
+    },
+    {
+      "case": "014-10kq-meta-company",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "meta.company",
+      "domain": "10kq",
+      "selection_hash": "06e9c6ddba1221d7c6cfe3c5e854b8caadf1221d6330e74c28e342ccba9b017a"
+    },
+    {
+      "case": "015-credit_agreement-terms-loan_commitment-amount",
+      "pdf": "mmm_credit_agreement_2019_11_15.pdf",
+      "field": "terms.loan_commitment.amount",
+      "domain": "credit_agreement",
+      "selection_hash": "070f18ef32133f70c41fba5c19e400cbfc0bf6edd78828015c5fd9ca58bff0da"
+    },
+    {
+      "case": "016-10kq-balance_sheet-long_term_debt",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "balance_sheet.long_term_debt",
+      "domain": "10kq",
+      "selection_hash": "074e90dd66e185b98276ff90a3e328a60f9d730db7555a881072502cc8913769"
+    },
+    {
+      "case": "017-10kq-income_statement-gross_margin",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "income_statement.gross_margin",
+      "domain": "10kq",
+      "selection_hash": "076d66d800b5e74fb758a48ff11211ace7583d9c5a25d9029baec178f9be227e"
+    },
+    {
+      "case": "018-research-venue",
+      "pdf": "[zhao25] a survey of LLMs.pdf",
+      "field": "venue",
+      "domain": "research",
+      "selection_hash": "077e9b04c1ff5ddbc228f7acce88719b81a5f1604d274bcd600db08e763d3232"
+    },
+    {
+      "case": "019-research-authors",
+      "pdf": "shah24--flashattention-3.pdf",
+      "field": "authors",
+      "domain": "research",
+      "selection_hash": "08eca675f62cdeb28a0b497055c65776bbf74815d14999b03fb0d80dc69a1dac"
+    },
+    {
+      "case": "020-10kq-income_statement-interest_expense",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "income_statement.interest_expense",
+      "domain": "10kq",
+      "selection_hash": "094f884e5149012bc7eac906657db8d955002d81d835289411774c22c7ebcbd1"
+    },
+    {
+      "case": "021-resume-languages",
+      "pdf": "Resume-Legal.pdf",
+      "field": "languages",
+      "domain": "resume",
+      "selection_hash": "098cd4ac5c3935e60ff46f42763f63fa007d62e76f8597d8625aac252d40a092"
+    },
+    {
+      "case": "022-resume-education",
+      "pdf": "Resume-Med.pdf",
+      "field": "education",
+      "domain": "resume",
+      "selection_hash": "09914f7b661c26300b5f042405480d2633525ace50d1cce8b201a2476b5771ad"
+    },
+    {
+      "case": "023-credit_agreement-terms-maturity_date",
+      "pdf": "ba_credit_agreement_2003_11_21.pdf",
+      "field": "terms.maturity_date",
+      "domain": "credit_agreement",
+      "selection_hash": "0a27acb66d427a6fd11a3b06f59aea0594a6f9c5d32ba7e9769a46604d651bcf"
+    },
+    {
+      "case": "024-10kq-income_statement-diluted_eps",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.diluted_eps",
+      "domain": "10kq",
+      "selection_hash": "0a918e4ab782583ea0ab25b292f8ed346453430998f0ddf8a38f3bd4f7871a76"
+    },
+    {
+      "case": "025-10kq-income_statement-income_tax_expense",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "income_statement.income_tax_expense",
+      "domain": "10kq",
+      "selection_hash": "0ab5094eeb107cb6fe93be01b6867feae57f559069c0ca0260b298d615d30b54"
+    },
+    {
+      "case": "026-10kq-balance_sheet-short_term_debt",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.short_term_debt",
+      "domain": "10kq",
+      "selection_hash": "0c4492170b895e6f29f9fbac99db39cf468d7d1bfe48281a9fe53a92745dff15"
+    },
+    {
+      "case": "027-10kq-cash_flow_statement-dividends_paid",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.dividends_paid",
+      "domain": "10kq",
+      "selection_hash": "0c97a96a20602f16cdca0614cffd04b7c22201e7736f9a69afd9b38c546cf7be"
+    },
+    {
+      "case": "028-swimming-event_details-sex",
+      "pdf": "ma_2023_sw_M-table1.pdf",
+      "field": "event_details.sex",
+      "domain": "swimming",
+      "selection_hash": "0ca6816c3701fa231af7e46c626a6f69fd0ed0eaaf743c144479dcd00fc607e7"
+    },
+    {
+      "case": "029-resume-media",
+      "pdf": "Resume-Marketing.pdf",
+      "field": "media",
+      "domain": "resume",
+      "selection_hash": "0cb27fcda368f6226bfb15431be809f6a78edb7062c449348a47571bf63e922d"
+    },
+    {
+      "case": "030-research-authors",
+      "pdf": "[li25] vlm survey.pdf",
+      "field": "authors",
+      "domain": "research",
+      "selection_hash": "0d1cf9ad4c35205f92a0e293de8f7850a03ebbef9c72dd1eb6c794e2757d928d"
+    },
+    {
+      "case": "031-credit_agreement-terms-borrowing_request",
+      "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+      "field": "terms.borrowing_request",
+      "domain": "credit_agreement",
+      "selection_hash": "0db27265fa43d0c5ee7947ce1fcb1e5355ea50ef26f1522931d5bfc81dbd2938"
+    },
+    {
+      "case": "032-10kq-cash_flow_statement-shares_repurchased",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.shares_repurchased",
+      "domain": "10kq",
+      "selection_hash": "0dbd449a6bb6a5369ac589e13e1cd19239c8ebe10e16cc4e1ef871f720c287c3"
+    },
+    {
+      "case": "033-resume-personalInfo-contact-emails",
+      "pdf": "Resume-Legal.pdf",
+      "field": "personalInfo.contact.emails",
+      "domain": "resume",
+      "selection_hash": "0e13e569d0a0763250a800aae64f6db496b3d997ecf7ceb4e9434ce88b3d4b96"
+    },
+    {
+      "case": "034-10kq-balance_sheet-property_plant_and_equipment",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.property_plant_and_equipment",
+      "domain": "10kq",
+      "selection_hash": "0ea16c4f16543471e5759e83f3ed37713f31dbe4434bf1381b864a029b39be94"
+    },
+    {
+      "case": "035-10kq-cash_flow_statement-operating_cash_flow",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.operating_cash_flow",
+      "domain": "10kq",
+      "selection_hash": "0f0b20f129b6843d708f94b97929048457a9c9e71a464061c4bc75263dcc253a"
+    },
+    {
+      "case": "036-resume-personalInfo-fullName",
+      "pdf": "Resume-Academic01.pdf",
+      "field": "personalInfo.fullName",
+      "domain": "resume",
+      "selection_hash": "102f5bada8f8e52f38485555f5c57a3015a816cb6e0054a2129a1033988d7cfd"
+    },
+    {
+      "case": "037-10kq-balance_sheet-accounts_receivable",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.accounts_receivable",
+      "domain": "10kq",
+      "selection_hash": "108e1bcfc68f590a7f1d48d2058f43012621379070b85e8a7b4df3c25d8b4758"
+    },
+    {
+      "case": "038-research-citations",
+      "pdf": "[fan24] rag survey.pdf",
+      "field": "citations",
+      "domain": "research",
+      "selection_hash": "111d8a6b20cfabab646b062c9b0358e1cdd5f8f955cf70096608944d0dca9ecd"
+    },
+    {
+      "case": "039-swimming-event_details-sex",
+      "pdf": "ma_2023_sw_M-table3.pdf",
+      "field": "event_details.sex",
+      "domain": "swimming",
+      "selection_hash": "1144fef467fe1ce4b93b0ca5e10329cb353be1105edb4b8c55ab8321362af774"
+    },
+    {
+      "case": "040-resume-personalInfo-contact-phones",
+      "pdf": "Resume-Med.pdf",
+      "field": "personalInfo.contact.phones",
+      "domain": "resume",
+      "selection_hash": "116998a8ffa56c0a2ea634a46cbdf50a254436da3b90a5ffb8a5208b60f246c5"
+    },
+    {
+      "case": "041-10kq-income_statement-diluted_eps",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "income_statement.diluted_eps",
+      "domain": "10kq",
+      "selection_hash": "11a7f73a88409fc8d9134d82ebe4c0a60a1a983fcd6cddb1e22756210ccf5c25"
+    },
+    {
+      "case": "042-10kq-balance_sheet-long_term_debt",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.long_term_debt",
+      "domain": "10kq",
+      "selection_hash": "12139485923de20222fc98bb93dcdd24e3280050cc9372826530ac337d1e6a63"
+    },
+    {
+      "case": "043-10kq-balance_sheet-accounts_payable",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.accounts_payable",
+      "domain": "10kq",
+      "selection_hash": "125e5f641ca42c671fae3de3e565214f736ebcb0acc66e57b3a23c4f8c3777f4"
+    },
+    {
+      "case": "044-10kq-income_statement-gross_profit",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "income_statement.gross_profit",
+      "domain": "10kq",
+      "selection_hash": "12b4c76414bdb933d43ca973f9ddeeb752ebcbe8ee8878fe401fb51e2dac0dfc"
+    },
+    {
+      "case": "045-10kq-income_statement-effective_tax_rate",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "income_statement.effective_tax_rate",
+      "domain": "10kq",
+      "selection_hash": "12fab1a1d12d8dbd762808b5000c7950f52695d228cf2146a92c449ffd164785"
+    },
+    {
+      "case": "046-10kq-income_statement-net_income",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.net_income",
+      "domain": "10kq",
+      "selection_hash": "132dc2945710f9296340d8da59bdc8c0f8b288ccd1dfb1dce89a3fe3a3b16d2b"
+    },
+    {
+      "case": "047-credit_agreement-terms-use_of_proceeds",
+      "pdf": "mmm_credit_agreement_2019_11_15.pdf",
+      "field": "terms.use_of_proceeds",
+      "domain": "credit_agreement",
+      "selection_hash": "138694a25f4719a8fec4985be5c5144459571f9e8310afadc7ee0bbd9a085514"
+    },
+    {
+      "case": "048-10kq-balance_sheet-total_liabilities",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_liabilities",
+      "domain": "10kq",
+      "selection_hash": "13cd6094022c5eebf4525c4d08563006254c7f1d9b1212ba37fb3f3bab1497de"
+    },
+    {
+      "case": "049-10kq-cash_flow_statement-commercial_paper_issuance",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.commercial_paper_issuance",
+      "domain": "10kq",
+      "selection_hash": "145b6fec9c11abb7b6269d72193ef8f672a355366e9cb0f90aaa0279b2db6269"
+    },
+    {
+      "case": "050-10kq-meta-report_period_end_date",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "meta.report_period_end_date",
+      "domain": "10kq",
+      "selection_hash": "14bccb5cce3b6946399e891dec5751577615c54da44a25366f85f78e4ddaed76"
+    },
+    {
+      "case": "051-10kq-other_disclosures-notional_options_value",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "other_disclosures.notional_options_value",
+      "domain": "10kq",
+      "selection_hash": "154412312c085a7e23430936c03c885e2f39d7c101af9ae4b27eaff4dfd17ede"
+    },
+    {
+      "case": "052-credit_agreement-terms-agreement_date",
+      "pdf": "bkrf_credit-agreement_2020-05-04.pdf",
+      "field": "terms.agreement_date",
+      "domain": "credit_agreement",
+      "selection_hash": "1557b4562797c2803e9e64213fa6a0044416e4566c1c6c99b38a5ecc13355912"
+    },
+    {
+      "case": "053-10kq-income_statement-revenue",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "income_statement.revenue",
+      "domain": "10kq",
+      "selection_hash": "1603710292a77f7d2172ca83dc5597a917b90e86ad90074f9bcbe409b9d2f640"
+    },
+    {
+      "case": "054-10kq-balance_sheet-long_term_debt",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.long_term_debt",
+      "domain": "10kq",
+      "selection_hash": "1644d259d22471bf4f140d263a35b8dfe436947e972da17e4a7386b234e2a885"
+    },
+    {
+      "case": "055-10kq-income_statement-revenue",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "income_statement.revenue",
+      "domain": "10kq",
+      "selection_hash": "1780a6d52116b8ccbdd81bee34ec4f4c7b61c67754b643511fb4377dd7091235"
+    },
+    {
+      "case": "056-10kq-income_statement-gross_profit",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "income_statement.gross_profit",
+      "domain": "10kq",
+      "selection_hash": "1827bf4c9b5fad94cfb88a0edc403133a2f7cd13239803992ba39be1607aede2"
+    },
+    {
+      "case": "057-10kq-balance_sheet-total_receivables",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_receivables",
+      "domain": "10kq",
+      "selection_hash": "182fc86b874c6a0c234d4cacc219532a76114ef5946a1fbe54a8acb6ba6eecc2"
+    },
+    {
+      "case": "058-10kq-balance_sheet-shareholders_equity",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.shareholders_equity",
+      "domain": "10kq",
+      "selection_hash": "186b29831d91ad5beb1af06e95d7e1fac2cf6d7cbab70efcae1362fa6512a115"
+    },
+    {
+      "case": "059-10kq-income_statement-operating_income",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "income_statement.operating_income",
+      "domain": "10kq",
+      "selection_hash": "18ec12092be91aa5161c656fdb881a8f3fec3fe6cf0eedcbcd7f37536c491b46"
+    },
+    {
+      "case": "060-10kq-cash_flow_statement-shares_issued",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.shares_issued",
+      "domain": "10kq",
+      "selection_hash": "193c07161242fa1ebbbb67e2ceb2cd03b12278131325fd37c617aa9fc1e460c2"
+    },
+    {
+      "case": "061-10kq-other_disclosures-notional_options_value",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "other_disclosures.notional_options_value",
+      "domain": "10kq",
+      "selection_hash": "1a27464ad573f60a693415f11a6589eb9d2464d0f19a0718062aeb83f9cd05b4"
+    },
+    {
+      "case": "062-10kq-other_disclosures-notional_swaps_value",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "other_disclosures.notional_swaps_value",
+      "domain": "10kq",
+      "selection_hash": "1a438111df3f53aa2b880671668faa6445e12878312201c21a51cbcb6c5e9206"
+    },
+    {
+      "case": "063-resume-personalInfo-personalStatement",
+      "pdf": "Resume-Academic01.pdf",
+      "field": "personalInfo.personalStatement",
+      "domain": "resume",
+      "selection_hash": "1a461bf5e1c3084753f041e6773d6f011f38f631093eb77412303cad85d98682"
+    },
+    {
+      "case": "064-credit_agreement-terms-use_of_proceeds",
+      "pdf": "trmb_credit-agreement_2022-03-24.pdf",
+      "field": "terms.use_of_proceeds",
+      "domain": "credit_agreement",
+      "selection_hash": "1b7858f2cb4236d9b1308b12dcf34323c5fb9269d2da81be1c5564e4ef67be4d"
+    },
+    {
+      "case": "065-10kq-balance_sheet-total_receivables",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_receivables",
+      "domain": "10kq",
+      "selection_hash": "1ba33ebbd249210a8c5df457ab7a72a1e207d001c9e9806a69badfea4658b6df"
+    },
+    {
+      "case": "066-10kq-cash_flow_statement-financing_cash_flow",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.financing_cash_flow",
+      "domain": "10kq",
+      "selection_hash": "1bbeed09aa66ae1dfad8ce42f8d8d5facf920ff8d96dda6a54a4dbe3fc78e5d9"
+    },
+    {
+      "case": "067-10kq-balance_sheet-property_plant_and_equipment",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "balance_sheet.property_plant_and_equipment",
+      "domain": "10kq",
+      "selection_hash": "1bd9da02163c6b785d86c6e828e6a84501e2b4596c8e9cb981095db1c908042a"
+    },
+    {
+      "case": "068-10kq-income_statement-interest_expense",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "income_statement.interest_expense",
+      "domain": "10kq",
+      "selection_hash": "1c65f8f87be71ff585974a789fe031504e5dc87026624eabcff0c61c4e9deadc"
+    },
+    {
+      "case": "069-research-ids",
+      "pdf": "shah24--flashattention-3.pdf",
+      "field": "ids",
+      "domain": "research",
+      "selection_hash": "1d3a844875bd6276cfe7749a41aa895e456152ce0ac04dd16309116df7f384fe"
+    },
+    {
+      "case": "070-10kq-income_statement-operating_expenses",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "income_statement.operating_expenses",
+      "domain": "10kq",
+      "selection_hash": "1d704d8ba366981119a9a464fbe0b2739407610b90984e63bc671862351f8c88"
+    },
+    {
+      "case": "071-10kq-income_statement-cost_of_revenue",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "income_statement.cost_of_revenue",
+      "domain": "10kq",
+      "selection_hash": "1d875b0911f35c5888d3507575829cf178bc549b520662c1183a3822028d7243"
+    },
+    {
+      "case": "072-10kq-income_statement-operating_income",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.operating_income",
+      "domain": "10kq",
+      "selection_hash": "1dc95d717e04a9be087bb30955fde24f66136e908461e3007b5316a1d999d9d1"
+    },
+    {
+      "case": "073-resume-other",
+      "pdf": "Resume-IT.pdf",
+      "field": "other",
+      "domain": "resume",
+      "selection_hash": "1e660b8d1a3cb4b7beb3b3471812299601e9e30252d1266c2170adfd4cb9f56d"
+    },
+    {
+      "case": "074-resume-certificationsAndAwards",
+      "pdf": "Resume-Legal.pdf",
+      "field": "certificationsAndAwards",
+      "domain": "resume",
+      "selection_hash": "1ebc939c9ed9e96d7e9047e4ac16789845de263c1c8a297227be9641f578625e"
+    },
+    {
+      "case": "075-10kq-balance_sheet-short_term_investments",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.short_term_investments",
+      "domain": "10kq",
+      "selection_hash": "1eefc401d373f755a24cee809a0eea7c230dbcfd99851c1d53fd79e842e397fa"
+    },
+    {
+      "case": "076-credit_agreement-parties-administrative_agent",
+      "pdf": "mmm_credit_agreement_2019_11_15.pdf",
+      "field": "parties.administrative_agent",
+      "domain": "credit_agreement",
+      "selection_hash": "1f0370a5349f50ce8e0023521f6d073533344ef2dce1f58a18ce65d4661bc891"
+    },
+    {
+      "case": "077-research-title",
+      "pdf": "survey of dimensionality reduction techniques.pdf",
+      "field": "title",
+      "domain": "research",
+      "selection_hash": "1fb0f6ed1022cc5e2b396db1125423b6699bcb3688377ef140e5b21da65ee0a5"
+    },
+    {
+      "case": "078-resume-education",
+      "pdf": "Resume-Marketing.pdf",
+      "field": "education",
+      "domain": "resume",
+      "selection_hash": "1fcd576d86b6fd28b814b3f20701612cfddf2c7a82e61c095213bd2cc3e161e1"
+    },
+    {
+      "case": "079-10kq-balance_sheet-current_assets",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.current_assets",
+      "domain": "10kq",
+      "selection_hash": "2053eb605798ec471c84a815f1e965b2a0b459ea6076176c8b84a0d20d0991f6"
+    },
+    {
+      "case": "080-research-publication_date",
+      "pdf": "[zhao25] a survey of LLMs.pdf",
+      "field": "publication_date",
+      "domain": "research",
+      "selection_hash": "20cad90aeb4435acb71da82633def0edb71b8b7ba06b21c3e85652c9defea263"
+    },
+    {
+      "case": "081-resume-personalInfo-contact-phones",
+      "pdf": "Resume-Finance.pdf",
+      "field": "personalInfo.contact.phones",
+      "domain": "resume",
+      "selection_hash": "215213af9eeb640dd052f15901e21902cb67266b3d1901239a9e9015908fc91b"
+    },
+    {
+      "case": "082-credit_agreement-terms-loan_commitment-currency",
+      "pdf": "ba_credit_agreement_2003_11_21.pdf",
+      "field": "terms.loan_commitment.currency",
+      "domain": "credit_agreement",
+      "selection_hash": "22467dbfb5c2cdf4f5f09472910faf0198a318d953774cbcf04b7a34cd1145d9"
+    },
+    {
+      "case": "083-resume-personalInfo-contact-emails",
+      "pdf": "Resume-IT.pdf",
+      "field": "personalInfo.contact.emails",
+      "domain": "resume",
+      "selection_hash": "22c25e147de1010d6095d308e15749dd71478fa6f0a2013ab54f7d08e597db91"
+    },
+    {
+      "case": "084-research-publication_date",
+      "pdf": "shah24--flashattention-3.pdf",
+      "field": "publication_date",
+      "domain": "research",
+      "selection_hash": "2394cb0a02ffba87d3378b1005b1dc07639716a72fc866493dc5b2c204ee08d4"
+    },
+    {
+      "case": "085-10kq-balance_sheet-shareholders_equity",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.shareholders_equity",
+      "domain": "10kq",
+      "selection_hash": "23d74bafbfef789c9030f28fb79726eec2a403ee58e93151af0b99c1b59eada7"
+    },
+    {
+      "case": "086-10kq-balance_sheet-commercial_paper_outstanding",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.commercial_paper_outstanding",
+      "domain": "10kq",
+      "selection_hash": "243f5ffd5e31a41bd603e18b0a97e7d19755edd9619641be389dd70055ac946d"
+    },
+    {
+      "case": "087-10kq-income_statement-operating_margin",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.operating_margin",
+      "domain": "10kq",
+      "selection_hash": "24783709eaf4064d55e370c59e49008ec899f7794ad2a3f37a07422d65830e2d"
+    },
+    {
+      "case": "088-10kq-other_disclosures-notional_swaps_value",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "other_disclosures.notional_swaps_value",
+      "domain": "10kq",
+      "selection_hash": "24aaeb48cc755cf3f39ad2f0b37e917acdee88ec684d7d97a225b2099887985f"
+    },
+    {
+      "case": "089-10kq-income_statement-basic_eps",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "income_statement.basic_eps",
+      "domain": "10kq",
+      "selection_hash": "24ea5d864bb735592563030da5872c3a5c15653cfaf8d30d64e8861314b1330c"
+    },
+    {
+      "case": "090-10kq-balance_sheet-cash_st_investments",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.cash_st_investments",
+      "domain": "10kq",
+      "selection_hash": "255d95a3b740d7dc571fb8d2bee46af44f69f04c0679d5a381f3883c2fa2a334"
+    },
+    {
+      "case": "091-10kq-balance_sheet-property_plant_and_equipment",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.property_plant_and_equipment",
+      "domain": "10kq",
+      "selection_hash": "256accd4bb2a936f0afc1811f359c2a0574b03a4ddf676cc20243b884a98f0c9"
+    },
+    {
+      "case": "092-credit_agreement-terms-loan_commitment-currency",
+      "pdf": "dis_credit-agreement_2022-03-24.pdf",
+      "field": "terms.loan_commitment.currency",
+      "domain": "credit_agreement",
+      "selection_hash": "25ae46140e4e7cb2835096ae63560f05cfda6a06ca32b80d42712c6c381bb1c5"
+    },
+    {
+      "case": "093-credit_agreement-parties-lenders",
+      "pdf": "mmm_credit_agreement_2019_11_15.pdf",
+      "field": "parties.lenders",
+      "domain": "credit_agreement",
+      "selection_hash": "25d9932de69b77b8393988dd323e845f658496c77ad24f9da8b2632c342957fd"
+    },
+    {
+      "case": "094-10kq-balance_sheet-current_assets",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.current_assets",
+      "domain": "10kq",
+      "selection_hash": "25f0888138a35a9d24153c5994c93841a1e757f51b48e85b5a4131ca7539b1c4"
+    },
+    {
+      "case": "095-10kq-income_statement-restructuring_charge",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "income_statement.restructuring_charge",
+      "domain": "10kq",
+      "selection_hash": "26909fdf7f4b8019bbd692f3a362b8f851ce09078fbb3aa06bc63fd442f095a3"
+    },
+    {
+      "case": "096-10kq-cash_flow_statement-operating_cash_flow",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.operating_cash_flow",
+      "domain": "10kq",
+      "selection_hash": "2706201d13854f4065e5c457e0254f83b9b2af0c7fe6ba94d99b04cbbce2672e"
+    },
+    {
+      "case": "097-10kq-income_statement-cost_of_revenue",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.cost_of_revenue",
+      "domain": "10kq",
+      "selection_hash": "27502b9d5319273149db6e79dbf7a64896682f3a1a356d5cd7ec39fcbccfd08f"
+    },
+    {
+      "case": "098-credit_agreement-terms-borrowing_request",
+      "pdf": "dis_credit-agreement_2022-03-24.pdf",
+      "field": "terms.borrowing_request",
+      "domain": "credit_agreement",
+      "selection_hash": "275861a0ef58859615705c3cd95c948b4fed706cda68efc83092da50987a6c17"
+    },
+    {
+      "case": "099-10kq-balance_sheet-shareholders_equity",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "balance_sheet.shareholders_equity",
+      "domain": "10kq",
+      "selection_hash": "279aa5ea1b306375130faa533cfcb940f5041681a3dc5299e463d1e2f0e662e3"
+    },
+    {
+      "case": "100-credit_agreement-terms-loan_commitment-currency",
+      "pdf": "trmb_credit-agreement_2022-03-24.pdf",
+      "field": "terms.loan_commitment.currency",
+      "domain": "credit_agreement",
+      "selection_hash": "27a264675aebbd4ad239d221a4a0135b68404ae2851c716a24cafe73ee6a4b2a"
+    },
+    {
+      "case": "101-resume-socialLinks",
+      "pdf": "Resume-Med.pdf",
+      "field": "socialLinks",
+      "domain": "resume",
+      "selection_hash": "27e5eb4820adc6dc94c21406fa58909a177551e68fb31193b866194b08e30889"
+    },
+    {
+      "case": "102-10kq-balance_sheet-additional_paid_in_capital",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.additional_paid_in_capital",
+      "domain": "10kq",
+      "selection_hash": "27e90ef6090f6f4aa940d9a99374167de5fb0cc803611f5af9d00c19c812ce88"
+    },
+    {
+      "case": "103-credit_agreement-terms-loan_commitment-amount",
+      "pdf": "expel_credit-agreement_2023-04-06.pdf",
+      "field": "terms.loan_commitment.amount",
+      "domain": "credit_agreement",
+      "selection_hash": "2867e86fb39e9f7205620c77f2051bb6ad0ab4143556abcda130271c45d28c93"
+    },
+    {
+      "case": "104-10kq-other_disclosures-employees",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "other_disclosures.employees",
+      "domain": "10kq",
+      "selection_hash": "2873c18ac8e887898e8ba26d0bdc1126e3b7998d38a75eb3d2553d30b18447a7"
+    },
+    {
+      "case": "105-10kq-balance_sheet-cash_st_investments",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.cash_st_investments",
+      "domain": "10kq",
+      "selection_hash": "28dfa6e9ce3c624a9ade90241e67ccce0d72b252c71b3f4cfe85529905e349de"
+    },
+    {
+      "case": "106-credit_agreement-terms-borrowing_request",
+      "pdf": "trmb_credit-agreement_2022-03-24.pdf",
+      "field": "terms.borrowing_request",
+      "domain": "credit_agreement",
+      "selection_hash": "292e2f6d85c9d772dc7484c90ba437b6a03657792d36d5713593159a8b6fea43"
+    },
+    {
+      "case": "107-10kq-income_statement-net_income",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "income_statement.net_income",
+      "domain": "10kq",
+      "selection_hash": "29dd1140bf006207bc3082e5f211627e823107403bd34a5a4872155c6a5ca3e5"
+    },
+    {
+      "case": "108-10kq-other_disclosures-employees",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "other_disclosures.employees",
+      "domain": "10kq",
+      "selection_hash": "2a1789858c02c4c320b729d5fb94f34fd29870b1fcdab92b7dac7610a74623bb"
+    },
+    {
+      "case": "109-10kq-balance_sheet-total_debt",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_debt",
+      "domain": "10kq",
+      "selection_hash": "2a5e5bbe5f559feed444909eaefbafbb88dfd36a9d13916e630d89eebebcd6c3"
+    },
+    {
+      "case": "110-10kq-balance_sheet-total_debt",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_debt",
+      "domain": "10kq",
+      "selection_hash": "2b662c645f3cfbf2de351ae5552fbff92023a72b02222360a2bb5aa3a56a17c3"
+    },
+    {
+      "case": "111-10kq-income_statement-income_tax_expense",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "income_statement.income_tax_expense",
+      "domain": "10kq",
+      "selection_hash": "2b95450921a355072a2447b13a058d51829de3e75d8602754153a89d9945ab79"
+    },
+    {
+      "case": "112-10kq-balance_sheet-inventories",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.inventories",
+      "domain": "10kq",
+      "selection_hash": "2c673de5b030ca5216eb8534058889577cffc386daebdeb292a307fafa9bbf95"
+    },
+    {
+      "case": "113-credit_agreement-terms-governing_law",
+      "pdf": "csco_credit_agreement_2007_08_17.pdf",
+      "field": "terms.governing_law",
+      "domain": "credit_agreement",
+      "selection_hash": "2cc8a62cc77d7e7594b8163e784f72a58beb7b984fa0e907ce77f37957ee4c1a"
+    },
+    {
+      "case": "114-10kq-cash_flow_statement-financing_cash_flow",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.financing_cash_flow",
+      "domain": "10kq",
+      "selection_hash": "2d4e712bba0bc4d9cd85e515483abb2b41e31b130db3b2c63da534263789403f"
+    },
+    {
+      "case": "115-10kq-cash_flow_statement-share_repurchases",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.share_repurchases",
+      "domain": "10kq",
+      "selection_hash": "2e8be0efa49ea23a50f99c0284de56cde180ceafd1cdf3d42211e457d6e51aaf"
+    },
+    {
+      "case": "116-credit_agreement-terms-loan_commitment-amount",
+      "pdf": "bkrf_credit-agreement_2020-05-04.pdf",
+      "field": "terms.loan_commitment.amount",
+      "domain": "credit_agreement",
+      "selection_hash": "300942e241db8919cae46b57d08c75b26a3fef1665426557bb2d12a49a677e60"
+    },
+    {
+      "case": "117-resume-skills",
+      "pdf": "Resume-Finance.pdf",
+      "field": "skills",
+      "domain": "resume",
+      "selection_hash": "306781ff440fd6074fbc679dcc241d248d9d88c749d71b08ebb070b545722bc8"
+    },
+    {
+      "case": "118-credit_agreement-terms-beneficial_ownership_certification_required",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "field": "terms.beneficial_ownership_certification_required",
+      "domain": "credit_agreement",
+      "selection_hash": "30b5b3a8603dc315ac22af1784c60448db6c994800a35a730c18bc8c6ba09284"
+    },
+    {
+      "case": "119-credit_agreement-parties-administrative_agent",
+      "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+      "field": "parties.administrative_agent",
+      "domain": "credit_agreement",
+      "selection_hash": "322b5e9fa0c9751d428de47d5e2bee2e8a7a2862bc323bf2b1c06fc5f2b681f7"
+    },
+    {
+      "case": "120-credit_agreement-terms-loan_commitment-amount",
+      "pdf": "dis_credit-agreement_2022-03-24.pdf",
+      "field": "terms.loan_commitment.amount",
+      "domain": "credit_agreement",
+      "selection_hash": "32ff17586aa35f717e3af0ea4e2c5bd3a6340855050b8f29656e1b71a4f6512b"
+    },
+    {
+      "case": "121-10kq-income_statement-revenue",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.revenue",
+      "domain": "10kq",
+      "selection_hash": "34ea12f54ea57797eaa6075abbf6c43a23649b004a77ca6c64b9068088b28c6d"
+    },
+    {
+      "case": "122-resume-workExperience",
+      "pdf": "Resume-IT.pdf",
+      "field": "workExperience",
+      "domain": "resume",
+      "selection_hash": "34eed2caf5a603e40b88927a7727d4d4f7ef3b4642f41753b4b04f46b48a97c3"
+    },
+    {
+      "case": "123-10kq-cash_flow_statement-commercial_paper_issuance",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.commercial_paper_issuance",
+      "domain": "10kq",
+      "selection_hash": "35d038e327b3a93d0ed2af6a6b3fd8ce4252c9db8338c766535e03645c770e0b"
+    },
+    {
+      "case": "124-10kq-balance_sheet-property_plant_and_equipment",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.property_plant_and_equipment",
+      "domain": "10kq",
+      "selection_hash": "35dcf40d632e72971029bf5e3bdd0d6fd6507ff8a3245df202f520ac68ef073d"
+    },
+    {
+      "case": "125-resume-personalInfo-personalStatement",
+      "pdf": "Resume-Marketing.pdf",
+      "field": "personalInfo.personalStatement",
+      "domain": "resume",
+      "selection_hash": "35e1c80e4301bdf09e602d478a02c714bbc2b9d7b2a56f4e99eb94c42ce8d3bf"
+    },
+    {
+      "case": "126-10kq-balance_sheet-short_term_debt",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.short_term_debt",
+      "domain": "10kq",
+      "selection_hash": "35fcbf6c94f57f31c4520e634a6f193e492f12e11b30b43d986b043f69b9c034"
+    },
+    {
+      "case": "127-10kq-balance_sheet-marketable_securities",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.marketable_securities",
+      "domain": "10kq",
+      "selection_hash": "36694fdb3814c9d8f08431a6472f04b3b851f70e2a151507150e5492903589e1"
+    },
+    {
+      "case": "128-10kq-income_statement-gross_margin",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "income_statement.gross_margin",
+      "domain": "10kq",
+      "selection_hash": "3687d7cae6abf3bab02be97b77505f7f0f7df5ef1fe562438f6b7d839a52c308"
+    },
+    {
+      "case": "129-10kq-balance_sheet-cash",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "balance_sheet.cash",
+      "domain": "10kq",
+      "selection_hash": "369a86a6cfbefa7fc063d870f9bba66e11313b049a45891b4d727a49eb1f604a"
+    },
+    {
+      "case": "130-10kq-income_statement-operating_expenses",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.operating_expenses",
+      "domain": "10kq",
+      "selection_hash": "36d09d94f947575fb2d25b5ff7bac7e990cbc0d93f4203d09f5e08c27e7f9c23"
+    },
+    {
+      "case": "131-10kq-balance_sheet-total_debt",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_debt",
+      "domain": "10kq",
+      "selection_hash": "36dcfa9814c5a5b194164c36e4b3530e1dc491235e8bc0ec293a0e51ae90ecef"
+    },
+    {
+      "case": "132-10kq-balance_sheet-short_term_debt",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.short_term_debt",
+      "domain": "10kq",
+      "selection_hash": "3721bd573c2238e950b1a49de4d3b0c02fafea73c0fffa742055cc80025caa3c"
+    },
+    {
+      "case": "133-10kq-balance_sheet-commercial_paper_outstanding",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "balance_sheet.commercial_paper_outstanding",
+      "domain": "10kq",
+      "selection_hash": "3750b21ab5886a55f2f73af0a6f2177a1ce0f69a370a9c5b0a1273424c1d6d1e"
+    },
+    {
+      "case": "134-resume-personalInfo-fullName",
+      "pdf": "Resume-Finance.pdf",
+      "field": "personalInfo.fullName",
+      "domain": "resume",
+      "selection_hash": "377ca720ebc5c7d775a3e12c8fa12bd34b3a580bbb1bde3b8513794093780e1c"
+    },
+    {
+      "case": "135-research-abstract",
+      "pdf": "[fan24] rag survey.pdf",
+      "field": "abstract",
+      "domain": "research",
+      "selection_hash": "37c27f6765cabba3469032d0649aac96544f997ca721be3b36ea512c558623c1"
+    },
+    {
+      "case": "136-10kq-meta-report_period",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "meta.report_period",
+      "domain": "10kq",
+      "selection_hash": "37e42bb15773071546edc1213e315b1085182a52882d383123a68f2e68a9fc07"
+    },
+    {
+      "case": "137-10kq-balance_sheet-commercial_paper_outstanding",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.commercial_paper_outstanding",
+      "domain": "10kq",
+      "selection_hash": "37faec07f24c0ff62472de058fe89b4420a086d3def3406c879c242ca025aa1c"
+    },
+    {
+      "case": "138-10kq-income_statement-interest_expense",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.interest_expense",
+      "domain": "10kq",
+      "selection_hash": "381474854320bc2c468024d3ccf246c2992b6eeb67cdfa16898b1efacb5d0f36"
+    },
+    {
+      "case": "139-10kq-other_disclosures-employees",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "other_disclosures.employees",
+      "domain": "10kq",
+      "selection_hash": "3814f36f563f95330bbecffc8f879cd9ddfde5deed325b62e9297e2621620121"
+    },
+    {
+      "case": "140-credit_agreement-parties-lead_arranger",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "field": "parties.lead_arranger",
+      "domain": "credit_agreement",
+      "selection_hash": "382e35e449446b12fd65f98b0b860525d36d16cbd634eaa6b62814e57bfe8e61"
+    },
+    {
+      "case": "141-10kq-meta-company",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "meta.company",
+      "domain": "10kq",
+      "selection_hash": "3858918f45d24bade8c73385ba7a60c68643176651fce46453988de7d3f9b633"
+    },
+    {
+      "case": "142-10kq-other_disclosures-employees",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "other_disclosures.employees",
+      "domain": "10kq",
+      "selection_hash": "389ea4a3db87bf781b52e83b3243ee46311c36295bf6e5f7405eecc115a2eeb9"
+    },
+    {
+      "case": "143-10kq-cash_flow_statement-financing_cash_flow",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.financing_cash_flow",
+      "domain": "10kq",
+      "selection_hash": "38b2963a47352da2087fc0ef9a29ee4a44270c96e6a82dfdc2e3be5882d62160"
+    },
+    {
+      "case": "144-credit_agreement-terms-use_of_proceeds",
+      "pdf": "csco_credit_agreement_2007_08_17.pdf",
+      "field": "terms.use_of_proceeds",
+      "domain": "credit_agreement",
+      "selection_hash": "38c8ecaad8706a1487e34d6fa03eb3202466076509f954dd04e5f4402d0e9ea9"
+    },
+    {
+      "case": "145-10kq-income_statement-interest_expense",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.interest_expense",
+      "domain": "10kq",
+      "selection_hash": "392e3271d8db51b655436318884f538bf709add2359b2d36e4442a489369cbff"
+    },
+    {
+      "case": "146-resume-certificationsAndAwards",
+      "pdf": "Resume-Finance.pdf",
+      "field": "certificationsAndAwards",
+      "domain": "resume",
+      "selection_hash": "3a854ac41d4ca782e01179277a318f4a2e7b15eb220d6d87e317801f3d67f21e"
+    },
+    {
+      "case": "147-10kq-meta-report_period_end_date",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "meta.report_period_end_date",
+      "domain": "10kq",
+      "selection_hash": "3ad9c1298c094e3a555e8289f8f7f39f90b4d0e1aedf8da9a1a53ae0e8dc45fc"
+    },
+    {
+      "case": "148-10kq-income_statement-gross_margin",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "income_statement.gross_margin",
+      "domain": "10kq",
+      "selection_hash": "3c039ac24b53edc55fa3e6933f6493e30b6378077fb872ed74b80bad538f6a87"
+    },
+    {
+      "case": "149-research-keywords",
+      "pdf": "[li25] vlm survey.pdf",
+      "field": "keywords",
+      "domain": "research",
+      "selection_hash": "3c2f08d85a9991f3e8414288ebfe8f61ec5566f0f2bc0c70a5627d3ef2b0a2c5"
+    },
+    {
+      "case": "150-10kq-balance_sheet-cash",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.cash",
+      "domain": "10kq",
+      "selection_hash": "3c42dd37ea629b6ba7df1f8e4a51df60f1090ebf76d07cc513f0a861bb41abaa"
+    },
+    {
+      "case": "151-10kq-income_statement-gross_profit",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "income_statement.gross_profit",
+      "domain": "10kq",
+      "selection_hash": "3cb6ef9ab5ed082215fb42780148a4241f53d037557de83c77ef47ac129567e9"
+    },
+    {
+      "case": "152-10kq-other_disclosures-notional_forwards_value",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "other_disclosures.notional_forwards_value",
+      "domain": "10kq",
+      "selection_hash": "3cc9a7356c29058ea7fc85ed672fa07e04520a8269fb76ef7b6735a43e49498c"
+    },
+    {
+      "case": "153-swimming-event_details-category",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "field": "event_details.category",
+      "domain": "swimming",
+      "selection_hash": "3cebbd416d53d2f83b8e993f33f4c01e26a37dba693986d695cc071ae9164c7c"
+    },
+    {
+      "case": "154-10kq-cash_flow_statement-shares_repurchased",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.shares_repurchased",
+      "domain": "10kq",
+      "selection_hash": "3cf809197c7bd2ed3b928b76b490b735ab4733aae28c9d240102c1db6f9c25a4"
+    },
+    {
+      "case": "155-resume-other",
+      "pdf": "Resume-Finance.pdf",
+      "field": "other",
+      "domain": "resume",
+      "selection_hash": "3db9cd45750ec47baf4784b667247ebd485ada34adde8aa7a90cac731da8cc75"
+    },
+    {
+      "case": "156-10kq-income_statement-restructuring_charge",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "income_statement.restructuring_charge",
+      "domain": "10kq",
+      "selection_hash": "3e5029257f878ac87d4a9eb128afcb7d5049bf61576166ca6402c9966fe16961"
+    },
+    {
+      "case": "157-10kq-income_statement-diluted_eps",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "income_statement.diluted_eps",
+      "domain": "10kq",
+      "selection_hash": "3edcef742eb5163264f7a623c96e2183c28460df304eeb951339ccd95e82bdde"
+    },
+    {
+      "case": "158-credit_agreement-terms-loan_commitment-amount",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "field": "terms.loan_commitment.amount",
+      "domain": "credit_agreement",
+      "selection_hash": "3f40b1d0874c299642d0eb4e5390629e533d184c13d0ebae306dcacf3c0f562b"
+    },
+    {
+      "case": "159-10kq-cash_flow_statement-financing_cash_flow",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.financing_cash_flow",
+      "domain": "10kq",
+      "selection_hash": "3f6186fd7e47fb8c4f570b0b10277eab54a23cad6c158b19bc781accfbc83a23"
+    },
+    {
+      "case": "160-10kq-income_statement-operating_income",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "income_statement.operating_income",
+      "domain": "10kq",
+      "selection_hash": "40469616a0c576fc62f653abc36e2ab1288b7410edfd96bc6a48397511bd9183"
+    },
+    {
+      "case": "161-credit_agreement-terms-governing_law",
+      "pdf": "expel_credit-agreement_2023-04-06.pdf",
+      "field": "terms.governing_law",
+      "domain": "credit_agreement",
+      "selection_hash": "409ecb5f4bce7fe1cf2b0a3065ca1a18fee57b67637afb9fc91b2c547ae6a355"
+    },
+    {
+      "case": "162-resume-personalInfo-contact-phones",
+      "pdf": "Resume-Legal.pdf",
+      "field": "personalInfo.contact.phones",
+      "domain": "resume",
+      "selection_hash": "411a2fa87794ca26338ab11621aec79926d460935f34985142d9adcfa843f4e0"
+    },
+    {
+      "case": "163-resume-publications",
+      "pdf": "Resume-Academic02.pdf",
+      "field": "publications",
+      "domain": "resume",
+      "selection_hash": "414c02006de4201ff1375a432d61a60ef69f4c02cd7a11ea69683bee35fa73f7"
+    },
+    {
+      "case": "164-credit_agreement-terms-governing_law",
+      "pdf": "ba_credit_agreement_2003_11_21.pdf",
+      "field": "terms.governing_law",
+      "domain": "credit_agreement",
+      "selection_hash": "41f27cb91a3c0be9906e3e5c86837525f605adbab03a368eeccd65b6ac71fb2f"
+    },
+    {
+      "case": "165-credit_agreement-parties-borrower",
+      "pdf": "bkrf_credit-agreement_2020-05-04.pdf",
+      "field": "parties.borrower",
+      "domain": "credit_agreement",
+      "selection_hash": "426ee35ac00a2566edb33e5a4a675c3b57d8ea9b1ba0fcadfdc056532197356e"
+    },
+    {
+      "case": "166-10kq-income_statement-gross_margin",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.gross_margin",
+      "domain": "10kq",
+      "selection_hash": "42a23690096754720a2fa6a64a33aceff331356156c7f5562e8d6bff9fdd91f7"
+    },
+    {
+      "case": "167-credit_agreement-parties-lead_arranger",
+      "pdf": "dis_credit-agreement_2022-03-24.pdf",
+      "field": "parties.lead_arranger",
+      "domain": "credit_agreement",
+      "selection_hash": "42a94615df21829d03fb719e49c7a37799acceb6fb1abf3cd37a431fb3bf33b4"
+    },
+    {
+      "case": "168-resume-media",
+      "pdf": "Resume-Med.pdf",
+      "field": "media",
+      "domain": "resume",
+      "selection_hash": "42b83e3a68f109a7ea109bfdbb234310fb1ad6fe51c38b7ed415b190d4af7046"
+    },
+    {
+      "case": "169-credit_agreement-parties-lead_arranger",
+      "pdf": "expel_credit-agreement_2023-04-06.pdf",
+      "field": "parties.lead_arranger",
+      "domain": "credit_agreement",
+      "selection_hash": "43773f5b29fe76256b74ad77cd05800f48c80bbaa6b1eff1fb8efa4ad4d48cdf"
+    },
+    {
+      "case": "170-10kq-income_statement-net_income",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.net_income",
+      "domain": "10kq",
+      "selection_hash": "43b680d6a217a6e1b38fa628c0f253691a51333dad00dc99cd43bc7d9fcdb2c5"
+    },
+    {
+      "case": "171-10kq-balance_sheet-marketable_securities",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.marketable_securities",
+      "domain": "10kq",
+      "selection_hash": "43e2ea8079167389a6bd8601d8143f55cd0eb5e2ef7c8159c2119db7c314c0a9"
+    },
+    {
+      "case": "172-resume-media",
+      "pdf": "Resume-Academic02.pdf",
+      "field": "media",
+      "domain": "resume",
+      "selection_hash": "444d6fe2cd820afa465aef5e5b93d8a69452f634730b25acd3697f8d758ec6d3"
+    },
+    {
+      "case": "173-10kq-balance_sheet-money_market_funds",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "balance_sheet.money_market_funds",
+      "domain": "10kq",
+      "selection_hash": "45f7dccc9837d546d4ad666f2db13cccbbdfa706dd53ce6e4f8ddb407787c556"
+    },
+    {
+      "case": "174-10kq-balance_sheet-total_liabilities",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_liabilities",
+      "domain": "10kq",
+      "selection_hash": "45ff2c5cf7cbdca664992007f23d7b9587a47028a62ba89f382bf193fa21255d"
+    },
+    {
+      "case": "175-10kq-income_statement-stock_based_compensation",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "income_statement.stock_based_compensation",
+      "domain": "10kq",
+      "selection_hash": "46094baa3518650d0419d3c49c5bf24f27268324a4d067ba63214f048c4dd003"
+    },
+    {
+      "case": "176-resume-workExperience",
+      "pdf": "Resume-Legal.pdf",
+      "field": "workExperience",
+      "domain": "resume",
+      "selection_hash": "4646ed6faab1abcbacf1fa0a0ef691f26f22f2869a4e2c02da450c9f59289a69"
+    },
+    {
+      "case": "177-10kq-balance_sheet-additional_paid_in_capital",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "balance_sheet.additional_paid_in_capital",
+      "domain": "10kq",
+      "selection_hash": "4662395148fa505435c1119781f298ff22bb7dc2514776a8e6daa3dc76442b03"
+    },
+    {
+      "case": "178-credit_agreement-terms-authorized_officer_definition",
+      "pdf": "dis_credit-agreement_2022-03-24.pdf",
+      "field": "terms.authorized_officer_definition",
+      "domain": "credit_agreement",
+      "selection_hash": "46f883ce2e53a2f2be1281ae78bad978e718de3ebff2302fc2bd38f51d400a2a"
+    },
+    {
+      "case": "179-10kq-cash_flow_statement-shares_issued",
+      "pdf": "tho_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.shares_issued",
+      "domain": "10kq",
+      "selection_hash": "470daaa06bcb9b58d0c93f1ed427c2ac5f76fecea597523a82df0b052ebbc934"
+    },
+    {
+      "case": "180-10kq-income_statement-revenue_growth",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.revenue_growth",
+      "domain": "10kq",
+      "selection_hash": "473861563e05a866e6e86ae72820b802d425bf260c98eb822dc77f48453cce03"
+    },
+    {
+      "case": "181-research-venue",
+      "pdf": "[fan24] rag survey.pdf",
+      "field": "venue",
+      "domain": "research",
+      "selection_hash": "473cdc9529fbdfd4bafc902357e3636d1e941b2fd3d3d40e649069ecae913cef"
+    },
+    {
+      "case": "182-10kq-other_disclosures-notional_options_value",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "other_disclosures.notional_options_value",
+      "domain": "10kq",
+      "selection_hash": "476e7763855c1bccc65939a3720dab4dfdbbc026c3532bb4d9a22f21968d0954"
+    },
+    {
+      "case": "183-research-ids",
+      "pdf": "[fan24] rag survey.pdf",
+      "field": "ids",
+      "domain": "research",
+      "selection_hash": "47d9fd3a5ec7ca5db3d8c8939d069afd309ae9a4089fd2ced1bdb352bd2e4445"
+    },
+    {
+      "case": "184-10kq-other_disclosures-notional_forwards_value",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "other_disclosures.notional_forwards_value",
+      "domain": "10kq",
+      "selection_hash": "4815e4057d1ff18ec9ef0dffc453ebc844959f39a427ef75649021d9c846f6bd"
+    },
+    {
+      "case": "185-resume-other",
+      "pdf": "Resume-Academic01.pdf",
+      "field": "other",
+      "domain": "resume",
+      "selection_hash": "49ff3231d79cc39790b3276c6fc22366cdad8534ce0f908758da5fc59ba45d3f"
+    },
+    {
+      "case": "186-10kq-income_statement-stock_based_compensation",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.stock_based_compensation",
+      "domain": "10kq",
+      "selection_hash": "4a7e13b868a023dbbdab07aa532d15ee079c022fdbcee17cbbb4cd30c67ee571"
+    },
+    {
+      "case": "187-resume-media",
+      "pdf": "Resume-Academic01.pdf",
+      "field": "media",
+      "domain": "resume",
+      "selection_hash": "4aa6426dcf443395212133777c4195d6ff786a97233b03aad84b06e12f08866d"
+    },
+    {
+      "case": "188-10kq-cash_flow_statement-capex",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "cash_flow_statement.capex",
+      "domain": "10kq",
+      "selection_hash": "4abd2e528efaeca98f6082805d4bbf445dff8b37d4964f83fe42037ec9fdb9f3"
+    },
+    {
+      "case": "189-10kq-balance_sheet-total_debt",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "field": "balance_sheet.total_debt",
+      "domain": "10kq",
+      "selection_hash": "4ade9ecbcadec1e1b621a6399043be908e644e81875623384ec7bdd227794363"
+    },
+    {
+      "case": "190-10kq-income_statement-income_tax_expense",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.income_tax_expense",
+      "domain": "10kq",
+      "selection_hash": "4b50cf6fcf44f32bf51f66ac84b23df6506369756026f261a45059d42b58f718"
+    },
+    {
+      "case": "191-credit_agreement-terms-loan_commitment-currency",
+      "pdf": "mmm_credit_agreement_2019_11_15.pdf",
+      "field": "terms.loan_commitment.currency",
+      "domain": "credit_agreement",
+      "selection_hash": "4b780b5387fad4debac32c5e1c77c88cd41a1cbb5759c18431e1901a8138b238"
+    },
+    {
+      "case": "192-research-number_of_pages",
+      "pdf": "survey of dimensionality reduction techniques.pdf",
+      "field": "number_of_pages",
+      "domain": "research",
+      "selection_hash": "4b81765d5c3b901d0de23162246f17558e02f86354de0784e2ca101475774274"
+    },
+    {
+      "case": "193-10kq-meta-report_period_end_date",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "meta.report_period_end_date",
+      "domain": "10kq",
+      "selection_hash": "4bc0b10dda238f83a08b4bd97c5b70461cfda211a40fa1a330600f52d720e2b2"
+    },
+    {
+      "case": "194-10kq-income_statement-revenue_growth",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "field": "income_statement.revenue_growth",
+      "domain": "10kq",
+      "selection_hash": "4be886514b13afb1f447cb3e5633d112cee886ebe229527cf5b930ba069a5db0"
+    },
+    {
+      "case": "195-10kq-balance_sheet-goodwill",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "balance_sheet.goodwill",
+      "domain": "10kq",
+      "selection_hash": "4bff5ba03fc4d8c9fcf2508205cafcdd87cd593904347df2a9b9ac8715f556cd"
+    },
+    {
+      "case": "196-resume-other",
+      "pdf": "Resume-Med.pdf",
+      "field": "other",
+      "domain": "resume",
+      "selection_hash": "4c0443e08f39bef7157dc3a46c8671121b3190840990db9b079a728a478931fc"
+    },
+    {
+      "case": "197-credit_agreement-parties-administrative_agent",
+      "pdf": "ibm_credit_agreement_2019_07_18.pdf",
+      "field": "parties.administrative_agent",
+      "domain": "credit_agreement",
+      "selection_hash": "4c5cb06c313681a225b0be1f42658693dd1ad7e562220d9491e06c82a5c06310"
+    },
+    {
+      "case": "198-10kq-balance_sheet-inventories",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.inventories",
+      "domain": "10kq",
+      "selection_hash": "4c99a5203586794a163b16011dc94cb4c660a350b49de69e6dee10e5eb988bc2"
+    },
+    {
+      "case": "199-10kq-income_statement-operating_income",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "field": "income_statement.operating_income",
+      "domain": "10kq",
+      "selection_hash": "4d2c4039b92401fa036d6dbde118b33270caefc2ce972711a60cba563d3f9c5d"
+    },
+    {
+      "case": "200-10kq-balance_sheet-retained_earnings",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.retained_earnings",
+      "domain": "10kq",
+      "selection_hash": "4d4d32bd6517f05e6707050f8d40915a11df61b7c422b99c7c05f8d1ad004e09"
+    },
+    {
+      "case": "201-credit_agreement-parties-lead_arranger",
+      "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+      "field": "parties.lead_arranger",
+      "domain": "credit_agreement",
+      "selection_hash": "4d6ed10d4042edd8f4d1da076388b30e4c36bd22ecfc9b0ff8f1e253ecdedc2f"
+    },
+    {
+      "case": "202-research-title",
+      "pdf": "shah24--flashattention-3.pdf",
+      "field": "title",
+      "domain": "research",
+      "selection_hash": "4d980149c2d9010a72d184e7b52e89a7ecbc91947965a7e5a30c6e5c9ec1142f"
+    },
+    {
+      "case": "203-credit_agreement-terms-maturity_date",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "field": "terms.maturity_date",
+      "domain": "credit_agreement",
+      "selection_hash": "4de78e7d5d5b804c3c7b7a436fe7a85f9508a922fdbdffbf9cf3cb35390416e4"
+    },
+    {
+      "case": "204-research-venue",
+      "pdf": "shah24--flashattention-3.pdf",
+      "field": "venue",
+      "domain": "research",
+      "selection_hash": "4e69097267987520b49f713964f61273823c77e4e13cda3d3dfc3ab98cc04e11"
+    },
+    {
+      "case": "205-credit_agreement-terms-governing_law",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "field": "terms.governing_law",
+      "domain": "credit_agreement",
+      "selection_hash": "4e9a817abdb9c0e7cf9e572f1d4e70c115c5b4f8fdb49585fdadb48012033869"
+    },
+    {
+      "case": "206-research-title",
+      "pdf": "[li25] vlm survey.pdf",
+      "field": "title",
+      "domain": "research",
+      "selection_hash": "4ea560b9a9a9be66bb3182ef018c51d43a60e22cc6c5753087f08af9b17dd1a0"
+    },
+    {
+      "case": "207-credit_agreement-parties-lenders",
+      "pdf": "ba_credit_agreement_2003_11_21.pdf",
+      "field": "parties.lenders",
+      "domain": "credit_agreement",
+      "selection_hash": "4f45818decf6ba55b5a194ad1d795e9ee3a45eb9b364a91819041a5c7c5cda51"
+    },
+    {
+      "case": "208-10kq-balance_sheet-accounts_payable",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "balance_sheet.accounts_payable",
+      "domain": "10kq",
+      "selection_hash": "4f859c7442f6330b6a8c7dcff3b7016233128d2a231bb1bbff2989bca1595851"
+    },
+    {
+      "case": "209-10kq-balance_sheet-cash",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "balance_sheet.cash",
+      "domain": "10kq",
+      "selection_hash": "4f877b5a1d325d4a004758093edbde3a137556ee8388e1a904ad1ae3300735e3"
+    },
+    {
+      "case": "210-credit_agreement-terms-authorized_officer_definition",
+      "pdf": "bkrf_credit-agreement_2020-05-04.pdf",
+      "field": "terms.authorized_officer_definition",
+      "domain": "credit_agreement",
+      "selection_hash": "4fa581ca22f56854677fdd267bd3226cb5a6dd1ffa1122472a85521fec998ca7"
+    },
+    {
+      "case": "211-resume-personalInfo-contact-phones",
+      "pdf": "Resume-Marketing.pdf",
+      "field": "personalInfo.contact.phones",
+      "domain": "resume",
+      "selection_hash": "4fc1110523827b0b3910f7b825fb11a2a405326f54d2d22cb5e05b3882db9305"
+    },
+    {
+      "case": "212-10kq-income_statement-net_income_growth",
+      "pdf": "wdc_10q_fy2025q2.pdf",
+      "field": "income_statement.net_income_growth",
+      "domain": "10kq",
+      "selection_hash": "5078acbe90e7bdcaf8166c39b0b0a738b9a96c84ac9b07cf1d09ae09ed611267"
+    },
+    {
+      "case": "213-credit_agreement-terms-loan_commitment-currency",
+      "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+      "field": "terms.loan_commitment.currency",
+      "domain": "credit_agreement",
+      "selection_hash": "50dc2df189fdc1dbb980f8153378558fe718e13044a8c3332209adf10ca213bc"
+    },
+    {
+      "case": "214-10kq-other_disclosures-employees",
+      "pdf": "nke_10q_fy2025q2.pdf",
+      "field": "other_disclosures.employees",
+      "domain": "10kq",
+      "selection_hash": "5182beb1e845994aa618325b41f2d09896d4fe8d2fa1d50b9b9895529bcc8558"
+    },
+    {
+      "case": "215-10kq-income_statement-stock_based_compensation",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "field": "income_statement.stock_based_compensation",
+      "domain": "10kq",
+      "selection_hash": "51c85e9d9cd9891be7029532f7503b6fd71d1ea5740218bb52a9ae5df8690b7c"
+    },
+    {
+      "case": "216-credit_agreement-terms-maturity_date",
+      "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+      "field": "terms.maturity_date",
+      "domain": "credit_agreement",
+      "selection_hash": "53091f968296f09432826cda7154459aa68f557e32a844c7e821f3b8ed1359dc"
+    },
+    {
+      "case": "217-research-citations",
+      "pdf": "[zhao25] a survey of LLMs.pdf",
+      "field": "citations",
+      "domain": "research",
+      "selection_hash": "53627d68ae6610bd00c8201a5d38acc03e10dade742e5b6022359603022c5bcd"
+    },
+    {
+      "case": "218-research-ids",
+      "pdf": "NIPS-1989-handwritten-digit-recognition-with-a-back-propagation-network-Paper.pdf",
+      "field": "ids",
+      "domain": "research",
+      "selection_hash": "53d867e5995588e6a38f6b640d005866ef4a650219fae8138ae964d94893d8f7"
+    },
+    {
+      "case": "219-credit_agreement-terms-agreement_date",
+      "pdf": "ibm_credit_agreement_2019_07_18.pdf",
+      "field": "terms.agreement_date",
+      "domain": "credit_agreement",
+      "selection_hash": "54de09bf2cfe2b6cf2667941ac66bbb861ab02900a65f4d8937870f1d409061c"
+    },
+    {
+      "case": "220-credit_agreement-terms-agreement_date",
+      "pdf": "csco_credit_agreement_2007_08_17.pdf",
+      "field": "terms.agreement_date",
+      "domain": "credit_agreement",
+      "selection_hash": "569877579d87e3d8a8be76e497a8f4ceeff91b25d006b59b797566a8975cb538"
+    },
+    {
+      "case": "221-research-keywords",
+      "pdf": "[zhao25] a survey of LLMs.pdf",
+      "field": "keywords",
+      "domain": "research",
+      "selection_hash": "570b4418c604f8dea16e6a4f3491a51613373b70f50dfb9b22335ac588b780d1"
+    },
+    {
+      "case": "222-credit_agreement-terms-loan_commitment-currency",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "field": "terms.loan_commitment.currency",
+      "domain": "credit_agreement",
+      "selection_hash": "5a54a9b993abce18c0e2ee951da2758ffb33f072b7f3185c9fdc2e9e47f20df2"
+    },
+    {
+      "case": "223-credit_agreement-terms-agreement_date",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "field": "terms.agreement_date",
+      "domain": "credit_agreement",
+      "selection_hash": "5bee2684e2e888d4e895632666525138603d88854cd1fcc51a2d6bae4b594908"
+    }
+  ]
+}

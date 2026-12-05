@@ -1,0 +1,30 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "09e36512545ca165b6cdd876d7d93ed41efb98eb4145fa7b0006b6e065672836",
+  "seconds": 6.23,
+  "usage": {
+    "input_tokens": 23411,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 204,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "For FY2025 Q2 and FY2024, the corresponding predictions agree with the gold items on every field except unit. The predictions use '$' and the gold items use 'USD'. No field-level rule allows currency-symbol normalization, and '$' alone is ambiguous across currencies. Both pairs therefore fail the all-fields requirement.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2, 64096.7 million USD",
+      "FY2024, 54362.7 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2, 64096.7 million, unit '$'",
+      "FY2024, 54362.7 million, unit '$'"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

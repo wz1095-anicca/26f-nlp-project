@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "53dcce051039cff10d0d1f44b96f5e1e0bb19d0436ebc08b52e1e19bff0ff49c",
+  "seconds": 13.7,
+  "usage": {
+    "input_tokens": 22700,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 170,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 6–7 contain no explicit keyword list. Candidate keywords inferred from the title and discussion include Retrieval-Augmented Generation (RAG), Retrieval-Augmented Large Language Models (RA-LLMs), Large Language Models (LLMs), and Information Retrieval (IR). P. 6 supports more specific topics including dense and sparse retrieval, query rewriting, query augmentation, pre-retrieval and post-retrieval enhancement, reranking, noise filtering, iterative retrieval and reasoning, context compression, and external knowledge sources. P. 7 compares RAG and RA-LLM architectures, retriever training, augmentation methods, and evaluation tasks such as open-domain and multi-hop question answering. The database discussion on pp. 6–7 covers general-purpose and domain-specific retrieval corpora."
+  },
+  "tool_actions": []
+}

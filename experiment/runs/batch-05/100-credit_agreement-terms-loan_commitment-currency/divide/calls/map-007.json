@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a9d456c9066c296cbed0c629fbabddbd97321798e85766c01b1c358fe5825977",
+  "seconds": 12.88,
+  "usage": {
+    "input_tokens": 24025,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 22–24 do not explicitly identify the loan commitment currency. PDF p. 22 refers to ABR, SONIA, Term SOFR and EURIBOR loans in its interest provisions, without specifying the commitment denomination. PDF pp. 23–24 use US Dollars as the reference currency for LC exchange rates and LC Exposure and list US Dollars, Euro, Sterling and other agreed Eligible Currencies as possible LC currencies. These provisions concern letters of credit. Schedule 2.01 is referenced but is absent from the fragment. The requested currency remains undetermined."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1eb7dae756d6cf33eb7bf7cece253b7bb785600525c442f5f62380bdc20e8aff",
+  "seconds": 14.02,
+  "usage": {
+    "input_tokens": 24128,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 200,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 47 (printed p. 46), McKesson's unaudited Financial Review, reports consolidated actual interest expense in USD millions (scale 1000000). The three months ended September 30 show (78) for 2024 and (61) for 2023. The six months ended September 30 show (153) for 2024 and (108) for 2023. Preserve the reported signs as -78, -61, -153, and -108. The 28% and 42% figures are year-over-year changes. PDF p. 48 identifies the September 2024 periods as fiscal 2025 through its discussion of the fiscal 2025 credit. The corresponding period labels are FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. All entries are company-level (segment_name NA)."
+  },
+  "tool_actions": []
+}

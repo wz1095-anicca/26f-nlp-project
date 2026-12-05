@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Med.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/hiring/resume/resume-schema.json",
+  "field": "personalInfo.contact.phones",
+  "gold": "../../../../sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Med.gold.json"
+}

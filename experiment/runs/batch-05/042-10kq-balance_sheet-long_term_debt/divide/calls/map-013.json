@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "813a1713529510d803027897daa09da26c6618298b0fd917565925d6ba3d70cf",
+  "seconds": 5.0,
+  "usage": {
+    "input_tokens": 24012,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 36 reports $4.0 billion of company-level senior unsecured notes with maturities in 2025, 2028, 2030, and 2034. This is the aggregate notes amount in the discussion for the period ended December 31, 2024. The fragment gives no amounts by maturity and no balance-sheet long-term debt line, so the amount due beyond one year cannot be determined. PDF p. 35 discusses access to long-term debt financing and $10.3 billion of committed credit facilities, which is a measure of financing capacity."
+  },
+  "tool_actions": []
+}

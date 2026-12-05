@@ -1,0 +1,42 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c829b01b133c43871357cc1db3601d0f244d43b51554775708fd3f5e5e6b4a53",
+  "seconds": 14.39,
+  "usage": {
+    "input_tokens": 22835,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 365,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "No predicted item preserves the full content of a gold item. Research Areas retains the main topics but omits the 15th–17th-century scope. Graduate Supervision preserves the totals but omits all five named doctoral completions and their details. Professional Service gives only a page reference, omitting the editorial roles, leadership positions, and committee service. Peer Review and Manuscript Evaluation omits the publisher and journal coverage, leaves the type of review unspecified, and changes the stated university count from 25+ to more than 25. Conference Presentations and Keynotes preserves the total and date range but omits the keynote list. Exhibition Catalogues and Book Chapters & Encyclopedia Entries have no predicted counterparts. Curatorial Work, Media and Public Engagement, Languages, and Professional Societies have no gold counterparts.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "RESEARCH AREAS",
+      "EXHIBITION CATALOGUES",
+      "BOOK CHAPTERS & ENCYCLOPEDIA ENTRIES",
+      "GRADUATE SUPERVISION",
+      "SERVICE TO PROFESSION",
+      "PEER REVIEW & MANUSCRIPT EVALUATION",
+      "CONFERENCE PRESENTATIONS & KEYNOTES"
+    ],
+    "spurious_pred_items": [
+      "Research Areas",
+      "Graduate Supervision",
+      "Curatorial Work",
+      "Professional Service",
+      "Peer Review and Manuscript Evaluation",
+      "Conference Presentations and Keynotes",
+      "Media and Public Engagement",
+      "Languages",
+      "Professional Societies"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 7,
+      "spurious_pred": 9
+    }
+  },
+  "tool_actions": []
+}

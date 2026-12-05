@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "19b0013c1a275f26c32fdb2fb8f95fa7c1f3730d604f5c7c6a52e3ce3101a811",
+  "seconds": 11.92,
+  "usage": {
+    "input_tokens": 24248,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 111,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"short-term financial obligations\"",
+    "notes": "PDF p. 14 reports debt carrying amounts inclusive of current maturities of USD 1,031,137 thousand at FY2025 Q2 and USD 1,133,915 thousand at FY2024. PDF p. 2 lists separate short-term financial obligations of USD 62,487 thousand and USD 72,051 thousand. Look for a definition of that balance-sheet line and any reconciliation of total debt in management’s liquidity discussion."
+  },
+  "tool_actions": []
+}

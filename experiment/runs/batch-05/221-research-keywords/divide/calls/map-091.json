@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2ae3eeb7d43cdcc3cf4d94c186496a1338e9e0ed70573b7eb141b526a277f888",
+  "seconds": 8.27,
+  "usage": {
+    "input_tokens": 23577,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 305,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from bibliography titles. No explicit document keyword list appears on PDF pp. 141–142.\nPDF p. 141, refs. [993]–[1011]: Efficient Large Language Models (LLMs), Inference Acceleration, Non-Autoregressive and Semi-Autoregressive Neural Machine Translation, Multi-Head Decoding, Early Exiting, Dynamic Compute Allocation in Transformers, Resource-Efficient Image Classification, Model Compression, Weight Quantization, Post-Training Quantization, Mixed-Precision Quantization, Partial Binarization, and Pruning. The opening citation is clipped but mentions cost-efficient reasoning.\nPDF pp. 141–142, refs. [1011]–[1023]: Quantized Fine-Tuning (QLoRA), Quantization-Aware Training, Low-Rank Adaptation, Low-Bit Inference, Emergent Abilities in Quantized LLMs, Knowledge Distillation, One-Shot and Structured Pruning, and 8-Bit Optimizers.\nPDF p. 142, refs. [1024]–[1036]: Retrieval-Augmented Generation (RAG), BM25, Open-Domain Question Answering, Context Embeddings and Compression, Selective Augmentation, Iterative Retrieval and Generation, Retrieval Granularity, Question Decomposition, Query Rewriting, Conversational Search, and Adaptive RAG. Ref. [1037] is cut off before its title."
+  },
+  "tool_actions": []
+}

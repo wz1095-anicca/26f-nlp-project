@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "62480605de3a60da24c13432b063c9842f5d0dd7a8642868f48237289b64288a",
+  "seconds": 10.58,
+  "usage": {
+    "input_tokens": 22585,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 31,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "consolidated balance sheets short-term debt current portion long-term debt borrowings",
+    "notes": ""
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "49d9401e7dc187c66e5533f0748d0b35118bea3675ba6ac7cee703ed55b46582",
+  "seconds": 8.77,
+  "usage": {
+    "input_tokens": 23952,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 329,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 20 cites SentencePiece [245], NFKC [246], T5 [82], GLaM [112], Gopher [64], LLaMA [57], Falcon [171], CodeGen [86], and DoReMi [59]. It also cites [34, 64, 78] on tokenization performance, [64, 234, 236, 238] on low-quality training data, [234, 247] on double descent, [234] on other effects of duplication, [56, 64, 78, 227] on corpus cleaning, [35, 64] on excessive single-domain data, [227, 248, 249] on data diversity, [227] on source ablations, and [59, 250, 251] on data mixture optimization.\nPDF page 21 cites LAMBADA [252], C4 [82] (the same reference associated with T5 on page 20), CodeLLaMA [254], LongLLaMA [257], LLaMA 2 [99], and Llemma [258]. It also cites [64, 227] on data mixtures and model abilities, [253, 254] on skill sequencing, [255] on curriculum learning, and [253, 254, 256, 257] on pre-training curricula. The fragment contains no bibliography entries, so full titles, authors, and publication details cannot be recovered from it. The superscript 23 on page 21 points to a footnote."
+  },
+  "tool_actions": []
+}

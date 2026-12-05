@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5e4473d4c81a285fa85582085f7489e8323252014dcc8cda6a96f117328ac5fa",
+  "seconds": 12.62,
+  "usage": {
+    "input_tokens": 24593,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6, Cisco Systems, Inc. Consolidated Statements of Cash Flows (unaudited), reports net cash provided by operating activities of 5,902 million USD for FY2025 H1 (six months ended January 25, 2025) and 3,179 million USD for FY2024 H1 (six months ended January 27, 2024). PDF page 5 confirms the fiscal-year labels. Both entries are actual, with segment_type company, segment_name NA, unit USD, and scale 1000000."
+  },
+  "tool_actions": []
+}

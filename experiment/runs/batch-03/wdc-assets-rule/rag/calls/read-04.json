@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9ff1b0cbe3b3436cb2b9756cf335813a8c674351ec190fb9bc6d8d15240c4cfb",
+  "seconds": 4.87,
+  "usage": {
+    "input_tokens": 23541,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"U.S. dollars\" \"USD\" dollar amounts financial statements",
+    "notes": "PDF p. 6 reports consolidated total assets of $25,456 million at December 27, 2024 (FY2025 Q2) and $24,188 million at June 28, 2024 (FY2024). PDF p. 12 confirms FY2025 ends June 27, 2025, FY2024 ended June 28, 2024, and quarters are 13 weeks. Verify the currency denomination."
+  },
+  "tool_actions": []
+}

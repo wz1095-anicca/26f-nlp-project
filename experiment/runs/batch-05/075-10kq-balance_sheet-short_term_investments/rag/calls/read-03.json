@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a42c88a15a4469c3cc10af12c2955df56c0562793880d03b3eae3312c07e95b3",
+  "seconds": 7.62,
+  "usage": {
+    "input_tokens": 23179,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "20",
+    "notes": "PDF p. 6 has no standalone short-term investments line for either balance-sheet date. PDF p. 19 classifies money market funds as cash equivalents and separately lists foreign exchange contracts. Check the continuation of Note 5 for balances and maturity or current classification."
+  },
+  "tool_actions": []
+}

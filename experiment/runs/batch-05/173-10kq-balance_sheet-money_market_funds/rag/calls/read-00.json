@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e6335c9bc49e521a297e82f6f5c276f6282b21137feb2ac507b015782d05f289",
+  "seconds": 10.08,
+  "usage": {
+    "input_tokens": 22587,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 21,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "money market funds mutual funds",
+    "notes": ""
+  },
+  "tool_actions": []
+}

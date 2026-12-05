@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2196908d2b60dba03dc1c51ffc85e227ee61615970cb4da3c8a165d3f8ff1ef5",
+  "seconds": 2.97,
+  "usage": {
+    "input_tokens": 22586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 27,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "consolidated balance sheets marketable securities short-term investments",
+    "notes": ""
+  },
+  "tool_actions": []
+}

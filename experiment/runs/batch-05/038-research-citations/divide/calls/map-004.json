@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ae68b4bd35e1fde82839bdd39a51d023e12fd22a96b9f2af577ecddebeb0a6a3",
+  "seconds": 18.7,
+  "usage": {
+    "input_tokens": 23861,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 462,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains numbered in-text citations, with no bibliography or full reference entries. PDF page 7 identifies [197] Zhou et al. (frequently updated documentation pool), [116] T5, [73] BART, [74] RAG, [44] Re2G, and [54] FID. Other page 7 references are [95] Internet search engines, [68] and [70] access to up-to-date knowledge, [5] and [70] broader knowledge coverage, [70] knowledge augmentation, [100] fact-checking, [175] LLM agent enhancement, [98] LLM use of search results and tools, [182] search engines for zero-shot knowledge-intensive tasks (the text gives “InstrucGPT” as an example in this discussion), [194] decoder-only and encoder-decoder structures, and [6] and [84] customized Transformer encoder-decoder designs. PDF page 8 identifies [1] GPT series, [12] Codex, [126] Rubin et al. (prompt retrieval using language-model-labeled data), [168] Xu et al. (compression of retrieved documents), [117] In-Context RALM, [54] FID / Fusion-in-Decoder, [55] Atlas, [135] REPLUG, [16] Cheng et al. (prompt retriever trained with frozen-LLM score labels), [62] kNN-LM, [180] Yogatama et al. (gating network), [183] REFEED, [190] Zhang et al. (COMBO), [6] RETRO, [165] Wu et al. (kNN-Augmented Attention Layer), [39] EAE, and [22] TOME. Other page 8 references are [7] prompts for in-context learning, [162] prompts to induce reasoning, and [45] and [196] output-layer linear integration. [6] also supports the discussion of input length limits on page 8. EMDR2 (page 7) and Claude (page 8) are mentioned without directly attached citation numbers. Full bibliographic details cannot be recovered from this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ea7af8580325b55925d7c2dc5e070bbf08632b184078c32777026289e43da725",
+  "seconds": 10.74,
+  "usage": {
+    "input_tokens": 24010,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 50,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_offset",
+    "argument": "5027",
+    "notes": "PDF p. 4 financial statements index begins immediately before this offset. Locate the cash flow statement page for the dividends paid row, period headers, and scale."
+  },
+  "tool_actions": []
+}

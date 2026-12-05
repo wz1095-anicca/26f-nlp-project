@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bc42ea48314e7a989331a03a161d75b4a2e63f1b4451c4cd8fbed4d714f2ba9b",
+  "seconds": 12.29,
+  "usage": {
+    "input_tokens": 23376,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 136,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "in thousands except share and per share amounts U.S. dollars",
+    "notes": "PDF p. 3 gives consolidated income tax provisions of 1,489 and 1,568 for the three months ended January 31, 2025 and 2024, and 1,206 and 19,117 for the six months ended on those dates. July 31 fiscal year-end (p. 7) establishes FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1. The statement shows dollar signs but omits the scale in the retrieved text."
+  },
+  "tool_actions": []
+}

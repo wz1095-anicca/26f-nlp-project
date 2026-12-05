@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "232409d58cc9d2ee1a590806a8bf6d76801005e8c454abaa5bbaf17ed8248990",
+  "seconds": 12.0,
+  "usage": {
+    "input_tokens": 23898,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 90,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 52 (printed page 51) says net income attributable to McKesson partially offset the increase in its debt-to-capital ratio for the six months ended September 30, 2024 (FY2025 H1). The reference is to an actual company-level result, with no amount or scale reported for net income. PDF page 53 provides no additional net income data."
+  },
+  "tool_actions": []
+}

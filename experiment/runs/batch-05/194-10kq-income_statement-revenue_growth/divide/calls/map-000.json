@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "febd33635ee03172d9675b59da26a085c752425e7b98d023242f13b58d147c45",
+  "seconds": 13.76,
+  "usage": {
+    "input_tokens": 24599,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 207,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 1 identifies Automatic Data Processing, Inc. (ADP) and the quarter ended December 31, 2024. PDF p. 3 reports consolidated total revenue of 5,048.4 million versus 4,668.0 million for the three months ended December 31, 2024 and 2023, and 9,881.1 million versus 9,180.3 million for the corresponding six months. These imply approximately 8.15% and 7.63% Yoy growth, respectively (actual, company, segment_name NA, unit %, scale 1). The June 30, 2024 balance-sheet comparative date in the table of contents (PDF p. 2) supports inferred period labels FY2025 Q2 and FY2025 H1. The fragment does not explicitly report growth percentages or guidance. PDF p. 2 lists MD&A starting on page 25, outside the supplied fragment."
+  },
+  "tool_actions": []
+}

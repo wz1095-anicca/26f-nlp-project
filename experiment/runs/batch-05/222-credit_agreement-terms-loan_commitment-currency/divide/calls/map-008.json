@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "91ebf606d79a2fefbc7b33583d3e49559e0d423141414c196ae6c5f6f334ab09",
+  "seconds": 3.7,
+  "usage": {
+    "input_tokens": 23965,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 78,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 23, §2.06(a)(i), expresses the Total Commitment threshold as $100,000,000. PDF p. 21 also uses $ for Term Loan Borrowing minimums and increments. USD is a candidate, but the fragment does not explicitly identify which dollar currency applies or give an ISO 4217 code."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9ec4ca618c4a38337b17a89c64faf27121274e15784345e83ce839e898d2de4e",
+  "seconds": 10.77,
+  "usage": {
+    "input_tokens": 22580,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "operating margin operating income as a percentage of revenue",
+    "notes": ""
+  },
+  "tool_actions": []
+}

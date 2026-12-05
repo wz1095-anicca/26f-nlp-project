@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7cb35dcc664d579dc36b410ef2df8083e7dc2ed5dcf2989f27ca841f8f34e4fc",
+  "seconds": 4.31,
+  "usage": {
+    "input_tokens": 24016,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 94,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35 mentions capital expenditures as a use of corporate liquidity but provides no amount or quantified guidance. PDF p. 36 summarizes consolidated cash flows for the six months ended December 31, 2024 and 2023 without a separate capex line. Net cash used in investing activities includes acquisition and marketable securities activity and cannot be used as capex. No capex value is extractable from this fragment."
+  },
+  "tool_actions": []
+}

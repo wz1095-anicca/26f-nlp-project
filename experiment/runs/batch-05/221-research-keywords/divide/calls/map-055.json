@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "edd3a6c0228cf361b796f920b0f5a833bdb96ac302fe2fb6e4043427f4a808ae",
+  "seconds": 6.54,
+  "usage": {
+    "input_tokens": 23939,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 225,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF page 85: Large Language Models (LLMs), Transformer models, inference efficiency, autoregressive decoding, non-autoregressive decoding, semi-autoregressive decoding, speculative decoding, Medusa, Vicuna, early exit, mixture-of-depths, model compression, model quantization, model pruning, distillation, quantization-aware training (QAT), post-training quantization (PTQ). Model pruning and distillation are mentioned briefly. PDF page 86 adds INT8 quantization, weight quantization, activation quantization, dequantization, quantization error, static calibration, dynamic calibration, activation outliers, mixed-precision decomposition, vector-wise quantization, salient weights protection, fine-grained quantization, token-wise quantization, group-wise quantization, layerwise quantization, activation-aware scaling, LLM.int8(), PB-LLM, SpQR, APTQ, OWQ, ZeroQuant, SmoothQuant, GPTQ, and AWQ. These are inferred from the fragment, which contains no explicit keyword list."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c4eaef8d45dee5528bd8508ed5c4f0ead4024376b537c9417def3b31fc663fc3",
+  "seconds": 6.14,
+  "usage": {
+    "input_tokens": 24079,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 189,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 26–27, §2.02(a)–(b). The Borrower must give the Designated Agent a Notice of Borrowing in writing or by telephone with immediate written confirmation, substantially in the form of Exhibit A. The deadline is 11:00 a.m. New York City time in each case: the same Business Day for Base Rate Advances, the third Business Day before borrowing for EURIBOR, TIBOR, or Term SOFR Advances, and the fifth RFR Business Day before borrowing for SONIA Advances or Daily Simple SOFR Advances (the latter if applicable under §2.08). The notice is irrevocable and binding and must specify the borrowing date (a Business Day), currency, Type, aggregate amount, and, for Term SOFR, EURIBOR, or TIBOR Advances, the initial Interest Period for each Advance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d2db8a606aca44ad34a5e8fc3e45cd8652370ec8154439b3cd42e612e4ba7780",
+  "seconds": 10.16,
+  "usage": {
+    "input_tokens": 22586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 24,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "repurchases common stock cash flows financing activities",
+    "notes": ""
+  },
+  "tool_actions": []
+}

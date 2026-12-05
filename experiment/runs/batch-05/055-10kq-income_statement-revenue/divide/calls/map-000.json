@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3f9d94bddf56901ef0386c7afeeaae07a151b6c349a15eff4afb5783c045f483",
+  "seconds": 8.11,
+  "usage": {
+    "input_tokens": 24517,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 186,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3 (printed page 1), NIKE, Inc. Unaudited Condensed Consolidated Statements of Income, reports actual company-level Revenues in USD millions (scale 1000000, segment_type company, segment_name NA). The three months ended November 30, 2024 and 2023 show 12354 and 13388, respectively. The six months ended November 30, 2024 and 2023 show 23943 and 26327, respectively. The May 31, 2024 comparative balance sheet date on PDF page 5 is consistent with mapping these periods to FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. The income statement labels the periods by end date. No segment revenue or revenue guidance appears in the supplied fragment."
+  },
+  "tool_actions": []
+}

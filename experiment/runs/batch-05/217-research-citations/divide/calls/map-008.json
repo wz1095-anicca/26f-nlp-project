@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c41817c6869a0c5c7c933e717799caf5a20c977b05d602d987b900fb555f6d22",
+  "seconds": 21.43,
+  "usage": {
+    "input_tokens": 24205,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 575,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Partial citation inventory from PDF pp. 13–15. The fragment contains in-text citation numbers and associated names, but no bibliography entries to verify formal titles or authors.\nPDF p. 13: [26] GPT-2 and the corpus whose name is clipped to “bText”; [162] OpenWebText; [158] BookCorpus; [122] GPT; [159] Project Gutenberg; [113] MT-NLG; [57] LLaMA. Footnote 21 links to https://www.tensorflow.org/datasets/catalog/c4.\nPDF p. 14 prose: [55] GPT-3, Books1 and Books2; [172] arXiv Dataset; [173] S2ORC; [174] peS2o; [164] Wikipedia; [68] LaMDA; [165] BigQuery dataset; [86] CodeGen and its BIGQUERY subset; [175] The Stack; [98] StarCoder dataset and model; [166] The Pile; [176] GPT-J; [113] Megatron-Turing NLG; [167] ROOTS; [78] BLOOM; [177] Dolma; [178] OLMo.\nPDF p. 14, Table 3: [179] Nat. Inst.; [67] FLAN; [180] P3; [88] Super Nat. Inst.; [181] MVPCorpus; [94] xP3; [182] OIG; [183] HH-RLHF; [184] HC3; [153] ShareGPT; [185] Dolly; [186] OpenAssistant; [147] Self-Instruct; [187] Alpaca; [188] Guanaco; [189] Baize; [190] BELLE.\nPDF p. 14, Table 4: [129] Summarize from Feedback; [191] SHP; [81] WebGPT Comparisons; [192] Stack Exchange Preferences; [183] HH-RLHF; [193] Sandbox Alignment Data; [194] CValues; [195] PKU-SafeRLHF.\nPDF p. 15: [196] P3; [67] FLAN and Muffin; [197] FLAN-v2; [88] NIV2 (Natural-Instructions v2); [28] T0 and T0-SF; [198–200] CoT (three references, individual works unidentified); [153] ShareGPT; [186] OpenAssistant; [185] Dolly; [66] InstructGPT. P3 is cited as [180] in Table 3 and [196] in the prose. Preserve both references pending bibliography verification."
+  },
+  "tool_actions": []
+}

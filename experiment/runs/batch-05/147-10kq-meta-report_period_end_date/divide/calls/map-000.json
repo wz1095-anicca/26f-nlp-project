@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "99bb280e10fa404d00286fca87d2f0ade44edf7fefb5b31f9ac0cc6a502125f4",
+  "seconds": 12.71,
+  "usage": {
+    "input_tokens": 24626,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "meta.report_period_end_date = 2025-01-25. PDF page 1 explicitly states that Cisco Systems, Inc.’s Form 10-Q covers the quarterly period ended January 25, 2025. The index on page 2 and the current-period financial statements on pages 3–5 corroborate this date. February 13, 2025 is the shares-outstanding reference date on page 1. July 27, 2024 and January 27, 2024 are comparative dates. No conflicting reporting period end date appears in the fragment."
+  },
+  "tool_actions": []
+}

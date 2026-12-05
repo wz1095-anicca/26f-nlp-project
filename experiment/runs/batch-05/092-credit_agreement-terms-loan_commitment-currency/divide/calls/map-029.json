@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f01922573870e8946a0f410cd598bd2f94eaef14416bd24577cb5e161abc75a3",
+  "seconds": 12.25,
+  "usage": {
+    "input_tokens": 22189,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 67 (printed p. 63) refers to lender commitments for the credit facility without stating a currency. PDF p. 69 (printed p. 65), §8.20, terminates commitments under the Existing Credit Agreement and provides no denomination for the current facility. The guaranty on PDF pp. 69–70 mentions principal, interest, and payment in cash without identifying a currency. No ISO 4217 code can be determined from this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d39e5cf9d4901e581d94f746fd2522d21a3bbe4eef241f60431b559da3464127",
+  "seconds": 11.46,
+  "usage": {
+    "input_tokens": 20950,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "3",
+    "notes": "PDF p. 4 lists Articles IX–X, schedules, and exhibits. Prior searches on PDF pp. 84, 89, 98–99, and 105 did not establish permitted uses. Check the preceding contents page for the use-of-proceeds covenant and its printed page number."
+  },
+  "tool_actions": []
+}

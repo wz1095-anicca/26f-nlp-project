@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "90e23bc3b0f2798a2cb9cfa773fc7058a2a059b15f8babb9124fc9e4ef251a7c",
+  "seconds": 16.02,
+  "usage": {
+    "input_tokens": 24133,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 287,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is the leading candidate, but PDF pp. 56–116 do not expressly denominate the base Revolving Commitments. The strongest evidence is §2.18(a)–(d) (pp. 61–62): the US$500 million cap applies to Incremental Revolving Commitments, which join the Revolving Commitments on identical terms and increase the Aggregate Revolving Commitment. The US$5 million minimum for certain assignments of Commitments or Loans (p. 106, §10.04(b)(ii)(A)) and the ABR Revolving Borrowing option for USD LC disbursements of at least US$1 million (pp. 65–67) also suggest USD. Loans can have different currencies: §2.15(a) generally ties principal and interest payments to the applicable Loan or LC Disbursement currency and requires other payments in USD (pp. 56–57), §2.18(e) preserves existing borrowing currencies (p. 62), and §10.02(b)(vi) addresses changes to Loan currency and additions of Alternative Currencies (p. 102). The US$50 million LC exposure cap and USD LC settlement, conversion, and collateral rules (pp. 63–69), as well as separate USD thresholds and fees, do not establish the base commitment currency. No conflicting base denomination appears."
+  },
+  "tool_actions": []
+}

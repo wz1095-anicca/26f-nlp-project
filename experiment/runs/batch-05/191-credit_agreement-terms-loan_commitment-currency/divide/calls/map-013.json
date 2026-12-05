@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a38ca9b5f667d3c7360bd491a58cf9428437e9e19786706ec34e8dde12d78484",
+  "seconds": 13.0,
+  "usage": {
+    "input_tokens": 24015,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 121,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Loan commitment currency is unconfirmed in this fragment. PDF p. 77, §11.11(b)(ii)(D), sets a $10,000,000 minimum for partial assignments of a Bank’s Commitment, Advances and related rights and obligations, subject to written consent for exceptions. This is an indirect currency clue, but the provision gives no ISO code and does not expressly denominate the Commitment. The $3,500 amount on PDF p. 76 is a transfer fee. PDF p. 73 mentions Commitments and Advances without specifying a currency."
+  },
+  "tool_actions": []
+}

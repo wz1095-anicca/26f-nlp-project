@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "44f22d140aee4543051d2b9a354eb3404e5b46be1db8fb6186f431c75061e41d",
+  "seconds": 3.63,
+  "usage": {
+    "input_tokens": 24929,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 78,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 contains a Justia summary stating that the agreement is governed by “U.S. law.” PDF page 6 lists Section 10.14, “Governing Law; Jurisdiction; Etc.,” on agreement page 80. The operative clause is absent from the supplied fragment, so the specific governing jurisdiction cannot be confirmed."
+  },
+  "tool_actions": []
+}

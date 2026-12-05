@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fdde078adc225cbe9874506386cb8937f8a07bcad6465e9251f82c7bbf794526",
+  "seconds": 11.25,
+  "usage": {
+    "input_tokens": 24102,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Section 2.03 Requests for Borrowings To request a Revolving Borrowing",
+    "notes": "PDF p. 41 identifies Section 2.03 as governing initial Revolving Borrowing requests. Prior results do not contain the notice deadlines or submission method."
+  },
+  "tool_actions": []
+}

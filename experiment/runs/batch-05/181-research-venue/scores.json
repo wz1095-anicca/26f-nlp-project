@@ -1,0 +1,71 @@
+{
+  "case": "181-research-venue",
+  "judge": "gpt-6.2-sol",
+  "field": "venue",
+  "gold_present": true,
+  "gold": "arXiv",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.venue",
+      "normalized_path": "venue",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": "arXiv",
+      "extracted_value": "KDD 2024",
+      "reasoning": "arXiv is a preprint repository, while KDD 2024 is a conference. They identify different venues.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f106948f49eaf97e0fd1d73320f9d2aabb20b50986ee1d6485d80fe6b057daf6"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.venue",
+      "normalized_path": "venue",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": "arXiv",
+      "extracted_value": "KDD 2024",
+      "reasoning": "arXiv is a preprint repository, while KDD 2024 is a conference. They identify different venues.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f106948f49eaf97e0fd1d73320f9d2aabb20b50986ee1d6485d80fe6b057daf6"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.venue",
+      "normalized_path": "venue",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": "arXiv",
+      "extracted_value": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery & Data Mining (KDD 2024)",
+      "reasoning": "The gold reference identifies arXiv, while the prediction identifies the KDD 2024 conference proceedings. These are distinct publication venues.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "8b8482d08f8128b2af15fbb2f7295892bb12b9d2d83bca7c3689e10073dbcae2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1112 @@
+[
+  {
+    "case": "001-swimming-championship",
+    "domain": "swimming",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "002-resume-skills",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "003-credit_agreement-parties-administrative_agent",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "004-swimming-championship",
+    "domain": "swimming",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "005-10kq-cash_flow_statement-shares_repurchased",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "006-10kq-cash_flow_statement-capex",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "007-10kq-balance_sheet-current_liabilities",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "008-10kq-balance_sheet-dividends_payable",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "009-10kq-cash_flow_statement-financing_cash_flow",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "010-credit_agreement-parties-borrower",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "011-10kq-balance_sheet-inventories",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "012-10kq-income_statement-net_income_growth",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "013-10kq-balance_sheet-cash_st_investments",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "014-10kq-meta-company",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "015-credit_agreement-terms-loan_commitment-amount",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "016-10kq-balance_sheet-long_term_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "017-10kq-income_statement-gross_margin",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "018-research-venue",
+    "domain": "research",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "019-research-authors",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "020-10kq-income_statement-interest_expense",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "021-resume-languages",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "022-resume-education",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "023-credit_agreement-terms-maturity_date",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "024-10kq-income_statement-diluted_eps",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "025-10kq-income_statement-income_tax_expense",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "026-10kq-balance_sheet-short_term_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "027-10kq-cash_flow_statement-dividends_paid",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "028-swimming-event_details-sex",
+    "domain": "swimming",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "029-resume-media",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "030-research-authors",
+    "domain": "research",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "031-credit_agreement-terms-borrowing_request",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "032-10kq-cash_flow_statement-shares_repurchased",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "033-resume-personalInfo-contact-emails",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "034-10kq-balance_sheet-property_plant_and_equipment",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "035-10kq-cash_flow_statement-operating_cash_flow",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "036-resume-personalInfo-fullName",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "037-10kq-balance_sheet-accounts_receivable",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "038-research-citations",
+    "domain": "research",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "039-swimming-event_details-sex",
+    "domain": "swimming",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "040-resume-personalInfo-contact-phones",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "041-10kq-income_statement-diluted_eps",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "042-10kq-balance_sheet-long_term_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "043-10kq-balance_sheet-accounts_payable",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "044-10kq-income_statement-gross_profit",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "045-10kq-income_statement-effective_tax_rate",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "046-10kq-income_statement-net_income",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "047-credit_agreement-terms-use_of_proceeds",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "048-10kq-balance_sheet-total_liabilities",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "049-10kq-cash_flow_statement-commercial_paper_issuance",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "050-10kq-meta-report_period_end_date",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "051-10kq-other_disclosures-notional_options_value",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "052-credit_agreement-terms-agreement_date",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "053-10kq-income_statement-revenue",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "054-10kq-balance_sheet-long_term_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "055-10kq-income_statement-revenue",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "056-10kq-income_statement-gross_profit",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "057-10kq-balance_sheet-total_receivables",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "058-10kq-balance_sheet-shareholders_equity",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "059-10kq-income_statement-operating_income",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "060-10kq-cash_flow_statement-shares_issued",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "061-10kq-other_disclosures-notional_options_value",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "062-10kq-other_disclosures-notional_swaps_value",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "063-resume-personalInfo-personalStatement",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "064-credit_agreement-terms-use_of_proceeds",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "065-10kq-balance_sheet-total_receivables",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "066-10kq-cash_flow_statement-financing_cash_flow",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "067-10kq-balance_sheet-property_plant_and_equipment",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "068-10kq-income_statement-interest_expense",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "069-research-ids",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "070-10kq-income_statement-operating_expenses",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "071-10kq-income_statement-cost_of_revenue",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "072-10kq-income_statement-operating_income",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "073-resume-other",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "074-resume-certificationsAndAwards",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "075-10kq-balance_sheet-short_term_investments",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "076-credit_agreement-parties-administrative_agent",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "077-research-title",
+    "domain": "research",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "078-resume-education",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "079-10kq-balance_sheet-current_assets",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "080-research-publication_date",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "081-resume-personalInfo-contact-phones",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "082-credit_agreement-terms-loan_commitment-currency",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "083-resume-personalInfo-contact-emails",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "084-research-publication_date",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "085-10kq-balance_sheet-shareholders_equity",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "086-10kq-balance_sheet-commercial_paper_outstanding",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "087-10kq-income_statement-operating_margin",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "088-10kq-other_disclosures-notional_swaps_value",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "089-10kq-income_statement-basic_eps",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "090-10kq-balance_sheet-cash_st_investments",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "091-10kq-balance_sheet-property_plant_and_equipment",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "092-credit_agreement-terms-loan_commitment-currency",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "093-credit_agreement-parties-lenders",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "094-10kq-balance_sheet-current_assets",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "095-10kq-income_statement-restructuring_charge",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "096-10kq-cash_flow_statement-operating_cash_flow",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "097-10kq-income_statement-cost_of_revenue",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "098-credit_agreement-terms-borrowing_request",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "099-10kq-balance_sheet-shareholders_equity",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "100-credit_agreement-terms-loan_commitment-currency",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "101-resume-socialLinks",
+    "domain": "resume",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "102-10kq-balance_sheet-additional_paid_in_capital",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "103-credit_agreement-terms-loan_commitment-amount",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "104-10kq-other_disclosures-employees",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "105-10kq-balance_sheet-cash_st_investments",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "106-credit_agreement-terms-borrowing_request",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "107-10kq-income_statement-net_income",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "108-10kq-other_disclosures-employees",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "109-10kq-balance_sheet-total_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "110-10kq-balance_sheet-total_debt",
+    "domain": "10kq",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "111-10kq-income_statement-income_tax_expense",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "112-10kq-balance_sheet-inventories",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "113-credit_agreement-terms-governing_law",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "114-10kq-cash_flow_statement-financing_cash_flow",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "115-10kq-cash_flow_statement-share_repurchases",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "116-credit_agreement-terms-loan_commitment-amount",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "117-resume-skills",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "118-credit_agreement-terms-beneficial_ownership_certification_required",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "119-credit_agreement-parties-administrative_agent",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "120-credit_agreement-terms-loan_commitment-amount",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "121-10kq-income_statement-revenue",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "122-resume-workExperience",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "123-10kq-cash_flow_statement-commercial_paper_issuance",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "124-10kq-balance_sheet-property_plant_and_equipment",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "125-resume-personalInfo-personalStatement",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "126-10kq-balance_sheet-short_term_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "127-10kq-balance_sheet-marketable_securities",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "128-10kq-income_statement-gross_margin",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "129-10kq-balance_sheet-cash",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "130-10kq-income_statement-operating_expenses",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "131-10kq-balance_sheet-total_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "132-10kq-balance_sheet-short_term_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "133-10kq-balance_sheet-commercial_paper_outstanding",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "134-resume-personalInfo-fullName",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "135-research-abstract",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "136-10kq-meta-report_period",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "137-10kq-balance_sheet-commercial_paper_outstanding",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "138-10kq-income_statement-interest_expense",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "139-10kq-other_disclosures-employees",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "140-credit_agreement-parties-lead_arranger",
+    "domain": "credit_agreement",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "141-10kq-meta-company",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "142-10kq-other_disclosures-employees",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "143-10kq-cash_flow_statement-financing_cash_flow",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "144-credit_agreement-terms-use_of_proceeds",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "145-10kq-income_statement-interest_expense",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "146-resume-certificationsAndAwards",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "147-10kq-meta-report_period_end_date",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "148-10kq-income_statement-gross_margin",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "149-research-keywords",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "150-10kq-balance_sheet-cash",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "151-10kq-income_statement-gross_profit",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "152-10kq-other_disclosures-notional_forwards_value",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "153-swimming-event_details-category",
+    "domain": "swimming",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "154-10kq-cash_flow_statement-shares_repurchased",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "155-resume-other",
+    "domain": "resume",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "156-10kq-income_statement-restructuring_charge",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "157-10kq-income_statement-diluted_eps",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "158-credit_agreement-terms-loan_commitment-amount",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "159-10kq-cash_flow_statement-financing_cash_flow",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "160-10kq-income_statement-operating_income",
+    "domain": "10kq",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "161-credit_agreement-terms-governing_law",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "162-resume-personalInfo-contact-phones",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "163-resume-publications",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "164-credit_agreement-terms-governing_law",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "165-credit_agreement-parties-borrower",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "166-10kq-income_statement-gross_margin",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "167-credit_agreement-parties-lead_arranger",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "168-resume-media",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "169-credit_agreement-parties-lead_arranger",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "170-10kq-income_statement-net_income",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "171-10kq-balance_sheet-marketable_securities",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "172-resume-media",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "173-10kq-balance_sheet-money_market_funds",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "174-10kq-balance_sheet-total_liabilities",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "175-10kq-income_statement-stock_based_compensation",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "176-resume-workExperience",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "177-10kq-balance_sheet-additional_paid_in_capital",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "178-credit_agreement-terms-authorized_officer_definition",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "179-10kq-cash_flow_statement-shares_issued",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "180-10kq-income_statement-revenue_growth",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "181-research-venue",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "182-10kq-other_disclosures-notional_options_value",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "183-research-ids",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "184-10kq-other_disclosures-notional_forwards_value",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "185-resume-other",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "186-10kq-income_statement-stock_based_compensation",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "187-resume-media",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "188-10kq-cash_flow_statement-capex",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "189-10kq-balance_sheet-total_debt",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "190-10kq-income_statement-income_tax_expense",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "191-credit_agreement-terms-loan_commitment-currency",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "192-research-number_of_pages",
+    "domain": "research",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "193-10kq-meta-report_period_end_date",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "194-10kq-income_statement-revenue_growth",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "195-10kq-balance_sheet-goodwill",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "196-resume-other",
+    "domain": "resume",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "197-credit_agreement-parties-administrative_agent",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "198-10kq-balance_sheet-inventories",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "199-10kq-income_statement-operating_income",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "200-10kq-balance_sheet-retained_earnings",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "201-credit_agreement-parties-lead_arranger",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "202-research-title",
+    "domain": "research",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "203-credit_agreement-terms-maturity_date",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "204-research-venue",
+    "domain": "research",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "205-credit_agreement-terms-governing_law",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "206-research-title",
+    "domain": "research",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "207-credit_agreement-parties-lenders",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "208-10kq-balance_sheet-accounts_payable",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "209-10kq-balance_sheet-cash",
+    "domain": "10kq",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "210-credit_agreement-terms-authorized_officer_definition",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "211-resume-personalInfo-contact-phones",
+    "domain": "resume",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "212-10kq-income_statement-net_income_growth",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "213-credit_agreement-terms-loan_commitment-currency",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "214-10kq-other_disclosures-employees",
+    "domain": "10kq",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "215-10kq-income_statement-stock_based_compensation",
+    "domain": "10kq",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "216-credit_agreement-terms-maturity_date",
+    "domain": "credit_agreement",
+    "class_by_json": "different_json"
+  },
+  {
+    "case": "218-research-ids",
+    "domain": "research",
+    "class_by_json": "all_abstain"
+  },
+  {
+    "case": "219-credit_agreement-terms-agreement_date",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "220-credit_agreement-terms-agreement_date",
+    "domain": "credit_agreement",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "221-research-keywords",
+    "domain": "research",
+    "class_by_json": "partial_run"
+  },
+  {
+    "case": "222-credit_agreement-terms-loan_commitment-currency",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  },
+  {
+    "case": "223-credit_agreement-terms-agreement_date",
+    "domain": "credit_agreement",
+    "class_by_json": "identical"
+  }
+]

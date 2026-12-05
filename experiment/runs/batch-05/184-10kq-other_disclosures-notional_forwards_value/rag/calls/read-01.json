@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7fe3d0c9fcee949f83748e2355ce5b32a139ee2e36fb07758bb06763b842ebe2",
+  "seconds": 13.4,
+  "usage": {
+    "input_tokens": 24053,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 91,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"notional\" \"forward contracts\" \"net investment\"",
+    "notes": "PDF p. 29 reports combined foreign currency derivative notionals of USD 7,411 million at Jan. 25, 2025 and USD 7,434 million at July 27, 2024. PDF pp. 29–30 identify both forwards and options. Seek a separately disclosed forwards total."
+  },
+  "tool_actions": []
+}

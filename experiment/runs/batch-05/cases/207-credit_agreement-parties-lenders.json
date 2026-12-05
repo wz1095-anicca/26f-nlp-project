@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/ba_credit_agreement_2003_11_21.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "parties.lenders",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/ba_credit_agreement_2003_11_21.gold.json"
+}

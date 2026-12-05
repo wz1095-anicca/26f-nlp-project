@@ -1,0 +1,41 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c1fed8f44be26b4b203fae7638b99742c537323d89c007b119ccbe9364cf2faa",
+  "seconds": 16.81,
+  "usage": {
+    "input_tokens": 22278,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 338,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "employer": "NexaTech Solutions",
+        "endDate": null,
+        "startDate": "January 2021",
+        "jobTitle": "Senior Software Engineer",
+        "isCurrent": true,
+        "description": "Architected and developed a microservices platform serving 2M+ daily users. Led the migration from monolithic architecture to containerized infrastructure. Mentored six junior developers and conducted code reviews. Reduced API response times by 45% through optimization and caching strategies."
+      },
+      {
+        "employer": "CloudFlow Systems",
+        "endDate": "December 2020",
+        "startDate": "March 2018",
+        "jobTitle": "Software Developer",
+        "isCurrent": false,
+        "description": "Built a real-time data processing pipeline handling 500K events per second. Implemented CI/CD pipelines that reduced deployment time by 60%. Developed RESTful APIs and GraphQL endpoints for mobile applications. Collaborated with the product team to define technical requirements and the roadmap."
+      },
+      {
+        "employer": "VentureSpace Digital",
+        "endDate": "February 2018",
+        "startDate": "July 2016",
+        "jobTitle": "Junior Developer",
+        "isCurrent": false,
+        "description": "Created responsive web applications using React and Node.js. Integrated third-party payment systems into an e-commerce platform. Wrote unit and integration tests that achieved 85% code coverage. Participated in agile development, including daily standups and sprint planning."
+      }
+    ]
+  },
+  "tool_actions": []
+}

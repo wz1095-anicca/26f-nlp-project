@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8f12ff39f6f2e7b48dd998200a0610f9a1b437f70b992482d890c2b67edb9844",
+  "seconds": 5.57,
+  "usage": {
+    "input_tokens": 23951,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 18, § 2.01(a), caps outstanding Revolving Loan principal at each Lender’s Commitment and at the Total Commitment. Section 2.01(b)(i) denominates borrowing minimums and increments in $ ($1,000,000 and $100,000 for Base Rate Loans, $2,500,000 and $500,000 for LIBOR Loans). This supports a dollar-denominated commitment, but the fragment does not explicitly identify the dollar currency or state an ISO code. PDF p. 16 defines Total Commitment as the sum of the Lenders’ Commitments without specifying a currency."
+  },
+  "tool_actions": []
+}

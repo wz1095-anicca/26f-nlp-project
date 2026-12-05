@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "20f0af2447497742cee08d3acbb7b0a76ab2f1a50e16531a26e8b81672db965c",
+  "seconds": 6.27,
+  "usage": {
+    "input_tokens": 24342,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 212,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 15: Cisco Systems, Inc. reported company-level actual pre-tax restructuring charges under the Fiscal 2025 Plan of 10 for FY2025 Q2 and 675 for FY2025 H1 (USD, scale 1000000, segment_name NA). FY2025 H1 ended January 25, 2025. The restructuring liability rollforward confirms 675 in total charges for the six months, comprising 605 in employee severance and 70 in other costs, with zero additional charges under the Fiscal 2024 Plan during that period. The completed Fiscal 2024 Plan incurred cumulative pre-tax charges of 654 million USD. The fragment identifies this as a plan-to-date total and does not explicitly give a fiscal-year income statement total. Estimated pre-tax charges of up to 1 billion USD are a Fiscal 2025 Plan-wide guidance ceiling, with substantial completion expected by fiscal year-end. PDF pp. 16–18 contain no additional restructuring charge figures."
+  },
+  "tool_actions": []
+}

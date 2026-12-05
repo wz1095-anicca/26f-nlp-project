@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4194d7d2090f6fcbdaab5a8ddca61d8ff9edd0f6c28a3e6070bed291f1034eb1",
+  "seconds": 13.2,
+  "usage": {
+    "input_tokens": 24417,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 168,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 29, Cisco Note 13(a), reports consolidated outstanding foreign currency derivative notionals of USD 7,411 million as of January 25, 2025 (FY2025 Q2 end, also H1 end) and USD 7,434 million as of July 27, 2024 (FY2024 year-end). These are candidate values for notional_forwards_value, but the table labels them only as foreign currency derivatives, and the supplied excerpt ends before any contract-type detail confirms whether the amounts consist entirely of forwards. PDF p. 27 identifies the USD 0.5 billion notional as an interest rate swap. PDF pp. 28–29 also report fair values and gains or losses, which are separate from notionals."
+  },
+  "tool_actions": []
+}

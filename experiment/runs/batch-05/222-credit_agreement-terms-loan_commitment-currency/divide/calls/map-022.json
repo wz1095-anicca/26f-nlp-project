@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7b330e204da012e49d00051ae346f54cd0e0c627698fc83ebfea011ebb2bae4e",
+  "seconds": 5.51,
+  "usage": {
+    "input_tokens": 23973,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 100,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52, §8.05(c)(ii), expresses the minimum remaining Commitment (or Loans after termination of the Commitments) for certain assignments as “Five Million Dollars ($5,000,000).” PDF p. 53, §8.05(c), also uses “$0” for a fully assigned balance. These references support a dollar denomination. The fragment gives no country qualifier or ISO code, so USD remains unconfirmed."
+  },
+  "tool_actions": []
+}

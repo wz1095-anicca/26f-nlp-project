@@ -1,0 +1,144 @@
+{
+  "case": "021-resume-languages",
+  "judge": "gpt-6.2-sol",
+  "field": "languages",
+  "gold_present": true,
+  "gold": [
+    "English (Native)",
+    "French (Fluent)",
+    "Italian (Professional working proficiency)"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.languages",
+      "normalized_path": "languages",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "English (Native)",
+        "French (Fluent)",
+        "Italian (Professional working proficiency)"
+      ],
+      "extracted_value": [
+        "English (Native)",
+        "French (Fluent)",
+        "Italian (Professional working proficiency)"
+      ],
+      "reasoning": "Each predicted item exactly matches one gold item in both language and proficiency level. All three gold items are matched, with zero missed gold items and zero spurious predictions.",
+      "array_breakdown": {
+        "matched": 3,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "English (Native)",
+          "French (Fluent)",
+          "Italian (Professional working proficiency)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a7efd6aeda1fa439e212c71f09b01f2dd3cedf37499459556c71d8f755a410a6"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.languages",
+      "normalized_path": "languages",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "English (Native)",
+        "French (Fluent)",
+        "Italian (Professional working proficiency)"
+      ],
+      "extracted_value": [
+        "English (Native)",
+        "French (Fluent)",
+        "Italian (Professional working proficiency)"
+      ],
+      "reasoning": "Each predicted item exactly matches one gold item in both language and proficiency level. All three gold items are matched, with zero missed gold items and zero spurious predictions.",
+      "array_breakdown": {
+        "matched": 3,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "English (Native)",
+          "French (Fluent)",
+          "Italian (Professional working proficiency)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a7efd6aeda1fa439e212c71f09b01f2dd3cedf37499459556c71d8f755a410a6"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.languages",
+      "normalized_path": "languages",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "English (Native)",
+        "French (Fluent)",
+        "Italian (Professional working proficiency)"
+      ],
+      "extracted_value": [
+        "English (Native)",
+        "French (Fluent)",
+        "Italian (Professional working proficiency)"
+      ],
+      "reasoning": "Each predicted item exactly matches one gold item in both language and proficiency level. All three gold items are matched, with zero missed gold items and zero spurious predictions.",
+      "array_breakdown": {
+        "matched": 3,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "English (Native)",
+          "French (Fluent)",
+          "Italian (Professional working proficiency)"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a7efd6aeda1fa439e212c71f09b01f2dd3cedf37499459556c71d8f755a410a6"
+      ]
+    }
+  }
+}

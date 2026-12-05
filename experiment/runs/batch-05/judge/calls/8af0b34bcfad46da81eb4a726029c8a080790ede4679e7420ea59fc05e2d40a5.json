@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8af0b34bcfad46da81eb4a726029c8a080790ede4679e7420ea59fc05e2d40a5",
+  "seconds": 15.36,
+  "usage": {
+    "input_tokens": 23765,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 259,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All three predictions identify the correct employers and job titles, preserve current-employment status, and convey substantially the same responsibilities and accomplishments. However, the schema supplies no field-level rule that allows month-and-year labels to substitute for full UTC timestamps. Whitestone's start date and both dates for Silverbridge and Crestview therefore fail a conservative comparison. The month labels are consistent with the timestamps under a UTC+1 or UTC+2 offset, but no timezone or month-level normalization rule is specified. Each pair has at least one failing field, so all three gold items are missed and all three predictions are spurious.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Whitestone & Associates LLP — Partner",
+      "Silverbridge Legal Group — Senior Associate",
+      "Crestview & Partners — Associate Attorney"
+    ],
+    "spurious_pred_items": [
+      "Whitestone & Associates LLP — Partner",
+      "Silverbridge Legal Group — Senior Associate",
+      "Crestview & Partners — Associate Attorney"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 3,
+      "spurious_pred": 3
+    }
+  },
+  "tool_actions": []
+}

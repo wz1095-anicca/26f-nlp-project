@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "292c6ed20654e2f729a8f5b147c94c4cf1ec199c80e7c582110f1bad908f496e",
+  "seconds": 12.88,
+  "usage": {
+    "input_tokens": 24122,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 140,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 10 identifies May 31, 2024 as NIKE’s FY2024 year-end, placing November 30, 2024 at FY2025 Q2. PDF page 11, Note 3, reports combined commercial paper and bonds held as assets at fair value of USD 632 million at November 30, 2024 and USD 591 million at May 31, 2024. These figures are investment holdings and should be excluded from the issuer’s commercial paper outstanding metric. PDF pages 10–12 provide no amount for commercial paper issued or outstanding. The absence of a disclosed amount does not establish a zero balance."
+  },
+  "tool_actions": []
+}

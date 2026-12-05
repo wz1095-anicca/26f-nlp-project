@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "The Borrower (or the Company on its behalf) must submit an irrevocable written Borrowing Request to the Administrative Agent, signed by its Authorized Officer and using Exhibit B or another form approved by the Administrative Agent. The deadline is 11:00 a.m. Local Time two Business Days before the proposed drawdown for USD Term SOFR, four Business Days before for SONIA, EURIBOR or any other Alternative Currency borrowing, and on the proposed drawdown date for ABR. For an ABR Term Borrowing, the Administrative Agent may agree in writing to a later time that day. Delivery may be by hand, overnight courier, certified or registered mail, fax, or approved electronic procedures.",
+    "completed_calls": 1,
+    "max_input_units": 481353,
+    "usage": {
+      "input_tokens": 129502,
+      "cached_input_tokens": 19328,
+      "output_tokens": 149
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "Under Section 2.03 (PDF p. 39), the applicable Borrower or the Company on its behalf must submit an irrevocable Borrowing Request signed by its Authorized Officer to the Administrative Agent by 11:00 a.m. Local Time two Business Days before a USD Term SOFR Borrowing, four Business Days before a SONIA, EURIBOR, or other Alternative Currency Borrowing, or on the day of an ABR Borrowing. For an ABR Term Borrowing, the Administrative Agent may agree in writing to a later time that day.",
+    "completed_calls": 4,
+    "max_input_units": 9988,
+    "usage": {
+      "input_tokens": 94321,
+      "cached_input_tokens": 77312,
+      "output_tokens": 285
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "The Borrower, or the Company on its behalf, must submit an irrevocable written Borrowing Request signed by an Authorized Officer to the Administrative Agent (Bank of America, N.A.), using Exhibit B or another form the Agent approves. The deadline is 11:00 a.m. Local Time two Business Days before a US Dollar Term SOFR Borrowing, four Business Days before a SONIA, EURIBOR, or other Alternative Currency Borrowing, and on the proposed borrowing date for an ABR Borrowing. For an ABR Term Borrowing, the Agent may agree in writing to a later time that same day. The proposed borrowing date must be a Business Day. The specific delivery channel is unverified.",
+    "completed_calls": 56,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 1328676,
+      "cached_input_tokens": 1069568,
+      "output_tokens": 3840
+    }
+  }
+}

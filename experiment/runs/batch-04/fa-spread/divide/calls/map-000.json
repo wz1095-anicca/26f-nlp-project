@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4e40207f00132cdc28b7e9f1c02f0f6b49b446b3904d44ad9045dc6cae81e7e5",
+  "seconds": 3.72,
+  "usage": {
+    "input_tokens": 24211,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The supplied fragment covers PDF pages 1–3 of FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision. Neither Figure 1 nor Figure 9 is shown or captioned in these pages. Both caption descriptions remain unresolved."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "72409d533713991069c78dcaf5fd916bba7bb0e92a5bb79522335efd7d268943",
+  "seconds": 14.2,
+  "usage": {
+    "input_tokens": 24443,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 213,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited Condensed Consolidated Statements of Operations (PDF page 3) report company-level actual income tax expense in USD millions (scale 1000000). The row shows (247) and (213) for the three months ended September 30, 2024 and 2023, respectively, and (371) and (307) for the six months ended those dates, respectively. The parentheses indicate deductions from pretax income. As positive provision amounts, the values are 247, 213, 371, and 307. PDF page 2 lists March 31, 2024 as the comparative balance sheet date, supporting inferred period labels FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. Use segment_type company, segment_name NA, and metric_type actual. PDF page 2 lists Note 4, Income Taxes, on page 15, which is outside this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,71 @@
+{
+  "case": "113-credit_agreement-terms-governing_law",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.governing_law",
+  "gold_present": true,
+  "gold": "THE STATE OF NEW YORK",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "THE STATE OF NEW YORK",
+      "extracted_value": "State of New York",
+      "reasoning": "Both strings identify the State of New York as the governing jurisdiction. Capitalization and the omission of the definite article do not change the meaning.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "49626f75a0ec1089b7df6d5347a1c2c42c5ca6b1a4c39b651b5631fe6ff57098"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "THE STATE OF NEW YORK",
+      "extracted_value": "State of New York",
+      "reasoning": "Both strings identify the State of New York as the governing jurisdiction. Capitalization and the omission of the definite article do not change the meaning.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "49626f75a0ec1089b7df6d5347a1c2c42c5ca6b1a4c39b651b5631fe6ff57098"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "THE STATE OF NEW YORK",
+      "extracted_value": "State of New York",
+      "reasoning": "Both strings identify the State of New York as the governing jurisdiction. Capitalization and the omission of the definite article do not change the meaning.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "49626f75a0ec1089b7df6d5347a1c2c42c5ca6b1a4c39b651b5631fe6ff57098"
+      ]
+    }
+  }
+}

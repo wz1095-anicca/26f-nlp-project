@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bf4950213beb9276baa18382d2cf2d81ab1e8464c0907e4c5aaa9091acd0a9ac",
+  "seconds": 10.46,
+  "usage": {
+    "input_tokens": 22757,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 421,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. reports gross profit as dollar-denominated “Gross margin” on PDF pp. 4 and 37. All figures are actuals in USD millions (scale 1000000). Column order throughout: FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. The Q2 columns cover three months and the H1 columns cover six months, ending January 25, 2025 for FY2025 and January 27, 2024 for FY2024. PDF pp. 5 and 8–9 corroborate the period mapping.\nConsolidated (segment_type company, segment_name NA), PDF pp. 4 and 37: 9111, 8217, 18232, 17774. One p. 4 excerpt omits the gross margin row, but operating income plus operating expenses reproduces all four exact values.\nGeographic segments (segment_type geographic_segment), PDF p. 37, Note 19(a): Americas 5545, 4932, 11285, 10901; Europe, Middle East, and Africa (EMEA) 2750, 2373, 5272, 4919; Asia Pacific, Japan, and China (APJC) 1320, 1226, 2648, 2554. Reported segment subtotals of 9614, 8532, 19204, 18373 reconcile to consolidated totals after unallocated corporate items of -503, -315, -972, -599. Individual segment figures can differ from the subtotals by 1 million due to rounding.\nUse the exact reported figures above. Multiplying revenue by the rounded gross margin percentages on PDF p. 39 yields approximate values that differ from the reported amounts. Product and services figures on PDF pp. 11 and 38 are revenue only. No business-segment gross profit or gross profit guidance appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2093dbae8ae4511462defb45a1f69d890905ee418b28bdd11135651406d8d996",
+  "seconds": 3.06,
+  "usage": {
+    "input_tokens": 20958,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 29,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "employees total number of employees headcount full-time employees workforce as of",
+    "notes": ""
+  },
+  "tool_actions": []
+}

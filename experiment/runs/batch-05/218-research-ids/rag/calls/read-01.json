@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "72750c22fb21697e6e3fd8e17959f13810dd11362daab9661584c50dbde596a6",
+  "seconds": 11.14,
+  "usage": {
+    "input_tokens": 23890,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "ISBN ISSN identifier copyright proceedings paper_id hash",
+    "notes": "PDF p. 1 identifies the title and authors but gives no paper ID in the opening passage. The DOI/arXiv search surfaced no paper identifier, and pp. 8–9 contain references to other works."
+  },
+  "tool_actions": []
+}

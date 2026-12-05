@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3145b99994a62a3f33c4690ce7b3f4d625039e3801497b8f4d8c02d4063a59e5",
+  "seconds": 11.21,
+  "usage": {
+    "input_tokens": 22328,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 54,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "93",
+    "notes": "PDF pp. 75–78 identify no actual assignees. PDF p. 92 contains bail-in definitions. Check p. 93 for lender signatures or the commitment schedule."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7c32044edb7103769a31168abc32eff7513f482b8240aa327e048012f7c8d6d8",
+  "seconds": 4.4,
+  "usage": {
+    "input_tokens": 22353,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 82,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 14, Note 5, states that NIKE’s Stock Incentive Plan authorizes issuance of up to 798 million previously unissued Class B common shares in connection with equity awards. This is a plan limit, not the number of shares actually issued in a reporting period. PDF pages 12–14 provide no actual shares-issued count."
+  },
+  "tool_actions": []
+}

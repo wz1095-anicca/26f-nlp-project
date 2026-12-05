@@ -1,0 +1,51 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a61d18ff002716f5622eb99fa1bd87c27b694f90cbf11fe76eecb4d273b4bb3f",
+  "seconds": 21.62,
+  "usage": {
+    "input_tokens": 25337,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 578,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The four company records and four Americas records match on every field. No field-level configuration assigns semantic matching to segment_name, so string equality applies. The eight EMEA and APJC predictions use expanded labels that differ from the gold abbreviations. All other fields agree in those eight pairs, but each segment_name difference leaves one gold item unmatched and one prediction spurious.",
+    "matched_items": [
+      "Company (NA), FY2025 Q2, 9111",
+      "Company (NA), FY2024 Q2, 8217",
+      "Company (NA), FY2025 H1, 18232",
+      "Company (NA), FY2024 H1, 17774",
+      "Americas, FY2025 Q2, 5545",
+      "Americas, FY2024 Q2, 4932",
+      "Americas, FY2025 H1, 11285",
+      "Americas, FY2024 H1, 10901"
+    ],
+    "missed_gold_items": [
+      "EMEA, FY2025 Q2, 2750",
+      "EMEA, FY2024 Q2, 2373",
+      "EMEA, FY2025 H1, 5272",
+      "EMEA, FY2024 H1, 4919",
+      "APJC, FY2025 Q2, 1320",
+      "APJC, FY2024 Q2, 1226",
+      "APJC, FY2025 H1, 2648",
+      "APJC, FY2024 H1, 2554"
+    ],
+    "spurious_pred_items": [
+      "Europe, Middle East, and Africa (EMEA), FY2025 Q2, 2750",
+      "Europe, Middle East, and Africa (EMEA), FY2024 Q2, 2373",
+      "Europe, Middle East, and Africa (EMEA), FY2025 H1, 5272",
+      "Europe, Middle East, and Africa (EMEA), FY2024 H1, 4919",
+      "Asia Pacific, Japan, and China (APJC), FY2025 Q2, 1320",
+      "Asia Pacific, Japan, and China (APJC), FY2024 Q2, 1226",
+      "Asia Pacific, Japan, and China (APJC), FY2025 H1, 2648",
+      "Asia Pacific, Japan, and China (APJC), FY2024 H1, 2554"
+    ],
+    "matches_summary": {
+      "matched": 8,
+      "missed_gold": 8,
+      "spurious_pred": 8
+    }
+  },
+  "tool_actions": []
+}

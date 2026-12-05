@@ -1,0 +1,162 @@
+{
+  "full": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "full": {
+        "input": "full/requests/full.json",
+        "output": "full/calls/full.json",
+        "input_units": 19778,
+        "source": "All pages in document.json"
+      }
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "read-00": {
+        "input": "rag/requests/read-00.json",
+        "output": "rag/calls/read-00.json",
+        "input_units": 960,
+        "reader_notes_from": null,
+        "visible_lookups": [],
+        "executed_lookup": {
+          "index_in_trace": 0,
+          "tool": "search",
+          "argument": "DOI dx.doi.org doi.org arXiv manuscript identifier",
+          "returned_offsets": [
+            [
+              "18227",
+              "19161"
+            ],
+            [
+              "0",
+              "1736"
+            ],
+            [
+              "16639",
+              "18226"
+            ],
+            [
+              "14614",
+              "16331"
+            ],
+            [
+              "3888",
+              "5621"
+            ]
+          ]
+        }
+      },
+      "read-01": {
+        "input": "rag/requests/read-01.json",
+        "output": "rag/calls/read-01.json",
+        "input_units": 9055,
+        "reader_notes_from": "read-00",
+        "visible_lookups": [
+          0
+        ],
+        "executed_lookup": {
+          "index_in_trace": 1,
+          "tool": "search",
+          "argument": "ISBN ISSN identifier copyright proceedings paper_id hash",
+          "returned_offsets": [
+            [
+              "14614",
+              "16299"
+            ],
+            [
+              "0",
+              "1704"
+            ],
+            [
+              "3888",
+              "5589"
+            ],
+            [
+              "16639",
+              "18226"
+            ],
+            [
+              "18227",
+              "19161"
+            ]
+          ]
+        }
+      },
+      "read-02": {
+        "input": "rag/requests/read-02.json",
+        "output": "rag/calls/read-02.json",
+        "input_units": 9120,
+        "reader_notes_from": "read-01",
+        "visible_lookups": [
+          1
+        ]
+      }
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "map-000": {
+        "input": "divide/requests/map-000.json",
+        "output": "divide/calls/map-000.json",
+        "input_units": 9997,
+        "source": {
+          "id": 0,
+          "pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "start": 0,
+          "end": 9357
+        }
+      },
+      "map-001": {
+        "input": "divide/requests/map-001.json",
+        "output": "divide/calls/map-001.json",
+        "input_units": 9998,
+        "source": {
+          "id": 1,
+          "pages": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "start": 9207,
+          "end": 18565
+        }
+      },
+      "map-002": {
+        "input": "divide/requests/map-002.json",
+        "output": "divide/calls/map-002.json",
+        "input_units": 1336,
+        "source": {
+          "id": 2,
+          "pages": [
+            9
+          ],
+          "start": 18415,
+          "end": 19163
+        }
+      },
+      "supervisor": {
+        "input": "divide/requests/supervisor.json",
+        "output": "divide/calls/supervisor.json",
+        "input_units": 1551,
+        "sources": [
+          "map-000",
+          "map-001",
+          "map-002"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "USD",
+    "completed_calls": 1,
+    "max_input_units": 357367,
+    "usage": {
+      "input_tokens": 104155,
+      "cached_input_tokens": 19328,
+      "output_tokens": 9
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "USD",
+    "completed_calls": 5,
+    "max_input_units": 9988,
+    "usage": {
+      "input_tokens": 118213,
+      "cached_input_tokens": 96640,
+      "output_tokens": 251
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "USD",
+    "completed_calls": 42,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 993727,
+      "cached_input_tokens": 799232,
+      "output_tokens": 3948
+    }
+  }
+}

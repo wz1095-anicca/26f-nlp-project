@@ -1,0 +1,41 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9c878526e0bf3f11b5180bd1c688e7df8ac093b2e0a7a1d45458361dc2449e2e",
+  "seconds": 17.96,
+  "usage": {
+    "input_tokens": 25172,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 387,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All 16 gold items have a unique prediction that matches exactly on every field. The company, Americas, EMEA, and APJC each have four matches covering Q2 and H1 in FY2024 and FY2025. There are no missing or extra items.",
+    "matched_items": [
+      "Company (NA), FY2025 Q2, 65.1%",
+      "Company (NA), FY2024 Q2, 64.2%",
+      "Company (NA), FY2025 H1, 65.5%",
+      "Company (NA), FY2024 H1, 64.7%",
+      "Americas, FY2025 Q2, 67.6%",
+      "Americas, FY2024 Q2, 65.7%",
+      "Americas, FY2025 H1, 68.6%",
+      "Americas, FY2024 H1, 65.9%",
+      "EMEA, FY2025 Q2, 71.3%",
+      "EMEA, FY2024 Q2, 68.1%",
+      "EMEA, FY2025 H1, 70.8%",
+      "EMEA, FY2024 H1, 68.8%",
+      "APJC, FY2025 Q2, 68.3%",
+      "APJC, FY2024 Q2, 68.2%",
+      "APJC, FY2025 H1, 67.3%",
+      "APJC, FY2024 H1, 67.6%"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 16,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f32f0243d043a12d1aa1409130fba2f3fbf060fd2470877675830a06cb0374a0",
+  "seconds": 15.18,
+  "usage": {
+    "input_tokens": 23717,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 655,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No explicit author-provided keyword list appears in the supplied PDF pp. 45–60. Candidate tags below are inferred from the topics covered. No conflicts are apparent.\n\nPDF pp. 45–48 — Large Language Models (LLMs), ChatGPT, Prompt Engineering, Prompt Design, Task Decomposition, Multi-Turn Conversation, In-Context Learning (ICL), Few-Shot and Zero-Shot Prompting, Role Prompting, Prompt Formatting, Retrieval, Self-Checking, Tool Use, Output Constraints. Table 12 (p. 47) lists prompt design tips. Table 13 (p. 48) illustrates document-grounded QA, peer-review synthesis, and SQLite query generation.\n\nPDF pp. 47–50 — Discrete and Continuous Prompt Optimization, Gradient-Based Optimization, Reinforcement Learning, Edit-Based and LLM-Based Prompt Optimization, Genetic Prompt Search, Textual Gradient Descent, Monte Carlo Tree Search, Prefix Tuning, Prompt Tuning, Context Tuning, Parameter-Efficient Tuning, Prompt Transfer Learning.\n\nPDF pp. 49–55 — ICL Mechanisms, Demonstration Selection, Formatting and Ordering, Instruction Tuning, Model Scaling, Task Recognition, Task Learning, Implicit Fine-Tuning, Attention Mechanisms, Chain-of-Thought (CoT) Prompting, Self-Consistency, Verification, Backward Reasoning, Tree of Thoughts, Graph of Thoughts, Arithmetic, Commonsense, Symbolic, Multilingual and Multimodal Reasoning. Fig. 14 (p. 51) compares ICL and CoT. The proposed role of code training in CoT lacks publicly reported ablation evidence (p. 54).\n\nPDF pp. 54–56 — LLM-Based Task Planning, Text- and Code-Based Planning, Executable Plans, API Calls, Deterministic Solvers, Embodied Agents, Tool-Augmented Reasoning, Multi-Agent Collaboration, Environmental Feedback, Plan Refinement, Backtracking, Long-Term Memory, Skill Libraries.\n\nPDF pp. 56–58 — LLM Evaluation, Language Modeling, Perplexity, Scaling Laws, Conditional Text Generation, Machine Translation, Summarization, Code Synthesis, Functional Correctness, pass@k, Structured Data Generation, Human Alignment, Human Evaluation, LLM Evaluators, Evaluator Bias, Domain Specialization, Catastrophic Forgetting, Alignment Tax. Table 14 (p. 57) maps LLM abilities to evaluation datasets. On OpenDialKG, human judges preferred ChatGPT even though it scored below fine-tuned GPT-2 on BLEU and ROUGE-L.\n\nPDF pp. 58–60 — Knowledge Utilization, Factual Knowledge, Closed-Book QA, Open-Book QA, Knowledge Graph Completion, Information Retrieval, Intrinsic and Extrinsic Hallucination, Hallucination Detection, Alignment Tuning, Human Feedback, Uncertainty Estimation, Knowledge Recency, External Knowledge Sources, Search Engines, Retrieval Plugins. OpenBookQA is a dataset on p. 58. Open-book QA is the broader task category. The external knowledge discussion continues beyond the supplied pages."
+  },
+  "tool_actions": []
+}

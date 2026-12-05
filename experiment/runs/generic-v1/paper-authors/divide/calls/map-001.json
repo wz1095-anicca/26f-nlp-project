@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "29c61a14c17abe07e94cfb25366ef27a9a4511c5f38659dd33fbcb5a25c733f8",
+  "seconds": 6.15,
+  "usage": {
+    "input_tokens": 24067,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 175,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The running headers on PDF pages 7 and 9 (printed pages 402 and 404) list seven authors in this order: Le Cun, Boser, Denker, Henderson, Howard, Hubbard, and Jackel. The fragment contains no full author names, email addresses, or affiliations. References on PDF pages 8–9 give possible initials for six authors: Y. Le Cun, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, and L. D. Jackel. A separate reference on PDF page 9 gives shorter forms for Denker (J.), Howard (R.), and Jackel (L.). These initials come from cited works, so their correspondence to the paper’s authors is inferred. No initials for Boser appear in the fragment."
+  },
+  "tool_actions": []
+}

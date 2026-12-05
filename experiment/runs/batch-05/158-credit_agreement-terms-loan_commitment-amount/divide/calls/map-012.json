@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c8a64dc1ed469d2dd14eb30ad96f8e964a9f879a8950ecdaa071b9851030048c",
+  "seconds": 12.46,
+  "usage": {
+    "input_tokens": 23829,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 30, §2.13(d), references Loans and Commitments in a capital adequacy provision but gives no principal amounts. PDF pages 30–31 disclose neither facility-level commitments nor the total aggregate principal available for borrowing. The requested amount cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

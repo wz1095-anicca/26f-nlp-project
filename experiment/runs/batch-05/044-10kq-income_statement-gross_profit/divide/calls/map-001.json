@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "232b33e0254f204950e56392e155c24dca080b4c3c427306d0f5615dae95b7f7",
+  "seconds": 14.88,
+  "usage": {
+    "input_tokens": 24590,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 253,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 4 is a truncated income statement excerpt. The gross profit, revenue, and cost of goods sold rows are absent. Gross profit can be inferred as operating income plus total operating expenses, using the displayed amounts. In column order: FY2025 Q2 = 3,113 + 5,998 = 9,111; FY2024 Q2 = 3,096 + 5,121 = 8,217; FY2025 H1 = 5,471 + 12,761 = 18,232; FY2024 H1 = 7,372 + 10,402 = 17,774. PDF p. 5 corroborates the period mapping and scale through the identical net income figures in the same column order. The three- and six-month periods ended January 25, 2025 and January 27, 2024, and p. 5 labels them fiscal Q2 and the first six months. The inferred entries are Cisco consolidated actuals, segment_type company, segment_name NA, scale 1000000. The excerpt shows dollar signs without an explicit currency code. No segment gross profit or guidance appears in this fragment."
+  },
+  "tool_actions": []
+}

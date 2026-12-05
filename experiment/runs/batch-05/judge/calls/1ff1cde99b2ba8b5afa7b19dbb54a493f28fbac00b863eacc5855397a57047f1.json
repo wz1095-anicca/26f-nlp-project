@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1ff1cde99b2ba8b5afa7b19dbb54a493f28fbac00b863eacc5855397a57047f1",
+  "seconds": 12.84,
+  "usage": {
+    "input_tokens": 23421,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predictions match their corresponding gold items field for field. FY2025 H1 reports 7482.5 million USD and FY2024 H1 reports 3816.1 million USD. The metric type, segment type, segment name, unit, and scale also match exactly for both periods.",
+    "matched_items": [
+      "FY2025 H1",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

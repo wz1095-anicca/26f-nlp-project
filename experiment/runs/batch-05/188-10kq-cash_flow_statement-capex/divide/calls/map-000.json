@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "188289fcd01cb77cc5aa9b00673fbe9b4d01efe22c71f5f4ea7db6f5cdb9db72",
+  "seconds": 4.98,
+  "usage": {
+    "input_tokens": 24600,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 2 lists the Statements of Consolidated Cash Flows on p. 6 for the six months ended December 31, 2024 and 2023. The supplied fragment ends on p. 4 and contains no capex amounts. PDF p. 2 identifies June 30, 2024 as the comparative balance-sheet date, which supports FY2025 H1 and FY2024 H1 as the likely period labels. Check p. 6 for the consolidated actual capex components, reported signs, and scale."
+  },
+  "tool_actions": []
+}

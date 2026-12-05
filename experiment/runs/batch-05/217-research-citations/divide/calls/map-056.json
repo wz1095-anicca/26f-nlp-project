@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "da5b1efe3b040c87f61af913b33789103e66848423cd8995b2412c9710651df8",
+  "seconds": 9.45,
+  "usage": {
+    "input_tokens": 24300,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 361,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains numbered citations but no bibliography entries, so full titles, authors, and publication details cannot be recovered. PDF p. 87: [69] FLAN-v2, [153] ShareGPT, [187] Alpaca-52K, [149] efficient fine-tuning for quantization, [1001] activation outliers and mixed-precision decomposition, [1002] activation-aware scaling, [1007] difficulty migration, [766] and [1001] fine-grained quantization, [1008] and [1009] layerwise quantization, [1011] low-rank adapter tuning, [1012] quantization-aware training, [1013] weight and activation quantization sensitivity, [1014] comparison of a 4-bit 60B LLM with an 8-bit 30B LLM, [1015] emergent capabilities under quantization and experimental settings, [1016] high-precision adapters, and [1017] low-rank initialization for LoRA. PDF p. 88: [350] LLaMA checkpoints used in Table 21, [1018] MINILLM, [1019] black-box distillation, [146] and [384] distillation of capabilities such as in-context learning and chain-of-thought prompting, [1020] SparseGPT, [1021] LLM-pruner, [1022] Sheared LLaMA, [1001] LLM.int8(), and [1023] 8-bit optimizers. PDF p. 88 also links to the Bitsandbytes repository in footnote 49 (https://github.com/TimDettmers/bitsandbytes)."
+  },
+  "tool_actions": []
+}

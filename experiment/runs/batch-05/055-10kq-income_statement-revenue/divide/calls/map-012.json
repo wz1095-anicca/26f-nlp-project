@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e7feb8377c8a7729e402d14869f59005b1e53af2e24be4146119bbe7479ef9c0",
+  "seconds": 14.26,
+  "usage": {
+    "input_tokens": 24267,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 217,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Actual total revenue by geographic segment, in USD millions (scale 1000000). Period order: FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. The three- and six-month periods ended November 30, 2024 correspond to FY2025, and the comparable periods ended November 30, 2023 correspond to FY2024.\nPDF page 31 (printed page 29), North America: 5179, 5625, 10005, 11048.\nPDF page 32, Europe, Middle East & Africa: 3303, 3567, 6446, 7177.\nEach segment's TOTAL REVENUES row appears twice with identical values, once under the product breakdown and once under the sales-channel breakdown. Count each total once. The reported and currency-neutral percentage changes are growth measures. The fragment contains no consolidated company revenue or revenue guidance. PDF page 30 provides no revenue figures."
+  },
+  "tool_actions": []
+}

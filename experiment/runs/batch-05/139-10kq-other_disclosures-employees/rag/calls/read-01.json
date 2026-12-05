@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3515434ca7f7a52571c8b7b79383855bdb15ae517b4ba09216c06b16442a9204",
+  "seconds": 11.38,
+  "usage": {
+    "input_tokens": 24239,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 64,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "employees worldwide employed approximately people workforce reduction employee headcount total",
+    "notes": "PDF p. 45 mentions increased headcount in R&D without a count. Earlier hits on pp. 6, 9–11, and 29 do not establish headcount."
+  },
+  "tool_actions": []
+}

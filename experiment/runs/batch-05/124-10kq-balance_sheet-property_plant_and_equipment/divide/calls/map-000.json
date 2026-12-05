@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "499cca049b0e506eacc3652949f4d296c1ee87e71086e3a2b5f6f7575eb762a5",
+  "seconds": 4.8,
+  "usage": {
+    "input_tokens": 24475,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 3, Cisco Systems, Inc. unaudited Consolidated Balance Sheets, reports company-level actual net PP&E on the row “Property and equipment, net.” The value is 1,992 at January 25, 2025 (FY2025 Q2, inferred from the quarter-end date and six-month reporting period on PDF pages 1 and 4) and 2,090 at July 27, 2024 (FY2024 year-end, inferred from the comparative balance-sheet date). Units are USD millions (scale 1000000)."
+  },
+  "tool_actions": []
+}

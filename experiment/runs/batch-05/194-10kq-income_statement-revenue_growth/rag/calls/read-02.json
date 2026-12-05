@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9c8b4dfa75fb1dbb308bf46a24e56f86e4d0dbaa135c16563a8184d386accaf8",
+  "seconds": 5.0,
+  "usage": {
+    "input_tokens": 23533,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Employer Services PEO Services revenues % Change three six months December 31 2024 segment fiscal 2025 revenue growth outlook",
+    "notes": "PDF p. 27 reports consolidated revenue YoY growth of 8% and 6% for the three months ended Dec. 31, 2024 and 2023, respectively, and 8% and 7% for the corresponding six-month periods. The organic constant-currency row is separate. Check segment revenue growth, fiscal period labels, and any revenue growth guidance."
+  },
+  "tool_actions": []
+}

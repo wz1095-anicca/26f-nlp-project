@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fd33370e2a144e466ef0411cd9a2b69dace1ffa22fea0de07b82535828b9b9d0",
+  "seconds": 12.09,
+  "usage": {
+    "input_tokens": 24093,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is strongly supported as the Commitment currency. PDF p. 26 (§2.01) converts Foreign Currency Advances to their Equivalent in Dollars when measuring them against Commitments and permits borrowing the unused Commitment amount or its Foreign Currency equivalent. Borrowings may use $, £, €, or ¥. PDF p. 28 (§2.04) specifies partial Commitment reductions of $5,000,000 plus integral multiples of $1,000,000. The fragment does not include the definition of Commitment or Dollars."
+  },
+  "tool_actions": []
+}

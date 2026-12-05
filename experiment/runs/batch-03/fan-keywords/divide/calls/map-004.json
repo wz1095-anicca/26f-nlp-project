@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8c2374f77db33e008ac941eea18ab4a23136216e54dd43d9835a6cfd745c53e3",
+  "seconds": 13.43,
+  "usage": {
+    "input_tokens": 23870,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 159,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 7–8: Retrieval-Augmented Generation (RAG), RA-LLMs, Internet Search, Retrieval-Augmented Code Generation, Knowledge Augmentation, Fact-Checking, LLM Agent Enhancement, OpenQA, White-Box Generators, Black-Box Generators, Encoder–Decoder Models, Decoder-Only Models, Retrieval Integration, Input-Layer Integration, Output-Layer Integration, Intermediate-Layer Integration, Prompt Retrieval, In-Context Learning, Retrieved Document Compression, Nearest-Neighbor Retrieval, and Cross-Attention. Page 7 covers retrieval sources and generator architectures. Page 8 continues the generator discussion and describes the three integration approaches. The fragment contains no explicit author-provided keyword list."
+  },
+  "tool_actions": []
+}

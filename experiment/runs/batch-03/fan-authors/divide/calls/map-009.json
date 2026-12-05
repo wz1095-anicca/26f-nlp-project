@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "eb15e1387eabadfe0b67f11895a3ae62c88af86a5d859d9059427d832624b8d6",
+  "seconds": 4.72,
+  "usage": {
+    "input_tokens": 24620,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 15, reference [33], matches the running title “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models” and lists eight authors in order: Wenqi Fan, Yujuan Ding, Liangbo Ning, Shijie Wang, Hengyun Li, Dawei Yin, Tat-Seng Chua, and Qing Li. The fragment contains no author byline, emails, or affiliations. PDF p. 14 contains bibliography entries for other works."
+  },
+  "tool_actions": []
+}

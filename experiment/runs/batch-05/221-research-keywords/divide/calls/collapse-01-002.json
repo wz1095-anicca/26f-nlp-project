@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "70d34a99b26e2bf75084b323ec72abbfedfa2dd1b6148f2b1c9c66c4272bac57",
+  "seconds": 13.9,
+  "usage": {
+    "input_tokens": 23847,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 591,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 32–45 contain no explicit author keyword list. The following are inferred topic tags. Pp. 32–36: Large Language Models (LLMs), Instruction Tuning, Instruction Following, Instruction Selection, Synthetic Instructions, Data Quality and Diversity, Dataset and Model Scaling, Task Generalization, Cross-Lingual Transfer, Domain Adaptation, Multi-Turn Chat Fine-Tuning, Multi-Stage Tuning, and Training and Inference Efficiency. Selection methods include perplexity, IFD, diversity-aware sampling, and LESS (p. 32). Table 9 benchmarks LLaMA full tuning, LoRA, and 16-bit and 8-bit inference (p. 33). Table 10 covers instruction complexity, topic diversity, difficulty balancing, and dataset scaling (pp. 34–35). LLaMA 7B/13B experiments with FLAN-T5, ShareGPT, and Self-Instruct-52K favored different datasets for QA and chat. Mixing performed well in both, while increasing instruction count or balancing difficulty gave mixed or negative results (pp. 34–36).\nPp. 36–43: LLM Alignment, Alignment Tax, Helpfulness, Honesty, Harmlessness, Correctness, Red Teaming, Human Feedback and Preference Annotation, Supervised Fine-Tuning (SFT), Reward Modeling, Reinforcement Learning from Human Feedback (RLHF), Reinforcement Learning from AI Feedback (RLAIF), Proximal Policy Optimization (PPO), and Direct Preference Optimization (DPO). Fig. 12 shows SFT, reward model training, and PPO (p. 38). Related tags include KL Divergence Penalty, Best-of-N Rejection Sampling, Iterative RLHF, Outcome and Process Supervision, PRM800k, Mathematical Reasoning, Synthetic Alignment Data, Constitutional AI, and Contrastive Learning (pp. 39–42). The SFT–RLHF comparison partly reflects the authors’ opinions and experience (p. 42, footnote 30).\nPp. 43–45: Parameter-Efficient Fine-Tuning (PEFT), Adapter Tuning, Prefix Tuning, Prompt Tuning, Low-Rank Adaptation (LoRA), AdaLoRA, Alpaca-LoRA, LLaMA-Adapter, Prompt Engineering, Automatic Prompt Optimization, In-Context Learning (ICL), Chain-of-Thought Prompting (CoT), and Planning. Footnote 32 classifies layer-wise p-tuning v2 as Prefix Tuning (p. 43). One comparison reports four efficient tuning methods but names only three in the supplied text (p. 44). P. 45 covers demonstration selection and ordering, self-consistency, reasoning verification, problem decomposition, tool use, and Tree of Thoughts. The prompt design discussion is cut off."
+  },
+  "tool_actions": []
+}

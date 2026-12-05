@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "20eadbecfb4e12b97dbd153bb068733aac8a6887f684f91ff83dd29ce58f1d6f",
+  "seconds": 11.96,
+  "usage": {
+    "input_tokens": 23989,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 39 (printed page 37), under Cash Flow Activity, reports company-level actual cash provided by operations of USD 1,443 million for FY2025 H1 (six months ended November 30, 2024) and USD 2,751 million for FY2024 H1. Both are positive inflows. Use segment_type company, segment_name NA, unit USD, and scale 1000000 for both entries."
+  },
+  "tool_actions": []
+}

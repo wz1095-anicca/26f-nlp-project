@@ -1,0 +1,56 @@
+{
+  "case": "015-credit_agreement-terms-loan_commitment-amount",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.loan_commitment.amount",
+  "gold_present": true,
+  "gold": 1250000000,
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "number_exact"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.amount",
+      "normalized_path": "amount",
+      "metric_id": "number_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": 1250000000.0,
+      "extracted_value": 1250000000.0,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "no_submission",
+      "reason": "Reader requested another lookup after 8 queries.",
+      "submission": "no_submission",
+      "reader_status": "failed",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.amount",
+      "normalized_path": "amount",
+      "metric_id": "number_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": 1250000000.0,
+      "extracted_value": 1250000000.0,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

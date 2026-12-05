@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1db76d5f289e44bec8a36b3d0c2c327adca43020e0322abeafad61c26c71b2d2",
+  "seconds": 5.53,
+  "usage": {
+    "input_tokens": 23689,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 171,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Figure 3: Figure 4: Figure 5: Figure 6: Figure 7:",
+    "notes": "PDF p. 6: Fig. 1 shows pingpong scheduling across two warpgroups to overlap softmax with GEMMs, with matching colors denoting the same iteration. Fig. 2 shows two-stage WGMMA–softmax pipelining. No numbered figure caption on p. 7. Prior notes locate Fig. 5 on p. 10, Figs. 6–7 on p. 11, Fig. 8 (three-stage pipelining) on p. 20, and Fig. 9 (FP8 attention forward speed on H100) on p. 22. Check p. 21 for appendix coverage."
+  },
+  "tool_actions": []
+}

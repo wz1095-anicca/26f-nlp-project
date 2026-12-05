@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2d02b3a62b5611838d872776aa7bdb41227f10e9bbccbc41d55af8812a6c50cd",
+  "seconds": 11.61,
+  "usage": {
+    "input_tokens": 23939,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 99, §9.06 refers to commitments that could give rise to Guaranteed Obligations but specifies no currency or commitment amount. §9.07 requires payment in full in cash, which does not identify a currency. The loan commitment currency is undetermined from this fragment."
+  },
+  "tool_actions": []
+}

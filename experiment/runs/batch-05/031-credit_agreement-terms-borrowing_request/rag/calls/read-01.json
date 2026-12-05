@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "532dd9875063dddc69984be968ac7d2572ed34fa8b0e1967d8c574ec60b00912",
+  "seconds": 4.35,
+  "usage": {
+    "input_tokens": 23954,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 106,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "54",
+    "notes": "§2.02(a), pp. 53–54: irrevocable notice to Administrative Agent by Loan Notice or telephone immediately confirmed by delivery of Loan Notice. Due by 1:00 p.m.: same day for Base Rate; 3 Business Days before Dollar Eurocurrency; 4 before Alternative Currency Eurocurrency (5 for Special Notice Currency). Read p. 54 for the full proviso requiring earlier notice for certain Interest Periods."
+  },
+  "tool_actions": []
+}

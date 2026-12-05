@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7b57f3184e4b83eea5e472f8068b05e6e0ff65fed9f7362e9786be2fc5d37773",
+  "seconds": 6.58,
+  "usage": {
+    "input_tokens": 23988,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 213,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is supported by reading two provisions together: PDF p. 10 (printed p. 6) states that aggregate Commitments on the Effective Date are $5,250,000,000, and PDF p. 12 defines “Dollars” and “$” as lawful U.S. currency. §§2.01, 2.10(b)(i), and 2.20(b) measure Foreign Currency Advances against Commitments using their Dollar equivalents (PDF pp. 26, 33, 42). Commitment reductions and the minimum Assuming Lender Commitment are also stated in Dollars (PDF p. 28, §2.04; pp. 42–43, §2.20(c)). Advances may be in Dollars, Sterling, Euro, or Yen (PDF pp. 5, 16, 26); that flexibility concerns Advances. Schedule 2.01 is listed on PDF p. 4, but its contents are absent. No conflicting commitment currency appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

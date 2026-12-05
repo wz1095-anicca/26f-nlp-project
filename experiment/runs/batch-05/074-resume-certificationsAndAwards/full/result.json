@@ -1,0 +1,50 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "date": "2011",
+      "category": "License",
+      "description": "Bar admission",
+      "organization": "Riverside State Bar"
+    },
+    {
+      "date": "2012",
+      "category": "License",
+      "description": "Bar admission",
+      "organization": "Northern District State Bar"
+    },
+    {
+      "category": "License",
+      "description": "Admission to practice before the court",
+      "organization": "Federal District Court, Southern Region"
+    },
+    {
+      "category": "Membership",
+      "description": "Member",
+      "organization": "National Bar Association (NBA)"
+    },
+    {
+      "category": "Affiliation",
+      "description": "Corporate Law Section",
+      "organization": "State Bar Association"
+    },
+    {
+      "category": "Affiliation",
+      "description": "Professional affiliation",
+      "organization": "Association of Corporate Counsel (ACC)"
+    },
+    {
+      "date": "May 2008",
+      "category": "Honor",
+      "description": "Summa Cum Laude, BA in Political Science",
+      "organization": "Northgate University"
+    }
+  ],
+  "completed_calls": 1,
+  "max_input_units": 3209,
+  "usage": {
+    "input_tokens": 22384,
+    "cached_input_tokens": 19328,
+    "output_tokens": 260
+  }
+}

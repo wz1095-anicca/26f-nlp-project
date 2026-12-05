@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b86b5f9dca991cc1d123558a4b9dd3e3d1f2d6bb9f1c2d8f4efb2224f9e887be",
+  "seconds": 12.09,
+  "usage": {
+    "input_tokens": 23874,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 113,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 56 identifies FY2025 Q2 as the quarter ended December 27, 2024. The company reported USD 2.5 billion in outstanding variable-rate debt, all under Term Loan A-2. This is the outstanding loan balance. The supplied pages do not give its maturity, current portion, or total debt due within one year, so no short-term debt value can be extracted. PDF p. 56 refers to Note 7, Debt, which is outside this fragment."
+  },
+  "tool_actions": []
+}

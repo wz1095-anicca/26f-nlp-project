@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "name": "Jay Shah",
+      "email": "jayhshah@colfax-intl.com",
+      "affiliation": "Colfax Research"
+    },
+    {
+      "name": "Ganesh Bikshandi",
+      "email": "ganesh@colfax-intl.com",
+      "affiliation": "Colfax Research"
+    },
+    {
+      "name": "Ying Zhang",
+      "email": "yingz@meta.com",
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Vijay Thakkar",
+      "email": "vithakkar@nvidia.com",
+      "affiliation": "NVIDIA, Georgia Tech"
+    },
+    {
+      "name": "Pradeep Ramani",
+      "email": "prraman@nvidia.com",
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Tri Dao",
+      "email": "tri@tridao.me",
+      "affiliation": "Princeton University, Together AI"
+    }
+  ],
+  "completed_calls": 1,
+  "max_input_units": 69053,
+  "usage": {
+    "input_tokens": 42844,
+    "cached_input_tokens": 19328,
+    "output_tokens": 236
+  }
+}

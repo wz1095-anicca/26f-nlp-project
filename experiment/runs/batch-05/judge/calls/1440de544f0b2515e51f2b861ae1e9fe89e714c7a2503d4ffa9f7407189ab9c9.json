@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1440de544f0b2515e51f2b861ae1e9fe89e714c7a2503d4ffa9f7407189ab9c9",
+  "seconds": 12.55,
+  "usage": {
+    "input_tokens": 22099,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction preserves all permitted uses and their corresponding restrictions. Its affirmative compliance language is equivalent to the gold reference's prohibitions on violating Regulation U or contravening any Law or Loan Document. The schema supplies the context that these are uses of borrowed funds."
+  },
+  "tool_actions": []
+}

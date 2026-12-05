@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "72a73c7264e1f59f22618e49ee4c5a0dc838969867ac424a9cfda6aea7cb33dc",
+  "seconds": 13.94,
+  "usage": {
+    "input_tokens": 22043,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 148,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for each of the four one-to-one pairs. The array is evaluated without regard to item order.",
+    "matched_items": [
+      "FY2025 Q2 (921 million USD)",
+      "FY2024 Q2 (802 million USD)",
+      "FY2025 H1 (1748 million USD)",
+      "FY2024 H1 (1463 million USD)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

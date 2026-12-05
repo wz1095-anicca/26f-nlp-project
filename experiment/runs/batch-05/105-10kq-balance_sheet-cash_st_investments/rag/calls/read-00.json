@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "eae6ec7f9c955ccf9347dce4294a5c40485caadd0928ef7aa316a3a10164b807",
+  "seconds": 10.78,
+  "usage": {
+    "input_tokens": 22592,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 25,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "cash cash equivalents short-term investments consolidated balance sheets",
+    "notes": ""
+  },
+  "tool_actions": []
+}

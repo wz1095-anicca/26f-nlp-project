@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ce82a3204d188b9c1a89c6b09d5c0cc637bb34ef823d2888ddc591b1e20d6a7f",
+  "seconds": 12.59,
+  "usage": {
+    "input_tokens": 23180,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 27
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Fiscal 2025 Fiscal 2024 second quarter August 2, 2024 August 4, 2023",
+    "notes": "PDF p. 6 consolidated Total cost of net revenue in $ millions: three months 19,715 (Aug 2, 2024) and 17,547 (Aug 4, 2023); six months 37,153 and 33,451, respectively. Verify fiscal-year labels."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "FY2025 Q2",
+    "completed_calls": 1,
+    "max_input_units": 282303,
+    "usage": {
+      "input_tokens": 84175,
+      "cached_input_tokens": 19328,
+      "output_tokens": 13
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "FY2025 Q2",
+    "completed_calls": 3,
+    "max_input_units": 9981,
+    "usage": {
+      "input_tokens": 68595,
+      "cached_input_tokens": 57984,
+      "output_tokens": 85
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "FY2025 Q2",
+    "completed_calls": 34,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 795550,
+      "cached_input_tokens": 637184,
+      "output_tokens": 3275
+    }
+  }
+}

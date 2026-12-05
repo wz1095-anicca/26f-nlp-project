@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b3c0fa9d86c40075b69030334c3960c7a0cdf6ca87fb9c5a6dc90352cee62a97",
+  "seconds": 11.98,
+  "usage": {
+    "input_tokens": 22348,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "18",
+    "notes": "PDF p. 18 gives $1.0 billion aggregate notional for terminated interest-rate hedge derivatives. Read the full note for contract type. PDF p. 37 excludes credit default swaps from the investment portfolio."
+  },
+  "tool_actions": []
+}

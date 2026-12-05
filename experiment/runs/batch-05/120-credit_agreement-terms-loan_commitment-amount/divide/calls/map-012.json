@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e92c8efd8799ebedc69ff738d23544b6267ed021a77cc7a955c445eca3f90f15",
+  "seconds": 11.88,
+  "usage": {
+    "input_tokens": 23960,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 113,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 33, Section 2.10(b)(i), refers to the aggregate Commitments of the Lenders but gives no dollar amount. After notice, outstanding Advances in Dollars plus the Dollar equivalent of outstanding foreign-currency Advances must be prepaid down to 100% of aggregate Commitments if they exceed 102%. The $1,000,000 figure in Section 2.10(a) is a partial prepayment increment. The total commitment amount cannot be determined from PDF pp. 32–34."
+  },
+  "tool_actions": []
+}

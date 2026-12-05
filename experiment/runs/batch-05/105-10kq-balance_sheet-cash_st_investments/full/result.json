@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 9761
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 11582
+    }
+  ],
+  "completed_calls": 1,
+  "max_input_units": 137288,
+  "usage": {
+    "input_tokens": 55331,
+    "cached_input_tokens": 19328,
+    "output_tokens": 139
+  }
+}

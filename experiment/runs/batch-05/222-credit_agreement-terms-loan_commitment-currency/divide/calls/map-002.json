@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "affc3bf6121a1351a52b2135d556282a042765346f8efced9a207fc5b271afc0",
+  "seconds": 12.16,
+  "usage": {
+    "input_tokens": 24034,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 109,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 7–10 do not explicitly state the loan commitment currency. PDF p. 8 uses $100,000,000 for the Eligible Assignee capital and surplus threshold, which is separate from the loan commitment. The Euro-Dollar Lending Office definition on p. 8 concerns LIBOR loan administration, and the Federal Funds Rate definition on p. 9 concerns an interest rate benchmark. These are indirect clues for USD, which remains unconfirmed. No conflicting commitment currency appears in the fragment."
+  },
+  "tool_actions": []
+}

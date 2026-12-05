@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f20a398862a315e9fdfb3fe423507638075399397d36530e6a33d487dba8f93a",
+  "seconds": 17.09,
+  "usage": {
+    "input_tokens": 24171,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 337,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s unaudited Condensed Consolidated Statements of Operations (PDF p. 7) report actual Interest expense in USD millions (scale 1000000, segment_type company, segment_name NA). Preserve the reported parenthetical signs: FY2025 Q2 (three months ended December 27, 2024) -95; FY2024 Q2 (three months ended December 29, 2023) -108; FY2025 H1 (six months ended December 27, 2024) -194; FY2024 H1 (six months ended December 29, 2023) -206. PDF pp. 41–42 corroborate the quarterly and first-half values, respectively. One p. 7 fragment omits the header, so column order and scale were cross-checked against p. 8, and USD is inferred from dollar presentation. PDF p. 12 confirms the FY2025 and FY2024 year-end dates, and p. 20 identifies December 27, 2024 as the FY2025 Q2 end. No conflicting values, segment-level figures, or guidance appear in the supplied evidence. Use the standalone Interest expense row. Exclude cash paid for interest (p. 9), debt balances and rates (pp. 20–23), interest income (p. 27), lease imputed interest (p. 30), tax-related interest (pp. 33–34, 40), litigation interest (p. 38), and the combined interest and other expense line (pp. 41–42)."
+  },
+  "tool_actions": []
+}

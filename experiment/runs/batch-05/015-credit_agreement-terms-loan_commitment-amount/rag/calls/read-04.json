@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bc9b8cb0d7d9c215ff93e85fd4b72a4ac220765b9a3324c44baf7545b1c25779",
+  "seconds": 11.63,
+  "usage": {
+    "input_tokens": 22861,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Schedule 1.1 Commitments Bank Total Aggregate Commitment Amount",
+    "notes": "PDF p. 9 defines Aggregate Commitment Amount as the sum of each Bank’s Commitment. PDF p. 27 §2.1 caps revolving outstandings at that amount. Locate the commitment schedule for the total or the individual amounts."
+  },
+  "tool_actions": []
+}

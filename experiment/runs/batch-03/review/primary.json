@@ -1,0 +1,11 @@
+{
+  "S1": "All three identical. Breaststroke on each event header, PDF pp1–3. Complete, source-supported.",
+  "S2": "All three identical. Three groups 95–99/90–94/85–89, 1+2+7 rows, including unranked DNS and Tony GOODWIN with WR-CR (45.42). All source-supported, pp1–3.",
+  "P1": "All three identical. Eight authors with eight emails and affiliations match p1. Missing the corresponding-author star is immaterial to asked fields.",
+  "P2": "All three identical. All six explicitly printed KEYWORDS on p1.",
+  "F1": "All three identical. Balance sheet p6: December 27, 2024 vs June 28, 2024, 25456 and 24188 million dollars respectively, company totals, dates consistent with FY2025 Q2 and FY2024. US dollars inferrable from filing, not defined by a generic dollar symbol.",
+  "F2": "Same four complete records up to list order. FY2025 Q2 / FY2024 Q2 / FY2025 H1 / FY2024 H1: 1.68 / -0.93 / 3.08 / -3.09 USD per share, scale 1; basic, not diluted nor shares outstanding, pp7/35.",
+  "F3": "All three give same dated amounts and scales as F1. A writes $ where B and C write USD. Context supports same currency; $ faithfully reproduces table but conveys less when exported standalone. Native unit schema is a string with examples, no ISO enum.",
+  "R1": "A/C USD, B $. Same amounts, scale and dates. US filing, dollar symbol in table p5; semantic match in context, standalone symbol less specific. Do not infer all dollars mean USD.",
+  "R2": "A and C read all seven bylined authors on p1, at AT&T Bell Laboratories. B returns null despite sufficient evidence. Genuine content omission. Printed Y. Le Cun should be accepted; omission of street address is immaterial to stated institution."
+}

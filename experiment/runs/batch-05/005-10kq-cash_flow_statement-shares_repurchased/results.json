@@ -1,0 +1,175 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 21
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 25
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 61
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 48
+      },
+      {
+        "data_period": "FY2025 Q1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 40
+      },
+      {
+        "data_period": "FY2024 Q4",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 43
+      },
+      {
+        "data_period": "FY2024 Q3",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 26
+      },
+      {
+        "data_period": "FY2024 Q1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 23
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 284886,
+    "usage": {
+      "input_tokens": 84816,
+      "cached_input_tokens": 19328,
+      "output_tokens": 351,
+      "reasoning_output_tokens": 16
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 21,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 40,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 61,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q4",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 43,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q3",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 26,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 25,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "shares",
+        "scale": 1000000,
+        "value": 48,
+        "metric_type": "actual"
+      }
+    ],
+    "completed_calls": 3,
+    "max_input_units": 9981,
+    "usage": {
+      "input_tokens": 70122,
+      "cached_input_tokens": 57984,
+      "output_tokens": 443,
+      "reasoning_output_tokens": 22
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": null,
+    "completed_calls": 44,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 1039649,
+      "cached_input_tokens": 813312,
+      "output_tokens": 2096,
+      "reasoning_output_tokens": 67
+    }
+  }
+}

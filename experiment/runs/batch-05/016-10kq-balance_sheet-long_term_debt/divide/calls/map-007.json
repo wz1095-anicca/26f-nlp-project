@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9f505662a28fc4b37686d256c910f13db82c5b1aa2759860d7117909a9bedf81",
+  "seconds": 12.46,
+  "usage": {
+    "input_tokens": 24090,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 120,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 22 reports actual Total long-term DFS debt of USD 3,451 million as of August 2, 2024 (FY2025 Q2, inferred from the fiscal 2025 remaining-six-months label) and USD 3,629 million as of February 2, 2024 (FY2024 year-end, inferred). Scale is 1000000. These figures cover DFS borrowings and exclude the allocated portion of the company’s other borrowings. The fragment does not report consolidated long-term debt."
+  },
+  "tool_actions": []
+}

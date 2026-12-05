@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "State of New York",
+    "completed_calls": 1,
+    "max_input_units": 205410,
+    "usage": {
+      "input_tokens": 74551,
+      "cached_input_tokens": 19328,
+      "output_tokens": 12
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "State of New York",
+    "completed_calls": 2,
+    "max_input_units": 9946,
+    "usage": {
+      "input_tokens": 45951,
+      "cached_input_tokens": 38656,
+      "output_tokens": 45
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "State of New York",
+    "completed_calls": 24,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 576213,
+      "cached_input_tokens": 460288,
+      "output_tokens": 1396
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aac7f7d47e397967ddf565e38f4ffee2787163c7239cfef976fe2c2970cdf104",
+  "seconds": 15.52,
+  "usage": {
+    "input_tokens": 24348,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 274,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc.’s unaudited Consolidated Statements of Operations (PDF p. 4) report actual consolidated operating income of 3,113 for FY2025 Q2, 3,096 for FY2024 Q2, 5,471 for FY2025 H1, and 7,372 for FY2024 H1, all in USD millions (scale 1000000, segment_type company, segment_name NA). The FY2025 periods ended January 25, 2025, and the FY2024 periods ended January 27, 2024. One p. 4 fragment shows the period and scale headers, and another shows the operating income row. Matching net income figures on p. 5 independently confirm the column order. The rounded operating margins on p. 39 (22.3%, 24.2%, 19.7%, 26.8%, respectively) are consistent with the reported amounts. Pretax income on p. 37 and gross margin on pp. 4 and 48 are separate metrics. No segment operating income or guidance appears in the supplied evidence. The geographic disclosures on pp. 37–38 omit allocations for R&D, sales and marketing, and general and administrative expenses, so segment operating income cannot be derived."
+  },
+  "tool_actions": []
+}

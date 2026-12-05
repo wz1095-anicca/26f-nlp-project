@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0e323ea6d9d38b91d51859dcfb1d87777f531512248bd2a98dc832c3696c8e31",
+  "seconds": 7.63,
+  "usage": {
+    "input_tokens": 24114,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 181,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 27, Gross Margin table: NIKE, Inc. consolidated actual gross margin was 43.6% for FY2025 Q2, 44.6% for FY2024 Q2, 44.5% for FY2025 H1, and 44.4% for FY2024 H1. The periods ended November 30, 2024 and 2023, respectively. For all four entries, use unit %, scale 1 (unscaled), segment_type company, segment_name NA, and metric_type actual. PDF p. 28 confirms the fiscal-period mapping and year-over-year changes of −100 basis points for Q2 and +10 basis points for H1. The Converse reference gives a contribution to the consolidated change only. No segment gross margin percentages or guidance appear in the fragment."
+  },
+  "tool_actions": []
+}

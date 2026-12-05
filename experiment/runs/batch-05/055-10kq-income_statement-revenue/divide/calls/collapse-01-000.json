@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c3659c622aecb9ca0dd8cc438ae6952616ab7b7c5e35b639e4135b9b15ea1f06",
+  "seconds": 12.26,
+  "usage": {
+    "input_tokens": 24173,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 504,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "NIKE, Inc. actual revenue in USD millions (scale 1000000). All sequences follow FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. These correspond to the three months ended Nov. 30, 2024 and 2023, then the six months ended Nov. 30, 2024 and 2023. PDF pp. 10–11 support the fiscal labels using the May 31 fiscal year-end. Consolidated revenue (segment_type company, segment_name NA): 12354, 13388, 23943, 26327. The income statement (PDF p. 3, printed p. 1), Note 9 (PDF pp. 19–20, printed pp. 17–18), and Note 10 (PDF p. 22, printed p. 20) agree. Quarterly highlights (PDF p. 24, printed p. 22) round the Q2 totals to USD 12.4B and 13.4B. Use the more precise statement figures.\nGeographic segment revenue (Note 9, PDF pp. 19–20, and Note 10, PDF pp. 21–22): North America [5179, 5625, 10005, 11048]; Europe, Middle East & Africa [3303, 3567, 6446, 7177]; Greater China [1711, 1863, 3377, 3598]; Asia Pacific & Latin America [1744, 1805, 3206, 3377]. Converse is a reportable business segment [429, 519, 930, 1107]. Other presentation rows are Global Brand Divisions [13, 12, 27, 25] for licensing and miscellaneous NIKE Brand revenue, Total NIKE Brand subtotal [11950, 12872, 23061, 25225], and Corporate currency hedge reconciliation [-25, -3, -48, -5]. Note 9 repeats totals across product and channel breakdowns. NIKE Direct and wholesale figures on PDF p. 24 are distribution channels. Exclude hedge reclassifications on PDF p. 16 from revenue totals. No conflicting figures or quantified revenue guidance appear. PDF p. 24 anticipates a negative revenue impact over the next several quarters."
+  },
+  "tool_actions": []
+}

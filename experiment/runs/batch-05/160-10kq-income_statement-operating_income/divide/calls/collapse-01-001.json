@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7731697088ebb88379c3e05ecd0b2f79ba67d6af2d505b296f3ea36f3ff686a4",
+  "seconds": 8.89,
+  "usage": {
+    "input_tokens": 23240,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 336,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Automatic Data Processing, Inc. (PDF pp. 41, 43). No reported unadjusted operating income, EBIT before all interest, or EBIT guidance appears in the supplied evidence. PDF p. 34 reports consolidated actual Adjusted EBIT of $1,272.0 and $1,147.1 for the quarters ended December 31, 2024 and 2023, and $2,504.5 and $2,240.4 for the six months ended on those dates. The excerpt omits the scale. Fiscal context on pp. 40–41 supports inferred labels FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. Page 33 identifies Adjusted EBIT as non-GAAP and gives net earnings as its GAAP comparator. Reversing transformation and legal settlement adjustments yields calculated subtotals of 1,272.0, 1,144.4, 2,504.8, and 2,237.0 in the same order. Page 34 footnotes indicate that Adjusted EBIT retains investment interest income and interest expense on borrowings tied to the client funds extended investment strategy. The calculated subtotals therefore do not establish reported operating income or EBIT before all interest. Page 32 reports that PEO Services' earnings before income taxes fell 1% year over year for the 2024 quarter and were flat for the six-month period, with no absolute segment amounts. Exclude the approximately $20 million and $9 million interest-rate sensitivity estimates on p. 39."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9d81cb787dbe2cca9b865d28536b4cb1d1d19c6243f17ab6b56a9633c349a4d3",
+  "seconds": 5.27,
+  "usage": {
+    "input_tokens": 23262,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 144,
+    "reasoning_output_tokens": 50
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "15",
+    "notes": "PDF p.4 consolidated statements of operations report restructuring and other charges in USD millions of 10 for FY2025 Q2, 12 for FY2024 Q2, 675 for FY2025 H1, and 135 for FY2024 H1. Check p.15 for the timing and wording of the estimated charges of up to USD 1 billion."
+  },
+  "tool_actions": []
+}

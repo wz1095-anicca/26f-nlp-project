@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0757c954e953ccff9bcd3b04fdf63cd35551478d5f4de874c74c91f2884aab2b",
+  "seconds": 4.55,
+  "usage": {
+    "input_tokens": 22817,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 117,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The sole predicted item, WELLS FARGO SECURITIES, LLC, exactly matches the sole gold item. No gold items were missed and no predictions were spurious.",
+    "matched_items": [
+      "WELLS FARGO SECURITIES, LLC"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

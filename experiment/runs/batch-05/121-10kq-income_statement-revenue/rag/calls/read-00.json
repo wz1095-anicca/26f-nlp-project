@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "94a1fbb7f28394f10bb1849510e11620093cace994b818343a6a029212ec2a7d",
+  "seconds": 3.51,
+  "usage": {
+    "input_tokens": 22584,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "total revenue net revenues consolidated statements of income revenue guidance",
+    "notes": ""
+  },
+  "tool_actions": []
+}

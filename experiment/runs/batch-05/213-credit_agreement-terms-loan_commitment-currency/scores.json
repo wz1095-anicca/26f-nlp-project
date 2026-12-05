@@ -1,0 +1,65 @@
+{
+  "case": "213-credit_agreement-terms-loan_commitment-currency",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.loan_commitment.currency",
+  "gold_present": true,
+  "gold": "USD",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_case_insensitive"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.currency",
+      "normalized_path": "currency",
+      "metric_id": "string_case_insensitive",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "USD",
+      "extracted_value": "USD",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.currency",
+      "normalized_path": "currency",
+      "metric_id": "string_case_insensitive",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "USD",
+      "extracted_value": "USD",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.currency",
+      "normalized_path": "currency",
+      "metric_id": "string_case_insensitive",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "USD",
+      "extracted_value": "USD",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

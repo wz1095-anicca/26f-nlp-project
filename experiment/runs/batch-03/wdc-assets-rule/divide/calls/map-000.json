@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "122aecdebcead1e2e6233ad3849bc2142922fbec9b68075d5f7549863c2ba86d",
+  "seconds": 4.8,
+  "usage": {
+    "input_tokens": 24088,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 119,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 identifies Western Digital Corporation’s Form 10-Q for the quarter ended December 27, 2024. The index on PDF page 3 lists the unaudited Condensed Consolidated Balance Sheets as of December 27, 2024 and June 28, 2024 on page 6. The balances are company-level actuals. The supplied fragment contains only PDF pages 1–4, so total assets values, currency, and scale are unavailable. The fiscal year and quarter numbers are not explicitly established in this fragment."
+  },
+  "tool_actions": []
+}

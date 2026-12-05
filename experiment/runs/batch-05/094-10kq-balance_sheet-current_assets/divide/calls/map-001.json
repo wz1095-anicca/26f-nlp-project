@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9b74bfb6fe95119b53fa5fd5345e1787b5c79398318b0bfa089085384e60c4ae",
+  "seconds": 5.34,
+  "usage": {
+    "input_tokens": 24584,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. The supplied fragment (PDF pp. 4–7) contains no balance sheet or reported total current assets. PDF p. 5 identifies January 25, 2025 as the end of FY2025 Q2 and January 27, 2024 as the end of FY2024 Q2. PDF p. 7 shows July 27, 2024 as the opening balance date for the six months ended January 25, 2025, which may help identify a comparative balance-sheet column. PDF p. 6 reports cash-flow figures in millions, including changes in receivables and inventories and ending cash inclusive of restricted cash. Those figures do not establish total current assets."
+  },
+  "tool_actions": []
+}

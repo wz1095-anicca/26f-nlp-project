@@ -1,0 +1,51 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ba99a0e7e711e0040d0c3235fac275f4c7baf1772195f65630c44b19824c5997",
+  "seconds": 17.2,
+  "usage": {
+    "input_tokens": 23309,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 336,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Jay Shah, Ganesh Bikshandi, Ying Zhang, and Pradeep Ramani match exactly on all three fields. Vijay Thakkar and Tri Dao match on name and email, but their affiliation strings use 'and' where the gold strings use '/'. The schema specifies no semantic matching or separator normalization for affiliations, so each affiliation difference makes the entire pair a mismatch.",
+    "matched_items": [
+      "Jay Shah",
+      "Ganesh Bikshandi",
+      "Ying Zhang",
+      "Pradeep Ramani"
+    ],
+    "missed_gold_items": [
+      {
+        "name": "Vijay Thakkar",
+        "email": "vithakkar@nvidia.com",
+        "affiliation": "NVIDIA / Georgia Tech"
+      },
+      {
+        "name": "Tri Dao",
+        "email": "tri@tridao.me",
+        "affiliation": "Princeton University / Together AI"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "name": "Vijay Thakkar",
+        "email": "vithakkar@nvidia.com",
+        "affiliation": "NVIDIA and Georgia Tech"
+      },
+      {
+        "name": "Tri Dao",
+        "email": "tri@tridao.me",
+        "affiliation": "Princeton University and Together AI"
+      }
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b69c2850f074011bced4460a0c71b95a1b0041f2448e540ebba71b534b9f17a7",
+  "seconds": 12.94,
+  "usage": {
+    "input_tokens": 23943,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 81, Section 4.03(h), requires executed lender joinders providing at least $51,700,000 in additional Tranche B Commitments as a condition to the first funding of Tranche B Loans. This is a minimum for additional commitments. PDF p. 80, Section 4.03(a), limits each Borrowing Request to the next 90 days of anticipated Project Costs. The fragment references Tranche A but gives no commitment amount for it. The total aggregate principal amount available across all facilities cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

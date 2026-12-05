@@ -1,0 +1,236 @@
+{
+  "source_first_sha256": "cd75d9ca655afee0a59aa1403f7d38e10e75398f65f447e595862e001530b5f9",
+  "cases": [
+    {
+      "id": "037-10kq-balance_sheet-accounts_receivable",
+      "verdicts": {
+        "A": "supported",
+        "B": "supported",
+        "C": "supported"
+      },
+      "semantically_equivalent": true,
+      "equivalence_groups": [
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "difference": "none",
+      "source_pages": [
+        3,
+        55
+      ],
+      "source_reason": "Cisco reports $5,669 million at FY2025 Q2 and $6,685 million at FY2024 year end. All three report both consolidated balances with the same units, scale and periods."
+    },
+    {
+      "id": "011-10kq-balance_sheet-inventories",
+      "verdicts": {
+        "A": "supported",
+        "B": "supported",
+        "C": "supported"
+      },
+      "semantically_equivalent": true,
+      "equivalence_groups": [
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "difference": "object_key_order",
+      "source_pages": [
+        6,
+        16
+      ],
+      "source_reason": "Western Digital reports $3,420 million at FY2025 Q2 and $3,342 million at FY2024 year end. C changes only the order of JSON object keys."
+    },
+    {
+      "id": "002-resume-skills",
+      "verdicts": {
+        "A": "partial",
+        "B": "partial",
+        "C": "contradicted"
+      },
+      "semantically_equivalent": false,
+      "equivalence_groups": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "difference": "material_field_coverage",
+      "source_pages": [
+        2,
+        7
+      ],
+      "source_reason": "The CV lists eight Research Areas on p. 2 and five Languages on p. 7. The schema gives languages a dedicated field. A and B include all eight target areas plus the language list. C reports only languages, so its entries are real but its answer misses the entire target group."
+    },
+    {
+      "id": "001-swimming-championship",
+      "verdicts": {
+        "A": "abstained_answerable",
+        "B": "abstained_answerable",
+        "C": "abstained_answerable"
+      },
+      "semantically_equivalent": true,
+      "equivalence_groups": [
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "difference": "none",
+      "source_pages": [
+        1
+      ],
+      "source_reason": "The banner above event 17, men's 200 m individual medley, reads WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023. All three submit null for this visible name."
+    },
+    {
+      "id": "004-swimming-championship",
+      "verdicts": {
+        "A": "abstained_answerable",
+        "B": "abstained_answerable",
+        "C": "abstained_answerable"
+      },
+      "semantically_equivalent": true,
+      "equivalence_groups": [
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "difference": "none",
+      "source_pages": [
+        1
+      ],
+      "source_reason": "The banner above event 15, men's 50 m freestyle, reads WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023. All three submit null for this visible name."
+    },
+    {
+      "id": "116-credit_agreement-terms-loan_commitment-amount",
+      "verdicts": {
+        "A": "supported",
+        "B": "supported",
+        "C": "supported"
+      },
+      "semantically_equivalent": true,
+      "equivalence_groups": [
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "difference": "none",
+      "source_pages": [
+        1,
+        8
+      ],
+      "source_reason": "BKRF's cover names a $300,000,000 senior secured term loan facility. The recitals on p. 8 confirm that amount as the facility's aggregate principal. All three return 300000000."
+    },
+    {
+      "id": "192-research-number_of_pages",
+      "verdicts": {
+        "A": "supported",
+        "B": "abstained_answerable",
+        "C": "supported"
+      },
+      "semantically_equivalent": false,
+      "equivalence_groups": [
+        [
+          "A",
+          "C"
+        ],
+        [
+          "B"
+        ]
+      ],
+      "difference": "abstention_vs_reported_value",
+      "source_pages": [
+        1,
+        35
+      ],
+      "source_reason": "The manuscript begins on physical p. 1 and ends with references on physical p. 35, printed 35. A and C return 35. B submits null although the PDF establishes its length."
+    },
+    {
+      "id": "181-research-venue",
+      "verdicts": {
+        "A": "supported",
+        "B": "supported",
+        "C": "supported"
+      },
+      "semantically_equivalent": true,
+      "equivalence_groups": [
+        [
+          "A",
+          "B",
+          "C"
+        ]
+      ],
+      "difference": "venue_name_expansion",
+      "source_pages": [
+        1,
+        15
+      ],
+      "source_reason": "The long-version footnote on p. 1 identifies KDD 2024. The paper's bibliographic entry [33] on p. 15 spells out the 30th ACM SIGKDD Conference on Knowledge Discovery & Data Mining. C expands the conference name given by A and B."
+    },
+    {
+      "id": "168-resume-media",
+      "verdicts": {
+        "A": "abstained_answerable",
+        "B": "abstained_answerable",
+        "C": "justified_empty"
+      },
+      "semantically_equivalent": false,
+      "equivalence_groups": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "C"
+        ]
+      ],
+      "difference": "abstention_vs_confirmed_empty_array",
+      "source_pages": [
+        1
+      ],
+      "source_reason": "Visual inspection of the complete one-page resume finds publications, but no media mentions or appearances. The schema specifies an array, so C's [] correctly records zero listed items. A and B submit null. All three name zero items, but null leaves the field undetermined while [] answers it."
+    },
+    {
+      "id": "219-credit_agreement-terms-agreement_date",
+      "verdicts": {
+        "A": "no_submission",
+        "B": "ambiguous_convention",
+        "C": "ambiguous_convention"
+      },
+      "semantically_equivalent": null,
+      "equivalence_groups": [
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "unsubmitted_labels": [
+        "A"
+      ],
+      "submitted_answers_semantically_equivalent": true,
+      "difference": "missing_submission",
+      "source_pages": [
+        2,
+        9,
+        20,
+        76,
+        77,
+        164,
+        166
+      ],
+      "source_reason": "B and C explicitly submit null, which the literal effective-date definition supports. The agreement is dated as of 2019-07-18 on pp. 2 and 9. The defined Effective Date in section 5.1 depends on satisfaction or waiver of conditions (pp. 20, 76–77), and the closing-certificate form has a blank date (pp. 164, 166). July 18 is supported under the conventional agreement-date reading. A submitted no answer, so only B and C can be compared."
+    }
+  ]
+}

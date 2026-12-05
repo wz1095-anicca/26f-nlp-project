@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "03df42ff9c94f3c076f3cbe7fcee98e552c5e52922e12ace8a9174bc86de4774",
+  "seconds": 11.38,
+  "usage": {
+    "input_tokens": 25166,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Figure 1.\" OR \"Fig. 1.\" OR \"Fig.1.\"",
+    "notes": "PDF p. 4 has no Figure 1 caption. PDF p. 28 confirms Figure 17 compares geodesic distance along a manifold with Euclidean distance along the straight line between the same two points."
+  },
+  "tool_actions": []
+}

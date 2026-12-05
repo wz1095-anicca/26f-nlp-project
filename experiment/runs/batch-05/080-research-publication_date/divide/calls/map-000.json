@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "45fa36ee4c5e89a89adae48e261bad8d4c8c5b0d131bd94d9cb1a0d0410824ff",
+  "seconds": 11.36,
+  "usage": {
+    "input_tokens": 24029,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 63,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 dates arXiv:2303.18223v16 to 11 Mar 2025 (2025-03-11). The version note gives the same date for the v16 major update. The fragment does not state the original publication date."
+  },
+  "tool_actions": []
+}

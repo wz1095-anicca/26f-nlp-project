@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "056940f0d7113cfc50675d9bfa64ba46a2c9f763aaf4d6299be5c075dba3d538",
+  "seconds": 2.94,
+  "usage": {
+    "input_tokens": 22590,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "forward contracts total notional outstanding foreign exchange forwards notional amount",
+    "notes": ""
+  },
+  "tool_actions": []
+}

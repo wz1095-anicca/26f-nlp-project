@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2cca347f511fd2bc12c576d88e5c0f7cd639a1f073bbb74548bbbfe8913294dd",
+  "seconds": 11.83,
+  "usage": {
+    "input_tokens": 23968,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 62,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 43 states a $175,000,000 cap on venture capital investments. The symbol appears in an investment covenant. PDF pages 42–45 do not specify the loan commitment currency, so no ISO 4217 code can be established from this fragment."
+  },
+  "tool_actions": []
+}

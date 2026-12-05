@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "06f1bc57c776c8fd1f37229b69734ba9dacbf0429244e06be293627315946091",
+  "seconds": 4.26,
+  "usage": {
+    "input_tokens": 22495,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 89,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"severance\" \"restructuring\" \"SG&A\" \"cost reduction\" \"consolidation\"",
+    "notes": "PDF p. 3 has no separate restructuring line. Prior broad search returned risk disclosures and unrelated cash flow or capital expenditure passages (pp. 4, 23, 46–48). Check operating expense commentary and notes for a quantified embedded charge."
+  },
+  "tool_actions": []
+}

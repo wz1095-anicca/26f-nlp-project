@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "THOR INDUSTRIES, INC.",
+    "completed_calls": 1,
+    "max_input_units": 143613,
+    "usage": {
+      "input_tokens": 58225,
+      "cached_input_tokens": 19328,
+      "output_tokens": 15
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "THOR INDUSTRIES, INC.",
+    "completed_calls": 2,
+    "max_input_units": 3853,
+    "usage": {
+      "input_tokens": 44531,
+      "cached_input_tokens": 38656,
+      "output_tokens": 45
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "THOR INDUSTRIES, INC.",
+    "completed_calls": 17,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 407789,
+      "cached_input_tokens": 321152,
+      "output_tokens": 1355
+    }
+  }
+}

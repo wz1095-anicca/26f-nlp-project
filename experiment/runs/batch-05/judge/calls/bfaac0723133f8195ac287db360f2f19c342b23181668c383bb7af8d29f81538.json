@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bfaac0723133f8195ac287db360f2f19c342b23181668c383bb7af8d29f81538",
+  "seconds": 17.14,
+  "usage": {
+    "input_tokens": 23788,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 366,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both gold items match a prediction on every field, including the company-level values of 373819 for FY2025 Q2 and 501316 for FY2024, each in USD at a scale of 1000. The four U.S. and Europe predictions have a different segment type and segment name from the gold items. The two additional company predictions cover FY2024 Q2 and FY2023, periods absent from the gold array.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 373819
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000,
+        "value": 501316
+      }
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "FY2025 Q2 U.S. geographic segment (284969)",
+      "FY2025 Q2 Europe geographic segment (88850)",
+      "FY2024 U.S. geographic segment (373031)",
+      "FY2024 Europe geographic segment (128285)",
+      "FY2024 Q2 company (340192)",
+      "FY2023 company (441232)"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 6
+    }
+  },
+  "tool_actions": []
+}

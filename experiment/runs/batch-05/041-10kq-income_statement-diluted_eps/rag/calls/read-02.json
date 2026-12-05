@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f6078ca6f655d982d8b7af9f72ad5ca6f36990cdc84fbd49d0b7c3c26a080ef7",
+  "seconds": 12.09,
+  "usage": {
+    "input_tokens": 24326,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"fiscal 2025\" \"June 30, 2025\"",
+    "notes": "PDF pp. 3 and 30 report consolidated diluted EPS of $2.35 and $2.13 for the three months ended December 31, 2024 and 2023, and $4.69 and $4.20 for the corresponding six-month periods. Verify fiscal-year labels and check whether the outlook reports unadjusted diluted EPS guidance."
+  },
+  "tool_actions": []
+}

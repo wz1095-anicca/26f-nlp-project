@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0ad8cea32cae3adbde0f5297fe1208dbbc9d7633ba5acd2b2b8a81f141ce64ab",
+  "seconds": 12.38,
+  "usage": {
+    "input_tokens": 23887,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 26 reports ADP consolidated revenue of $9,881.1 million for the six months ended December 31, 2024 (FY2025 H1, inferred from the June 30 fiscal year-end on PDF page 25). No gross profit or cost of goods sold is disclosed in the fragment, so gross profit cannot be calculated from this revenue figure alone. PDF page 27 begins the consolidated revenue table for the three- and six-month periods, but the fragment ends before the table values."
+  },
+  "tool_actions": []
+}

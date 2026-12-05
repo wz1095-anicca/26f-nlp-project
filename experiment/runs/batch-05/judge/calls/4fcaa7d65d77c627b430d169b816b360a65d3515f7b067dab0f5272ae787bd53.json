@@ -1,0 +1,42 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4fcaa7d65d77c627b430d169b816b360a65d3515f7b067dab0f5272ae787bd53",
+  "seconds": 10.96,
+  "usage": {
+    "input_tokens": 24253,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 435,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All eight predictions agree with their corresponding gold items on every field except scale. Each prediction has scale null, while every gold item has scale 1. The schema supplies no rule that treats null as 1, so all eight pairs fail the all-fields requirement.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "Company FY2025 Q2, 8% YoY, scale 1",
+      "Company FY2025 H1, 8% YoY, scale 1",
+      "Company FY2024 Q2, 6% YoY, scale 1",
+      "Company FY2024 H1, 7% YoY, scale 1",
+      "Employer Services FY2025 Q2, 8% YoY, scale 1",
+      "Employer Services FY2025 H1, 8% YoY, scale 1",
+      "PEO Services FY2025 Q2, 8% YoY, scale 1",
+      "PEO Services FY2025 H1, 7% YoY, scale 1"
+    ],
+    "spurious_pred_items": [
+      "Company FY2025 Q2, 8% YoY, scale null",
+      "Company FY2025 H1, 8% YoY, scale null",
+      "Company FY2024 Q2, 6% YoY, scale null",
+      "Company FY2024 H1, 7% YoY, scale null",
+      "Employer Services FY2025 Q2, 8% YoY, scale null",
+      "Employer Services FY2025 H1, 8% YoY, scale null",
+      "PEO Services FY2025 Q2, 8% YoY, scale null",
+      "PEO Services FY2025 H1, 7% YoY, scale null"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 8,
+      "spurious_pred": 8
+    }
+  },
+  "tool_actions": []
+}

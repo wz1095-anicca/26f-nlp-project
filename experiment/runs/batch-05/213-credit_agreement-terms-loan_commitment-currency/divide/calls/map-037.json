@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "48513bc5ddd9aa485c0394f80b6347bd1f04c93f0b880940ddb822d15265c606",
+  "seconds": 3.27,
+  "usage": {
+    "input_tokens": 24120,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The repeated document title on PDF pp. 205–212 describes Amazon’s facility as a “$2 Billion Revolving Credit Facility,” suggesting USD. The supplied fragment does not explicitly identify the commitment currency as USD or U.S. dollars. No conflicting currency appears."
+  },
+  "tool_actions": []
+}

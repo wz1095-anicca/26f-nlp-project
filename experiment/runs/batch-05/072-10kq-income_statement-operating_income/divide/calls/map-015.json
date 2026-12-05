@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "66890bc13fee2a3ab4e39ac93bb2a818ed82b5dd64b61656b6f711785f2f1c20",
+  "seconds": 6.37,
+  "usage": {
+    "input_tokens": 24749,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 211,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Consolidated operating income (loss), actual, company level (segment_name NA), USD in millions (scale 1000000). PDF p. 41: second quarter ended December 27, 2024 = 852 and second quarter ended December 29, 2023 = -210, corresponding to FY2025 Q2 and FY2024 Q2 by inference. PDF p. 42: first half ended December 27, 2024 = 1594 and first half ended December 29, 2023 = -806, corresponding to FY2025 H1 and FY2024 H1 by inference. The fiscal-year labels are not explicitly printed in the fragment. The p. 42 row label is clipped to 'erating income (loss)', and both values reconcile to gross profit less total operating expenses. PDF p. 43 provides HDD and Flash gross profit and gross margin, plus revenue by end market and geography. It does not report segment operating income."
+  },
+  "tool_actions": []
+}

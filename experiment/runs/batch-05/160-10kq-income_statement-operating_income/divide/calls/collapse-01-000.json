@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "130ec51a2a715753de5afef70d013ca7cfeb4ec792c42d98d98063254fedda7a",
+  "seconds": 11.5,
+  "usage": {
+    "input_tokens": 22717,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 466,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "ADP consolidated actuals in USD millions (scale 1000000). Column order throughout: FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1 (three months ended Dec. 31, 2024 and 2023, then six months ended those dates; p. 7 confirms FY2024 ended June 30, 2024). PDF p. 29 explicitly labels 1261.3, 1143.8, 2497.5, 2236.6 as unadjusted EBIT, but defines its acronym as earnings before income taxes. The same figures are labeled EBT on pp. 3, 24 and 31. This conflicts with the requested definition, earnings before interest and taxes. The separate non-GAAP Adjusted EBIT row on p. 29 is 1272.0, 1147.1, 2504.5, 2240.4. For the requested definition, adding separately reported interest expense (129.6, 104.9, 267.4, 196.5) to EBT gives derived candidates of 1390.9, 1248.7, 2764.9, 2433.1, retaining other net income. Revenue less cost of revenues and SG&A gives a derived operating subtotal of 1299.8, 1183.9, 2572.1, 2300.6, excluding separately listed interest expense and other net income, including corporate interest income (pp. 3, 27–28). Both derivations retain client-fund interest classified as revenue. Segment figures on pp. 24 and 31 are EBT: Employer Services 1183.0, 1061.9, 2347.3, 2070.4; PEO Services 251.7, 255.0, 477.3, 477.9; Other reconciliation −173.4, −173.1, −327.1, −311.7. Other includes interest expense and corporate interest income (p. 23). The supplied evidence gives no segment EBIT under the requested definition and no guidance."
+  },
+  "tool_actions": []
+}

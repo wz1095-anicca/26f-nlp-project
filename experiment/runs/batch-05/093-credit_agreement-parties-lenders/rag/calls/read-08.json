@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b3d78a8f58fe21d9948aeb671713775d0a8e59bd90e20cfc4dc36dc3cbcc722d",
+  "seconds": 4.09,
+  "usage": {
+    "input_tokens": 22851,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "SCHEDULE I COMMITMENTS Name of Bank Amount of Commitment",
+    "notes": "PDF pp. 75–78 identify no actual assignees. PDF pp. 92–93 contain bail-in definitions. Locate the commitment schedule or executed lender signature pages to establish the lender names."
+  },
+  "tool_actions": []
+}

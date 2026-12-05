@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8100cf1290c9395a4064facd0974bc86d3bcc1e322fe4948406cf783fe672f87",
+  "seconds": 4.1,
+  "usage": {
+    "input_tokens": 23909,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "all payments in Dollars immediately available funds",
+    "notes": "PDF pp. 23–24 denominate the Total Commitment and reductions in dollars. Searches for “United States dollars” and “lawful money of the United States” did not establish the currency in the displayed passages. Locate the payment clause or a defined term for Dollars."
+  },
+  "tool_actions": []
+}

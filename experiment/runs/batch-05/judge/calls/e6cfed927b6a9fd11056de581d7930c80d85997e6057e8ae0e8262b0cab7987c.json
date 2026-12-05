@@ -1,0 +1,50 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e6cfed927b6a9fd11056de581d7930c80d85997e6057e8ae0e8262b0cab7987c",
+  "seconds": 20.01,
+  "usage": {
+    "input_tokens": 24176,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 482,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly in each of the 16 one-to-one pairs. The predictions cover the company total, Americas, EMEA, and APJC for all four periods. The eight spurious predictions are Product and Services business-segment entries, which have no counterparts in the gold array.",
+    "matched_items": [
+      "Company, FY2025 Q2, 9111",
+      "Company, FY2024 Q2, 8217",
+      "Company, FY2025 H1, 18232",
+      "Company, FY2024 H1, 17774",
+      "Americas, FY2025 Q2, 5545",
+      "Americas, FY2024 Q2, 4932",
+      "Americas, FY2025 H1, 11285",
+      "Americas, FY2024 H1, 10901",
+      "EMEA, FY2025 Q2, 2750",
+      "EMEA, FY2024 Q2, 2373",
+      "EMEA, FY2025 H1, 5272",
+      "EMEA, FY2024 H1, 4919",
+      "APJC, FY2025 Q2, 1320",
+      "APJC, FY2024 Q2, 1226",
+      "APJC, FY2025 H1, 2648",
+      "APJC, FY2024 H1, 2554"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "Product, FY2025 Q2, 6521",
+      "Product, FY2024 Q2, 5789",
+      "Product, FY2025 H1, 13109",
+      "Product, FY2024 H1, 12971",
+      "Services, FY2025 Q2, 2590",
+      "Services, FY2024 Q2, 2428",
+      "Services, FY2025 H1, 5123",
+      "Services, FY2024 H1, 4803"
+    ],
+    "matches_summary": {
+      "matched": 16,
+      "missed_gold": 0,
+      "spurious_pred": 8
+    }
+  },
+  "tool_actions": []
+}

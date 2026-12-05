@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9d1a8ab3a2e2265834555091db45e0b46c7aec7242a6f3f59f6871aedaa27df4",
+  "seconds": 11.57,
+  "usage": {
+    "input_tokens": 24050,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 61–62, Section 8.04(b), lists Term SOFR, EURIBOR, and TIBOR Advances in a provision on compensation for early payment or conversion. These are advance types, and the provision does not specify an ISO 4217 currency code for the loan commitment. The commitment currency remains undetermined from PDF pp. 59–62."
+  },
+  "tool_actions": []
+}

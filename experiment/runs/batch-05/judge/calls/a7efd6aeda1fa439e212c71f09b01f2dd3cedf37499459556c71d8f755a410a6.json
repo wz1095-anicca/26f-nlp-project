@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a7efd6aeda1fa439e212c71f09b01f2dd3cedf37499459556c71d8f755a410a6",
+  "seconds": 12.56,
+  "usage": {
+    "input_tokens": 22828,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each predicted item exactly matches one gold item in both language and proficiency level. All three gold items are matched, with zero missed gold items and zero spurious predictions.",
+    "matched_items": [
+      "English (Native)",
+      "French (Fluent)",
+      "Italian (Professional working proficiency)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 3,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

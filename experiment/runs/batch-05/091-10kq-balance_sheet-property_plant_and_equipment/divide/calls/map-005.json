@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "296c83a79c9fbc33b946ef2a3c93b0d266977cc565451f45b19e1ca3cb84d191",
+  "seconds": 5.23,
+  "usage": {
+    "input_tokens": 22593,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 16 reports Western Digital Corporation’s consolidated net PP&E of $2,930 million as of December 27, 2024 (FY2025 Q2, inferred from the six-month period ending on that date) and $3,167 million as of June 28, 2024 (FY2024, inferred from the comparative balance date). Both are actual company-level values (unit USD, scale 1000000, segment_name NA). Gross PP&E less accumulated depreciation reconciles to the reported net values in both columns. No conflicting net PP&E values appear in the supplied fragment."
+  },
+  "tool_actions": []
+}

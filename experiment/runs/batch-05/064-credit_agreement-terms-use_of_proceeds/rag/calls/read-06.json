@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6cb0c5c3d433e98a376b9ed6526ad5a63005fe149b54acff61131acb9051be9f",
+  "seconds": 10.95,
+  "usage": {
+    "input_tokens": 23224,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 58,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Section 5.10 Use of Proceeds The proceeds of the Loans",
+    "notes": "PDF p. 3 identifies §5.10 (Use of Proceeds) on printed p. 87. Locate the operative covenant text."
+  },
+  "tool_actions": []
+}

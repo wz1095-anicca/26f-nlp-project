@@ -1,0 +1,45 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca9f31fa7c8ecc284d5ebe7a583e7ac430d246a5f6abdd3aec716d477b83a4d8",
+  "seconds": 18.65,
+  "usage": {
+    "input_tokens": 23090,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 441,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The Research & Publications entry captures the principal investigator role, study topic and dates, publication count, and H-index. Its content omits the claim that the 42 publications appeared in major cardiology journals and adds two publication citations absent from the gold reference, one with garbled text. The content therefore fails the full-item match. The Board Certifications, Languages, and Skills entries have no corresponding gold items.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "content": "Principal Investigator: Government-funded study on novel antiplatelet therapy (2020-2024)\nAuthor of 42 peer-reviewed publications in major cardiology journals\nH-index: 28"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "sectionTitle": "BOARD CERTIFICATIONS",
+        "content": "National Board of Internal Medicine — Cardiology (2011) and Interventional Cardiology (2014). Advanced Cardiac Life Support (ACLS)."
+      },
+      {
+        "sectionTitle": "RESEARCH & PUBLICATIONS",
+        "content": "Principal Investigator of a government-funded study on novel antiplatelet therapy (2020–2024). 42 peer-reviewed publications and an H-index of 28. Selected publications by Rodriguez A, et al. include “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and “Novel Biomarkers in Heart Failure,” [garbled text] Cardiovascular Medicine (2021)."
+      },
+      {
+        "sectionTitle": "LANGUAGES",
+        "content": "English (Native), Spanish (Native), and Portuguese (Professional working proficiency)."
+      },
+      {
+        "sectionTitle": "SKILLS",
+        "content": "Legal research and analysis, contract negotiation and drafting, risk assessment and management, client relationship development, and team leadership and mentoring."
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 1,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "125339bdc4e85a608571759720ec3ddf4373dc269cceec773e38963b40fe613a",
+  "seconds": 5.95,
+  "usage": {
+    "input_tokens": 22081,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 185,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 17–18 contain bibliography entries only. No explicit author-assigned keywords are visible. The strongest inferred tags across both maps are Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), and Information Retrieval. Other candidates include Open-Domain Question Answering, Domain Adaptation, In-Context Learning, and Chain-of-Thought Reasoning (pp. 17–18), plus Multimodal Retrieval (p. 18). Page 17 references multilingual RAG, adaptive retrieval, query expansion, and knowledge filtering. Page 18 references context compression, selective augmentation, retrieval feedback, robustness to irrelevant context, privacy, knowledge poisoning, and memory augmentation. Cited applications include recommender systems, molecule generation, financial report chunking and sentiment analysis, code generation, and electronic health record analysis. Their prominence in the document is uncertain."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "90abfee1590dd4e8eada97efd283d9c1f75c5adb13829cf5fad90b5bb746c5b8",
+  "seconds": 14.27,
+  "usage": {
+    "input_tokens": 22632,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 232,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate date: 2000-08-09. The exhibits and Form of Assignment Effective Notice consistently identify the Credit Agreement as dated as of August 9, 2000 (PDF pp. 77–82, 84–85, 87–88, 90–91, 96). No conflicting agreement date appears, but the supplied pages do not establish when the agreement became binding. The first Pricing Period runs from the agreement date through 2000-09-30, providing an upper bound for the stated agreement date (p. 73). Schedule 3.01 lists initial conditions precedent, including delivery of the executed agreement, but gives no Document Delivery Date (pp. 74–75). Whether the Closing Date conditions were satisfied is unconfirmed (p. 92). The 1999-08-11 agreement is listed under Existing Indebtedness (p. 76). Blank Commitment and Assignment Effective Dates concern lender transactions (pp. 82, 84, 86–87, 91–96), and 1/27/26 is a footer timestamp."
+  },
+  "tool_actions": []
+}

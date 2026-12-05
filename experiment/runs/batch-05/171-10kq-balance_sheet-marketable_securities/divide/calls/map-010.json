@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "895582025f76c2a1a185aed7a7250d5eb9e022a86110a8ca787f04fadfb23872",
+  "seconds": 4.45,
+  "usage": {
+    "input_tokens": 23892,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No short-term marketable securities balance is reported in this fragment. PDF p. 23 reports USD 175 million at September 30, 2024 and USD 240 million at March 31, 2024 for growth-stage equity and debt investments classified in Other non-current assets. Publicly traded investments were described as immaterial, with no separate amount disclosed. PDF p. 24 discusses the fair value of short-term financial instruments and commercial paper without identifying a short-term marketable securities balance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6cffa23e19cdd89882014122b08e2c3f643cbe725d0521745b50a3f59924dcaa",
+  "seconds": 3.61,
+  "usage": {
+    "input_tokens": 23940,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 71,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 27–30 contain no mention of FinCEN Form 314(b), beneficial ownership certification, or equivalent documentation. The Change of Law language on PDF pages 28–30 concerns LIBOR loans and lender costs and supplies no documentation mandate. Agreement-wide requirement remains undetermined from this fragment (null)."
+  },
+  "tool_actions": []
+}

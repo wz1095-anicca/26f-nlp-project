@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6ae21fbbce60add0dc88f9f3ad959adf564dea42de449cf32dbad48263d4a3de",
+  "seconds": 7.0,
+  "usage": {
+    "input_tokens": 24129,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 245,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 22 (printed p. 20), INVENTORIES table. All figures are actual balances in USD millions (scale 1000000). Each pair is November 30, 2024 (FY2025 Q2), then May 31, 2024 (FY2024). Company-level TOTAL INVENTORIES (segment_name NA): 7,981 / 7,519. Geographic segments: North America 3,414 / 3,134; Europe, Middle East & Africa 1,921 / 2,028; Greater China 1,255 / 1,070; Asia Pacific & Latin America 907 / 810. Other rows: Global Brand Divisions 166 / 166; Total NIKE Brand 7,663 / 7,208 (subtotal); Converse 306 / 296; Corporate 12 / 15 (corporate reconciliation row). The footnote says inventories were substantially all finished goods at both dates. PDF p. 21 explains that the geographic operating segments and Converse use assigned standard foreign currency rates for inventory purchases in non-functional currencies, with differences from actual market rates included in Corporate."
+  },
+  "tool_actions": []
+}

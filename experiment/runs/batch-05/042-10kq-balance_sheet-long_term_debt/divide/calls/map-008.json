@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8603c64261321e572a0b26d09b1bf7b9f91502beb9f83010cb56f2489bd71786",
+  "seconds": 10.93,
+  "usage": {
+    "input_tokens": 25011,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 45,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No long-term debt balance appears on PDF pages 20–25. Page 23 refers to Note 11 for interest expense, but the fragment contains no debt principal or maturity amounts."
+  },
+  "tool_actions": []
+}

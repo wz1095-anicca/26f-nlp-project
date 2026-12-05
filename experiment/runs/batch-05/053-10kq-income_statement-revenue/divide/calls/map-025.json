@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "efc43d3a0ee5b1a121fc3185d4df810911a51a7d534ce94860a5e7b43b3d93d3",
+  "seconds": 14.48,
+  "usage": {
+    "input_tokens": 24093,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 218,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 62–64 do not directly report consolidated or segment revenue amounts or revenue guidance. On p. 64, total operating expenses and their percentages of net revenue, in table order, are $3,969 million at 15.8% (FY2025 Q2), $4,222 million at 18.4% (FY2024 Q2), $7,855 million at 16.6% (FY2025 H1), and $8,171 million at 18.6% (FY2024 H1). These imply approximate consolidated net revenue of $25.1 billion, $22.9 billion, $47.3 billion, and $43.9 billion, respectively. The percentages are rounded, so the implied values should not be extracted as reported actuals. On p. 63, other businesses’ services net revenue declined as the company ceased distributing standalone VMware offerings. No amount is given. The dollar amounts on p. 63 are services gross margin figures."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c0b464069e2bcc579dd86faec36c5e7ce221a68c6c65f01e3234f647066167a9",
+  "seconds": 4.84,
+  "usage": {
+    "input_tokens": 24243,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 136,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 35, Cisco’s Summary of Share-Based Compensation Expense, reports actual consolidated share-based compensation classified under “Restructuring and other charges” in USD millions (scale 1000000): FY2025 Q2 = 5, FY2024 Q2 = 1, FY2025 H1 = 22, and FY2024 H1 = 9. The three- and six-month periods ended January 25, 2025 and January 27, 2024, respectively. These amounts cover only the share-based compensation component. The fragment does not report total income-statement restructuring charges."
+  },
+  "tool_actions": []
+}

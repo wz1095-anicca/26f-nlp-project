@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a8e62e6945a1e7fc56b0ee7940428f2be2867ef5fe7e5559d98eee25b39d3df8",
+  "seconds": 14.74,
+  "usage": {
+    "input_tokens": 24250,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 217,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 11, Note 5 (Earnings per Share), reports actual company-level diluted EPS in the Diluted column: $2.35 for the three months ended December 31, 2024 (FY2025 Q2), $2.13 for the three months ended December 31, 2023 (FY2024 Q2), $4.69 for the six months ended December 31, 2024 (FY2025 H1), and $4.20 for the six months ended December 31, 2023 (FY2024 H1). Fiscal labels are inferred from the July 1, 2024 opening balance on page 9, which is identified as the beginning-of-year balance, and the June 30, 2024 comparison date on page 12. EPS values are unscaled (scale 1). The table uses $, with no explicit currency code in the fragment. Use segment_type company, segment_name NA, and metric_type actual for all four entries."
+  },
+  "tool_actions": []
+}

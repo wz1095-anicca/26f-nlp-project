@@ -1,0 +1,49 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "data_period": "FY2025 H1",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": -98.2,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024 H1",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": -94.1,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 211.7,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2025",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": "180–200",
+      "metric_type": "guidance"
+    }
+  ],
+  "completed_calls": 19,
+  "max_input_units": 10000,
+  "usage": {
+    "input_tokens": 454769,
+    "cached_input_tokens": 356224,
+    "output_tokens": 1487,
+    "reasoning_output_tokens": 35
+  }
+}

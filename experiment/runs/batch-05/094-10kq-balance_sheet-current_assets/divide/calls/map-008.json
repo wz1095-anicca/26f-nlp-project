@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "565404eb12379bb46a5420ea7cff2952afb793fafc08dce8111cc8070001109f",
+  "seconds": 14.42,
+  "usage": {
+    "input_tokens": 24552,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 239,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 21–24 contain Cisco Systems, Inc. unaudited consolidated financial statement notes. They do not report total current assets. On p. 24, available-for-sale debt investments contractually maturing within one year as of January 25, 2025 (FY2025 Q2) had fair value of $3,207 million and amortized cost of $3,238 million. Actual maturities may differ, and this bucket does not establish the balance-sheet current classification. Total available-for-sale debt investment fair value was $7,958 million at January 25, 2025 (p. 22) and $9,865 million at July 27, 2024 (p. 23). Marketable equity securities were $339 million and $481 million at those respective dates (p. 24), with no current/noncurrent split stated. The under-12-month categories on p. 23 refer to the duration of unrealized losses. The financing receivable figures on pp. 21–22 are credit loss allowances. No total current assets value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

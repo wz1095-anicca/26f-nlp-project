@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "17f10a6780cd8043f1b39fe0fc895123f6786b669a044a9b2d029a2e1137ad6e",
+  "seconds": 13.51,
+  "usage": {
+    "input_tokens": 24192,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 174,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 38, Note 20, reports Cisco Systems, Inc. consolidated net income in millions of USD. All entries are actual, with segment_type company, segment_name NA, and scale 1000000. FY2025 Q2: 2428 and FY2025 H1: 5139, both ended January 25, 2025. FY2024 Q2: 2634 and FY2024 H1: 6272, both ended January 27, 2024. PDF page 37 confirms the fiscal period labels and reports geographic segment revenue and gross margin only. The FY2025 Q1 tax benefit on page 37 is a component of the tax provision. Page 39 ends before the results summary figures. No conflicting net income values appear in the fragment."
+  },
+  "tool_actions": []
+}

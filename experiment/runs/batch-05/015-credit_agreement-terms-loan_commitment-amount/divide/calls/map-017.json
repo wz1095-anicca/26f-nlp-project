@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "54539971c65a1cee197f8b04443076af3308b70a0d1eaccc232215e8535a82cc",
+  "seconds": 11.64,
+  "usage": {
+    "input_tokens": 24630,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 101, Schedule I (Commitments), states a total aggregate commitment of $1,250,000,000 for the 3M 364-Day Credit Agreement. The ten bank commitments sum to the stated total (four at $147,500,000 and six at $110,000,000). Extracted amount: 1250000000."
+  },
+  "tool_actions": []
+}

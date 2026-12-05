@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "38fe351d6cd909e08d5f790baa586055d455cbba051b56314bb60f1c773d7073",
+  "seconds": 9.55,
+  "usage": {
+    "input_tokens": 24995,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 364,
+    "reasoning_output_tokens": 27
+  },
+  "values": {
+    "reasoning": "Using meaning-level comparison for both fields, four pairs match. Research Areas preserves all eight research topics in condensed wording. Service to Profession retains the editorial roles, leadership positions, committee service, and grant review organizations. Peer Review & Manuscript Evaluation preserves the review volume, named publishers, and international examiner experience. Conference Presentations & Keynotes preserves the presentation count, date range, and every listed keynote, with a minor omission of the general venue description. Graduate Supervision matches by title and preserves the supervision counts, but its content omits four of the five named doctoral completions, so the pair fails. Exhibition Catalogues and Book Chapters & Encyclopedia Entries have no matching predictions. Curatorial Work describes exhibition roles and does not supply the catalogue publication records.",
+    "matched_items": [
+      "RESEARCH AREAS",
+      "SERVICE TO PROFESSION",
+      "PEER REVIEW & MANUSCRIPT EVALUATION",
+      "CONFERENCE PRESENTATIONS & KEYNOTES"
+    ],
+    "missed_gold_items": [
+      "EXHIBITION CATALOGUES",
+      "BOOK CHAPTERS & ENCYCLOPEDIA ENTRIES",
+      "GRADUATE SUPERVISION"
+    ],
+    "spurious_pred_items": [
+      "Teaching",
+      "Graduate Supervision",
+      "Curatorial Work",
+      "Media Appearances & Public Engagement",
+      "Languages",
+      "Professional Societies"
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 3,
+      "spurious_pred": 6
+    }
+  },
+  "tool_actions": []
+}

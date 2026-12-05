@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ba86e719a45f7cec19b0d36c7f5e2ae5793b834c668f6bcbb59bc1e49dffa978",
+  "seconds": 8.73,
+  "usage": {
+    "input_tokens": 24063,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 27, §2.1 compares each Bank’s Outstandings and Aggregate Outstandings with the corresponding commitment limits after converting Committed Currency advances to their Equivalent in Dollars as of the borrowing request date. This supports USD as the likely commitment currency. The fragment does not define “Dollars” or expressly state the currency of the Commitment or Aggregate Commitment Amount."
+  },
+  "tool_actions": []
+}

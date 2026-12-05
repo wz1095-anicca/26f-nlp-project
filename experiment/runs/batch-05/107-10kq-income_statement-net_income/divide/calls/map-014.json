@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c5661c66c8fdb7e354b5e5cf9cf7d758e77b10d693a1aadb163a459d1338a925",
+  "seconds": 14.31,
+  "usage": {
+    "input_tokens": 24309,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 204,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 37, Cisco’s unaudited consolidated Income Taxes note, supports derived company-level actual net income in USD millions (scale 1000000, segment_name NA). Subtracting the provision for income taxes from pretax income gives FY2025 Q2 (three months ended January 25, 2025) 2,428 (2,887 − 459), FY2024 Q2 (three months ended January 27, 2024) 2,634 (3,161 − 527), FY2025 H1 (six months ended January 25, 2025) 5,139 (5,154 − 15), and FY2024 H1 (six months ended January 27, 2024) 6,272 (7,603 − 1,331). The fragment does not contain a directly reported net income line. PDF page 36 presents other comprehensive income and AOCI figures."
+  },
+  "tool_actions": []
+}

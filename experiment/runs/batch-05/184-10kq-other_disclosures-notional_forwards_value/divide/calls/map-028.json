@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2176f26f26835959e96c5af051dc05144a43e4c50a978f6ff658febcb88b058b",
+  "seconds": 12.42,
+  "usage": {
+    "input_tokens": 23774,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 110,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 61 confirms that the company uses foreign exchange forward and option contracts to hedge forecasted foreign currency transactions and reduce short-term currency effects on receivables and payables. Neither PDF page 61 nor page 62 reports a notional amount for forward contracts. The approximately $11 million (0.1%) decrease in combined R&D, sales and marketing, and G&A expenses in FY2025 H1 versus FY2024 H1 reflects foreign currency fluctuations net of hedging."
+  },
+  "tool_actions": []
+}

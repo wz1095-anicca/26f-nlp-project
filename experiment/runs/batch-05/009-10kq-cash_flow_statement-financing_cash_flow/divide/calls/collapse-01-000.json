@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d8df5756729dbb8bcbfd32caa9ea13cc56af1b7aee0c09cf12fdd4ec298d33b8",
+  "seconds": 8.02,
+  "usage": {
+    "input_tokens": 24140,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 292,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Automatic Data Processing, Inc. and Subsidiaries, PDF p. 6, Statements of Consolidated Cash Flows: net cash provided by financing activities was +7,482.5 for the six months ended December 31, 2024 (FY2025 H1) and +3,816.1 for the six months ended December 31, 2023 (FY2024 H1). Both are actual, unit USD, scale 1000000, segment_type company, segment_name NA. PDF pp. 5, 7, and 25 support the June 30 fiscal year-end. PDF p. 36 corroborates both positive totals in its table despite the narrative saying 'used in financing activities.' Use the table signs. The 3,666.4 increase is a comparison, not a separate period value. PDF pp. 14–15 classify net cash received from and paid on behalf of clients as financing and related marketable-security transactions as investing. PDF p. 26 reports FY2025 H1 financing outflows of USD 1,145 million in dividends and USD 645 million in share repurchases, totaling USD 1,790 million. Balance-sheet liabilities, average borrowings, debt issuance principal, share counts, and equity movements elsewhere do not establish net financing cash flow. No quarterly financing cash flow total is reported in the supplied evidence."
+  },
+  "tool_actions": []
+}

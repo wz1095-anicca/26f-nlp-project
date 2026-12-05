@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f87c5a755e997513723fd8adcb4db67d483707babed7f206a186070b52719b58",
+  "seconds": 11.22,
+  "usage": {
+    "input_tokens": 23149,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "IN WITNESS WHEREOF Banks Commitments signature pages",
+    "notes": "PDF pp. 75–78 describe permitted assignments without naming actual assignees. PDF pp. 88–89 and 91 contain Article 12 provisions. Locate the executed lender signatures or commitment schedule."
+  },
+  "tool_actions": []
+}

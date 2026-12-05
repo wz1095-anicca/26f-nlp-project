@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dab1a7bb4263b4f9a8a038f3518e04e280a773d481286b3af5de2818f36188a1",
+  "seconds": 14.06,
+  "usage": {
+    "input_tokens": 22528,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 211,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 31, Western Digital Corporation Note 11, reports consolidated stock-based compensation expense for equity-settled employee awards. Company-level actuals in USD millions (scale 1000000, segment_name NA): FY2025 Q2 = 77 (three months ended December 27, 2024), FY2024 Q2 = 72 (three months ended December 29, 2023), FY2025 H1 = 161 (six months ended December 27, 2024), FY2024 H1 = 149 (six months ended December 29, 2023). The award-type totals agree with the pre-tax subtotals by income statement line. After the related tax benefit, totals are 66, 62, 140, and 129 in the same order. The $611 million of unamortized compensation cost as of December 27, 2024 relates to unvested awards and is excluded from period expense."
+  },
+  "tool_actions": []
+}

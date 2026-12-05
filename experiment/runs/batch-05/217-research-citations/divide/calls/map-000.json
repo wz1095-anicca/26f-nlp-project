@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "692d4dd298c3100fcd5da39f1cebcca155059f1a8da89fa7f574825e94087c6d",
+  "seconds": 12.02,
+  "usage": {
+    "input_tokens": 24028,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 271,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 1–2 of A Survey of Large Language Models (v16, March 11, 2025) contain citation markers [1]–[23]. Fig. 2 on p. 2 supplies two exact titles: [1] “A neural probabilistic language model” and [2] “Natural language processing (almost) from scratch.” On p. 1, [3, 4] support the discussion of human language development, [5] the challenge of enabling machines to read, write, and communicate like humans, [6–9] statistical language models, [10, 11] language modeling in information retrieval, [12–14] language modeling in NLP, [15] back-off estimation, [16] Good–Turing estimation, and [1, 17, 18] neural language models. On p. 2, [19, 20] are associated with word2vec, [21] with ELMo, [22] with Transformer, and [23] with BERT. The fragment contains no bibliography, and exact titles for [3]–[23] cannot be recovered from it. The p. 1 epigraph is attributed to Ludwig Wittgenstein without a work title or numbered citation."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ebd21501a7947dea8fb15ba8822df58bfd10faf0964c233abfeef5b51c283a0a",
+  "seconds": 7.54,
+  "usage": {
+    "input_tokens": 23885,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 238,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 88 — Candidate keywords: Large Language Models (LLMs), Memory-Efficient Deployment, Model Compression, Structured Pruning, Unstructured Pruning, Sparsity, Gradient-Based Pruning, Quantization, Open-Source Libraries. Named examples: SparseGPT, LLM-Pruner, Sheared LLaMA, Bitsandbytes, GPTQ-for-LLaMA, AutoGPTQ, llama.cpp, Torch-Pruning. The text says it introduces three quantization libraries but lists four.\nPDF pp. 88–89 — Candidate keywords: Retrieval-Augmented Generation (RAG), External Knowledge Sources, Information Retrieval, Context Retrieval, Prompt Construction, Response Generation, Lexical Retrieval, Semantic Retrieval, Sparse and Dense Vector Representations, Inverted Indexes, Approximate Nearest Neighbor Search, Embeddings, Reranking, Information Extraction, Text Compression, Self-Checking, Confidence Assessment, Retrieval Granularity, Proposition-Based Retrieval, Query Expansion, Query Rewriting, Query Decomposition. Page 89 ends mid-sentence during the query decomposition discussion. No author-provided keyword list appears in this fragment."
+  },
+  "tool_actions": []
+}

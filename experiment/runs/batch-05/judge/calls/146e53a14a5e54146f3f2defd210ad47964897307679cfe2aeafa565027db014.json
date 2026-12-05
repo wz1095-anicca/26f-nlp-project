@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "146e53a14a5e54146f3f2defd210ad47964897307679cfe2aeafa565027db014",
+  "seconds": 15.3,
+  "usage": {
+    "input_tokens": 23660,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 192,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "FY2025 Q2 and FY2024 each match a distinct prediction exactly across all seven fields. The four remaining predictions report periods absent from the gold array. Removing those four entries would make the arrays match exactly.",
+    "matched_items": [
+      "FY2025 Q2 (13778 million USD)",
+      "FY2024 (13409 million USD)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "FY2025 Q1 (13557 million USD)",
+      "FY2024 Q2 (12871 million USD)",
+      "FY2024 Q1 (12590 million USD)",
+      "FY2023 (12412 million USD)"
+    ],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

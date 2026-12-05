@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6c1627a315712b38c97f479dba5fbd0da1ff3b66f1f3913cb7c3e632884e314d",
+  "seconds": 4.25,
+  "usage": {
+    "input_tokens": 24184,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The title in the PDF footers (pp. 72–76) identifies a 364-day credit agreement. The fragment gives no effective date or final repayment date and does not establish that the 364-day term governs repayment of all outstanding principal and interest. Page 73, §5.3(b), states that each Bid Note follows the terms agreed for its Bid Advance under §2.5, which is not included. The maturity date cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

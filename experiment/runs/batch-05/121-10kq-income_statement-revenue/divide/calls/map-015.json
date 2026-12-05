@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "62443ccb00e814387ac1d2cedb3bb2f8a776facb3873e310167fcea26d3ac42e",
+  "seconds": 10.52,
+  "usage": {
+    "input_tokens": 24744,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 407,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Consolidated net revenue, actual, $ in millions (scale 1000000), segment_type company, segment_name NA. Inferred fiscal labels from the Second Quarter and First Half Overview and the period-end dates: FY2025 Q2 (three months ended Dec. 27, 2024) 4285 and FY2024 Q2 (three months ended Dec. 29, 2023) 3032, PDF p. 41. FY2025 H1 (six months ended Dec. 27, 2024) 8380 and FY2024 H1 (six months ended Dec. 29, 2023) 5782, PDF p. 42. The p. 42 row label is clipped to 'venue, net'. PDF p. 43 confirms all four totals. Currency is shown as '$'; the fragment does not explicitly spell out USD. No guidance or conflicting totals appear. PDF p. 43 also reports actual revenue breakdowns in the same period order (FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1), in millions. Business segments: HDD 2409, 1367, 4620, 2561; Flash 1876, 1665, 3760, 3221. Geographic segments: Asia 1995, 1699, 3832, 3250; Americas 1428, 804, 3118, 1466; Europe, Middle East and Africa 862, 529, 1430, 1066. Separately, the disaggregated end-market table shows Cloud 2346, 1071, 4554, 1943; Client 1168, 1122, 2377, 2269; Consumer 771, 839, 1449, 1570. The document labels these as end markets."
+  },
+  "tool_actions": []
+}

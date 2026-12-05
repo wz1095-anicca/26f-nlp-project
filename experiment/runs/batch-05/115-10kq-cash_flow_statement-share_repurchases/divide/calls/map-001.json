@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7c537bd23546c56af94366b17bf719da885c41e7ee4a08c8b48da2a3242019dd",
+  "seconds": 13.88,
+  "usage": {
+    "input_tokens": 24574,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 203,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6 (printed page 4), NIKE, Inc. consolidated cash flow statement, financing activities, “Repurchase of common stock”: −2,280 for the six months ended November 30, 2024 and −2,331 for the six months ended November 30, 2023. Both are actual company-level cash outflows in USD millions (scale 1000000, segment_name NA). The May 31 opening balances for the six-month equity periods on PDF pages 7–8 support the inferred labels FY2025 H1 and FY2024 H1, respectively. The shareholders’ equity statements on PDF pages 7–8 separately report Class B repurchase reductions of −2,254 and −2,341 for the same six-month periods and −1,061 and −1,209 for the respective quarters. Use the cash flow figures for this field. The fragment provides no standalone quarterly cash flow amounts."
+  },
+  "tool_actions": []
+}

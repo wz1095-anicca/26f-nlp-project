@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "71022af40a8d081f1161497d9c600beac34d99b72d00b33615cc66ffa6cee3e3",
+  "seconds": 12.87,
+  "usage": {
+    "input_tokens": 22554,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Other current assets\" short-term investments time deposits marketable securities",
+    "notes": "PDF p. 6 consolidated balance sheets show no standalone short-term investments line for December 27, 2024 or June 28, 2024. Other current assets are $1,064 million and $673 million, respectively. Check whether the notes separately quantify qualifying investments."
+  },
+  "tool_actions": []
+}

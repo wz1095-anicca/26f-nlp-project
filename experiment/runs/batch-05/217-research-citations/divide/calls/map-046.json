@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b2dda5671d34ab6cf5337e85fdddf3782ee786daaa122f21924b9987c8dbc602",
+  "seconds": 4.78,
+  "usage": {
+    "input_tokens": 23873,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 72 cites [355] and [806]–[816]. It identifies [355] as InstructRec. PDF page 73 cites [154], [155], [355], [664] (footnote 44), [800], [809], [810], [812], and [817]–[836]. It identifies [822] as RecAgent and [824] as AgentCF. The supplied text from PDF page 74 contains no citations. The fragment contains no bibliography entries, so the full titles, authors, and publication details cannot be determined from it."
+  },
+  "tool_actions": []
+}

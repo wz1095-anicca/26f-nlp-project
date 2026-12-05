@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "560bfdc9245650a3144d71e725231ba45f79c79ac6c317893dbfafaa19d234bc",
+  "seconds": 6.38,
+  "usage": {
+    "input_tokens": 24592,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 182,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 4 gives Cisco's consolidated provision for income taxes and pretax income. Dividing the provision by pretax income gives approximate effective tax rates of 15.9% for FY2025 Q2 (459 / 2,887), 16.7% for FY2024 Q2 (527 / 3,161), 0.3% for FY2025 H1 (15 / 5,154), and 17.5% for FY2024 H1 (1,331 / 7,603). PDF p. 5 confirms the column order through matching net income figures and identifies the period end dates as January 25, 2025 and January 27, 2024. These are company-level actuals calculated from rounded figures. The fragment does not state the rates explicitly or provide guidance."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "71d28bf4ba53b0339d8f9425d2747ec286a58672387042086e73b8fb2e6288fd",
+  "seconds": 11.38,
+  "usage": {
+    "input_tokens": 23975,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 89,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 72, §11.6(iv), refers to the Commitments and requires written consent from all Banks for the Agent to increase any Commitment. PDF p. 69, §11.2(b), refers to each Bank’s Percentage of a Borrowing and to aggregate outstanding principal balances. The fragment provides no numerical commitment amounts, so the total aggregate principal available for borrowing cannot be determined."
+  },
+  "tool_actions": []
+}

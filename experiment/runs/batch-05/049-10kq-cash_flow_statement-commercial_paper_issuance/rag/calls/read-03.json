@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d647ffdffa6448ae2b642cf1394724c884e518c5fd163fb3adf98d48cf8470cc",
+  "seconds": 13.57,
+  "usage": {
+    "input_tokens": 23365,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "commercial paper issuances proceeds issued six months January 25 2025 January 27 2024",
+    "notes": "PDF p. 6 reports net short-term borrowings of 1,012 and 1,398 million and aggregate debt issuances of 10,406 and 2,537 million for FY2025 H1 and FY2024 H1, respectively. Neither row isolates gross commercial paper issuance. Check the debt notes and liquidity discussion for a separate amount."
+  },
+  "tool_actions": []
+}

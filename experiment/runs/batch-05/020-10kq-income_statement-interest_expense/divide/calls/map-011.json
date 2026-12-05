@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0eaa99813594eeb4c94616a93c72982dba2a60eb97d5e186b439c9bbc4c0de55",
+  "seconds": 5.85,
+  "usage": {
+    "input_tokens": 24338,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 157,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 30, Operating Segments EBIT reconciliation, reports consolidated NIKE, Inc. “Interest expense (income), net” in USD millions (scale 1000000). Actual values as presented are FY2025 Q2 −24, FY2024 Q2 −22, FY2025 H1 −67, and FY2024 H1 −56. The three- and six-month periods ended November 30, 2024 for FY2025 and November 30, 2023 for FY2024. The negative values represent net interest income and reconcile EBIT to income before income taxes. These are company-level values (segment_name NA). Gross interest expense and segment-level interest expense are unavailable in this fragment."
+  },
+  "tool_actions": []
+}

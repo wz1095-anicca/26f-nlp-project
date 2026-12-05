@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f1d1046b20a5c0754c74f3286935e49eb9ee5604fbd8dc500c6cdf62f82b61e4",
+  "seconds": 10.56,
+  "usage": {
+    "input_tokens": 21988,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 39,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction exactly matches the gold string and identifies the same governing jurisdiction."
+  },
+  "tool_actions": []
+}

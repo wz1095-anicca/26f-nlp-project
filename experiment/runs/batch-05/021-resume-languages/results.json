@@ -1,0 +1,47 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "English (Native)",
+      "French (Fluent)",
+      "Italian (Professional working proficiency)"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 2675,
+    "usage": {
+      "input_tokens": 22275,
+      "cached_input_tokens": 19328,
+      "output_tokens": 26
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "English (Native)",
+      "French (Fluent)",
+      "Italian (Professional working proficiency)"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3262,
+    "usage": {
+      "input_tokens": 44312,
+      "cached_input_tokens": 38656,
+      "output_tokens": 54
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "English (Native)",
+      "French (Fluent)",
+      "Italian (Professional working proficiency)"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 2752,
+    "usage": {
+      "input_tokens": 42522,
+      "cached_input_tokens": 36864,
+      "output_tokens": 58
+    }
+  }
+}

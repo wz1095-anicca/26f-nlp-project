@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c406c0673c49e19567ce7157da400d008fe975bfa8ec8a8d2cbd81aba1765c5d",
+  "seconds": 11.92,
+  "usage": {
+    "input_tokens": 22204,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Closing Date\" \"conditions specified in Section 4.01\" May 4, 2020",
+    "notes": "PDF p. 1 dates the execution version as of May 4, 2020. PDF pp. 71–72, §4.01 ties effectiveness to closing conditions. Verify whether the document establishes when those conditions were satisfied or waived."
+  },
+  "tool_actions": []
+}

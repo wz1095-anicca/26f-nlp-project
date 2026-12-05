@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1b2b86fd0e3eb880b47b16170417829664b32ec8812050d74bd03bcdeaf011e9",
+  "seconds": 13.37,
+  "usage": {
+    "input_tokens": 24082,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 15, Note 4 (Income Taxes), reports McKesson Corporation’s consolidated actual income tax expense in USD millions (scale 1000000, segment_type company, segment_name NA): FY2025 Q2 = 247 and FY2024 Q2 = 213 for the three months ended September 30, 2024 and 2023, respectively. FY2025 H1 = 371 and FY2024 H1 = 307 for the six months ended on those dates. The narrative explicitly identifies the September 2024 quarter as fiscal 2025 Q2, which anchors the comparative and half-year labels. The adjacent tax rates and the discrete tax items on pp. 15–16 are separate from the reported totals."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0d05948f9cf99d204e95b7530c8b960ab95ea99db0f5b022f28db0218e3cba1b",
+  "seconds": 18.14,
+  "usage": {
+    "input_tokens": 24280,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 398,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Dell Technologies Inc. actual operating income in USD millions (scale 1000000). Period order is FY2025 Q2, FY2024 Q2, FY2025 H1, FY2024 H1. Q2 covers three months and H1 covers six months, ending August 2, 2024 for FY2025 and August 4, 2023 for FY2024. Consolidated GAAP (segment_type company, segment_name NA), PDF pp. 58 and 60: 1342, 1165, 2262, 2234. Business segments: Infrastructure Solutions Group (ISG), p. 67: 1284, 1049, 2020, 1789. Client Solutions Group (CSG), p. 68: 767, 969, 1499, 1861. The segment table refers to Note 16 for reconciliation. Page 65 independently yields the same consolidated GAAP amounts from pretax income less signed Interest and Other, Net. Pages 61 and 65 round FY2025 Q2 and H1 to $1.3B and $2.3B, up 15% and 1% year over year. Estimates from rounded gross margins on pp. 62–64 yield 1331 and 2245 for those periods and are superseded by the exact tables. The separate non-GAAP row on pp. 58 and 60 reports 2034, 1977, 3508, 3575 in the same order and excludes intangible amortization, stock-based compensation, and other corporate expenses (p. 55). Page 76 reports $48M for the combined Obligor Group for the six months ended August 2, 2024. That scope falls outside the schema's reporting categories. No geographic operating income or numeric operating income guidance appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

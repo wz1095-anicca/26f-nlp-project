@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "58d3704cdd291343b3def11352a5496845912a6f5b6a5f71f058a1cf662cf377",
+  "seconds": 3.43,
+  "usage": {
+    "input_tokens": 24144,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 69,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The footer on PDF pages 19–22 identifies the facility as The Boeing Company’s “$2.5 Billion 364-Day Credit Agreement.” The $ symbol suggests USD, but PDF pages 19–23 do not explicitly identify the commitment currency or give an ISO code. No conflicting currency is stated."
+  },
+  "tool_actions": []
+}

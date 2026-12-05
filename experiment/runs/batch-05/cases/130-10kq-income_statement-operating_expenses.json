@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+  "field": "income_statement.operating_expenses",
+  "gold": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.gold.json"
+}

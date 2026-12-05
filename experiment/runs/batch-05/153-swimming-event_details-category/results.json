@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "Individual Medley",
+    "completed_calls": 1,
+    "max_input_units": 3342,
+    "usage": {
+      "input_tokens": 23339,
+      "cached_input_tokens": 19328,
+      "output_tokens": 11
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "Individual Medley",
+    "completed_calls": 2,
+    "max_input_units": 4109,
+    "usage": {
+      "input_tokens": 45448,
+      "cached_input_tokens": 38656,
+      "output_tokens": 50
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Individual Medley",
+    "completed_calls": 2,
+    "max_input_units": 3419,
+    "usage": {
+      "input_tokens": 45223,
+      "cached_input_tokens": 38656,
+      "output_tokens": 47
+    }
+  }
+}

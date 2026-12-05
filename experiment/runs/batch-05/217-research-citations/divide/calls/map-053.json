@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8d185e8eb4d105c05a2eae8f847eec62879cd95198312385e6bd0993db501ed7",
+  "seconds": 6.1,
+  "usage": {
+    "input_tokens": 23925,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 153,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 82: [329] gradient checkpointing (activation recomputation); [977] Zero Redundancy Optimizer (ZeRO), attributed to DeepSpeed; [330] PyTorch Fully Sharded Data Parallel (FSDP); [978] DeepSpeed offload; [979] Infinity; [303] and [980] both cite FlashAttention, whose discussion continues on page 83. PDF page 83: [981] DeepSpeed-Ulysses; [982] Ring Attention; [984] supports the description of prefill and autoregressive decoding, with no work name given. The fragment supplies inline citation numbers and associated topics or method names. Full bibliographic entries are absent."
+  },
+  "tool_actions": []
+}

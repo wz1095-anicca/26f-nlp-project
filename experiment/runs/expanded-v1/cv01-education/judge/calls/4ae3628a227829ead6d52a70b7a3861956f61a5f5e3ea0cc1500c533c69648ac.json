@@ -1,0 +1,32 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ff612c546bf6256d8acbdbb6e07de61b2439fa91dcd5f617a8100d87187e5d6a",
+  "seconds": 9.0,
+  "usage": {
+    "input_tokens": 23416,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 339,
+    "reasoning_output_tokens": 31
+  },
+  "values": {
+    "reasoning": "No field-specific metrics are configured. The date fields pass integer equality because the gold strings and predicted numbers represent the same years. The La Sapienza entry also matches exactly on institution, qualification title, and description. Under conservative exact comparison for text fields, the PhD entry fails because the institution omits ', Italy' and the description is rephrased. The diploma entry fails because the institution omits ', Rome'.",
+    "matched_items": [
+      "Laurea in Lettere (MA equivalent), 1973–1978"
+    ],
+    "missed_gold_items": [
+      "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, Italy, 1978–1982",
+      "Liceo Classico Diploma, Liceo Classico Torquato Tasso, Rome, 1968–1973"
+    ],
+    "spurious_pred_items": [
+      "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, 1978–1982",
+      "Liceo Classico Diploma, Liceo Classico Torquato Tasso, 1968–1973"
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 2,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

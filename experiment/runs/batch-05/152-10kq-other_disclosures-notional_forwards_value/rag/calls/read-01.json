@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "167aa7a30d8828f4a24fa4742ea91cba6e304cde5895b944276b89ff647d25ce",
+  "seconds": 4.73,
+  "usage": {
+    "input_tokens": 23902,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "21",
+    "notes": "PDF p. 21 begins the notional amounts disclosure for September 30, 2024 and March 31, 2024. PDF p. 22 shows foreign currency forward rows with apparent notionals of 34 and 35 current and zero and 15 non-current, respectively. Verify units, column order, and any other forward categories on p. 21."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,25 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e2517a27f0ea44380fc3bb4616de97fbd121170113b9a2e072d5d15c09d9480",
+  "seconds": 4.21,
+  "usage": {
+    "input_tokens": 22464,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 85,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "figure": 1,
+        "description": "Pingpong scheduling across two warpgroups overlaps one warpgroup’s softmax with the other’s GEMMs. Matching colors denote the same iteration."
+      },
+      {
+        "figure": 2,
+        "description": "Two-stage WGMMA-softmax pipelining."
+      }
+    ]
+  },
+  "tool_actions": []
+}

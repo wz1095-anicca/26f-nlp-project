@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "01da588cbbaa2d9d8db83a2a4aa8494ab1d43d1c33c660c0afdd38518d035808",
+  "seconds": 3.87,
+  "usage": {
+    "input_tokens": 22785,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 86,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 57 (printed page 56) lists the Condensed Consolidated Balance Sheets as part of iXBRL Exhibit 101. The fragment contains no net PP&E value, reporting period, currency, or scale for the metric. PDF page 58 (printed page 57) identifies McKesson Corporation and gives November 7, 2024 as the signature date."
+  },
+  "tool_actions": []
+}

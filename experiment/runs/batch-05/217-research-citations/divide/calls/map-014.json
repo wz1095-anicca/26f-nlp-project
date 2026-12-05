@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "610fec1e212a1e9943d4cf40ec2c7dbf45df6469b26daaeb30a54edc9930c592",
+  "seconds": 11.85,
+  "usage": {
+    "input_tokens": 24537,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 477,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Citations identified by reference number and nearby label. The fragment contains no bibliography entries, so full titles and author lists are unavailable.\nPDF pp. 22–23: Mamba [272], RetNet [271], RWKV [273], Hyena [269]. All four are cited on p. 22. RetNet and RWKV are cited again on p. 23.\nPDF p. 23, Table 5: GPT3 [55], PanGU-α [84], OPT [90], PaLM [56], BLOOM [78], MT-NLG [113], Gopher [64], Chinchilla [34], Galactica [35], LaMDA [68], Jurassic-1 [107], LLaMA [57], LLaMA 2 [99], Falcon [171], GLM-130B [93], T5 [82].\nPDF p. 24, Table 7: Post Norm and Absolute position embedding [22], Pre Norm [26], Sandwich Norm [274], LayerNorm [275], RMSNorm [276], DeepNorm [277], ReLU [278], GeLU [279], Swish [280], SwiGLU and GeGLU [281], Relative position embedding [82], RoPE [282], ALiBi [283].\nPDF p. 24, prose: Transformer [22], LayerNorm [275], BatchNorm [284], RMSNorm [276], research on RMSNorm training speed and performance on Transformer [285], Gopher [64], Chinchilla [34], DeepNorm [277] (attributed to Microsoft), GLM-130B [93], research linking post-LN training instability to large gradients near the output layer [286], pre-LN [287], research reporting weaker performance for pre-LN than post-LN variants [288], Sandwich-LN [274], and GeLU activations [289]. Pre Norm in Table 7 and pre-LN in prose carry distinct references [26] and [287]. GeLU likewise carries [279] in the table and [289] in prose. Reference [82] is used for both T5 and Relative position embedding. Reference [22] is used for Transformer, Post Norm, and Absolute position embedding."
+  },
+  "tool_actions": []
+}

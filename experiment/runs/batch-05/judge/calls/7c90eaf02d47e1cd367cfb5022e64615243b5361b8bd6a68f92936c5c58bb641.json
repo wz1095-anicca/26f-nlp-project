@@ -1,0 +1,39 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7c90eaf02d47e1cd367cfb5022e64615243b5361b8bd6a68f92936c5c58bb641",
+  "seconds": 8.85,
+  "usage": {
+    "input_tokens": 23112,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 333,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The institution and qualification title match exactly, and the description preserves all three Dean's List terms. The predicted item omits the Location field, gives only May 2015 for endDate where the gold value specifies April 30, 2015 at 22:00 UTC, and replaces the location in the description with a GPA absent from the gold description. The missing Location alone makes the pair a mismatch.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "institution": "Crestview State University",
+        "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+        "endDate": "2015-04-30T22:00:00.000Z",
+        "Location": "Crestview, OR",
+        "description": "Crestview, OR, Honors: Dean's List: Fall 2013, Spring 2014, Fall 2014"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "institution": "Crestview State University",
+        "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+        "endDate": "May 2015",
+        "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014."
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

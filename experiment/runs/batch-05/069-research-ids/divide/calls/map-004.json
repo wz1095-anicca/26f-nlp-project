@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fc839318bdc7124c2fd4c15c4b904535f488959ba1a7b4ba60c279d1b236c0d7",
+  "seconds": 11.25,
+  "usage": {
+    "input_tokens": 24499,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 11–12 identify the work as FlashAttention-3. No DOI or arXiv ID for this paper appears in the supplied fragment (PDF pp. 11–14). The identifiers shown belong to cited works, including arXiv:2307.08691 for FlashAttention-2 (PDF p. 13, ref. [15])."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3f3b9c709c9b8a4c5355486a3643872929306f9d5e5f6f191a1a973a156cc56f",
+  "seconds": 11.03,
+  "usage": {
+    "input_tokens": 22280,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 53,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Dollars” “lawful currency” United States",
+    "notes": "PDF pp. 23–24 express Total Commitment and reductions in dollars. Seek the agreement’s currency definition to establish the ISO code."
+  },
+  "tool_actions": []
+}

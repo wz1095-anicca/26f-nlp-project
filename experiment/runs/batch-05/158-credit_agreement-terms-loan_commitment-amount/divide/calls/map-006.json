@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f0fae9933570972d5f31ee7eacc977f7f5d12d5d44680a4234ef1d2a1cc8cfc7",
+  "seconds": 4.63,
+  "usage": {
+    "input_tokens": 23916,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 16 defines Total Commitment as the sum of the Lenders’ Commitments at any given time. PDF p. 18, §2.01(a), caps all outstanding Revolving Loans at that Total Commitment. The $1,000,000 and $2,500,000 amounts in §2.01(b)(i) are minimums for individual borrowings. PDF p. 16 references term borrowing on the Revolving Loan Maturity Date, but the fragment does not establish a separate term commitment or provide enough information to determine the aggregate commitment amount across all facilities."
+  },
+  "tool_actions": []
+}

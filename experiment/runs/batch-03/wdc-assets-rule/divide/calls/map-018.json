@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "48535c92702866c35bd98889927522db45fcdc37578f27a714f0b39838d11987",
+  "seconds": 4.87,
+  "usage": {
+    "input_tokens": 23989,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 45–47 do not report total assets. Page 46 mentions asset impairment within a combined expense line, which does not provide a balance sheet total. Pages 46–47 identify reporting dates of December 27, 2024 and December 29, 2023, but give no total assets values for either date."
+  },
+  "tool_actions": []
+}

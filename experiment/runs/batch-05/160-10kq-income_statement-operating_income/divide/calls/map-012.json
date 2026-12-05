@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0fe49cd3643a7f5b7a784aa0ea15dc2ab88025983d6c3c825219cb216add08cf",
+  "seconds": 16.6,
+  "usage": {
+    "input_tokens": 24197,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 313,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 34 reports consolidated actual Adjusted EBIT of $1,272.0 and $1,147.1 for the three months ended December 31, 2024 and 2023, respectively, and $2,504.5 and $2,240.4 for the six months ended on those dates. The table excerpt shows dollar signs but omits the scale. Fiscal period labels are likely FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively, but the excerpt does not explicitly label these reporting periods. PDF p. 33 identifies Adjusted EBIT as non-GAAP and lists net earnings as its GAAP comparator. Reversing the transformation and legal settlement adjustments on p. 34 yields 1,272.0, 1,144.4, 2,504.8, and 2,237.0 in the same order. These are calculated subtotals using the table's selected interest adjustments. The truncated footnote says Adjusted EBIT includes interest income earned on investments, so the subtotals cannot be confirmed as reported operating income or EBIT before all interest. PDF p. 32 reports that PEO Services' earnings before income taxes fell 1% for the 2024 quarter and were flat for the 2024 six-month period year over year, with no absolute segment EBIT amounts. No guidance or explicitly reported unadjusted operating income appears in the fragment."
+  },
+  "tool_actions": []
+}

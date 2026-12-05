@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d508484cf4d349a62d8765656f8f610148dcea63a40aa2c5a6a99da7888cc6ad",
+  "seconds": 19.13,
+  "usage": {
+    "input_tokens": 23690,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 812,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Event No. 17, MEN 200m Individual Medley. Rows use rank | time | records | athlete | country | year_birth | team. Only a record beside an athlete's time counts toward records. The WR and CR values in the page headers are benchmarks.\n\nPDF page 1, age group 90-94:\nNA | DNS | null | Carlos SALAZAR FLORES | MEX | 1933 | CLUB BANCARIO DE GUADALAJARA\n\nPDF page 2, age group 85-89:\n1 | 3:56.67 | null | Tony GOODWIN | AUS | 1937 | Manly Masters Swimming Club\n\nPDF page 3, age group 80-84:\n1 | 3:21.37 | [CR] | Gershon SHEFA | ISR | 1943 | Aquatikim\n2 | 3:42.96 | null | Koutarou YUGAWA | JPN | 1941 | NAGASAKISC\n3 | 3:43.02 | null | Kihei YOSHIMURA | JPN | 1941 | ISLAND TAKATSUKI\n4 | 3:43.35 | null | Takeki UESUGI | JPN | 1942 | TEAM SOURIN\n5 | 3:53.12 | null | Takahiro TAKIMOTO | JPN | 1941 | RILA HITACHI\n6 | 4:01.83 | null | Joaquin CANALES | ESP | 1940 | R.C. MEDITERRANEO\n7 | 4:02.27 | null | Zeev SHABTAY | ISR | 1941 | Aquatikim\n8 | 4:16.93 | null | Masamichi OGAWA | JPN | 1942 | KONAMI IKOMA\n9 | 4:23.51 | null | Alfred Otto SEEGER | GER | 1940 | TSV Lindau\n10 | 4:35.59 | null | Masaji NAGASHIMA | JPN | 1942 | BEAU SIRENE\n11 | 4:45.08 | null | Takashi OKABE | JPN | 1941 | WINGS\n12 | 5:00.41 | null | Michael READ | GBR | 1941 | Brighton SC\nNA | DNS | null | Hisayuki SHIMOMURA | JPN | 1942 | SPL KANI\n\nPDF page 4, age group 75-79:\n1 | 3:20.20 | null | Osamu KUMAGAI | JPN | 1947 | FITTA MATSUYAMA\n2 | 3:31.67 | null | Michael MACMANUS | JPN | 1946 | ITOMAN MUKAIYAMA\n3 | 3:43.35 | null | Yuichi SHIMOTSU | JPN | 1944 | PAL OTA\n4 | 3:53.54 | null | Fernando CANEPA BUSTAMANTE | PER | 1947 | PERU MASTER - Swim\n5 | 4:14.29 | null | Kenji HIROBAYASHI | JPN | 1948 | KYUSHU UNIVERSITY MASTERS\n6 | 4:23.36 | null | Morrie CHIANG | TPE | 1947 | Chinese Taipei Master Swim\nNA | DQ | null | David EDSALL | USA | 1948 | New England Masters Swim\nNA | DNS | null | Bob WHITE | USA | 1948 | Puget Sound Masters\nDavid EDSALL's source status is DSQ with reason 'GK:Swimmer did not finish'. DQ is the schema's status for disqualification."
+  },
+  "tool_actions": []
+}

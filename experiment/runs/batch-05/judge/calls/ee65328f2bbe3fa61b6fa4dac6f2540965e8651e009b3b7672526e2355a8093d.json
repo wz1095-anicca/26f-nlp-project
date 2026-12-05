@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ee65328f2bbe3fa61b6fa4dac6f2540965e8651e009b3b7672526e2355a8093d",
+  "seconds": 14.02,
+  "usage": {
+    "input_tokens": 23658,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for each of the four net income records. Every gold item has a unique matching prediction, leaving no unmatched gold items or extra predictions.",
+    "matched_items": [
+      "FY2025 Q2 — 2,428 million USD",
+      "FY2024 Q2 — 2,634 million USD",
+      "FY2025 H1 — 5,139 million USD",
+      "FY2024 H1 — 6,272 million USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

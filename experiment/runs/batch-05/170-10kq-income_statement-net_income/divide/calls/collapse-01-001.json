@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "eca6b6759fec52573274b8d89df00380e6873a84cbc5b7e072d20623d1a44031",
+  "seconds": 7.92,
+  "usage": {
+    "input_tokens": 23670,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 267,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited consolidated Net income row (PDF p. 40, printed p. 39) reports company-level actuals in USD millions (scale 1000000, segment_name NA): FY2025 Q2 287, FY2024 Q2 703, FY2025 H1 1247, and FY2024 H1 1700. Q2 and H1 are the three and six months ended September 30, respectively, in calendar 2024 for FY2025 and calendar 2023 for FY2024 (PDF pp. 39–40). PDF p. 50 rounds consolidated H1 net income to USD 1.2 billion for FY2025 and USD 1.7 billion for FY2024. The separate Net income attributable to McKesson Corporation row on PDF p. 40 is 241, 664, 1156, and 1622 million in the same period order. PDF p. 44 repeats the attributable quarterly figures and rounds the attributable H1 figures to USD 1.2 billion and USD 1.6 billion, respectively. Use the consolidated row on PDF p. 40 for the requested field. No net income guidance appears in the supplied evidence."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "26e2364c4237847640d31aacdca008c686ad8d13632dd046f29de37c46d49b77",
+  "seconds": 17.99,
+  "usage": {
+    "input_tokens": 24136,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 399,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Citibank, N.A. is supported as a lender by cross-reference. The agreement names it as Administrative Agent (PDF pp. 2, 8), and §2.5(c) expressly refers to the Agent acting in its capacity as a Lender (PDF p. 31). The supplied pages do not independently verify Citibank’s Schedule I listing or identify any other actual lender or assignee. JPMorgan Chase Bank’s syndication role, Citigroup Global Markets Inc. and J.P.Morgan Securities Inc.’s arranger and book manager roles, and the Reference Bank designations of JPMorgan Chase Bank, Citibank, N.A., Bank of America, N.A., and Deutsche Bank AG do not by themselves establish lender status (PDF pp. 2, 8, 22).\n\nSchedule I lists the initial lenders and their commitments as of November 21, 2003 (PDF pp. 14, 35, 54). The Agent’s Register records lender names, commitments, and assignments, and its entries are conclusive absent manifest error (PDF pp. 49–50, 54–55, 59). Neither source is supplied. “Lender” includes institutional signatories and institutions that join under §§2.13, 2.19, 2.20, or 2.21, subject to §2.20 (PDF p. 21). Qualifying assignees and Replacement Lenders acquire lender status upon effective assignment, and a full transfer ends the assignor’s status as a party (PDF pp. 52–55, 59). Participation purchases alone do not confer lender status (PDF pp. 34–35, 55–56). The Boeing Company is a Borrower, and it and its affiliates are excluded from Eligible Assignee status (PDF pp. 15, 17, 57, 59)."
+  },
+  "tool_actions": []
+}

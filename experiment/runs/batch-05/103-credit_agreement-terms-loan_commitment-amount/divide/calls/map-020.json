@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ee293e4d89d08e8e15dca82f62c77cf0edb43a93add13e5b40014dd030e2ae9f",
+  "seconds": 3.95,
+  "usage": {
+    "input_tokens": 23916,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 92,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 50–52 do not state the aggregate principal amount available for borrowing across all facilities. Page 51 requires Issuing Lenders to report their L/C Commitments and changes but gives no amounts. Page 52 defines the amount of an individual Letter of Credit by reference to its maximum face amount, subject to specified adjustments, but gives no facility-level totals. The requested amount cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

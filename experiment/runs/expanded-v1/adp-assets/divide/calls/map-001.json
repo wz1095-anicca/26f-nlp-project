@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aabe6dcd302e34f12309297100c1e8a73f00482e108e4cac9dded7d69dcb2729",
+  "seconds": 5.59,
+  "usage": {
+    "input_tokens": 24569,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 163,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5, Automatic Data Processing, Inc. and Subsidiaries, unaudited Consolidated Balance Sheets, directly reports consolidated Total assets of $64,096.7 million as of December 31, 2024 and $54,362.7 million as of June 30, 2024. Both are actual company-level balances (segment_name NA, scale 1000000). The amounts match Total liabilities and stockholders’ equity in both columns. The fragment shows dollar signs but does not explicitly state the currency code. FY2025 Q2 and FY2024, respectively, are inferred period labels assuming June 30 is fiscal year-end. Page 6 identifies December 31, 2024 as a six-month reporting date."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "52a97c96b15b5232d8fe46349c45500df42934f85bfd97f8d574749e15c02722",
+  "seconds": 7.8,
+  "usage": {
+    "input_tokens": 24219,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 10–13 show “$2.5 Billion” in the title of The Boeing Company 364-Day Credit Agreement. The $ symbol suggests USD, but the fragment does not explicitly identify the commitment currency by name or ISO code. Page 13 defines Available Commitments without specifying a currency. No conflicting currency is shown."
+  },
+  "tool_actions": []
+}

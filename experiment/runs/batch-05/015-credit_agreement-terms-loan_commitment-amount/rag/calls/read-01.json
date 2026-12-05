@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "49d33c04859b9cadeaa2429eb7da4c3e61889eb685cacfb1548a2bed719fbbd0",
+  "seconds": 3.19,
+  "usage": {
+    "input_tokens": 24056,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 54,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Aggregate Commitment Amount\" means",
+    "notes": "PDF p. 27, §2.1 caps aggregate outstandings at the Aggregate Commitment Amount and identifies the facility as revolving. Locate the defined dollar amount."
+  },
+  "tool_actions": []
+}

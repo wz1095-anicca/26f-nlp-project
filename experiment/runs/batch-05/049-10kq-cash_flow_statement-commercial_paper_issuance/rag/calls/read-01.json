@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "aa1374e5fadb16f7cc1b75783d5c1fdc6fd68a9c889fb0d07588d5ed7be01280",
+  "seconds": 3.26,
+  "usage": {
+    "input_tokens": 22488,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 58,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "consolidated statements of cash flows financing activities proceeds short-term debt commercial paper net",
+    "notes": "PDF p. 26 identifies the commercial paper program and outstanding balances. Locate the cash flow statement to verify issuance amounts and reporting periods."
+  },
+  "tool_actions": []
+}

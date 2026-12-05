@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3059c53af442c7f8245e04b214f4cd4098f6b75c1a16e0e6baf6ae8e55534151",
+  "seconds": 11.03,
+  "usage": {
+    "input_tokens": 23934,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "notional amounts outstanding foreign exchange contracts August 2 2024 option contracts",
+    "notes": "PDF p. 29 identifies forward and option contracts used as cash flow hedges. PDF p. 31 reports combined foreign exchange contract fair values."
+  },
+  "tool_actions": []
+}

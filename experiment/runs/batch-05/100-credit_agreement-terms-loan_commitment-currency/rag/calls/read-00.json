@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d2b134dfc293ebbfae8fb0c2d07403c281bf6701a4936d61f67f2854497ba4d7",
+  "seconds": 2.9,
+  "usage": {
+    "input_tokens": 21919,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 25,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "loan commitment aggregate principal amount currency USD EUR GBP",
+    "notes": ""
+  },
+  "tool_actions": []
+}

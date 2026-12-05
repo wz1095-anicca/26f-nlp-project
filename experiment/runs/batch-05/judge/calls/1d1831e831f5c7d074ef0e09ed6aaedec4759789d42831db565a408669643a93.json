@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1d1831e831f5c7d074ef0e09ed6aaedec4759789d42831db565a408669643a93",
+  "seconds": 10.99,
+  "usage": {
+    "input_tokens": 22046,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 57,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The prediction identifies all five roles with the same scope, including any assistant treasurer of the Borrower. The added definition reference does not change the role list."
+  },
+  "tool_actions": []
+}

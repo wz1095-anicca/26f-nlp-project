@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "96686d820879cd0fca922318980f7b5b911451df71795e5242e0a487d5c820d8",
+  "seconds": 13.09,
+  "usage": {
+    "input_tokens": 24949,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 143,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5, McKesson Corporation’s unaudited Condensed Consolidated Balance Sheets, reports actual company-level cash and cash equivalents of $2,509 million at September 30, 2024 and $4,583 million at March 31, 2024 (scale 1000000 for both). The opening March 31 balance and six-month period ending September 30 on page 7 support inferred period labels FY2025 Q2 for September 30, 2024 and FY2024 for March 31, 2024. The balance sheet uses the $ symbol without explicitly naming the currency. No conflicting cash balances appear in the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f858d572038b01fc2ef42fdea29238b86fb85101adaa5a731b5b7649ac937a8d",
+  "seconds": 3.42,
+  "usage": {
+    "input_tokens": 24893,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 62,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 identifies Wells Fargo Securities, LLC as Sole Lead Arranger and Sole Bookrunner. The lead arranger array is [\"Wells Fargo Securities, LLC\"]. The same page lists Wells Fargo Bank, National Association as Administrative Agent and Issuing Lender."
+  },
+  "tool_actions": []
+}

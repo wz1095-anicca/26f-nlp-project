@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ed2db2838b6d68cea19acbf53468843b45fe02138782ac190afdcdb9cde78832",
+  "seconds": 13.1,
+  "usage": {
+    "input_tokens": 23898,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 139,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is the likely commitment currency. The page headers (PDF pp. 60–65) identify a $2 billion revolving credit facility, and §2.07(a) (PDF p. 61) requires the commitment fee, calculated on unused Aggregate Commitments, to be paid in Dollars. The fragment does not expressly state the currency of the Aggregate Commitments or define Dollars. Section 2.10(a) (PDF pp. 63–65) provides for payments in Dollars by default and for principal and interest on Alternative Currency loans to be paid in the applicable currency, with a Dollar Equivalent fallback if payment in that currency is legally prohibited."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f6f76097b403755e6969dc05f7b0d8c96f96a5f7045ac8506d00bf907aaa6643",
+  "seconds": 4.84,
+  "usage": {
+    "input_tokens": 24443,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 identifies McKesson Corporation’s Form 10-Q for the quarter ended September 30, 2024. The table of contents on PDF page 2 lists the Condensed Consolidated Statements of Cash Flows on page 8 for the six months ended September 30, 2024 and 2023. Page 8 is outside the supplied fragment, so no capex line items, amounts, or cash-flow statement units and scale can be verified."
+  },
+  "tool_actions": []
+}

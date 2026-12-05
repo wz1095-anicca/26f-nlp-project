@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e5659d45f527b953d7e64b646f0464262079f5ab4fbe4bf3b17a3b040abdec3a",
+  "seconds": 16.59,
+  "usage": {
+    "input_tokens": 23798,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 337,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 40 cites [375] and [379] for process reward models, [380] for RLMEC, [381] for process-supervised RLHF using outcome supervision, [382] and [383] for expert iteration, [374] for its application to improving the base policy, [375] for reranking final answers, and [379] and [384] for selecting intermediate reasoning steps. It also cites [338] for supervised alignment without reinforcement learning, [336] for alignment data generated using human-written safety principles, [385] for refining examples through edits, [371] for RAFT, [386] for Quark, and [387] for ILF. Resource footnotes on page 40 are 27, OpenAssistant DeBERTa-base/large/xxlarge (https://huggingface.co/OpenAssistant), 28, Fudan Moss-7B (https://github.com/OpenLMLab/MOSS-RLHF), and 29, Stanford Flan-T5-xl (https://huggingface.co/stanfordnlp/SteamSHP-flan-t5-xl). PDF page 41 cites [369] for constitutional AI, [336] for Self-Align, [147] for self-instruct, [388] for FIGA, [389] for learning social norms and values through interaction, [193] for Stable Alignment, [390] for CoH, and [386] again for Quark. The fragment contains no bibliography entries. Named methods are visible in the text, but full work titles and author details are unverified."
+  },
+  "tool_actions": []
+}

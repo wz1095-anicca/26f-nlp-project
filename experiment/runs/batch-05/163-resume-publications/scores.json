@@ -1,0 +1,781 @@
+{
+  "case": "163-resume-publications",
+  "judge": "gpt-6.2-sol",
+  "field": "publications",
+  "gold_present": true,
+  "gold": [
+    {
+      "year": "2024",
+      "title": "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+      "authors": "Park, J.H., Kim, S.Y.",
+      "publisher": "Science Robotics"
+    },
+    {
+      "year": "2024",
+      "title": "Machine learning for adaptive control of soft robotic manipulators.",
+      "authors": "Lee, H.W., et al.",
+      "publisher": "IEEE Transactions on Robotics"
+    },
+    {
+      "year": "2023",
+      "title": "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+      "publisher": "Nature Communications",
+      "authors": "Kang, M.J., Chen, Y."
+    },
+    {
+      "year": "2023",
+      "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+      "publisher": "Advanced Materials",
+      "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+    },
+    {
+      "year": "2023",
+      "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+      "publisher": "IEEE Transactions on Automation Science and Engineering",
+      "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+    },
+    {
+      "year": "2022",
+      "title": "Soft wearable exosuits for gait assistance and rehabilitation.",
+      "publisher": "Science Translational Medicine",
+      "authors": "Kim, S.Y., Kang, M.J."
+    },
+    {
+      "year": "2022",
+      "title": "Multi-modal sensing in soft robotics: Integration and applications.",
+      "publisher": "IEEE Sensors Journal",
+      "authors": "Kang, M.J., et al."
+    },
+    {
+      "year": "2021",
+      "title": "Origami-inspired soft robots with programmable morphology.",
+      "publisher": "PNAS",
+      "authors": "Zhang, W., Park, J.H., Kang, M.J."
+    },
+    {
+      "year": "2021",
+      "title": "Human-robot physical interaction: Safety, comfort, and performance metrics.",
+      "publisher": "International Journal of Robotics Research",
+      "authors": "Kang, M.J., Lee, H.W., Chen, Y."
+    },
+    {
+      "year": "2020",
+      "title": "Soft robotic grippers with tactile sensing for delicate object manipulation.",
+      "publisher": "Soft Robotics",
+      "authors": "Lee, H.W., Kang, M.J., Kang, M.J."
+    },
+    {
+      "year": "2020",
+      "title": "Design principles for compliant robotic mechanisms.",
+      "publisher": "Mechanism and Machine Theory",
+      "authors": "Kang, M.J., Kim, S.Y., Park, J.H."
+    },
+    {
+      "year": "2019",
+      "title": "Untethered soft robots powered by liquid metal-elastomer conductors.",
+      "publisher": "Advanced Functional Materials",
+      "authors": "Chen, Y., Kang, M.J., et al."
+    },
+    {
+      "year": "2018",
+      "title": "Model-based control of soft robotic manipulators: A survey.",
+      "publisher": "IEEE Robotics & Automation Magazine",
+      "authors": "Kang, M.J., Zhang, W."
+    },
+    {
+      "year": "2017",
+      "title": "Variable stiffness actuators for adaptive robotic systems.",
+      "publisher": "IEEE/ASME Transactions on Mechatronics",
+      "authors": "Park, J.H., Lee, H.W., Kang, M.J."
+    },
+    {
+      "year": "2016",
+      "title": "Pneumatic artificial muscles for soft robotic applications.",
+      "publisher": "Journal of Intelligent Material Systems and Structures",
+      "authors": "Kang, M.J., et al."
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.publications",
+      "normalized_path": "publications",
+      "metric_id": "array_llm",
+      "score": 0.7333333333333333,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "year": "2024",
+          "title": "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+          "authors": "Park, J.H., Kim, S.Y.",
+          "publisher": "Science Robotics"
+        },
+        {
+          "year": "2024",
+          "title": "Machine learning for adaptive control of soft robotic manipulators.",
+          "authors": "Lee, H.W., et al.",
+          "publisher": "IEEE Transactions on Robotics"
+        },
+        {
+          "year": "2023",
+          "title": "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+          "publisher": "Nature Communications",
+          "authors": "Kang, M.J., Chen, Y."
+        },
+        {
+          "year": "2023",
+          "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+          "publisher": "Advanced Materials",
+          "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+        },
+        {
+          "year": "2023",
+          "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+          "publisher": "IEEE Transactions on Automation Science and Engineering",
+          "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+        },
+        {
+          "year": "2022",
+          "title": "Soft wearable exosuits for gait assistance and rehabilitation.",
+          "publisher": "Science Translational Medicine",
+          "authors": "Kim, S.Y., Kang, M.J."
+        },
+        {
+          "year": "2022",
+          "title": "Multi-modal sensing in soft robotics: Integration and applications.",
+          "publisher": "IEEE Sensors Journal",
+          "authors": "Kang, M.J., et al."
+        },
+        {
+          "year": "2021",
+          "title": "Origami-inspired soft robots with programmable morphology.",
+          "publisher": "PNAS",
+          "authors": "Zhang, W., Park, J.H., Kang, M.J."
+        },
+        {
+          "year": "2021",
+          "title": "Human-robot physical interaction: Safety, comfort, and performance metrics.",
+          "publisher": "International Journal of Robotics Research",
+          "authors": "Kang, M.J., Lee, H.W., Chen, Y."
+        },
+        {
+          "year": "2020",
+          "title": "Soft robotic grippers with tactile sensing for delicate object manipulation.",
+          "publisher": "Soft Robotics",
+          "authors": "Lee, H.W., Kang, M.J., Kang, M.J."
+        },
+        {
+          "year": "2020",
+          "title": "Design principles for compliant robotic mechanisms.",
+          "publisher": "Mechanism and Machine Theory",
+          "authors": "Kang, M.J., Kim, S.Y., Park, J.H."
+        },
+        {
+          "year": "2019",
+          "title": "Untethered soft robots powered by liquid metal-elastomer conductors.",
+          "publisher": "Advanced Functional Materials",
+          "authors": "Chen, Y., Kang, M.J., et al."
+        },
+        {
+          "year": "2018",
+          "title": "Model-based control of soft robotic manipulators: A survey.",
+          "publisher": "IEEE Robotics & Automation Magazine",
+          "authors": "Kang, M.J., Zhang, W."
+        },
+        {
+          "year": "2017",
+          "title": "Variable stiffness actuators for adaptive robotic systems.",
+          "publisher": "IEEE/ASME Transactions on Mechatronics",
+          "authors": "Park, J.H., Lee, H.W., Kang, M.J."
+        },
+        {
+          "year": "2016",
+          "title": "Pneumatic artificial muscles for soft robotic applications.",
+          "publisher": "Journal of Intelligent Material Systems and Structures",
+          "authors": "Kang, M.J., et al."
+        }
+      ],
+      "extracted_value": [
+        {
+          "year": "2024",
+          "title": "Self-healing soft robotic actuators with embedded liquid metal circuits",
+          "authors": "Kang, M.J., Park, J.H., & Kim, S.Y.",
+          "publisher": "Science Robotics"
+        },
+        {
+          "year": "2024",
+          "title": "Machine learning for adaptive control of soft robotic manipulators",
+          "authors": "Lee, H.W., Kang, M.J., et al.",
+          "publisher": "IEEE Transactions on Robotics"
+        },
+        {
+          "year": "2023",
+          "title": "Pneumatic soft robots with variable stiffness for safe human collaboration",
+          "authors": "Kang, M.J. & Chen, Y.",
+          "publisher": "Nature Communications"
+        },
+        {
+          "year": "2023",
+          "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+          "authors": "Park, J.H., Kang, M.J., & Zhang, W.",
+          "publisher": "Advanced Materials"
+        },
+        {
+          "year": "2023",
+          "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands",
+          "authors": "Kang, M.J., Lee, H.W., & Kim, S.Y.",
+          "publisher": "IEEE Transactions on Automation Science and Engineering"
+        },
+        {
+          "year": "2022",
+          "title": "Soft wearable exosuits for gait assistance and rehabilitation",
+          "authors": "Kim, S.Y. & Kang, M.J.",
+          "publisher": "Science Translational Medicine"
+        },
+        {
+          "year": "2022",
+          "title": "Multi-modal sensing in soft robotics: Integration and applications",
+          "authors": "Kang, M.J. et al.",
+          "publisher": "IEEE Sensors Journal"
+        },
+        {
+          "year": "2021",
+          "title": "Origami-inspired soft robots with programmable morphology",
+          "authors": "Zhang, W., Park, J.H., & Kang, M.J.",
+          "publisher": "PNAS"
+        },
+        {
+          "year": "2021",
+          "title": "Human-robot physical interaction: Safety, comfort, and performance metrics",
+          "authors": "Kang, M.J., Lee, H.W., & Chen, Y.",
+          "publisher": "International Journal of Robotics Research"
+        },
+        {
+          "year": "2020",
+          "title": "Soft robotic grippers with tactile sensing for delicate object manipulation",
+          "authors": "Lee, H.W. & Kang, M.J.",
+          "publisher": "Soft Robotics"
+        },
+        {
+          "year": "2020",
+          "title": "Design principles for compliant robotic mechanisms",
+          "authors": "Kang, M.J., Kim, S.Y., & Park, J.H.",
+          "publisher": "Mechanism and Machine Theory"
+        },
+        {
+          "year": "2019",
+          "title": "Untethered soft robots powered by liquid metal-elastomer conductors",
+          "authors": "Chen, Y., Kang, M.J., et al.",
+          "publisher": "Advanced Functional Materials"
+        },
+        {
+          "year": "2018",
+          "title": "Model-based control of soft robotic manipulators: A survey",
+          "authors": "Kang, M.J. & Zhang, W.",
+          "publisher": "IEEE Robotics & Automation Magazine"
+        },
+        {
+          "year": "2017",
+          "title": "Variable stiffness actuators for adaptive robotic systems",
+          "authors": "Park, J.H., Lee, H.W., & Kang, M.J.",
+          "publisher": "IEEE/ASME Transactions on Mechatronics"
+        },
+        {
+          "year": "2016",
+          "title": "Pneumatic artificial muscles for soft robotic applications",
+          "authors": "Kang, M.J. et al.",
+          "publisher": "Journal of Intelligent Material Systems and Structures"
+        }
+      ],
+      "reasoning": "The schema assigns no exact-string metric to individual fields. I treated terminal periods and author-list separators as formatting differences while preserving the names, their order, repeated entrie...",
+      "array_breakdown": {
+        "matched": 11,
+        "missed_gold": 4,
+        "spurious_pred": 4,
+        "precision": 0.7333333333333333,
+        "recall": 0.7333333333333333,
+        "f1": 0.7333333333333333,
+        "matched_items": [
+          "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+          "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+          "Soft wearable exosuits for gait assistance and rehabilitation.",
+          "Multi-modal sensing in soft robotics: Integration and applications.",
+          "Origami-inspired soft robots with programmable morphology.",
+          "Human-robot physical interaction: Safety, comfort, and performance metrics.",
+          "Design principles for compliant robotic mechanisms.",
+          "Untethered soft robots powered by liquid metal-elastomer conductors.",
+          "Model-based control of soft robotic manipulators: A survey.",
+          "Variable stiffness actuators for adaptive robotic systems.",
+          "Pneumatic artificial muscles for soft robotic applications."
+        ],
+        "missed_gold_items": [
+          "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+          "Machine learning for adaptive control of soft robotic manipulators.",
+          "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+          "Soft robotic grippers with tactile sensing for delicate object manipulation."
+        ],
+        "spurious_pred_items": [
+          "Self-healing soft robotic actuators with embedded liquid metal circuits",
+          "Machine learning for adaptive control of soft robotic manipulators",
+          "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+          "Soft robotic grippers with tactile sensing for delicate object manipulation"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e4d17853cda129854ccbd5426c7f5900ed382e83a709848cad53998be9d3ec3b"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.publications",
+      "normalized_path": "publications",
+      "metric_id": "array_llm",
+      "score": 0.4,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "year": "2024",
+          "title": "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+          "authors": "Park, J.H., Kim, S.Y.",
+          "publisher": "Science Robotics"
+        },
+        {
+          "year": "2024",
+          "title": "Machine learning for adaptive control of soft robotic manipulators.",
+          "authors": "Lee, H.W., et al.",
+          "publisher": "IEEE Transactions on Robotics"
+        },
+        {
+          "year": "2023",
+          "title": "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+          "publisher": "Nature Communications",
+          "authors": "Kang, M.J., Chen, Y."
+        },
+        {
+          "year": "2023",
+          "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+          "publisher": "Advanced Materials",
+          "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+        },
+        {
+          "year": "2023",
+          "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+          "publisher": "IEEE Transactions on Automation Science and Engineering",
+          "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+        },
+        {
+          "year": "2022",
+          "title": "Soft wearable exosuits for gait assistance and rehabilitation.",
+          "publisher": "Science Translational Medicine",
+          "authors": "Kim, S.Y., Kang, M.J."
+        },
+        {
+          "year": "2022",
+          "title": "Multi-modal sensing in soft robotics: Integration and applications.",
+          "publisher": "IEEE Sensors Journal",
+          "authors": "Kang, M.J., et al."
+        },
+        {
+          "year": "2021",
+          "title": "Origami-inspired soft robots with programmable morphology.",
+          "publisher": "PNAS",
+          "authors": "Zhang, W., Park, J.H., Kang, M.J."
+        },
+        {
+          "year": "2021",
+          "title": "Human-robot physical interaction: Safety, comfort, and performance metrics.",
+          "publisher": "International Journal of Robotics Research",
+          "authors": "Kang, M.J., Lee, H.W., Chen, Y."
+        },
+        {
+          "year": "2020",
+          "title": "Soft robotic grippers with tactile sensing for delicate object manipulation.",
+          "publisher": "Soft Robotics",
+          "authors": "Lee, H.W., Kang, M.J., Kang, M.J."
+        },
+        {
+          "year": "2020",
+          "title": "Design principles for compliant robotic mechanisms.",
+          "publisher": "Mechanism and Machine Theory",
+          "authors": "Kang, M.J., Kim, S.Y., Park, J.H."
+        },
+        {
+          "year": "2019",
+          "title": "Untethered soft robots powered by liquid metal-elastomer conductors.",
+          "publisher": "Advanced Functional Materials",
+          "authors": "Chen, Y., Kang, M.J., et al."
+        },
+        {
+          "year": "2018",
+          "title": "Model-based control of soft robotic manipulators: A survey.",
+          "publisher": "IEEE Robotics & Automation Magazine",
+          "authors": "Kang, M.J., Zhang, W."
+        },
+        {
+          "year": "2017",
+          "title": "Variable stiffness actuators for adaptive robotic systems.",
+          "publisher": "IEEE/ASME Transactions on Mechatronics",
+          "authors": "Park, J.H., Lee, H.W., Kang, M.J."
+        },
+        {
+          "year": "2016",
+          "title": "Pneumatic artificial muscles for soft robotic applications.",
+          "publisher": "Journal of Intelligent Material Systems and Structures",
+          "authors": "Kang, M.J., et al."
+        }
+      ],
+      "extracted_value": [
+        {
+          "year": "2024",
+          "title": "Self-healing soft robotic actuators with embedded liquid metal circuits",
+          "authors": "Kang, M.J., Park, J.H., & Kim, S.Y.",
+          "publisher": "Science Robotics"
+        },
+        {
+          "year": "2024",
+          "title": "Machine learning for adaptive control of soft robotic manipulators",
+          "authors": "Lee, H.W., Kang, M.J., et al.",
+          "publisher": "IEEE Transactions on Robotics"
+        },
+        {
+          "year": "2023",
+          "title": "Pneumatic soft robots with variable stiffness for safe human collaboration",
+          "authors": "Kang, M.J. & Chen, Y.",
+          "publisher": "Nature Communications"
+        },
+        {
+          "year": "2023",
+          "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+          "authors": "Park, J.H., Kang, M.J., & Zhang, W.",
+          "publisher": "Advanced Materials"
+        },
+        {
+          "year": "2023",
+          "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands",
+          "authors": "Kang, M.J., Lee, H.W., & Kim, S.Y.",
+          "publisher": "IEEE Transactions on Automation Science and Engineering"
+        },
+        {
+          "year": "2022",
+          "title": "Soft wearable exosuits for gait assistance and rehabilitation",
+          "authors": "Kim, S.Y. & Kang, M.J.",
+          "publisher": "Science Translational Medicine"
+        },
+        {
+          "year": "2022",
+          "title": "Multi-modal sensing in soft robotics: Integration and applications",
+          "authors": "Kang, M.J. et al.",
+          "publisher": "IEEE Sensors Journal"
+        },
+        {
+          "year": "2021",
+          "title": "Origami-inspired soft robots with programmable morphology",
+          "authors": "Zhang, W., Park, J.H., & Kang, M.J.",
+          "publisher": "PNAS"
+        },
+        {
+          "year": "2021",
+          "title": "Human-robot physical interaction: Safety, comfort, and performance metrics",
+          "authors": "Kang, M.J., Lee, H.W., & Chen, Y.",
+          "publisher": "International Journal of Robotics Research"
+        },
+        {
+          "year": "2020",
+          "title": "Soft robotic grippers with tactile sensing for delicate object manipulation",
+          "authors": "Lee, H.W. & Kang, M.J.",
+          "publisher": "Soft Robotics"
+        }
+      ],
+      "reasoning": "Six predictions match all four fields after treating terminal title periods and author-list separators as formatting differences. No field-specific exact-match rule was configured. Four predictions fa...",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 9,
+        "spurious_pred": 4,
+        "precision": 0.6,
+        "recall": 0.4,
+        "f1": 0.48,
+        "matched_items": [
+          "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+          "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+          "Soft wearable exosuits for gait assistance and rehabilitation.",
+          "Multi-modal sensing in soft robotics: Integration and applications.",
+          "Origami-inspired soft robots with programmable morphology.",
+          "Human-robot physical interaction: Safety, comfort, and performance metrics."
+        ],
+        "missed_gold_items": [
+          "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+          "Machine learning for adaptive control of soft robotic manipulators.",
+          "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+          "Soft robotic grippers with tactile sensing for delicate object manipulation.",
+          "Design principles for compliant robotic mechanisms.",
+          "Untethered soft robots powered by liquid metal-elastomer conductors.",
+          "Model-based control of soft robotic manipulators: A survey.",
+          "Variable stiffness actuators for adaptive robotic systems.",
+          "Pneumatic artificial muscles for soft robotic applications."
+        ],
+        "spurious_pred_items": [
+          "Self-healing soft robotic actuators with embedded liquid metal circuits",
+          "Machine learning for adaptive control of soft robotic manipulators",
+          "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+          "Soft robotic grippers with tactile sensing for delicate object manipulation"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f04b1a2ba5bc4b55afa92e1171669523b519a6758892ee550794d678be305204"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.publications",
+      "normalized_path": "publications",
+      "metric_id": "array_llm",
+      "score": 0.7333333333333333,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "year": "2024",
+          "title": "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+          "authors": "Park, J.H., Kim, S.Y.",
+          "publisher": "Science Robotics"
+        },
+        {
+          "year": "2024",
+          "title": "Machine learning for adaptive control of soft robotic manipulators.",
+          "authors": "Lee, H.W., et al.",
+          "publisher": "IEEE Transactions on Robotics"
+        },
+        {
+          "year": "2023",
+          "title": "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+          "publisher": "Nature Communications",
+          "authors": "Kang, M.J., Chen, Y."
+        },
+        {
+          "year": "2023",
+          "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+          "publisher": "Advanced Materials",
+          "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+        },
+        {
+          "year": "2023",
+          "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+          "publisher": "IEEE Transactions on Automation Science and Engineering",
+          "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+        },
+        {
+          "year": "2022",
+          "title": "Soft wearable exosuits for gait assistance and rehabilitation.",
+          "publisher": "Science Translational Medicine",
+          "authors": "Kim, S.Y., Kang, M.J."
+        },
+        {
+          "year": "2022",
+          "title": "Multi-modal sensing in soft robotics: Integration and applications.",
+          "publisher": "IEEE Sensors Journal",
+          "authors": "Kang, M.J., et al."
+        },
+        {
+          "year": "2021",
+          "title": "Origami-inspired soft robots with programmable morphology.",
+          "publisher": "PNAS",
+          "authors": "Zhang, W., Park, J.H., Kang, M.J."
+        },
+        {
+          "year": "2021",
+          "title": "Human-robot physical interaction: Safety, comfort, and performance metrics.",
+          "publisher": "International Journal of Robotics Research",
+          "authors": "Kang, M.J., Lee, H.W., Chen, Y."
+        },
+        {
+          "year": "2020",
+          "title": "Soft robotic grippers with tactile sensing for delicate object manipulation.",
+          "publisher": "Soft Robotics",
+          "authors": "Lee, H.W., Kang, M.J., Kang, M.J."
+        },
+        {
+          "year": "2020",
+          "title": "Design principles for compliant robotic mechanisms.",
+          "publisher": "Mechanism and Machine Theory",
+          "authors": "Kang, M.J., Kim, S.Y., Park, J.H."
+        },
+        {
+          "year": "2019",
+          "title": "Untethered soft robots powered by liquid metal-elastomer conductors.",
+          "publisher": "Advanced Functional Materials",
+          "authors": "Chen, Y., Kang, M.J., et al."
+        },
+        {
+          "year": "2018",
+          "title": "Model-based control of soft robotic manipulators: A survey.",
+          "publisher": "IEEE Robotics & Automation Magazine",
+          "authors": "Kang, M.J., Zhang, W."
+        },
+        {
+          "year": "2017",
+          "title": "Variable stiffness actuators for adaptive robotic systems.",
+          "publisher": "IEEE/ASME Transactions on Mechatronics",
+          "authors": "Park, J.H., Lee, H.W., Kang, M.J."
+        },
+        {
+          "year": "2016",
+          "title": "Pneumatic artificial muscles for soft robotic applications.",
+          "publisher": "Journal of Intelligent Material Systems and Structures",
+          "authors": "Kang, M.J., et al."
+        }
+      ],
+      "extracted_value": [
+        {
+          "year": "2024",
+          "title": "Self-healing soft robotic actuators with embedded liquid metal circuits",
+          "authors": "Kang, M.J., Park, J.H., & Kim, S.Y.",
+          "publisher": "Science Robotics"
+        },
+        {
+          "year": "2024",
+          "title": "Machine learning for adaptive control of soft robotic manipulators",
+          "authors": "Lee, H.W., Kang, M.J., et al.",
+          "publisher": "IEEE Transactions on Robotics"
+        },
+        {
+          "year": "2023",
+          "title": "Pneumatic soft robots with variable stiffness for safe human collaboration",
+          "authors": "Kang, M.J. & Chen, Y.",
+          "publisher": "Nature Communications"
+        },
+        {
+          "year": "2023",
+          "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+          "authors": "Park, J.H., Kang, M.J., & Zhang, W.",
+          "publisher": "Advanced Materials"
+        },
+        {
+          "year": "2023",
+          "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands",
+          "authors": "Kang, M.J., Lee, H.W., & Kim, S.Y.",
+          "publisher": "IEEE Transactions on Automation Science and Engineering"
+        },
+        {
+          "year": "2022",
+          "title": "Soft wearable exosuits for gait assistance and rehabilitation",
+          "authors": "Kim, S.Y. & Kang, M.J.",
+          "publisher": "Science Translational Medicine"
+        },
+        {
+          "year": "2022",
+          "title": "Multi-modal sensing in soft robotics: Integration and applications",
+          "authors": "Kang, M.J. et al.",
+          "publisher": "IEEE Sensors Journal"
+        },
+        {
+          "year": "2021",
+          "title": "Origami-inspired soft robots with programmable morphology",
+          "authors": "Zhang, W., Park, J.H., & Kang, M.J.",
+          "publisher": "PNAS"
+        },
+        {
+          "year": "2021",
+          "title": "Human-robot physical interaction: Safety, comfort, and performance metrics",
+          "authors": "Kang, M.J., Lee, H.W., & Chen, Y.",
+          "publisher": "International Journal of Robotics Research"
+        },
+        {
+          "year": "2020",
+          "title": "Soft robotic grippers with tactile sensing for delicate object manipulation",
+          "authors": "Lee, H.W. & Kang, M.J.",
+          "publisher": "Soft Robotics"
+        },
+        {
+          "year": "2020",
+          "title": "Design principles for compliant robotic mechanisms",
+          "authors": "Kang, M.J., Kim, S.Y., & Park, J.H.",
+          "publisher": "Mechanism and Machine Theory"
+        },
+        {
+          "year": "2019",
+          "title": "Untethered soft robots powered by liquid metal-elastomer conductors",
+          "authors": "Chen, Y., Kang, M.J., et al.",
+          "publisher": "Advanced Functional Materials"
+        },
+        {
+          "year": "2018",
+          "title": "Model-based control of soft robotic manipulators: A survey",
+          "authors": "Kang, M.J. & Zhang, W.",
+          "publisher": "IEEE Robotics & Automation Magazine"
+        },
+        {
+          "year": "2017",
+          "title": "Variable stiffness actuators for adaptive robotic systems",
+          "authors": "Park, J.H., Lee, H.W., & Kang, M.J.",
+          "publisher": "IEEE/ASME Transactions on Mechatronics"
+        },
+        {
+          "year": "2016",
+          "title": "Pneumatic artificial muscles for soft robotic applications",
+          "authors": "Kang, M.J. et al.",
+          "publisher": "Journal of Intelligent Material Systems and Structures"
+        },
+        {
+          "title": "Design and Control of Compliant Robotic Manipulators for Safe Human-Robot Interaction"
+        }
+      ],
+      "reasoning": "I treated terminal title periods and citation separators as formatting differences because no field-level exact-match rule was specified. The 15 corresponding records all agree on title wording, year,...",
+      "array_breakdown": {
+        "matched": 11,
+        "missed_gold": 4,
+        "spurious_pred": 5,
+        "precision": 0.6875,
+        "recall": 0.7333333333333333,
+        "f1": 0.7096774193548386,
+        "matched_items": [
+          "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+          "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+          "Soft wearable exosuits for gait assistance and rehabilitation.",
+          "Multi-modal sensing in soft robotics: Integration and applications.",
+          "Origami-inspired soft robots with programmable morphology.",
+          "Human-robot physical interaction: Safety, comfort, and performance metrics.",
+          "Design principles for compliant robotic mechanisms.",
+          "Untethered soft robots powered by liquid metal-elastomer conductors.",
+          "Model-based control of soft robotic manipulators: A survey.",
+          "Variable stiffness actuators for adaptive robotic systems.",
+          "Pneumatic artificial muscles for soft robotic applications."
+        ],
+        "missed_gold_items": [
+          "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+          "Machine learning for adaptive control of soft robotic manipulators.",
+          "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+          "Soft robotic grippers with tactile sensing for delicate object manipulation."
+        ],
+        "spurious_pred_items": [
+          "Self-healing soft robotic actuators with embedded liquid metal circuits",
+          "Machine learning for adaptive control of soft robotic manipulators",
+          "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+          "Soft robotic grippers with tactile sensing for delicate object manipulation",
+          "Design and Control of Compliant Robotic Manipulators for Safe Human-Robot Interaction"
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0ea787f148a32ae7d1699fcbd19e858c6a694b730d9b31c86abb590cedd00405"
+      ]
+    }
+  }
+}

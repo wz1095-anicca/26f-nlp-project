@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "12851ecb471250cad48080d91ad5d377e3ac6bf4ebe05284ca149966d3300903",
+  "seconds": 10.62,
+  "usage": {
+    "input_tokens": 24015,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 44,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "21",
+    "notes": "Search results show FX forwards and lease options, neither establishing option-contract notionals. Inspect full derivatives disclosure on PDF p. 21."
+  },
+  "tool_actions": []
+}

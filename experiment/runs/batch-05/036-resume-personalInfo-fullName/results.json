@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "Dr. Isabella Rossi",
+    "completed_calls": 1,
+    "max_input_units": 13232,
+    "usage": {
+      "input_tokens": 25351,
+      "cached_input_tokens": 19328,
+      "output_tokens": 12
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "Dr. Isabella Rossi",
+    "completed_calls": 2,
+    "max_input_units": 2605,
+    "usage": {
+      "input_tokens": 42606,
+      "cached_input_tokens": 36864,
+      "output_tokens": 30
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Dr. Isabella Rossi",
+    "completed_calls": 3,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 69148,
+      "cached_input_tokens": 57984,
+      "output_tokens": 97
+    }
+  }
+}

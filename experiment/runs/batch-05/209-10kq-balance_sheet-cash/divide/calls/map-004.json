@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "13ba12940f3309059646bae3fd0b9d5c15ee876d862d2ca56174d139dede0358",
+  "seconds": 12.16,
+  "usage": {
+    "input_tokens": 24059,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 104,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 12 reports actual Cash of $14 million (value 14, scale 1000000) as of September 30, 2024 (FY2025 Q2, per p. 13). The amount is a component of assets held for sale. The table heading is truncated, so the specific business and its reporting segment are unconfirmed. The row is labeled only 'Cash'. The fragment does not provide consolidated cash and cash equivalents."
+  },
+  "tool_actions": []
+}

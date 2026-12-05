@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "687ec407c0e8a655d91bb19a9493e2be379981dcd623da9f854a59e01ceec51a",
+  "seconds": 4.82,
+  "usage": {
+    "input_tokens": 23911,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 47 indicates that the company moved from net income in FY2024 H1 (six months ended January 31, 2024) to a net loss in FY2025 H1 (six months ended January 31, 2025). The actual company-level Yoy change therefore implies a decline of more than 100%, but the exact percentage is unavailable. The $152,565 and $207,653 figures reflect net loss and net income adjusted for non-cash items in the operating cash flow discussion. The fragment provides neither unadjusted net income amounts nor a reported net income growth percentage."
+  },
+  "tool_actions": []
+}

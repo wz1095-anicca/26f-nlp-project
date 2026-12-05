@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "60266d4d1003502bba3dbc98be0b17a1e7136ea93ae2c01db031f3c030da2356",
+  "seconds": 2.76,
+  "usage": {
+    "input_tokens": 22586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "net income increased decreased net income growth net profit year over year",
+    "notes": ""
+  },
+  "tool_actions": []
+}

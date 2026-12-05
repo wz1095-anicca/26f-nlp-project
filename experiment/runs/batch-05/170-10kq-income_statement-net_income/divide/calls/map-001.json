@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a9194896b0e7a97b5d19a66c0d17c402222d11a1c951f866d6e788d264db2811",
+  "seconds": 7.29,
+  "usage": {
+    "input_tokens": 23340,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 250,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited consolidated Net income, in USD millions (scale 1000000), is 287 for the three months ended September 30, 2024 (FY2025 Q2) and 703 for the three months ended September 30, 2023 (FY2024 Q2), per PDF page 6. It is 1,247 for the six months ended September 30, 2024 (FY2025 H1) and 1,700 for the six months ended September 30, 2023 (FY2024 H1), per PDF page 7 and independently confirmed by the cash flow statement on PDF page 8. The fiscal labels are inferred from the March 31 opening balances on page 7. All four entries are company-level actuals. Pages 6–7 break the matching totals into parent amounts of 241, 664, 1,156, and 1,622 and noncontrolling interests of 46, 39, 91, and 78, respectively. PDF page 4 shows a separate comprehensive income metric. The income statement’s Net income row is outside this fragment."
+  },
+  "tool_actions": []
+}

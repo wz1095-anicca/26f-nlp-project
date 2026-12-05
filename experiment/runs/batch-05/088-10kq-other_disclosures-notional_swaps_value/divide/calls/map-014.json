@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "db7c4459e90512cb7b97251dbf3397f0e5ae76dd65e61ac99cff122a6876ad75",
+  "seconds": 10.89,
+  "usage": {
+    "input_tokens": 23958,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 37 states that the investment portfolio contains no credit default swaps or derivatives. This statement applies to the investment portfolio and does not establish a company-wide zero notional value for swap agreements. No total swap notional value is reported on PDF pp. 36–38."
+  },
+  "tool_actions": []
+}

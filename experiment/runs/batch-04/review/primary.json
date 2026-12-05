@@ -1,0 +1,251 @@
+{
+  "sw-groups": {
+    "A": {
+      "status": "answered",
+      "supported_age_group_counts": [
+        1,
+        4,
+        12
+      ],
+      "notes": "All 17; DNS, NT and record flags agree; printed DSQ is rendered DQ as the schema requests."
+    },
+    "B": {
+      "status": "answered",
+      "supported_age_group_counts": [
+        1,
+        4,
+        12
+      ],
+      "notes": "All 17; DNS, NT and record flags agree; printed DSQ is rendered DQ as the schema requests."
+    },
+    "C": {
+      "status": "answered",
+      "supported_age_group_counts": [
+        1,
+        4,
+        12
+      ],
+      "notes": "All 17; DNS, NT and record flags agree; printed DSQ is rendered DQ as the schema requests."
+    }
+  },
+  "fa-all": {
+    "A": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "substantive_caption_errors": []
+    },
+    "B": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "substantive_caption_errors": []
+    },
+    "C": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "substantive_caption_errors": []
+    }
+  },
+  "dr-all": {
+    "A": {
+      "status": "no submission"
+    },
+    "B": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "substantive_caption_errors": []
+    },
+    "C": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "substantive_caption_errors": []
+    }
+  },
+  "dr-local": {
+    "A": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        16,
+        17
+      ],
+      "substantive_caption_errors": []
+    },
+    "B": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        16,
+        17
+      ],
+      "substantive_caption_errors": []
+    },
+    "C": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        16,
+        17
+      ],
+      "substantive_caption_errors": []
+    }
+  },
+  "fa-local": {
+    "A": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2
+      ],
+      "substantive_caption_errors": []
+    },
+    "B": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2
+      ],
+      "substantive_caption_errors": []
+    },
+    "C": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        2
+      ],
+      "substantive_caption_errors": []
+    }
+  },
+  "sw-distance": {
+    "A": {
+      "status": "answered",
+      "supported_distance": "50m"
+    },
+    "B": {
+      "status": "answered",
+      "supported_distance": "50m"
+    },
+    "C": {
+      "status": "answered",
+      "supported_distance": "50m"
+    }
+  },
+  "fa-spread": {
+    "A": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        9
+      ],
+      "substantive_caption_errors": []
+    },
+    "B": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        9
+      ],
+      "substantive_caption_errors": []
+    },
+    "C": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        9
+      ],
+      "substantive_caption_errors": []
+    }
+  },
+  "dr-spread": {
+    "A": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        17
+      ],
+      "substantive_caption_errors": []
+    },
+    "B": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        17
+      ],
+      "substantive_caption_errors": []
+    },
+    "C": {
+      "status": "answered",
+      "supported_figure_numbers": [
+        1,
+        17
+      ],
+      "substantive_caption_errors": []
+    }
+  }
+}

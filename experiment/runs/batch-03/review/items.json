@@ -1,0 +1,44 @@
+[
+  {
+    "id": "S1",
+    "field": "event_details.category",
+    "pdf": "../../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table3.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/sport/swimming/swimming-schema.json"
+  },
+  {
+    "id": "S2",
+    "field": "age_groups",
+    "pdf": "../../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table3.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/sport/swimming/swimming-schema.json"
+  },
+  {
+    "id": "F1",
+    "field": "balance_sheet.total_assets",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json"
+  },
+  {
+    "id": "F2",
+    "field": "income_statement.basic_eps",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json"
+  },
+  {
+    "id": "P1",
+    "field": "authors",
+    "pdf": "../../../../sources/extract-bench/dataset/academic/research/pdf+gold/[fan24] rag survey.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/academic/research/research-schema.json"
+  },
+  {
+    "id": "P2",
+    "field": "keywords",
+    "pdf": "../../../../sources/extract-bench/dataset/academic/research/pdf+gold/[fan24] rag survey.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/academic/research/research-schema.json"
+  },
+  {
+    "id": "F3",
+    "field": "balance_sheet.total_assets",
+    "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/wdc_10q_fy2025q2.pdf",
+    "schema_file": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json"
+  }
+]

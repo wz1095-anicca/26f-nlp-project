@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bc9ce50e3c0c94dc6dacbe4ba9b75241433142962907e28c50a2187d2a4d3761",
+  "seconds": 11.73,
+  "usage": {
+    "input_tokens": 23336,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 54,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "Search returned assignment forms on pp. 94–97 and administrative-agent fee language on pp. 4–5. None establishes a lead arranger. Check the cover for named roles."
+  },
+  "tool_actions": []
+}

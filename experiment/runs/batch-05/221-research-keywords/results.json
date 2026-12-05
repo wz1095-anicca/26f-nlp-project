@@ -1,0 +1,49 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "Large Language Models",
+      "Emergent Abilities",
+      "Adaptation Tuning",
+      "Utilization",
+      "Alignment",
+      "Capacity Evaluation"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 863263,
+    "usage": {
+      "input_tokens": 256096,
+      "cached_input_tokens": 13696,
+      "output_tokens": 30
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "Large Language Models",
+      "Emergent Abilities",
+      "Adaptation Tuning",
+      "Utilization",
+      "Alignment",
+      "Capacity Evaluation"
+    ],
+    "completed_calls": 3,
+    "max_input_units": 9379,
+    "usage": {
+      "input_tokens": 69496,
+      "cached_input_tokens": 57984,
+      "output_tokens": 104
+    }
+  },
+  "divide": {
+    "status": "failed",
+    "reason": "Supervisor compression made no progress; all intermediate records retained.",
+    "completed_calls": 140,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 3323064,
+      "cached_input_tokens": 2651648,
+      "output_tokens": 71656
+    }
+  }
+}

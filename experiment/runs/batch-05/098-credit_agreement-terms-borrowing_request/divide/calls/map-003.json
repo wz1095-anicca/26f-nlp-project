@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "12c389a02720c86f7f72208cdd74f44616991c6434e5a4ebb29701c23f9a3abf",
+  "seconds": 11.4,
+  "usage": {
+    "input_tokens": 24014,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 94,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 11–13 do not specify the Borrower’s drawdown notice period, submission method, or recipient. The five RFR Business Days on p. 11 are SOFR and SONIA rate lookbacks. The three Business Days and written request on p. 12 relate to Defaulting Lender provisions. The Electronic Signature definition on p. 13 does not establish a permitted submission method for drawdown requests."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "68a513fbca5bfb63f295357716b3190f9d09bd9e32db5dc876d12416bc3d9364",
+  "seconds": 5.87,
+  "usage": {
+    "input_tokens": 24259,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s unaudited condensed consolidated balance sheets (PDF p. 6) report net property, plant and equipment of USD 2,930 million as of December 27, 2024 (FY2025 Q2) and USD 3,167 million as of June 28, 2024 (FY2024). Both are actuals with segment_type company, segment_name NA, unit USD, and scale 1000000. PDF p. 16 confirms both amounts and reconciles gross PP&E less accumulated depreciation to the reported net balances. PDF p. 20 confirms both fiscal period labels. The map 0 fragment did not include the balance sheets, but pp. 6 and 16 resolve its uncertainty. No conflicting balances or segment-level net PP&E amounts appear in the supplied evidence."
+  },
+  "tool_actions": []
+}

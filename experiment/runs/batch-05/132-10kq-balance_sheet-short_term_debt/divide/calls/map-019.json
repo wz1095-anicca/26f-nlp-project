@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2b99283657ef0233ed1913358db0266181793c215e2aa70705a6d56e14667830",
+  "seconds": 11.55,
+  "usage": {
+    "input_tokens": 22464,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s consolidated short-term debt balance is unavailable in PDF pp. 39–41. PDF p. 39 (printed p. 38) reports $775 million of opioid settlement liabilities estimated to be paid within 12 months as of September 30, 2024 (FY2025 Q2), classified in Other accrued liabilities. Exclude this litigation accrual from short-term debt. PDF p. 40 reports interest expense but gives no debt principal balance."
+  },
+  "tool_actions": []
+}

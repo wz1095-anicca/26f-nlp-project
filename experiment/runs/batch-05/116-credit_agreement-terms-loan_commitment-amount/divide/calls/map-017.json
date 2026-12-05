@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7e99a8acd0852c66a2cfcfed31fe614c0473ffa98deea015773a543d0c9ff4c3",
+  "seconds": 13.44,
+  "usage": {
+    "input_tokens": 23998,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment amount is undetermined from this fragment. PDF p. 52 (agreement p. 45) refers to the Lenders providing Commitments and making Loans without stating an amount. PDF p. 53 (agreement p. 46) cross-references Section 2.01 for Loans made or acquired by a Lender, but Section 2.01 is outside the fragment. The Net Available Amount on PDF p. 52 caps prepayments, and the payment-in-kind provision on PDF p. 54 increases outstanding principal. Neither establishes borrowing capacity."
+  },
+  "tool_actions": []
+}

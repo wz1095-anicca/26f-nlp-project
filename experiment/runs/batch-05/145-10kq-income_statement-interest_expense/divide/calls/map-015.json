@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "06c1fe1eb837c3b1472e2138e7c3c05367cfc41b68cd37dfe00f289a37f97123",
+  "seconds": 13.98,
+  "usage": {
+    "input_tokens": 24750,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 198,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Consolidated actual Interest expense, USD millions (scale 1000000, segment_type company, segment_name NA). PDF p. 41, Second Quarter and First Half Overview: FY2025 Q2 (three months ended December 27, 2024) −95; FY2024 Q2 (three months ended December 29, 2023) −108. PDF p. 42: FY2025 H1 (six months ended December 27, 2024) −194; FY2024 H1 (six months ended December 29, 2023) −206. Fiscal-year labels are inferred from the period-end dates and overview heading. Values retain the reported parenthetical signs. Use the standalone Interest expense row, distinct from interest income, total interest and other expense, net, and tax settlement interest on p. 40. No segment-level interest expense or guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,56 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4e89122230837cb19cc34bd95679d9413af8ff20d483af637c28083b532ed792",
+  "seconds": 9.27,
+  "usage": {
+    "input_tokens": 23360,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 344,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 prediction agrees with the gold item on six fields, but its unit is '%' instead of 'NA' and its value is -158.0 instead of null. The FY2025 H1 prediction also differs in data_period and has no corresponding gold item. Neither prediction satisfies every field.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null,
+        "comparison_type": "Yoy"
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": null,
+        "value": -158.0,
+        "comparison_type": "Yoy"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "%",
+        "scale": null,
+        "value": -106.6,
+        "comparison_type": "Yoy"
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 1,
+      "spurious_pred": 2
+    }
+  },
+  "tool_actions": []
+}

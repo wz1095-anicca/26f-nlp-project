@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c426cc15ac4d15a0199ca88f7b9e19d4d79c9774bf8bafaf206a9182628a9685",
+  "seconds": 22.44,
+  "usage": {
+    "input_tokens": 24952,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 127,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5, McKesson Corporation’s unaudited condensed consolidated balance sheets, reports “Property, plant, and equipment, net” of 2,361 as of September 30, 2024, and 2,316 as of March 31, 2024. Both are company-level actuals (segment_name NA), in USD millions (scale 1000000). The dates map to FY2025 Q2 and FY2024, respectively, assuming March 31 is the fiscal year-end. The fragment shows the balance-sheet dates without explicit fiscal period labels."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "945fbbc8cdae9ad3ff87fb4d1da5750e7c079c1a7fc424f0e3b74e9875dbdbb7",
+  "seconds": 14.89,
+  "usage": {
+    "input_tokens": 23912,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 238,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from pp. 37–38: Large Language Models (LLMs), LLM Alignment, Helpfulness, Honesty, Harmlessness, Correctness, Red Teaming, Human Feedback, Human Preferences, Human Annotation, Human Labeler Selection, Reinforcement Learning from Human Feedback (RLHF), Supervised Fine-Tuning, Reward Modeling, Proximal Policy Optimization (PPO). Page 37 describes helpfulness, honesty, and harmlessness as representative alignment criteria and notes that correctness can substitute for honesty. It covers labeler screening and three feedback collection approaches: ranking-based (including Elo ratings), question-based, and rule-based. Pages 37–38 describe Sparrow’s pairwise response preferences and rule-violation feedback. Page 38 describes GPT-4 zero-shot classifiers as rule-based reward models and shows the RLHF workflow in Fig. 12: supervised fine-tuning on demonstrations, reward model training on feedback, and RL fine-tuning with PPO. The reward-model discussion is truncated at the end of p. 38. Page 36 has no supplied text. No explicit author keyword list appears in the fragment."
+  },
+  "tool_actions": []
+}

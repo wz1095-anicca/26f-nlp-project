@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "79952535574669854300e31b9643407bc45fe74db31ed5616f3c64e3bb035c8e",
+  "seconds": 2.93,
+  "usage": {
+    "input_tokens": 20304,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 40,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "annual report for the year ended financial statements reporting period",
+    "notes": "Identify the reporting period end date from the report cover or financial statement headings."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,71 @@
+{
+  "case": "202-research-title",
+  "judge": "gpt-6.2-sol",
+  "field": "title",
+  "gold_present": true,
+  "gold": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "extracted_value": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "reasoning": "The predicted title matches the full gold title exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "12c49c39f203ef4a93ea06faee496802295dee8d9e71bf3ad778f1abcb8de10e"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "extracted_value": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "reasoning": "The predicted title matches the full gold title exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "12c49c39f203ef4a93ea06faee496802295dee8d9e71bf3ad778f1abcb8de10e"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.title",
+      "normalized_path": "title",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "extracted_value": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+      "reasoning": "The predicted title matches the full gold title exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "12c49c39f203ef4a93ea06faee496802295dee8d9e71bf3ad778f1abcb8de10e"
+      ]
+    }
+  }
+}

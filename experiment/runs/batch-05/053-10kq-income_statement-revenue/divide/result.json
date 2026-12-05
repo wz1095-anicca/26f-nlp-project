@@ -1,0 +1,120 @@
+{
+  "status": "ok",
+  "answer": [
+    {
+      "data_period": "FY2025 Q2",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 25026,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 22934,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 47270,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024 H1",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 43856,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "segment_type": "business_segment",
+      "segment_name": "Infrastructure Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 11646,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "segment_type": "business_segment",
+      "segment_name": "Infrastructure Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 8461,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "segment_type": "business_segment",
+      "segment_name": "Infrastructure Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 20873,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024 H1",
+      "segment_type": "business_segment",
+      "segment_name": "Infrastructure Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 16054,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "segment_type": "business_segment",
+      "segment_name": "Client Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 12414,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024 Q2",
+      "segment_type": "business_segment",
+      "segment_name": "Client Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 12942,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2025 H1",
+      "segment_type": "business_segment",
+      "segment_name": "Client Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 24381,
+      "metric_type": "actual"
+    },
+    {
+      "data_period": "FY2024 H1",
+      "segment_type": "business_segment",
+      "segment_name": "Client Solutions Group",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 24925,
+      "metric_type": "actual"
+    }
+  ],
+  "completed_calls": 38,
+  "max_input_units": 10000,
+  "usage": {
+    "input_tokens": 900017,
+    "cached_input_tokens": 706816,
+    "output_tokens": 5842
+  }
+}

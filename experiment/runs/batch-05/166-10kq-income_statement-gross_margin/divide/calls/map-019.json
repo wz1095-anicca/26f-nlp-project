@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "871f1d92b0dbb1d38314784f627e3b95f877e24592e4146fc4a147cbf7f14cd1",
+  "seconds": 14.65,
+  "usage": {
+    "input_tokens": 24094,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 223,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 40 (printed page 39), McKesson Corporation’s Overview of Consolidated Results, reports actual company-level gross profit margins of 3.47% for FY2025 Q2 (three months ended September 30, 2024), 3.97% for FY2024 Q2 (three months ended September 30, 2023), 3.70% for FY2025 H1 (six months ended September 30, 2024), and 4.02% for FY2024 H1 (six months ended September 30, 2023). For all four entries, use unit '%', scale 1, metric_type 'actual', segment_type 'company', and segment_name 'NA'. The reported changes of −50 bp and −32 bp are year-over-year comparisons. PDF page 39 confirms the March 31 fiscal year-end and identifies the quarter ended September 30, 2023 as FY2024 Q2. No segment-level gross margins or guidance are reported in the fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f7d0d08cec3f676f96d3103e867cc46d8810ffe0a2a58092a92131ef36006745",
+  "seconds": 13.89,
+  "usage": {
+    "input_tokens": 23640,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 165,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four gold items have a unique prediction that matches every field exactly. The arrays are unordered, so the different positions of FY2025 H1 and FY2024 Q2 do not affect matching.",
+    "matched_items": [
+      "FY2025 Q2 (3.47%)",
+      "FY2025 H1 (3.7%)",
+      "FY2024 Q2 (3.97%)",
+      "FY2024 H1 (4.02%)"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

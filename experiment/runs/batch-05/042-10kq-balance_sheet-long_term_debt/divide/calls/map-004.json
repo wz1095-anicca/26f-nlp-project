@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d14142e4de97d8f175c24bb4ee108100f91cff5c93348f9d2625c0d8542f593e",
+  "seconds": 12.47,
+  "usage": {
+    "input_tokens": 24720,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No company long-term debt balance is reported in this fragment. PDF pp. 12–14 describe debt securities held as investments or for clients as of December 31, 2024 and June 30, 2024. The maturity dates on pp. 13–14 apply to those securities. The truncated line on p. 11 does not identify a debt balance."
+  },
+  "tool_actions": []
+}

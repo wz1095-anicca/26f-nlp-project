@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "25c15c36c1763ddecc1a0ae720bb19e5b7f0d6e45f521fc7e9f8784e96504e87",
+  "seconds": 12.85,
+  "usage": {
+    "input_tokens": 23669,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each of the four gold items has exactly one prediction that matches all seven fields. The gross profit values match for FY2025 Q2 (5311), FY2025 H1 (10117), FY2024 Q2 (5387), and FY2024 H1 (10405), all in millions of USD. The different array order does not affect the result.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 Q2",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

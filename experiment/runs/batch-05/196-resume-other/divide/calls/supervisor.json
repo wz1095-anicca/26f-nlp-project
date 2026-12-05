@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3400f3e071232640212389c6c75880f32b266826e530b061b29466ab1b937d1c",
+  "seconds": 15.25,
+  "usage": {
+    "input_tokens": 22088,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 249,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "sectionTitle": "BOARD CERTIFICATIONS",
+        "content": "National Board of Internal Medicine — Cardiology (2011) and Interventional Cardiology (2014). Advanced Cardiac Life Support (ACLS)."
+      },
+      {
+        "sectionTitle": "RESEARCH & PUBLICATIONS",
+        "content": "Principal Investigator of a government-funded study on novel antiplatelet therapy (2020–2024). 42 peer-reviewed publications and an H-index of 28. Selected publications by Rodriguez A, et al. include “Outcomes of TAVR in High-Risk Patients,” Journal of Cardiology (2023), and “Novel Biomarkers in Heart Failure,” [garbled text] Cardiovascular Medicine (2021)."
+      },
+      {
+        "sectionTitle": "LANGUAGES",
+        "content": "English (Native), Spanish (Native), and Portuguese (Professional working proficiency)."
+      },
+      {
+        "sectionTitle": "SKILLS",
+        "content": "Legal research and analysis, contract negotiation and drafting, risk assessment and management, client relationship development, and team leadership and mentoring."
+      }
+    ]
+  },
+  "tool_actions": []
+}

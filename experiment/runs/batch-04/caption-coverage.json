@@ -1,0 +1,157 @@
+{
+  "dr-all": {
+    "lookups": [
+      {
+        "lookup": 1,
+        "complete_caption_header_lines": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "lookup": 2,
+        "complete_caption_header_lines": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "lookup": 3,
+        "complete_caption_header_lines": []
+      },
+      {
+        "lookup": 4,
+        "complete_caption_header_lines": [
+          1
+        ]
+      },
+      {
+        "lookup": 5,
+        "complete_caption_header_lines": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "lookup": 6,
+        "complete_caption_header_lines": [
+          3,
+          5,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "lookup": 7,
+        "complete_caption_header_lines": [
+          3,
+          4,
+          5,
+          15
+        ]
+      },
+      {
+        "lookup": 8,
+        "complete_caption_header_lines": [
+          16,
+          17
+        ]
+      }
+    ],
+    "ever_returned": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      14,
+      15,
+      16,
+      17
+    ],
+    "never_returned": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      18,
+      19
+    ]
+  },
+  "fa-all": {
+    "lookups": [
+      {
+        "lookup": 1,
+        "complete_caption_header_lines": [
+          6,
+          7
+        ]
+      },
+      {
+        "lookup": 2,
+        "complete_caption_header_lines": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "lookup": 3,
+        "complete_caption_header_lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "lookup": 4,
+        "complete_caption_header_lines": []
+      },
+      {
+        "lookup": 5,
+        "complete_caption_header_lines": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "lookup": 6,
+        "complete_caption_header_lines": [
+          3,
+          4
+        ]
+      },
+      {
+        "lookup": 7,
+        "complete_caption_header_lines": [
+          5
+        ]
+      }
+    ],
+    "ever_returned": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "never_returned": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "50d3b52f5e3861b3f165a540df1a6d717bcd581a31d8208658384d6973dadf64",
+  "seconds": 12.18,
+  "usage": {
+    "input_tokens": 23870,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment cannot be determined from PDF pages 90–92. Page 90 identifies a Term Loan Note for Adobe Systems Incorporated without stating its principal amount. Page 91 identifies the August 9, 2000 Credit Agreement and refers to lender-specific Commitments or Loans Transferred in Attachment 1, which is outside this fragment. Page 92 describes an agreed assignment purchase price and replacement Notes reflecting each lender’s adjusted Commitments and Loans. It provides no dollar amounts."
+  },
+  "tool_actions": []
+}

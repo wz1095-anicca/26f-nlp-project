@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "af7eb6364b1f9121a8960b031a1ebb7688e5f6b60d80d199b79674b636a29484",
+  "seconds": 3.61,
+  "usage": {
+    "input_tokens": 24052,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 110 references principal prepayments under Section 2.06(b) and interest on Loans but gives no commitment amount. The $2,000,000 figure on PDF page 111 is a judgment threshold for an Event of Default. The aggregate principal amount available for borrowing cannot be determined from PDF pages 110–113."
+  },
+  "tool_actions": []
+}

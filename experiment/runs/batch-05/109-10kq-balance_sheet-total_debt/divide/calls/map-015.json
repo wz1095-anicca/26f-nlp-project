@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6a9a5315fcff5451f075969582f47c6984194852fc8c07c5263fef073c9df128",
+  "seconds": 4.58,
+  "usage": {
+    "input_tokens": 23961,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 38–39 provide no reported balance-sheet total debt or outstanding short-term and long-term debt balances from which to calculate it. PDF p. 38 lists available financing capacity: a $10.3 billion commercial paper program, $7.3 billion in committed U.S. reverse repurchase capacity, and $10.3 billion in committed credit facilities. These figures describe capacity, so exclude them from total debt. PDF p. 39 refers to short-term borrowings in hypothetical interest-rate sensitivity estimates but gives no borrowing balance."
+  },
+  "tool_actions": []
+}

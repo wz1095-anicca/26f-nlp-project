@@ -1,0 +1,65 @@
+{
+  "case": "028-swimming-event_details-sex",
+  "judge": "gpt-6.2-sol",
+  "field": "event_details.sex",
+  "gold_present": true,
+  "gold": "MEN",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_case_insensitive"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.sex",
+      "normalized_path": "sex",
+      "metric_id": "string_case_insensitive",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "MEN",
+      "extracted_value": "MEN",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.sex",
+      "normalized_path": "sex",
+      "metric_id": "string_case_insensitive",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "MEN",
+      "extracted_value": "MEN",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.sex",
+      "normalized_path": "sex",
+      "metric_id": "string_case_insensitive",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "MEN",
+      "extracted_value": "MEN",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

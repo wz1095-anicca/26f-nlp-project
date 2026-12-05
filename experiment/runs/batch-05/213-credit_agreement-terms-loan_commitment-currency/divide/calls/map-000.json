@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7e2b4536998cd624b74e0e49798dc12766bdc4a25a25ee62fe81cfe3932e476b",
+  "seconds": 12.92,
+  "usage": {
+    "input_tokens": 24613,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 10 defines Aggregate Commitments as the commitments of all lenders and states that they equal $2,000,000,000 as of the Closing Date. The summary on PDF p. 1 also describes a $2 billion revolving credit facility. USD is a likely candidate, but the fragment gives only the $ symbol and does not explicitly identify the currency by name or ISO code. PDF p. 3 lists exchange rates, currency equivalents, and alternative currencies in the table of contents. PDF p. 8 lists Schedule 2.01, Commitments and Applicable Percentages. The listed provisions and schedule are outside the supplied fragment."
+  },
+  "tool_actions": []
+}

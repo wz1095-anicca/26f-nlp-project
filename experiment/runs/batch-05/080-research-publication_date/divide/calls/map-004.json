@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bcc217bae745f96ed53df499e736bd1f9dd5c7bc50f4fc4950d08c9260d193a7",
+  "seconds": 12.39,
+  "usage": {
+    "input_tokens": 24575,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 115,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 7–8 do not state the survey’s publication date. On p. 8, Table 1 defines “Release Time” as the official release date of each model’s corresponding paper. The latest visible entry is Skywork (2023-10), which suggests the survey version shown dates from October 2023 or later but does not establish its publication date. On p. 7, 2017 and 2018 refer to the introduction of the Transformer and the release of GPT-1, respectively."
+  },
+  "tool_actions": []
+}

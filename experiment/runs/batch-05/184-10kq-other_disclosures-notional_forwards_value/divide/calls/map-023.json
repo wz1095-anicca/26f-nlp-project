@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b5fdbb9ba2c6aff3333e0ef75a678c6e13cab140fc41f06357d30eb7f1c22945",
+  "seconds": 11.68,
+  "usage": {
+    "input_tokens": 24077,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 51 reports that foreign currency fluctuations, net of hedging, reduced combined operating expenses by approximately $20 million in FY2025 Q2 and $11 million in FY2025 H1 versus the corresponding FY2024 periods. These are expense effects. No notional value of forward derivative contracts is disclosed in the supplied fragment (PDF pages 51–53)."
+  },
+  "tool_actions": []
+}

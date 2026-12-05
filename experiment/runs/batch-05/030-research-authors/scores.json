@@ -1,0 +1,408 @@
+{
+  "case": "030-research-authors",
+  "judge": "gpt-6.2-sol",
+  "field": "authors",
+  "gold_present": true,
+  "gold": [
+    {
+      "name": "Zongxia Li",
+      "email": "zli12321@umd.edu"
+    },
+    {
+      "name": "Xiyang Wu",
+      "email": "wuxiyang@umd.edu"
+    },
+    {
+      "name": "HongyangDu",
+      "email": "hdu1@umd.edu"
+    },
+    {
+      "name": "Fuxiao Liu",
+      "email": "fl3es@umd.edu"
+    },
+    {
+      "name": "Huy Nghiem",
+      "email": "nghiemh@umd.edu"
+    },
+    {
+      "name": "GuangyaoShi",
+      "email": "shig@usc.edu"
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Zongxia Li",
+          "email": "zli12321@umd.edu"
+        },
+        {
+          "name": "Xiyang Wu",
+          "email": "wuxiyang@umd.edu"
+        },
+        {
+          "name": "HongyangDu",
+          "email": "hdu1@umd.edu"
+        },
+        {
+          "name": "Fuxiao Liu",
+          "email": "fl3es@umd.edu"
+        },
+        {
+          "name": "Huy Nghiem",
+          "email": "nghiemh@umd.edu"
+        },
+        {
+          "name": "GuangyaoShi",
+          "email": "shig@usc.edu"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Zongxia Li",
+          "email": "zli12321@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Xiyang Wu",
+          "email": "wuxiyang@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Hongyang Du",
+          "email": "hdu1@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Fuxiao Liu",
+          "email": "fl3es@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Huy Nghiem",
+          "email": "nghiemh@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Guangyao Shi",
+          "email": "shig@usc.edu",
+          "affiliation": null
+        }
+      ],
+      "reasoning": "All six email addresses agree exactly. Four authors also have identical names. Hongyang Du and Guangyao Shi have spaces absent from the gold names HongyangDu and GuangyaoShi. With no rule permitting i...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 2,
+        "spurious_pred": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          {
+            "name": "Zongxia Li",
+            "email": "zli12321@umd.edu"
+          },
+          {
+            "name": "Xiyang Wu",
+            "email": "wuxiyang@umd.edu"
+          },
+          {
+            "name": "Fuxiao Liu",
+            "email": "fl3es@umd.edu"
+          },
+          {
+            "name": "Huy Nghiem",
+            "email": "nghiemh@umd.edu"
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "name": "HongyangDu",
+            "email": "hdu1@umd.edu"
+          },
+          {
+            "name": "GuangyaoShi",
+            "email": "shig@usc.edu"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Hongyang Du",
+            "email": "hdu1@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Guangyao Shi",
+            "email": "shig@usc.edu",
+            "affiliation": null
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "1dd9e7e2ac6232af1428578cc63433edda73d9ea8d670f31495c71a48ce9160c"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Zongxia Li",
+          "email": "zli12321@umd.edu"
+        },
+        {
+          "name": "Xiyang Wu",
+          "email": "wuxiyang@umd.edu"
+        },
+        {
+          "name": "HongyangDu",
+          "email": "hdu1@umd.edu"
+        },
+        {
+          "name": "Fuxiao Liu",
+          "email": "fl3es@umd.edu"
+        },
+        {
+          "name": "Huy Nghiem",
+          "email": "nghiemh@umd.edu"
+        },
+        {
+          "name": "GuangyaoShi",
+          "email": "shig@usc.edu"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Zongxia Li",
+          "email": "zli12321@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Xiyang Wu",
+          "email": "wuxiyang@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Hongyang Du",
+          "email": "hdu1@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Fuxiao Liu",
+          "email": "fl3es@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Huy Nghiem",
+          "email": "nghiemh@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Guangyao Shi",
+          "email": "shig@usc.edu",
+          "affiliation": null
+        }
+      ],
+      "reasoning": "All six email addresses agree exactly. Four authors also have identical names. Hongyang Du and Guangyao Shi have spaces absent from the gold names HongyangDu and GuangyaoShi. With no rule permitting i...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 2,
+        "spurious_pred": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          {
+            "name": "Zongxia Li",
+            "email": "zli12321@umd.edu"
+          },
+          {
+            "name": "Xiyang Wu",
+            "email": "wuxiyang@umd.edu"
+          },
+          {
+            "name": "Fuxiao Liu",
+            "email": "fl3es@umd.edu"
+          },
+          {
+            "name": "Huy Nghiem",
+            "email": "nghiemh@umd.edu"
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "name": "HongyangDu",
+            "email": "hdu1@umd.edu"
+          },
+          {
+            "name": "GuangyaoShi",
+            "email": "shig@usc.edu"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Hongyang Du",
+            "email": "hdu1@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Guangyao Shi",
+            "email": "shig@usc.edu",
+            "affiliation": null
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "1dd9e7e2ac6232af1428578cc63433edda73d9ea8d670f31495c71a48ce9160c"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Zongxia Li",
+          "email": "zli12321@umd.edu"
+        },
+        {
+          "name": "Xiyang Wu",
+          "email": "wuxiyang@umd.edu"
+        },
+        {
+          "name": "HongyangDu",
+          "email": "hdu1@umd.edu"
+        },
+        {
+          "name": "Fuxiao Liu",
+          "email": "fl3es@umd.edu"
+        },
+        {
+          "name": "Huy Nghiem",
+          "email": "nghiemh@umd.edu"
+        },
+        {
+          "name": "GuangyaoShi",
+          "email": "shig@usc.edu"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Zongxia Li",
+          "email": "zli12321@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Xiyang Wu",
+          "email": "wuxiyang@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Hongyang Du",
+          "email": "hdu1@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Fuxiao Liu",
+          "email": "fl3es@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Huy Nghiem",
+          "email": "nghiemh@umd.edu",
+          "affiliation": null
+        },
+        {
+          "name": "Guangyao Shi",
+          "email": "shig@usc.edu",
+          "affiliation": null
+        }
+      ],
+      "reasoning": "All six email addresses agree exactly. Four authors also have identical names. Hongyang Du and Guangyao Shi have spaces absent from the gold names HongyangDu and GuangyaoShi. With no rule permitting i...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 2,
+        "spurious_pred": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          {
+            "name": "Zongxia Li",
+            "email": "zli12321@umd.edu"
+          },
+          {
+            "name": "Xiyang Wu",
+            "email": "wuxiyang@umd.edu"
+          },
+          {
+            "name": "Fuxiao Liu",
+            "email": "fl3es@umd.edu"
+          },
+          {
+            "name": "Huy Nghiem",
+            "email": "nghiemh@umd.edu"
+          }
+        ],
+        "missed_gold_items": [
+          {
+            "name": "HongyangDu",
+            "email": "hdu1@umd.edu"
+          },
+          {
+            "name": "GuangyaoShi",
+            "email": "shig@usc.edu"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Hongyang Du",
+            "email": "hdu1@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Guangyao Shi",
+            "email": "shig@usc.edu",
+            "affiliation": null
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "1dd9e7e2ac6232af1428578cc63433edda73d9ea8d670f31495c71a48ce9160c"
+      ]
+    }
+  }
+}

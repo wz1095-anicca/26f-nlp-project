@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "90630dc9d35c5507282bc6f2f55e147ec237a436ffafc311cac7cd337218ebee",
+  "seconds": 12.62,
+  "usage": {
+    "input_tokens": 24233,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 150,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The supplied fragment does not contain the abstract. The conclusion on PDF page 14 provides a provisional summary: the paper surveys retrieval-augmented large language models (RA-LLMs) by model architecture, training strategy, and application area. Retrieval-augmented generation (RAG) supplies external information to improve generation and help address LLM hallucinations and outdated internal knowledge. Applications cited include recommendation, molecule generation, protein representation, and software engineering. The survey also discusses current limitations and future research directions, including multilingual retrieval and generation and multimodal retrieval over text, images, video, and audio (PDF page 13), as well as improving external knowledge quality and filtering unreliable sources (PDF page 14)."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "01f2cd610c80ec52782d50d602c0188ce8301de9881190b595c5fd3db19f79b5",
+  "seconds": 5.0,
+  "usage": {
+    "input_tokens": 24072,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 128,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is the likely loan commitment currency. PDF p. 49 (§6.3(b)) compares dollar-denominated Advances plus the Dollar Equivalent of Advances in other Committed Currencies against the aggregate Commitments. PDF p. 51 (§6.4) sets the minimum and increments for partial commitment reductions at $10,000,000. PDF pp. 47–48 (§6.2) allow payment conversions between Dollars and Committed Currencies. The fragment supports a Dollar basis for the Commitments but does not explicitly define Dollars as U.S. dollars or state the commitment currency code."
+  },
+  "tool_actions": []
+}

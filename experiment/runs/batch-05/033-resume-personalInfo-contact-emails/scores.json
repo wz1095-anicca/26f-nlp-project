@@ -1,0 +1,124 @@
+{
+  "case": "033-resume-personalInfo-contact-emails",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.contact.emails",
+  "gold_present": true,
+  "gold": [
+    "v.hammond@lawfirm-example.com"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.emails",
+      "normalized_path": "emails",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "v.hammond@lawfirm-example.com"
+      ],
+      "extracted_value": [
+        "v.hammond@lawfirm-example.com"
+      ],
+      "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed, and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "v.hammond@lawfirm-example.com"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f2745232d6beafa625739f2949ea7149a338ab2d1d0c6746ec65a46790dbf575"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.emails",
+      "normalized_path": "emails",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "v.hammond@lawfirm-example.com"
+      ],
+      "extracted_value": [
+        "v.hammond@lawfirm-example.com"
+      ],
+      "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed, and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "v.hammond@lawfirm-example.com"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f2745232d6beafa625739f2949ea7149a338ab2d1d0c6746ec65a46790dbf575"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.emails",
+      "normalized_path": "emails",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "v.hammond@lawfirm-example.com"
+      ],
+      "extracted_value": [
+        "v.hammond@lawfirm-example.com"
+      ],
+      "reasoning": "The predicted email address exactly matches the sole gold email address. No gold items were missed, and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "v.hammond@lawfirm-example.com"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "f2745232d6beafa625739f2949ea7149a338ab2d1d0c6746ec65a46790dbf575"
+      ]
+    }
+  }
+}

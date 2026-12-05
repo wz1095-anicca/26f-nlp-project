@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4b8f09591a8e82c41ca68a79b759e65eb1d5738b8eb3f1c427ab43e6fce064f6",
+  "seconds": 14.35,
+  "usage": {
+    "input_tokens": 24212,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 244,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords by PDF page: p. 13 — Large Language Models (LLMs), pre-training datasets, web text corpora (WebText, OpenWebText), book corpora (BookCorpus, Project Gutenberg). The opening lines describe an unnamed dataset used to train Falcon. P. 14 — academic corpora (arXiv Dataset, S2ORC, peS2o), Wikipedia, multilingual training data, open-source code datasets (BigQuery, The Stack, StarCoder), mixed-source corpora (The Pile, ROOTS, Dolma), fine-tuning, instruction tuning (supervised fine-tuning), instruction following, and alignment tuning. Tables 3 and 4 cover task, chat, and synthetic instruction datasets and alignment datasets. P. 15 — NLP task datasets (P3, FLAN, FLAN-v2), prompt templates, chain-of-thought prompting, and daily chat datasets (ShareGPT, OpenAssistant, Dolly). No explicit keyword list appears in the fragment. Table 3 lists 160K HH-RLHF examples and Table 4 lists 169K, with no explanation for the difference."
+  },
+  "tool_actions": []
+}

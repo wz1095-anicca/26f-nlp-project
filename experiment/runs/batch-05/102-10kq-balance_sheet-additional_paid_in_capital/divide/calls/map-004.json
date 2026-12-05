@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "874fdd9936d1d3e02d2aa9feca8fc4c436c1a18250be2c6662a86a14710342a8",
+  "seconds": 11.47,
+  "usage": {
+    "input_tokens": 22563,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 14–16 do not report additional paid-in capital. PDF page 14 reports stock-based compensation and EPS. PDF page 15 identifies November 30, 2024 and May 31, 2024 as consolidated balance sheet dates, but its tables cover only derivative assets and liabilities in dollars in millions. PDF page 16 reports derivative gains and losses. No additional paid-in capital value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

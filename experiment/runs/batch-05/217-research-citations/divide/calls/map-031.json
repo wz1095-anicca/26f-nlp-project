@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2481c9dcf7afa04d32ebb45f459447ab1eb71cbbcd1b57ae1fa4654768d94687",
+  "seconds": 9.23,
+  "usage": {
+    "input_tokens": 23911,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 322,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 49 cites [466] GPS (genetic prompt search using T5), [467] human-defined prompt editing operations, [468] APE (Automatic Prompt Engineer acronym as shown: APE), [469] APO (textual gradient descent), [470] and [471] prompt optimization using previous prompts and scores, [472] GPO (LLM-based prompt optimization modeled on gradient-based optimizers), [473] and [474] evolutionary algorithms for prompt optimization, [475] adversarial learning for prompt optimization, and [476] strategic prompt optimization with Monte Carlo tree search. It also cites [404] prefix tuning, [405] prompt tuning, [409] continuous prompt learning with sufficient data, [477] context tuning, [478] SPoT (prompt-based transfer learning), [479] adaptive attention for prompt transfer, and [55] GPT-3, credited with introducing in-context learning. PDF p. 50 cites [50] an in-context learning survey, [69] instruction tuning to improve in-context learning especially in zero-shot settings, [425], [480], and [481] on how demonstration design affects in-context learning, [420] on performance variation across demonstrations, [420] and [482] on k-NN demonstration retrieval, and [483] on diversity-based demonstration selection. The citation list after [483] is cut off. PDF p. 48 contains no visible citation number. No bibliography entries, authors, or full work titles are visible in the fragment."
+  },
+  "tool_actions": []
+}

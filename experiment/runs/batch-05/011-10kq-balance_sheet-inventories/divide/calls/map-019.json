@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f10e99044cb790f611130513db8b3e1bc43ae53103b5d2185b93dfbec647551e",
+  "seconds": 12.64,
+  "usage": {
+    "input_tokens": 23940,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No balance-sheet inventory amount is reported on PDF pages 48–51. PDF page 49 reports days in inventory of 112 for the three months ended December 27, 2024 and 115 for the three months ended December 29, 2023. These figures measure days and should be excluded from the extraction."
+  },
+  "tool_actions": []
+}

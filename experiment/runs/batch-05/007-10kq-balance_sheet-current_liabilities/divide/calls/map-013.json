@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2235977d741566123b308154ae17547e054490393d7023dd898a149512d6b25b",
+  "seconds": 6.55,
+  "usage": {
+    "input_tokens": 22354,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 184,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report total current liabilities for Western Digital Corporation. PDF p. 37 reports supplier-finance obligations of USD 37 million at both December 27, 2024 and June 28, 2024, included in consolidated Accounts payable. These are a subset of accounts payable, and payment terms under the program generally range from 60 to 90 days. PDF p. 38 reports a USD 384 million MRT litigation liability recognized in FY2024 Q4, with no current/non-current classification stated. No SPEX liability was accrued as of December 27, 2024. PDF p. 39 identifies June 28, 2024 as the FY2024 year-end. The six-month period ended December 27, 2024 on p. 38 supports FY2025 Q2 as the later balance-sheet date."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,402 @@
+{
+  "case": "019-research-authors",
+  "judge": "gpt-6.2-sol",
+  "field": "authors",
+  "gold_present": true,
+  "gold": [
+    {
+      "name": "Jay Shah",
+      "email": "jayhshah@colfax-intl.com",
+      "affiliation": "Colfax Research"
+    },
+    {
+      "name": "Ganesh Bikshandi",
+      "email": "ganesh@colfax-intl.com",
+      "affiliation": "Colfax Research"
+    },
+    {
+      "name": "Ying Zhang",
+      "email": "yingz@meta.com",
+      "affiliation": "Meta"
+    },
+    {
+      "name": "Vijay Thakkar",
+      "email": "vithakkar@nvidia.com",
+      "affiliation": "NVIDIA / Georgia Tech"
+    },
+    {
+      "name": "Pradeep Ramani",
+      "email": "prraman@nvidia.com",
+      "affiliation": "NVIDIA"
+    },
+    {
+      "name": "Tri Dao",
+      "email": "tri@tridao.me",
+      "affiliation": "Princeton University / Together AI"
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Jay Shah",
+          "email": "jayhshah@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ganesh Bikshandi",
+          "email": "ganesh@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ying Zhang",
+          "email": "yingz@meta.com",
+          "affiliation": "Meta"
+        },
+        {
+          "name": "Vijay Thakkar",
+          "email": "vithakkar@nvidia.com",
+          "affiliation": "NVIDIA / Georgia Tech"
+        },
+        {
+          "name": "Pradeep Ramani",
+          "email": "prraman@nvidia.com",
+          "affiliation": "NVIDIA"
+        },
+        {
+          "name": "Tri Dao",
+          "email": "tri@tridao.me",
+          "affiliation": "Princeton University / Together AI"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Jay Shah",
+          "email": "jayhshah@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ganesh Bikshandi",
+          "email": "ganesh@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ying Zhang",
+          "email": "yingz@meta.com",
+          "affiliation": "Meta"
+        },
+        {
+          "name": "Vijay Thakkar",
+          "email": "vithakkar@nvidia.com",
+          "affiliation": "NVIDIA, Georgia Tech"
+        },
+        {
+          "name": "Pradeep Ramani",
+          "email": "prraman@nvidia.com",
+          "affiliation": "NVIDIA"
+        },
+        {
+          "name": "Tri Dao",
+          "email": "tri@tridao.me",
+          "affiliation": "Princeton University, Together AI"
+        }
+      ],
+      "reasoning": "No field-specific metric or normalization is configured, so I used exact string equality. Jay Shah, Ganesh Bikshandi, Ying Zhang, and Pradeep Ramani match on every field. Vijay Thakkar and Tri Dao hav...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 2,
+        "spurious_pred": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "Jay Shah",
+          "Ganesh Bikshandi",
+          "Ying Zhang",
+          "Pradeep Ramani"
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Vijay Thakkar",
+            "email": "vithakkar@nvidia.com",
+            "affiliation": "NVIDIA / Georgia Tech"
+          },
+          {
+            "name": "Tri Dao",
+            "email": "tri@tridao.me",
+            "affiliation": "Princeton University / Together AI"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Vijay Thakkar",
+            "email": "vithakkar@nvidia.com",
+            "affiliation": "NVIDIA, Georgia Tech"
+          },
+          {
+            "name": "Tri Dao",
+            "email": "tri@tridao.me",
+            "affiliation": "Princeton University, Together AI"
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "fccdf905577bdc40c8ad2fe04c507e6e9510725dae59a880bf1e94c6cbb9d4c5"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Jay Shah",
+          "email": "jayhshah@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ganesh Bikshandi",
+          "email": "ganesh@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ying Zhang",
+          "email": "yingz@meta.com",
+          "affiliation": "Meta"
+        },
+        {
+          "name": "Vijay Thakkar",
+          "email": "vithakkar@nvidia.com",
+          "affiliation": "NVIDIA / Georgia Tech"
+        },
+        {
+          "name": "Pradeep Ramani",
+          "email": "prraman@nvidia.com",
+          "affiliation": "NVIDIA"
+        },
+        {
+          "name": "Tri Dao",
+          "email": "tri@tridao.me",
+          "affiliation": "Princeton University / Together AI"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Jay Shah",
+          "email": "jayhshah@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ganesh Bikshandi",
+          "email": "ganesh@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ying Zhang",
+          "email": "yingz@meta.com",
+          "affiliation": "Meta"
+        },
+        {
+          "name": "Vijay Thakkar",
+          "email": "vithakkar@nvidia.com",
+          "affiliation": "NVIDIA, Georgia Tech"
+        },
+        {
+          "name": "Pradeep Ramani",
+          "email": "prraman@nvidia.com",
+          "affiliation": "NVIDIA"
+        },
+        {
+          "name": "Tri Dao",
+          "email": "tri@tridao.me",
+          "affiliation": "Princeton University, Together AI"
+        }
+      ],
+      "reasoning": "No field-specific metric or normalization is configured, so I used exact string equality. Jay Shah, Ganesh Bikshandi, Ying Zhang, and Pradeep Ramani match on every field. Vijay Thakkar and Tri Dao hav...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 2,
+        "spurious_pred": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "Jay Shah",
+          "Ganesh Bikshandi",
+          "Ying Zhang",
+          "Pradeep Ramani"
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Vijay Thakkar",
+            "email": "vithakkar@nvidia.com",
+            "affiliation": "NVIDIA / Georgia Tech"
+          },
+          {
+            "name": "Tri Dao",
+            "email": "tri@tridao.me",
+            "affiliation": "Princeton University / Together AI"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Vijay Thakkar",
+            "email": "vithakkar@nvidia.com",
+            "affiliation": "NVIDIA, Georgia Tech"
+          },
+          {
+            "name": "Tri Dao",
+            "email": "tri@tridao.me",
+            "affiliation": "Princeton University, Together AI"
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "fccdf905577bdc40c8ad2fe04c507e6e9510725dae59a880bf1e94c6cbb9d4c5"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.authors",
+      "normalized_path": "authors",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "name": "Jay Shah",
+          "email": "jayhshah@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ganesh Bikshandi",
+          "email": "ganesh@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ying Zhang",
+          "email": "yingz@meta.com",
+          "affiliation": "Meta"
+        },
+        {
+          "name": "Vijay Thakkar",
+          "email": "vithakkar@nvidia.com",
+          "affiliation": "NVIDIA / Georgia Tech"
+        },
+        {
+          "name": "Pradeep Ramani",
+          "email": "prraman@nvidia.com",
+          "affiliation": "NVIDIA"
+        },
+        {
+          "name": "Tri Dao",
+          "email": "tri@tridao.me",
+          "affiliation": "Princeton University / Together AI"
+        }
+      ],
+      "extracted_value": [
+        {
+          "name": "Jay Shah",
+          "email": "jayhshah@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ganesh Bikshandi",
+          "email": "ganesh@colfax-intl.com",
+          "affiliation": "Colfax Research"
+        },
+        {
+          "name": "Ying Zhang",
+          "email": "yingz@meta.com",
+          "affiliation": "Meta"
+        },
+        {
+          "name": "Vijay Thakkar",
+          "email": "vithakkar@nvidia.com",
+          "affiliation": "NVIDIA and Georgia Tech"
+        },
+        {
+          "name": "Pradeep Ramani",
+          "email": "prraman@nvidia.com",
+          "affiliation": "NVIDIA"
+        },
+        {
+          "name": "Tri Dao",
+          "email": "tri@tridao.me",
+          "affiliation": "Princeton University and Together AI"
+        }
+      ],
+      "reasoning": "Jay Shah, Ganesh Bikshandi, Ying Zhang, and Pradeep Ramani match exactly on all three fields. Vijay Thakkar and Tri Dao match on name and email, but their affiliation strings use 'and' where the gold ...",
+      "array_breakdown": {
+        "matched": 4,
+        "missed_gold": 2,
+        "spurious_pred": 2,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "Jay Shah",
+          "Ganesh Bikshandi",
+          "Ying Zhang",
+          "Pradeep Ramani"
+        ],
+        "missed_gold_items": [
+          {
+            "name": "Vijay Thakkar",
+            "email": "vithakkar@nvidia.com",
+            "affiliation": "NVIDIA / Georgia Tech"
+          },
+          {
+            "name": "Tri Dao",
+            "email": "tri@tridao.me",
+            "affiliation": "Princeton University / Together AI"
+          }
+        ],
+        "spurious_pred_items": [
+          {
+            "name": "Vijay Thakkar",
+            "email": "vithakkar@nvidia.com",
+            "affiliation": "NVIDIA and Georgia Tech"
+          },
+          {
+            "name": "Tri Dao",
+            "email": "tri@tridao.me",
+            "affiliation": "Princeton University and Together AI"
+          }
+        ]
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "ba99a0e7e711e0040d0c3235fac275f4c7baf1772195f65630c44b19824c5997"
+      ]
+    }
+  }
+}

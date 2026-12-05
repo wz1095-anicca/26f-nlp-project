@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2a5f71d5b67ddc13c04efad8306da9c80ff7d1411c282e3dd4361e3a6d133809",
+  "seconds": 12.95,
+  "usage": {
+    "input_tokens": 23900,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 132,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The loan commitment currency is unspecified in this fragment. PDF pp. 63–64 refer to Incremental Revolving Commitments and Revolving Commitments without stating their denomination. Section 2.20 permits Letters of Credit in any LC Currency (pp. 63–64), caps aggregate LC Exposure at US$50,000,000 (p. 64), and requires Revolving Lenders to settle LC participations in US Dollars, converting non-US-dollar amounts to their US Dollar Equivalent subject to Section 2.20(l) (p. 65). These US-dollar references concern LC exposure and settlement."
+  },
+  "tool_actions": []
+}

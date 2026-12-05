@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c80457d3285c6814bd7c7ddc3d9e3887ef8b2d68030edd173a6921a6214671d7",
+  "seconds": 13.11,
+  "usage": {
+    "input_tokens": 24187,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report consolidated total current assets. PDF p. 25, Note 11(a), reports USD 750 million in money market funds classified under Other current assets at both January 25, 2025 and July 27, 2024. This is a component only. The same table's asset totals of USD 14,871 million and USD 15,564 million, respectively, cover assets measured at fair value on a recurring basis. PDF p. 26 mentions short-term loan receivables without providing their carrying amounts. The fragment gives balance-sheet dates but does not explicitly identify the fiscal periods."
+  },
+  "tool_actions": []
+}

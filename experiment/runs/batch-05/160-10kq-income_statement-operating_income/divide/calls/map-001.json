@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b8271671d4ae2753c02dfee72edfe46177c5108f3e69589a4938cf8d741d083c",
+  "seconds": 12.54,
+  "usage": {
+    "input_tokens": 24567,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No operating income or EBIT is reported in the supplied fragment. PDF p. 4 shows comprehensive income, p. 5 shows the balance sheets, and p. 7 begins the notes. PDF p. 6 reports consolidated net earnings of $1,919.5 million and $1,737.8 million for the six months ended December 31, 2024 and 2023, respectively. The interest and income tax disclosures on p. 6 are cash payments, so they cannot be added to net earnings to derive accrual-basis EBIT."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "95670ae2f06be96a0049689abfc5aefcb0caa2fd3b90af250c2d00e999548414",
+  "seconds": 3.85,
+  "usage": {
+    "input_tokens": 21290,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 83,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "92",
+    "notes": "PDF p. 3 lists §5.10 (Use of Proceeds) on printed p. 87. PDF p. 89 is printed p. 84 and cites §5.10 in the default clause without stating the permitted uses. The page offset places printed p. 87 on PDF p. 92."
+  },
+  "tool_actions": []
+}

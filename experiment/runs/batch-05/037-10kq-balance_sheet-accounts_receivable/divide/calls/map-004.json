@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f408d3fe0c9e1fed762ff168b18cd0e69317e50b84d013728d72c7fc29ab23ec",
+  "seconds": 4.93,
+  "usage": {
+    "input_tokens": 23920,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 12, Contract Balances—Accounts Receivable: Cisco Systems, Inc. reports consolidated accounts receivable, net, of $5.7 billion as of January 25, 2025 (FY2025 Q2) and $6.7 billion as of July 27, 2024 (FY2024). Both entries are actual, with segment_type company, segment_name NA, unit USD, and scale 1000000000. The note reports rounded balances and cites the Consolidated Balance Sheets. Credit loss allowances and unbilled receivables reported as contract assets are separate from the requested balance."
+  },
+  "tool_actions": []
+}

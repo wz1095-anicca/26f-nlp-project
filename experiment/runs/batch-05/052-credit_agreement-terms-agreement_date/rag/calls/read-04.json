@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e2adead5ef161e5862bcd0178eea4c2c2b19797c06bac466a73d94d2eae69b1b",
+  "seconds": 11.56,
+  "usage": {
+    "input_tokens": 24599,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Closing Date\" \"means\"",
+    "notes": "PDF p. 1 dates the execution version as of May 4, 2020. PDF p. 71 §4.01 makes effectiveness conditional on satisfaction or waiver of closing conditions. Check the defined term for a fixed date or a reference to separate closing evidence."
+  },
+  "tool_actions": []
+}

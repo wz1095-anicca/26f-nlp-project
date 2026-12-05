@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3687bee582329f40481fbb3b4645dddcfa797c869e5510b9de6f9ae41376ab7c",
+  "seconds": 15.7,
+  "usage": {
+    "input_tokens": 23943,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 274,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 38 cites [66], [116], and [368] in a clipped reference to existing work. [66] is associated with InstructGPT and the three-step RLHF process. [369] is cited for reinforcement learning from AI feedback (RLAIF) and the evasion problem. [369] and [370] are cited for generating AI feedback from preset alignment principles. PDF p. 39 cites [371] for replacing RL tuning with supervised fine-tuning on top-ranked samples, [99] for LLaMA 2 and its RLHF practices, [372] and [373] for using LM loss on preferred responses to regularize reward models, and [374] for outcome versus process supervision. Footnote 26 links to Hugging Face Transformers v4.31.0 documentation for GenerationMixin.group_beam_search. PDF p. 40 cites [374] and [375] for process supervision, identifies [375] with OpenAI's PRM800k dataset and [376] with the MATH dataset, cites [377] for LLM-based annotation of intermediate reasoning steps and [378] for Monte Carlo tree search, and cites [375] and [379] for process-supervised reward models. Full bibliographic entries are absent from the fragment."
+  },
+  "tool_actions": []
+}

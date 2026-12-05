@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:2206; next_offset=2206]\n[PDF page 1]\nVictoria Hammond\nAccomplished corporate attorney with 14+ years of experience in mergers & acquisitions, corporate governance, and commercial litigation.\nWORK EXPERIENCE\nPartner - Whitestone & Associates LLP\nJanuary 2020 - Present\n• Lead M&A transactions valued between $50M-$500M across technology and healthcare sectors\n• Advise C-suite executives and boards on corporate governance and compliance matters\n• Manage team of 8 associates and paralegals on complex multi-jurisdictional deals\n• Successfully negotiated and closed 35+ acquisition agreements with favorable terms\nSenior Associate - Silverbridge Legal Group\nSeptember 2015 - December 2019\n• Represented clients in commercial litigation cases with settlements exceeding $120M\n• Drafted and negotiated commercial contracts, licensing agreements, and joint ventures\n• Conducted legal due diligence for private equity transactions and IPO\npreparations\n• Provided regulatory compliance counsel for publicly traded companies\nAssociate Attorney - Crestview & Partners\nAugust 2011 - August 2015\n• Assisted in preparation of securities filings and regulatory compliance documentation\n• Researched complex legal issues and prepared memoranda for senior partners\n• Represented clients in arbitration and mediation proceedings\n• Managed document discovery process for major litigation cases\nEDUCATION\nJuris Doctor (JD) - Eastwood Law School\nSeptember 2012 - June 2016\nGPA:3.7/4.0\nRelevant coursework: Algorithms, Database Systems, Machine Learning,\nDistributed Systems\nBA - Political Science, Northgate University\nSeptember 2004 - May 2008\nSumma Cum Laude (GPA: 3.95/4.0)\n• Riverside City, NY\n営 987123456\n• v.hammond@lawfirm-example.com\nSKILLS\nLegal research and analysis\nContract negotiation and drafting\nRisk assessment and management\nClient relationship development\nTeam leadership and mentoring\nBAR ADMISSIONS\nRiverside State Bar (2011)\nNorthern District State Bar (2012)\nFederal District Court, Southern Region\nPROFESSIONAL AFFILIATIONS\nNational Bar Association (NBA) -\nMember\n• State Bar Association - Corporate\nLaw Section\n• Association of Corporate Counsel\n(ACC)\nLANGUAGES\nEnglish (Native)\nFrench (Fluent)\nItalian (Professional working proficiency)"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 1451,
+      "usage": {
+        "input_tokens": 22013,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 18,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.54
+    },
+    "read-01": {
+      "input_units": 3730,
+      "usage": {
+        "input_tokens": 20890,
+        "cached_input_tokens": 17536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 255,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 14.85
+    }
+  }
+}

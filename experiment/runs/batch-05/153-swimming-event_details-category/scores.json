@@ -1,0 +1,65 @@
+{
+  "case": "153-swimming-event_details-category",
+  "judge": "gpt-6.2-sol",
+  "field": "event_details.category",
+  "gold_present": true,
+  "gold": "Individual Medley",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_exact"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.category",
+      "normalized_path": "category",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Individual Medley",
+      "extracted_value": "Individual Medley",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.category",
+      "normalized_path": "category",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Individual Medley",
+      "extracted_value": "Individual Medley",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.category",
+      "normalized_path": "category",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Individual Medley",
+      "extracted_value": "Individual Medley",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

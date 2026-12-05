@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1e2ce68dc56246661576f62150f333e257592c28bab27f784c7a58324dd97af2",
+  "seconds": 14.43,
+  "usage": {
+    "input_tokens": 22991,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 245,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Map 21 (PDF p. 44, McKesson MD&A, “Income Tax Expense”) reports actual consolidated income tax expense in USD millions (scale 1000000, segment_type company, segment_name NA): FY2025 Q2 = 247, FY2024 Q2 = 213, FY2025 H1 = 371, FY2024 H1 = 307. Q2 and H1 are the three and six months ended September 30, respectively, in calendar 2024 for FY2025 and calendar 2023 for FY2024. The MD&A explicitly identifies the September 2024 quarter as FY2025 Q2. Map 22 (PDF pp. 44–47) says its fragment contains no provision, including on p. 44, which overlaps Map 21’s citation. Map 21 provides the explicit expense figures and Map 22 supplies no conflicting amounts. PDF p. 47 reports pretax income only. PDF pp. 51–53 supply no provision. PDF p. 52 discusses potential repatriation taxes and reports share repurchase excise taxes recorded in treasury stock cost."
+  },
+  "tool_actions": []
+}

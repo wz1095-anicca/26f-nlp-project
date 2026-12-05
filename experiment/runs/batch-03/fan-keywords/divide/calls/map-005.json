@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "493dbd8bbcfff723700c4e0f5a333df770617211712d8b49060077aad812f4ea",
+  "seconds": 13.12,
+  "usage": {
+    "input_tokens": 23827,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 142,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No explicit keyword list appears on PDF pp. 8–10. Candidate keywords: Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Retrieval-Augmented Large Language Models (RA-LLMs), intermediate-layer integration and input-layer integration (p. 8), retrieval necessity, adaptive retrieval, retrieval frequency (retrieval stride), hallucination, robustness to irrelevant retrieved passages (p. 9), training-free retrieval augmentation, retriever and generator fine-tuning, independent training, sequential training, joint training (pp. 9–10), prompt engineering, and retrieval-guided token generation (pp. 9–10)."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "54871e812fc1f519ff101ab4665cc9a2e8d085cb395b78eb6e01c113c22109f5",
+  "seconds": 12.4,
+  "usage": {
+    "input_tokens": 22349,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 122,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 22 (printed p. 21): McKesson states that proceeds from cash flow hedges terminated on June 15, 2023 are being amortized to interest expense over the 10-year life of the 2033 Notes. The $500 million refers to the hedges’ combined notional amount. The fragment gives neither the proceeds nor the amortization amount. The derivative tables report other comprehensive income, fair values, and notionals. PDF p. 23 discusses fair value measurement. Neither page reports a period-level interest expense amount."
+  },
+  "tool_actions": []
+}

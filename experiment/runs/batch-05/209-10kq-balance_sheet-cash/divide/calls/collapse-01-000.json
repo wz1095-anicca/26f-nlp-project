@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1660502917279a6b1b315d0a95e1b58d54c1e93f23277ba83c22927e81a2dc64",
+  "seconds": 15.83,
+  "usage": {
+    "input_tokens": 24124,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 287,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited Condensed Consolidated Balance Sheets (PDF p. 5) report actual company-level cash and cash equivalents of $2,509 million at September 30, 2024 (FY2025 Q2) and $4,583 million at March 31, 2024 (FY2024), both with scale 1000000. Page 5 uses $ without naming the currency. USD is supported by the related cash-flow table on p. 50 and the money market fund disclosure on p. 23. PDF p. 8 corroborates the $2,509 closing balance, excluding $2 of restricted cash from $2,511, and shows a comparative closing balance of $2,524 with no restricted cash deduction. The comparative column likely corresponds to September 30, 2023 (FY2024 Q2), based on pp. 9 and 50. The p. 8 excerpt omits its headers and scale, while p. 50 gives the six-month dates and USD millions but omits closing balances. The $14 million on pp. 11–12 is cash within the Canadian retail disposal group classified as held for sale. The USD 549 million and USD 705 million on p. 23 are money market fund components of the corresponding consolidated totals. No conflicting consolidated balances appear."
+  },
+  "tool_actions": []
+}

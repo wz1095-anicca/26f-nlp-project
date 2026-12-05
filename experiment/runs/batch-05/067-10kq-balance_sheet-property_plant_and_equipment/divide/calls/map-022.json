@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "973d3f4551eae782ef93e022f582aa3dcd3c95de35ebe1730250eab00c2c3768",
+  "seconds": 3.39,
+  "usage": {
+    "input_tokens": 22636,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No net PP&E balance is reported on PDF pages 56–59. Page 59 mentions capital expenditures, net capitalized software costs, and equipment under operating leases in its discussion of free cash flow, but gives no balance-sheet amount for net PP&E."
+  },
+  "tool_actions": []
+}

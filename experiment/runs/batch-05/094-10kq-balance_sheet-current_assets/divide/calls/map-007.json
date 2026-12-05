@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "614d3208f7da43d3b55dab862ca527fde715538d421e610fff707b7fcfdb7ad1",
+  "seconds": 13.48,
+  "usage": {
+    "input_tokens": 24615,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 177,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 18–21 do not report Cisco Systems, Inc.’s consolidated total current assets. Page 20, Note 9(a), reports net current financing receivables, a component of current assets: $3,074 million as of January 25, 2025 (FY2025 Q2), comprising $2,728 million in loan receivables and $346 million in lease receivables, and $3,338 million as of July 27, 2024 (FY2024), comprising $3,071 million in loan receivables and $267 million in lease receivables. The ‘Current’ totals of $6,182 million and $6,603 million on page 21 are gross receivables classified by payment status in the aging tables and do not represent balance-sheet current assets."
+  },
+  "tool_actions": []
+}

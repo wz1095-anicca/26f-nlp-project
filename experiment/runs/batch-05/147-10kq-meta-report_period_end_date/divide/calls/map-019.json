@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e9e6063ab7e8b17e76902c4acc92fac7783b4dd20fe1fdb6254783d7ee24070d",
+  "seconds": 12.72,
+  "usage": {
+    "input_tokens": 23866,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 146,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Inferred Cisco Systems, Inc. reporting period end date is 2025-01-25. PDF p. 60 identifies January 25, 2025 and July 27, 2024 as the respective period-ends in the foreign exchange forward contracts table. PDF p. 58 uses January 25, 2025 as the current date for remaining performance obligations and deferred revenue and identifies July 27, 2024 as the prior fiscal year-end. PDF pp. 57 and 59 also use January 25, 2025 as the current as-of date. The fragment does not include the report cover or an explicit statement of the reporting period end date."
+  },
+  "tool_actions": []
+}

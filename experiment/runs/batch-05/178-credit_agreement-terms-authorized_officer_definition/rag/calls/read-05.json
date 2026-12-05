@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "39f3646b1f339680e2c5acab0aafec6ec89225384460f1b7f290bc58a36a77d9",
+  "seconds": 11.81,
+  "usage": {
+    "input_tokens": 23845,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 87,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"THE WALT DISNEY COMPANY\" \"By:\" \"Title:\" signature borrower",
+    "notes": "PDF p. 45 §3.01(b) places execution authority in board or committee resolutions and requires Secretary or Assistant Secretary certification of signers. PDF p. 49 titles concern financial reporting. Check the Borrower’s executed signature block for a specific title tied to execution."
+  },
+  "tool_actions": []
+}

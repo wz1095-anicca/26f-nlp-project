@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "77538569f9fd5d98a264b2fe5a618264d147e47df0e9a2003829946bc799e7a9",
+  "seconds": 6.9,
+  "usage": {
+    "input_tokens": 24894,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 211,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 4: THOR Industries, Inc. and Subsidiaries’ consolidated cash flow statement for the six months ended January 31, 2025 and 2024 has no separate shares-issued line. Treasury share purchases and payments related to vesting of stock-based awards are cash amounts and do not establish a share count or zero issuance. PDF p. 5: The consolidated equity statement shows increases in the Common Stock Shares column from restricted stock unit activity of 167,837 shares for FY2025 Q2 and 423,069 shares for FY2025 H1. PDF p. 6: The same column shows an increase of 173,240 shares for FY2024 Q2. These are unscaled company-level actual share counts (unit shares, scale 1), supported by the changes in beginning and ending common share balances. The FY2024 H1 equity table is cut off before its data rows, so its issuance count cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

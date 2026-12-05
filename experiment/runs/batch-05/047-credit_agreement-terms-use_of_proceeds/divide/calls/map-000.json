@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bbb69471de62cfe1dedd7bfcc85ca8f58b00ee876ddf4f283ee736adf03143ac",
+  "seconds": 11.5,
+  "usage": {
+    "input_tokens": 23377,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 77,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1’s summary describes the facility as intended to provide short-term financing to 3M. The supplied fragment does not include an operative clause specifying permitted uses of borrowed funds. PDF page 5’s table of contents lists §9.2 (Covenants) at agreement page 26, but the clause text is not supplied."
+  },
+  "tool_actions": []
+}

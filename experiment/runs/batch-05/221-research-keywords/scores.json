@@ -1,0 +1,131 @@
+{
+  "case": "221-research-keywords",
+  "judge": "gpt-6.2-sol",
+  "field": "keywords",
+  "gold_present": true,
+  "gold": [
+    "Large Language Models",
+    "Emergent Abilities",
+    "Adaptation Tuning",
+    "Utilization",
+    "Alignment",
+    "Capacity Evaluation"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Large Language Models",
+        "Emergent Abilities",
+        "Adaptation Tuning",
+        "Utilization",
+        "Alignment",
+        "Capacity Evaluation"
+      ],
+      "extracted_value": [
+        "Large Language Models",
+        "Emergent Abilities",
+        "Adaptation Tuning",
+        "Utilization",
+        "Alignment",
+        "Capacity Evaluation"
+      ],
+      "reasoning": "Each of the six gold tags has exactly one identical predicted tag, so all items match under unordered comparison. No gold tags were missed, and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Large Language Models",
+          "Emergent Abilities",
+          "Adaptation Tuning",
+          "Utilization",
+          "Alignment",
+          "Capacity Evaluation"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b786fa50bfee367e65315cd2bedf6db24f2f0c8a142b8f7a14db663069d294f4"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.keywords",
+      "normalized_path": "keywords",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "Large Language Models",
+        "Emergent Abilities",
+        "Adaptation Tuning",
+        "Utilization",
+        "Alignment",
+        "Capacity Evaluation"
+      ],
+      "extracted_value": [
+        "Large Language Models",
+        "Emergent Abilities",
+        "Adaptation Tuning",
+        "Utilization",
+        "Alignment",
+        "Capacity Evaluation"
+      ],
+      "reasoning": "Each of the six gold tags has exactly one identical predicted tag, so all items match under unordered comparison. No gold tags were missed, and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 6,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "Large Language Models",
+          "Emergent Abilities",
+          "Adaptation Tuning",
+          "Utilization",
+          "Alignment",
+          "Capacity Evaluation"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b786fa50bfee367e65315cd2bedf6db24f2f0c8a142b8f7a14db663069d294f4"
+      ]
+    },
+    "divide": {
+      "status": "no_submission",
+      "reason": "Supervisor compression made no progress; all intermediate records retained.",
+      "submission": "no_submission",
+      "reader_status": "failed",
+      "judge_calls": []
+    }
+  }
+}

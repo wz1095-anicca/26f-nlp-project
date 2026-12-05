@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d469ec303d5e898c7809f36a0e54dc986ceb94f00b052a1524dd723374d2562f",
+  "seconds": 13.0,
+  "usage": {
+    "input_tokens": 24208,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No total notional value of option contracts is disclosed in the supplied fragment. PDF p. 18 reports unrealized derivative losses in accumulated other comprehensive loss and discusses foreign exchange contracts and cash flow hedges. PDF p. 19 reports foreign exchange contract fair values in millions: assets of $23 and liabilities of $156 as of December 27, 2024, and assets of $8 and liabilities of $197 as of June 28, 2024. The tables provide neither option-specific amounts nor contract notionals. PDF p. 20 ends partway through the opening sentence of the next section."
+  },
+  "tool_actions": []
+}

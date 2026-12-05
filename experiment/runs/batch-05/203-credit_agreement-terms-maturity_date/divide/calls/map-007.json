@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "df65d443f7041850426daad80f8d9a80fe6097eaae63392f186bd1081af69bca",
+  "seconds": 14.25,
+  "usage": {
+    "input_tokens": 23999,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 200,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 19, §2.01(c): All outstanding Revolving Loan principal is due on the Revolving Loan Maturity Date unless all outstanding Revolving Loans are converted to Term Loans under §2.03. PDF pp. 19–20, §2.02: If any Lender consents to an extension request, the maturity date extends 364 days from the existing date. If none consents, the date stays the same. If only some consent, all amounts payable to non-consenting Lenders on the existing maturity date are due on that date, subject to the replacement provision. PDF pp. 20–21, §2.03: Term Loan conversion occurs on the Revolving Loan Maturity Date if requested and the conditions are met. The fragment gives no base maturity date, evidence of an approved extension, Term Loan repayment date, or final interest payment date. No absolute maturity date can be determined from this fragment."
+  },
+  "tool_actions": []
+}

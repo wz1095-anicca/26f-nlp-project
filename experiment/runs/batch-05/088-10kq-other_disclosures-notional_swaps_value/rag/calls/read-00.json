@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bcace744530d3e9d74d6ec552c9ee00f810287d559c9a2efbaed3734935078b6",
+  "seconds": 12.23,
+  "usage": {
+    "input_tokens": 22589,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 27,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "notional swap agreements total notional amount interest rate swaps",
+    "notes": ""
+  },
+  "tool_actions": []
+}

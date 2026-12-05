@@ -1,0 +1,58 @@
+{
+  "case": "220-credit_agreement-terms-agreement_date",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.agreement_date",
+  "gold_present": true,
+  "gold": "2007-08-17",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.agreement_date",
+      "normalized_path": "agreement_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2007-08-17",
+      "extracted_value": "2007-08-17",
+      "reasoning": "The predicted effective date exactly matches the gold reference and uses the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "8d7a297dbb5a5a2615e336253822ee0c190c880ccae4887334e9f64bd5799be2"
+      ]
+    },
+    "rag": {
+      "status": "no_submission",
+      "reason": "Reader requested another lookup after 8 queries.",
+      "submission": "no_submission",
+      "reader_status": "failed",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.agreement_date",
+      "normalized_path": "agreement_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": "2007-08-17",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

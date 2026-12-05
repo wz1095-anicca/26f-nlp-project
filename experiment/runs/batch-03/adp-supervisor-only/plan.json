@@ -1,0 +1,8 @@
+{
+  "scope": "Exploratory positive control on archived ADP case, fixed map notes and question; add only the common instruction to supervisor, two independent calls. Original + two archived no-rule repeats used for comparison. Separate from new held-out fields.",
+  "source": "../../expanded-v1/adp-assets/divide/requests/supervisor.json",
+  "rule": "Preserve the document's units, scale and technical terms. When the requested schema explicitly requires a canonical form, use that form if the document establishes the intended meaning. Do not infer a currency from an ambiguous symbol alone or silently change magnitudes.",
+  "original_input_chars": 8799,
+  "modified_input_chars": 9087,
+  "within_baseline_budget": true
+}

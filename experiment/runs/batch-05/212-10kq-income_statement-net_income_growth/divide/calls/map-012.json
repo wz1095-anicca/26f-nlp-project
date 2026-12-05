@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ff976477e84982c973db2a1062c21d48bbbef55fdb34cbdb2fde007d33dcf87d",
+  "seconds": 6.08,
+  "usage": {
+    "input_tokens": 24082,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 206,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 35, Note 13, reports Western Digital Corporation’s consolidated net income (loss) in USD millions. For the three months ended December 27, 2024, net income was 594 versus a net loss of 287 for the three months ended December 29, 2023, an improvement of 881. For the six months ended December 27, 2024, net income was 1,087 versus a net loss of 972 for the six months ended December 29, 2023, an improvement of 2,059. Both are company-level actuals with year-over-year comparisons. The fragment reports no growth percentages. Both comparisons move from loss to profit, so any derived percentage depends on the convention for a negative prior-period base. The fragment gives period-end dates but does not explicitly label the fiscal periods. Use the consolidated net income (loss) row. Net income attributable to common shareholders and EPS are separate measures."
+  },
+  "tool_actions": []
+}

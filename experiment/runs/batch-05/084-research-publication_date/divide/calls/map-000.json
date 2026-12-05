@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "74bd8849c7de0d6729b1c2b95ff1e089a56ac0167b9c40a7495930e90277dc63",
+  "seconds": 6.28,
+  "usage": {
+    "input_tokens": 24213,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 101,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 lists July 16, 2024 (2024-07-16) below the author information and above the abstract, without labeling it as the publication date. The arXiv stamp on the same page reads “arXiv:2407.08608v2 [cs.LG] 12 Jul 2024” (2024-07-12). The fragment does not explicitly resolve which date to use for publication_date."
+  },
+  "tool_actions": []
+}

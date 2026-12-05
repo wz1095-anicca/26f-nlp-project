@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "da2cb6eaac0bf03bbbbe2803812bba87cd5d322e2f4b6c51c0269ff1c012cd5f",
+  "seconds": 19.13,
+  "usage": {
+    "input_tokens": 25261,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 461,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All 14 gold items have a unique prediction that agrees exactly on all seven fields. The matches cover the company total, all four geographic segments, Converse, and Corporate for both FY2025 Q2 and FY2024. The four extra predictions are Global Brand Divisions and Total NIKE Brand for those same two periods. Neither segment name appears in the gold array.",
+    "matched_items": [
+      "FY2025 Q2 | company | NA | 7981",
+      "FY2024 | company | NA | 7519",
+      "FY2025 Q2 | geographic_segment | North America | 3414",
+      "FY2024 | geographic_segment | North America | 3134",
+      "FY2025 Q2 | geographic_segment | Europe, Middle East & Africa | 1921",
+      "FY2024 | geographic_segment | Europe, Middle East & Africa | 2028",
+      "FY2025 Q2 | geographic_segment | Greater China | 1255",
+      "FY2024 | geographic_segment | Greater China | 1070",
+      "FY2025 Q2 | geographic_segment | Asia Pacific & Latin America | 907",
+      "FY2024 | geographic_segment | Asia Pacific & Latin America | 810",
+      "FY2025 Q2 | business_segment | Converse | 306",
+      "FY2024 | business_segment | Converse | 296",
+      "FY2025 Q2 | business_segment | Corporate | 12",
+      "FY2024 | business_segment | Corporate | 15"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "FY2025 Q2 | business_segment | Global Brand Divisions | 166",
+      "FY2024 | business_segment | Global Brand Divisions | 166",
+      "FY2025 Q2 | business_segment | Total NIKE Brand | 7663",
+      "FY2024 | business_segment | Total NIKE Brand | 7208"
+    ],
+    "matches_summary": {
+      "matched": 14,
+      "missed_gold": 0,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ca90831348770cf3433acb504da458fb9cd8a1f51602b768697b951ab82da962",
+  "seconds": 15.46,
+  "usage": {
+    "input_tokens": 24260,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 294,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 37, Note 19(a), reports Cisco Systems, Inc. gross profit under the label “Gross margin.” All figures below are actuals in USD millions (scale 1000000), in this order: FY2025 Q2 (three months ended January 25, 2025), FY2024 Q2 (three months ended January 27, 2024), FY2025 H1 and FY2024 H1 (six months ended on the same respective dates). Consolidated Total (segment_type company, segment_name NA): 9111, 8217, 18232, 17774. Geographic segments (segment_type geographic_segment): Americas 5545, 4932, 11285, 10901; EMEA 2750, 2373, 5272, 4919; APJC 1320, 1226, 2648, 2554. The segment subtotals of 9614, 8532, 19204, and 18373 reconcile to the consolidated totals after unallocated corporate items of -503, -315, -972, and -599, respectively. The source notes that amounts may not sum due to rounding. PDF p. 38 provides product, service, and U.S. revenue only for those categories. No gross profit guidance appears in pp. 37–39."
+  },
+  "tool_actions": []
+}

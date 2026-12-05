@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e553aa5fbb04cb3d6416bd517bbeda20175e6c222cab4e65f25aa1baba11cca0",
+  "seconds": 2.83,
+  "usage": {
+    "input_tokens": 21929,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 34,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "DOI dx.doi.org doi.org arXiv manuscript identifier",
+    "notes": "No PDF passages inspected yet."
+  },
+  "tool_actions": []
+}

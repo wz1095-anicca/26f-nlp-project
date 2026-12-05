@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/bkrf_credit-agreement_2020-05-04.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "parties.borrower",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/bkrf_credit-agreement_2020-05-04.gold.json"
+}

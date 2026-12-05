@@ -1,0 +1,185 @@
+{
+  "fa-local": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 68977
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9780,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 9,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "fa-spread": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 68977
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 7,
+      "peak": 9988,
+      "actions": {
+        "search": 3,
+        "read_page": 2,
+        "read_offset": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 9,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "fa-all": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 68975
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 8,
+      "peak": 9913,
+      "actions": {
+        "search": 3,
+        "read_page": 4
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 9,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "dr-local": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 134023
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 3,
+      "peak": 9707,
+      "actions": {
+        "search": 1,
+        "read_page": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 16,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "dr-spread": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 134022
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 9,
+      "peak": 9954,
+      "actions": {
+        "search": 4,
+        "read_page": 4
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 16,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "dr-all": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 134019
+    },
+    "rag": {
+      "status": "failed",
+      "calls": 9,
+      "peak": 9979,
+      "actions": {
+        "search": 5,
+        "read_page": 3
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 16,
+      "peak": 10000,
+      "groups_per_collapse_level": []
+    }
+  },
+  "sw-distance": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 2164
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 2801,
+      "actions": {
+        "search": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 2241,
+      "groups_per_collapse_level": []
+    }
+  },
+  "sw-groups": {
+    "full": {
+      "status": "ok",
+      "calls": 1,
+      "peak": 3523
+    },
+    "rag": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 4169,
+      "actions": {
+        "read_offset": 1
+      },
+      "lookup_errors": []
+    },
+    "divide": {
+      "status": "ok",
+      "calls": 2,
+      "peak": 3718,
+      "groups_per_collapse_level": []
+    }
+  }
+}

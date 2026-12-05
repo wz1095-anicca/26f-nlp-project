@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0e7ff0866c39f03781f56659d988eb7609b6dad0d338a1d09bc7e83380271327",
+  "seconds": 9.24,
+  "usage": {
+    "input_tokens": 23912,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 350,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment supplies numbered citations and their contexts. Full bibliography entries, titles, and author names are absent. PDF p. 5: [31] GPT-3 in-context learning across tasks, including arithmetic and Persian QA; [28], [66], [67] instruction tuning and generalization to unseen tasks; [67] instruction-tuning experiments with LaMDA-PT; [68] LaMDA-PT; [69] PaLM instruction-tuning experiments across MMLU, BBH, TyDiQA, and MGSM; [65] in-context learning as implicit meta-optimization through attention (footnote 9). PDF p. 6: [33] chain-of-thought prompting and reasoning experiments; [33], [47] possible role of code training in reasoning ability; [30], [31], [34] scaling laws and emergent abilities; [70], [71] discontinuous evaluation metrics as a possible explanation for apparent emergence; [72] higher-resolution task evaluation; [73] original grokking paper (footnote 10); [30], [34] Transformer scaling; [34] Chinchilla versus Gopher under the same compute budget; [74] DeepSpeed; [75], [76], [77] Megatron-LM; [56] restarting after training loss spikes; [78] mixed-precision training; [46] GPT-4 and predictable scaling. PDF pp. 6–7: [66] InstructGPT; p. 7 cites [66], [79] for reinforcement learning with human feedback. The fragment mentions ChatGPT on p. 7 without a separate citation marker."
+  },
+  "tool_actions": []
+}

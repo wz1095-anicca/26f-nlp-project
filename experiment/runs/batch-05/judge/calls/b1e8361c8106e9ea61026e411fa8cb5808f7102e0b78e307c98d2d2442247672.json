@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b1e8361c8106e9ea61026e411fa8cb5808f7102e0b78e307c98d2d2442247672",
+  "seconds": 12.08,
+  "usage": {
+    "input_tokens": 22805,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 108,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The predicted phone number exactly matches the sole gold phone number, including its formatting. No gold items were missed and no predictions were spurious.",
+    "matched_items": [
+      "(617) 555-0276"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

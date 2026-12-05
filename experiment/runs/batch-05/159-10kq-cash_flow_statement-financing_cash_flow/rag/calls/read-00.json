@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "48162300803c6c1de1f8d3862cf90ea9d2ce6413a8a01d458e8cecd0473d546d",
+  "seconds": 10.59,
+  "usage": {
+    "input_tokens": 20970,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 41,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "net cash provided by used in financing activities consolidated statements of cash flows",
+    "notes": "Locate the financing cash flow total and its period and scale headers."
+  },
+  "tool_actions": []
+}

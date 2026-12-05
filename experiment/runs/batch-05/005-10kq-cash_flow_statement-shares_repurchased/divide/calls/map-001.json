@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5b3b169e948b383365b71279505fde0b051e3a7ec50181107b44e092c9134507",
+  "seconds": 7.03,
+  "usage": {
+    "input_tokens": 24581,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 213,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc., PDF p. 7, Consolidated Statements of Equity, reports common stock repurchases of 21 million shares for FY2025 Q2 and 61 million shares for FY2025 H1, both ended January 25, 2025. The common-share column shows (21) and (61) as reductions. Use positive counts for the number repurchased (unit: shares, scale: 1000000, metric_type: actual, segment_type: company, segment_name: NA). The row confirms repurchases and leaves retirement implicit. The separate tax-withholding and other row shows reductions of 9 million and 13 million shares, respectively. PDF p. 6 reports repurchase-program cash outflows of USD 3,243 million for FY2025 H1 and USD 2,504 million for FY2024 H1 (ended January 27, 2024). These are cash amounts. The fragment supplies no FY2024 repurchase share count."
+  },
+  "tool_actions": []
+}

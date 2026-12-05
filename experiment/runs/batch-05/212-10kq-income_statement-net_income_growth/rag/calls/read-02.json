@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "44adcdce85c4e5eb9db37988360a9772bc24feb92f3f645b48e9bed8b7cfad47",
+  "seconds": 11.57,
+  "usage": {
+    "input_tokens": 23275,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 96,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": 42,
+    "notes": "PDF p. 41 reports consolidated net income (loss) YoY growth of 307% for the quarter ended December 27, 2024, based on $594M versus a $287M loss. PDF p. 8 shows first-half net income of $1,087M versus a $972M loss. Check p. 42 for the reported first-half percentage change."
+  },
+  "tool_actions": []
+}

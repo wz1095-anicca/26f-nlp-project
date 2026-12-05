@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "96573c9ebf1594f4181f8626f07610ca7861d52672efbc4477960d7c48f467a5",
+  "seconds": 11.61,
+  "usage": {
+    "input_tokens": 24022,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 75,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 101–103 contain bibliography entries only. The publication venue of the paper itself is not stated. Venues such as IJCAI 2021 (p. 101), NeurIPS 2020 (p. 102), and ICLR 2022 (p. 102) refer to cited works."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0d9e9ae199e9d4e0a49952e96c8db632458876940a6e892578168b8bb95ee089",
+  "seconds": 6.55,
+  "usage": {
+    "input_tokens": 24899,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 199,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not report THOR Industries’ consolidated provision for income taxes. PDF p. 3 begins partway through other comprehensive income and shows amounts net of tax. PDF p. 4 reports deferred income tax expense (benefit) of 3,144 and −11,858 and income taxes paid of 53,726 and 90,528 for the six months ended January 31, 2025 and 2024, respectively. These are cash-flow disclosures and cannot establish the total provision. Consolidated net income (loss) was −3,089 and 5,326 for the three-month periods (PDF pp. 5–6) and −3,962 and 60,359 for the six-month periods (PDF p. 4), in 2025 and 2024 order. Pretax income is absent, so the provision cannot be derived from the fragment. The monetary scale is unspecified."
+  },
+  "tool_actions": []
+}

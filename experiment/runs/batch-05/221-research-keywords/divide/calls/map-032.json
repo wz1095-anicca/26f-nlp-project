@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1e1e5edf0103223492cd1784d30456fa22503e2beab46cc0e0b41aa57f96427f",
+  "seconds": 5.86,
+  "usage": {
+    "input_tokens": 23993,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 189,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords from PDF pp. 50–51: In-Context Learning (ICL), Large Language Models (LLMs), Demonstration Design, Demonstration Selection, Demonstration Format, Demonstration Order, Chain-of-Thought Prompting (CoT), and ICL Mechanisms. Page 50 covers heuristic and LLM-based demonstration selection, semantic relevance and diversity, prompt templates and task descriptions, Auto-CoT, least-to-most prompting, and recency bias. Page 51 (Fig. 14) compares ICL and CoT prompting. Section 6.2.3 discusses how model scale, pre-training tasks and corpora, and fine-tuning affect ICL, and presents task recognition and task learning as two accounts of how LLMs use demonstrations at inference. The task-learning discussion is truncated. The fragment provides topical evidence but no explicit author keyword list."
+  },
+  "tool_actions": []
+}

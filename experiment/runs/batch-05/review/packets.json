@@ -1,0 +1,300 @@
+[
+  {
+    "id": "037-10kq-balance_sheet-accounts_receivable",
+    "answers": {
+      "A": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 5669
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 6685
+          }
+        ]
+      },
+      "B": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 5669
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 6685
+          }
+        ]
+      },
+      "C": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 5669
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 6685
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "011-10kq-balance_sheet-inventories",
+    "answers": {
+      "A": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 3420
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 3342
+          }
+        ]
+      },
+      "B": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 3420
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 3342
+          }
+        ]
+      },
+      "C": {
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 3420
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 3342
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "116-credit_agreement-terms-loan_commitment-amount",
+    "answers": {
+      "A": {
+        "answer": 300000000
+      },
+      "B": {
+        "answer": 300000000
+      },
+      "C": {
+        "answer": 300000000
+      }
+    }
+  },
+  {
+    "id": "219-credit_agreement-terms-agreement_date",
+    "answers": {
+      "A": {
+        "status": "no submission"
+      },
+      "B": {
+        "answer": null
+      },
+      "C": {
+        "answer": null
+      }
+    }
+  },
+  {
+    "id": "192-research-number_of_pages",
+    "answers": {
+      "A": {
+        "answer": 35
+      },
+      "B": {
+        "answer": null
+      },
+      "C": {
+        "answer": 35
+      }
+    }
+  },
+  {
+    "id": "181-research-venue",
+    "answers": {
+      "A": {
+        "answer": "KDD 2024"
+      },
+      "B": {
+        "answer": "KDD 2024"
+      },
+      "C": {
+        "answer": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery & Data Mining (KDD 2024)"
+      }
+    }
+  },
+  {
+    "id": "168-resume-media",
+    "answers": {
+      "A": {
+        "answer": null
+      },
+      "B": {
+        "answer": null
+      },
+      "C": {
+        "answer": []
+      }
+    }
+  },
+  {
+    "id": "002-resume-skills",
+    "answers": {
+      "A": {
+        "answer": {
+          "RESEARCH AREAS": [
+            "Italian Renaissance and Baroque painting (15th-17th centuries)",
+            "Caravaggio and Caravaggism",
+            "Artistic patronage and collecting practices",
+            "Cultural exchange between Italy and Northern Europe",
+            "Gender and art in early modern Italy",
+            "Conservation and technical art history",
+            "Reception history and historiography of Italian art",
+            "Sacred and profane imagery in Counter-Reformation Rome"
+          ],
+          "LANGUAGES": [
+            "Italian (Native)",
+            "English (Fluent)",
+            "French (Fluent)",
+            "German (Reading proficiency)",
+            "Latin (Reading proficiency)"
+          ]
+        }
+      },
+      "B": {
+        "answer": {
+          "RESEARCH AREAS": [
+            "Italian Renaissance and Baroque painting (15th-17th centuries)",
+            "Caravaggio and Caravaggism",
+            "Artistic patronage and collecting practices",
+            "Cultural exchange between Italy and Northern Europe",
+            "Gender and art in early modern Italy",
+            "Conservation and technical art history",
+            "Reception history and historiography of Italian art",
+            "Sacred and profane imagery in Counter-Reformation Rome"
+          ],
+          "LANGUAGES": [
+            "Italian (Native)",
+            "English (Fluent)",
+            "French (Fluent)",
+            "German (Reading proficiency)",
+            "Latin (Reading proficiency)"
+          ]
+        }
+      },
+      "C": {
+        "answer": {
+          "LANGUAGES": [
+            "Italian (Native)",
+            "English (Fluent)",
+            "French (Fluent)",
+            "German (Reading proficiency)",
+            "Latin (Reading proficiency)"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "001-swimming-championship",
+    "answers": {
+      "A": {
+        "answer": null
+      },
+      "B": {
+        "answer": null
+      },
+      "C": {
+        "answer": null
+      }
+    }
+  },
+  {
+    "id": "004-swimming-championship",
+    "answers": {
+      "A": {
+        "answer": null
+      },
+      "B": {
+        "answer": null
+      },
+      "C": {
+        "answer": null
+      }
+    }
+  }
+]

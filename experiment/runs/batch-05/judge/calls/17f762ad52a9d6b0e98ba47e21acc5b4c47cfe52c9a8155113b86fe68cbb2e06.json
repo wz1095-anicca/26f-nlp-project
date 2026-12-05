@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "17f762ad52a9d6b0e98ba47e21acc5b4c47cfe52c9a8155113b86fe68cbb2e06",
+  "seconds": 12.07,
+  "usage": {
+    "input_tokens": 22463,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.98,
+    "reasoning": "The prediction captures the irrevocable notice requirement, both submission methods, immediate confirmation of telephone notice, and all drawdown deadlines and exceptions. It omits the gold's explicit requirement that the Administrative Agent receive the Loan Notice by the deadline. It also omits the application of those deadlines to conversions and continuations, which fall outside the schema's stated drawdown scope."
+  },
+  "tool_actions": []
+}

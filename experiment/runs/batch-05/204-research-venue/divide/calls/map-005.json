@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1b30eef2902b3ba612fdcbd7c1746f8a924bb0567af0368be49d971ce1aee5f8",
+  "seconds": 11.54,
+  "usage": {
+    "input_tokens": 24552,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 60,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The paper’s publication venue is undetermined from PDF pages 14–17. Pages 14–16 list venues for cited works. Page 17 (Appendix A, Related Work) discusses FlashAttention-3 but gives no venue for the paper itself."
+  },
+  "tool_actions": []
+}

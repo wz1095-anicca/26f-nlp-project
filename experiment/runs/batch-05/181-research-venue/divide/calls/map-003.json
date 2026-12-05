@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7998e381f27f97afd2514ee0e454a725a859a632082c9ca296e2844279342879",
+  "seconds": 11.52,
+  "usage": {
+    "input_tokens": 24322,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7 shows the running header “Conference’17, July 2017, Washington, DC, USA” alongside the paper title. This appears to be placeholder text because Table 1 on the same page discusses work through 2023. The table covers cited models’ publication information. PDF p. 6 provides no venue evidence. The paper’s actual publication venue remains unconfirmed."
+  },
+  "tool_actions": []
+}

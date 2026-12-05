@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0119590f5609039c4e55696a64964ad9cabc16b3696fc25c5bd83843f391669e",
+  "seconds": 13.03,
+  "usage": {
+    "input_tokens": 24105,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 337,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 4 cites [22] Transformer architecture, [26] model scaling, [30] Kaplan et al. (2020, OpenAI) on the KM scaling law, [32] training LLMs on massive text data, [34] Hoffmann et al. (Google DeepMind) on the Chinchilla scaling law and compute-optimal training, [35] Galactica, [55] GPT-3, [56] PaLM, [57] LLaMA, and [58] an OpenAI follow-up study decomposing language-modeling loss into reducible and irreducible components. PDF p. 5 cites [30] for per-token cross-entropy loss in nats, [31] for the definition and characteristics of emergent abilities, [46] GPT-4 for predictable scaling, [55] GPT-3 for in-context learning, [58] for representation quality near diminishing returns and the relationship between language-modeling loss and task performance, [59] for using small proxy models to optimize data mixtures, [60] for potential exhaustion of public text data, [61] for scaling in data-constrained settings, and [62] for inverse scaling. Page 5 also cites [31, 63] in connection with phase transitions and [31, 64] for emergence on complex tasks. Page 5 footnote 7 gives a Wikipedia link for Diminishing returns, https://en.wikipedia.org/wiki/Diminishing_returns, without a numbered reference. The fragment contains no bibliography, so exact work titles and full publication details are unverified."
+  },
+  "tool_actions": []
+}

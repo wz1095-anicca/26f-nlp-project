@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9b51fe59ed197048ce9a2d8039096fe59c345b59df4d576afe0c669c2bb8d3ca",
+  "seconds": 6.17,
+  "usage": {
+    "input_tokens": 24952,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 184,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 4–8 do not report diluted EPS or diluted weighted-average shares. Page 6 covers the three months ended September 30, 2024 and 2023 (FY2025 Q2 and FY2024 Q2, inferred from the March 31 fiscal year-end shown on pages 5 and 7). Net income attributable to McKesson was $241 million and $664 million, respectively. Page 7 covers the six months ended on those same dates (FY2025 H1 and FY2024 H1), with attributable net income of $1,156 million and $1,622 million, respectively. The per-share figures on pages 6–7 are cash dividends declared. Page 4 shows comprehensive income, and page 8 shows consolidated net income including noncontrolling interests. No diluted EPS value can be extracted from this fragment."
+  },
+  "tool_actions": []
+}

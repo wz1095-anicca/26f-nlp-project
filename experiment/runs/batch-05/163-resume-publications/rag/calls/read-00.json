@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0cba57050f9a37283673e6a29a56410e34cbf3b721096e01e63e69ba02986f88",
+  "seconds": 10.65,
+  "usage": {
+    "input_tokens": 21983,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 29,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "publications research papers articles journal authors DOI",
+    "notes": "No page evidence inspected yet."
+  },
+  "tool_actions": []
+}

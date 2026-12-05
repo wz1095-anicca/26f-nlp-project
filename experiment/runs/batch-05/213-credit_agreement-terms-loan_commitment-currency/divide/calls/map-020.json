@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ae947041ab17270dce62bd2538c26611ad35a37d485625914495b14725d82cb8",
+  "seconds": 3.6,
+  "usage": {
+    "input_tokens": 23925,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The Justia page header on PDF pp. 103–106 identifies Amazon’s revolving credit facility as “$2 Billion.” This suggests USD, but the fragment gives only the $ symbol and does not explicitly identify the commitment currency. Article VI on p. 105 mentions lender Commitments without specifying a currency."
+  },
+  "tool_actions": []
+}

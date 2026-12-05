@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6e9621f6251c4006d816d43c05f3af312a439227a1de082b261d58ba0498a1d6",
+  "seconds": 2.74,
+  "usage": {
+    "input_tokens": 22013,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 33,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "education degree university college school academic qualifications",
+    "notes": "Seeking education entries, dates, and any supporting details."
+  },
+  "tool_actions": []
+}

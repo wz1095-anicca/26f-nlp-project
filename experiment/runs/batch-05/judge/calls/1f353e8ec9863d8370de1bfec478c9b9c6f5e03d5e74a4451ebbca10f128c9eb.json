@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1f353e8ec9863d8370de1bfec478c9b9c6f5e03d5e74a4451ebbca10f128c9eb",
+  "seconds": 4.5,
+  "usage": {
+    "input_tokens": 20706,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 118,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.9,
+    "reasoning": "The prediction preserves the 11:00 a.m. New York City cutoff, the notice periods for all advance types, the Section 2.08 condition for Daily Simple SOFR, and the Designated Agent as recipient. It adds an Exhibit A form requirement and written or telephone submission rules that the gold does not establish. It also omits the Designated Agent’s duty to promptly notify each Lender, which is secondary to the borrower’s drawdown request."
+  },
+  "tool_actions": []
+}

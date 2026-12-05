@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d525fae74b4474eda11f0b431975d0ba9e4484a36c7f0d4d522a60ea4d95320a",
+  "seconds": 19.84,
+  "usage": {
+    "input_tokens": 25298,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 504,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All four company revenue predictions match the gold entries exactly across all seven fields. Array order does not affect matching. The 24 additional predictions cover four geographic segments and two business segments across the same four periods. Their segment_type and segment_name differ from the company-level gold entries, so each is spurious.",
+    "matched_items": [
+      "FY2025 Q2 — company revenue, 12,354 million USD",
+      "FY2025 H1 — company revenue, 23,943 million USD",
+      "FY2024 Q2 — company revenue, 13,388 million USD",
+      "FY2024 H1 — company revenue, 26,327 million USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [
+      "FY2025 Q2 — North America",
+      "FY2024 Q2 — North America",
+      "FY2025 H1 — North America",
+      "FY2024 H1 — North America",
+      "FY2025 Q2 — Europe, Middle East & Africa",
+      "FY2024 Q2 — Europe, Middle East & Africa",
+      "FY2025 H1 — Europe, Middle East & Africa",
+      "FY2024 H1 — Europe, Middle East & Africa",
+      "FY2025 Q2 — Greater China",
+      "FY2024 Q2 — Greater China",
+      "FY2025 H1 — Greater China",
+      "FY2024 H1 — Greater China",
+      "FY2025 Q2 — Asia Pacific & Latin America",
+      "FY2024 Q2 — Asia Pacific & Latin America",
+      "FY2025 H1 — Asia Pacific & Latin America",
+      "FY2024 H1 — Asia Pacific & Latin America",
+      "FY2025 Q2 — Converse",
+      "FY2024 Q2 — Converse",
+      "FY2025 H1 — Converse",
+      "FY2024 H1 — Converse",
+      "FY2025 Q2 — Global Brand Divisions",
+      "FY2024 Q2 — Global Brand Divisions",
+      "FY2025 H1 — Global Brand Divisions",
+      "FY2024 H1 — Global Brand Divisions"
+    ],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 24
+    }
+  },
+  "tool_actions": []
+}

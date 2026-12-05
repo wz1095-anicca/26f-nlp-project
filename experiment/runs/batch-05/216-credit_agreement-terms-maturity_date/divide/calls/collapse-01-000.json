@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5c423797ae6fa2ddbccfdc583a189f77646ed73da7a6fd4a822e00a85625bf21",
+  "seconds": 8.76,
+  "usage": {
+    "input_tokens": 24049,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 310,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 35 defines Maturity Date as the later of 2016-09-05 and any extended maturity date under § 2.12, moved to the immediately preceding Business Day if needed. The evidence confirms neither an effective extension nor whether 2016-09-05 qualifies as a Business Day, so the final date is unconfirmed. Map 6 reports no maturity date for pp. 35–40, but map 5 identifies the definition on their shared p. 35. Under § 2.12 (PDF pp. 69–71), up to three extensions may be requested. Each effective extension adds 364 days to the Existing Maturity Date, subject to the preceding-Business-Day adjustment. Unreplaced Non-Extending Lenders may receive all principal, interest, and other amounts on the Existing Maturity Date while maturity extends for remaining lenders. Under § 2.05 (PDF p. 60), all outstanding loan principal is due on the Maturity Date, which is also an Interest Payment Date for all Loans (PDF pp. 31, 61). The general payment rule on PDF p. 65 uses the following Business Day for payments due on a non-Business Day, while the Maturity Date definition specifically uses the preceding Business Day. The agreement is dated 2014-09-05 (PDF pp. 2, 9, 179). The 1/27/26 timestamp is a footer."
+  },
+  "tool_actions": []
+}

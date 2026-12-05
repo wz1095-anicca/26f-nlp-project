@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dc9f383adc023946ae5f40e8b08403bd24567f2aef04bdba5fbbca78e343b765",
+  "seconds": 4.15,
+  "usage": {
+    "input_tokens": 24001,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 95,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The title/footer on PDF pp. 113–117 describes a \"$2 Billion Revolving Credit Facility,\" suggesting USD. The fragment does not explicitly identify the commitment currency or provide an ISO code. Section 8.01(a) (PDF p. 117) requires principal to be paid in the currency specified elsewhere in the agreement. The $250,000,000 figure on PDF p. 115 caps secured letters of credit."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "70f8a9172d2d4da59ee73c6075cecee20c730d4d064a3cec7eed0647613a331d",
+  "seconds": 14.56,
+  "usage": {
+    "input_tokens": 24947,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 250,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5, McKesson Corporation Condensed Consolidated Balance Sheets, reports positive retained earnings of 15,959 at September 30, 2024 (FY2025 Q2) and 14,978 at March 31, 2024 (FY2024). Both are actual company-level balances in USD millions (scale 1000000, segment_name NA). The statements of stockholders’ deficit confirm 15,959 on pp. 6–7 and 14,978 on p. 7. They also report retained earnings balances of 15,810 at June 30, 2024 (FY2025 Q1, p. 6), 13,761 at September 30, 2023 (FY2024 Q2, pp. 6–7), 13,182 at June 30, 2023 (FY2024 Q1, p. 6), and 12,295 at March 31, 2023 (FY2023, p. 7). Fiscal labels are inferred from the March 31 year-end and the three- and six-month statement periods. No conflicting balances appear."
+  },
+  "tool_actions": []
+}

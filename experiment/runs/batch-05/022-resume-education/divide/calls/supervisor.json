@@ -1,0 +1,44 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a788e34091d795d1c4a53ccfbaaef239fcae327f2d091027a4ae821b9a7db979",
+  "seconds": 15.72,
+  "usage": {
+    "input_tokens": 22112,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 254,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "institution": "Clearwater Medical Institute",
+        "qualificationTitle": "Fellowship in Interventional Cardiology",
+        "startDate": "2011-07",
+        "endDate": "2014-06"
+      },
+      {
+        "institution": "Pinewood General Hospital",
+        "qualificationTitle": "Residency in Internal Medicine",
+        "startDate": "2008-07",
+        "endDate": "2011-06",
+        "description": "Chief Resident (2010–2011)."
+      },
+      {
+        "institution": "Bayshore Medical College",
+        "qualificationTitle": "Doctor of Medicine (MD)",
+        "startDate": "2004-08",
+        "endDate": "2008-05",
+        "description": "Honor Society for Medical Excellence."
+      },
+      {
+        "institution": "Springdale University",
+        "qualificationTitle": "BS in Biology",
+        "startDate": "2000-09",
+        "endDate": "2004-05",
+        "description": "Summa Cum Laude, GPA 3.98/4.0."
+      }
+    ]
+  },
+  "tool_actions": []
+}

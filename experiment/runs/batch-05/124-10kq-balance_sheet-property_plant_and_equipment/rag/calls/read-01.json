@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a7cacc1a2d6e8b7668294ad17a97b49ad5257f667e31c644bf74559b6010778c",
+  "seconds": 3.12,
+  "usage": {
+    "input_tokens": 24020,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 47,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "3",
+    "notes": "Prior search surfaced cash-flow figures on PDF pp. 6 and 54. Inspect the consolidated balance sheet for net PP&E and both reporting dates."
+  },
+  "tool_actions": []
+}

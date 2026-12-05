@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d11c53bf5cd221431c88dcd586ae293fef19c4991929360a34ebff7d1b576053",
+  "seconds": 14.62,
+  "usage": {
+    "input_tokens": 24621,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 214,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No total operating expenses are reported in this fragment. PDF p. 7 begins partway through the consolidated income statement, with the operating expense section missing. PDF p. 8 corroborates the four column periods through matching net income figures. In order, they are the three months ended December 27, 2024 and December 29, 2023, then the six months ended on those same dates, corresponding to FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1. On p. 7, subtracting signed total interest and other expense, net, from pretax income (loss) implies operating income (loss) of 852, (210), 1,594, and (806) in millions, respectively. If gross profit is available for the same columns, subtract those operating income (loss) amounts from gross profit to derive total operating expenses. Pages 9–12 do not supply the missing totals or gross profit."
+  },
+  "tool_actions": []
+}

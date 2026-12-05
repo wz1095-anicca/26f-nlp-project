@@ -1,0 +1,664 @@
+{
+  "full": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "full": {
+        "input": "full/requests/full.json",
+        "output": "full/calls/full.json",
+        "input_units": 146236,
+        "source": "All pages in document.json"
+      }
+    }
+  },
+  "rag": {
+    "status": "failed",
+    "reason": "Reader requested another lookup after 8 queries.",
+    "calls": {
+      "read-00": {
+        "input": "rag/requests/read-00.json",
+        "output": "rag/calls/read-00.json",
+        "input_units": 3544,
+        "reader_notes_from": null,
+        "visible_lookups": [],
+        "executed_lookup": {
+          "index_in_trace": 0,
+          "tool": "search",
+          "argument": "total debt short-term debt long-term debt consolidated balance sheets borrowings",
+          "returned_offsets": [
+            [
+              "34275",
+              "35487"
+            ],
+            [
+              "129696",
+              "130891"
+            ],
+            [
+              "32302",
+              "33500"
+            ],
+            [
+              "7000",
+              "8203"
+            ],
+            [
+              "41789",
+              "43001"
+            ]
+          ]
+        }
+      },
+      "read-01": {
+        "input": "rag/requests/read-01.json",
+        "output": "rag/calls/read-01.json",
+        "input_units": 9980,
+        "reader_notes_from": "read-00",
+        "visible_lookups": [
+          0
+        ],
+        "executed_lookup": {
+          "index_in_trace": 1,
+          "tool": "read_page",
+          "argument": "2",
+          "returned_offsets": [
+            [
+              "2793",
+              "5273"
+            ]
+          ]
+        }
+      },
+      "read-02": {
+        "input": "rag/requests/read-02.json",
+        "output": "rag/calls/read-02.json",
+        "input_units": 6357,
+        "reader_notes_from": "read-01",
+        "visible_lookups": [
+          1
+        ],
+        "executed_lookup": {
+          "index_in_trace": 2,
+          "tool": "search",
+          "argument": "\"short-term financial obligations\" \"62,487\"",
+          "returned_offsets": [
+            [
+              "34275",
+              "35435"
+            ],
+            [
+              "129696",
+              "130839"
+            ],
+            [
+              "8801",
+              "9952"
+            ],
+            [
+              "7000",
+              "8151"
+            ],
+            [
+              "5615",
+              "6779"
+            ]
+          ]
+        }
+      },
+      "read-03": {
+        "input": "rag/requests/read-03.json",
+        "output": "rag/calls/read-03.json",
+        "input_units": 9980,
+        "reader_notes_from": "read-02",
+        "visible_lookups": [
+          2
+        ],
+        "executed_lookup": {
+          "index_in_trace": 3,
+          "tool": "search",
+          "argument": "\"short-term financial obligations\" \"floor plan\" \"borrowings\"",
+          "returned_offsets": [
+            [
+              "129696",
+              "130837"
+            ],
+            [
+              "34275",
+              "35433"
+            ],
+            [
+              "32302",
+              "33446"
+            ],
+            [
+              "54620",
+              "55764"
+            ],
+            [
+              "7000",
+              "8149"
+            ]
+          ]
+        }
+      },
+      "read-04": {
+        "input": "rag/requests/read-04.json",
+        "output": "rag/calls/read-04.json",
+        "input_units": 9982,
+        "reader_notes_from": "read-03",
+        "visible_lookups": [
+          3
+        ],
+        "executed_lookup": {
+          "index_in_trace": 4,
+          "tool": "search",
+          "argument": "\"short-term financial obligations\" \"financing\" \"credit\"",
+          "returned_offsets": [
+            [
+              "129696",
+              "130834"
+            ],
+            [
+              "34275",
+              "35430"
+            ],
+            [
+              "7000",
+              "8146"
+            ],
+            [
+              "54620",
+              "55761"
+            ],
+            [
+              "32302",
+              "33443"
+            ]
+          ]
+        }
+      },
+      "read-05": {
+        "input": "rag/requests/read-05.json",
+        "output": "rag/calls/read-05.json",
+        "input_units": 9981,
+        "reader_notes_from": "read-04",
+        "visible_lookups": [
+          4
+        ],
+        "executed_lookup": {
+          "index_in_trace": 5,
+          "tool": "search",
+          "argument": "\"short-term financial obligations\"",
+          "returned_offsets": [
+            [
+              "34275",
+              "35421"
+            ],
+            [
+              "32302",
+              "33434"
+            ],
+            [
+              "129696",
+              "130825"
+            ],
+            [
+              "7000",
+              "8137"
+            ],
+            [
+              "125749",
+              "126878"
+            ]
+          ]
+        }
+      },
+      "read-06": {
+        "input": "rag/requests/read-06.json",
+        "output": "rag/calls/read-06.json",
+        "input_units": 9981,
+        "reader_notes_from": "read-05",
+        "visible_lookups": [
+          5
+        ],
+        "executed_lookup": {
+          "index_in_trace": 6,
+          "tool": "search",
+          "argument": "borrowings outstanding short-term financing European overdraft short-term financial obligations total debt liquidity January 31 2025",
+          "returned_offsets": [
+            [
+              "41789",
+              "42914"
+            ],
+            [
+              "34275",
+              "35400"
+            ],
+            [
+              "35930",
+              "37041"
+            ],
+            [
+              "83361",
+              "84486"
+            ],
+            [
+              "30391",
+              "31516"
+            ]
+          ]
+        }
+      },
+      "read-07": {
+        "input": "rag/requests/read-07.json",
+        "output": "rag/calls/read-07.json",
+        "input_units": 9980,
+        "reader_notes_from": "read-06",
+        "visible_lookups": [
+          6
+        ],
+        "executed_lookup": {
+          "index_in_trace": 7,
+          "tool": "search",
+          "argument": "\"short-term financial obligations\" \"current portion\" borrowings total debt capitalization January 31 2025",
+          "returned_offsets": [
+            [
+              "129696",
+              "130807"
+            ],
+            [
+              "41789",
+              "42917"
+            ],
+            [
+              "35930",
+              "37044"
+            ],
+            [
+              "83361",
+              "84489"
+            ],
+            [
+              "34275",
+              "35403"
+            ]
+          ]
+        }
+      },
+      "read-08": {
+        "input": "rag/requests/read-08.json",
+        "output": "rag/calls/read-08.json",
+        "input_units": 9979,
+        "reader_notes_from": "read-07",
+        "visible_lookups": [
+          7
+        ]
+      }
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "reason": null,
+    "calls": {
+      "map-000": {
+        "input": "divide/requests/map-000.json",
+        "output": "divide/calls/map-000.json",
+        "input_units": 9998,
+        "source": {
+          "id": 0,
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "start": 0,
+          "end": 6802
+        }
+      },
+      "map-001": {
+        "input": "divide/requests/map-001.json",
+        "output": "divide/calls/map-001.json",
+        "input_units": 9999,
+        "source": {
+          "id": 1,
+          "pages": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": 6652,
+          "end": 13442
+        }
+      },
+      "map-002": {
+        "input": "divide/requests/map-002.json",
+        "output": "divide/calls/map-002.json",
+        "input_units": 9998,
+        "source": {
+          "id": 2,
+          "pages": [
+            6,
+            7,
+            8
+          ],
+          "start": 13292,
+          "end": 20094
+        }
+      },
+      "map-003": {
+        "input": "divide/requests/map-003.json",
+        "output": "divide/calls/map-003.json",
+        "input_units": 9996,
+        "source": {
+          "id": 3,
+          "pages": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "start": 19944,
+          "end": 26729
+        }
+      },
+      "map-004": {
+        "input": "divide/requests/map-004.json",
+        "output": "divide/calls/map-004.json",
+        "input_units": 9995,
+        "source": {
+          "id": 4,
+          "pages": [
+            11,
+            12,
+            13,
+            14
+          ],
+          "start": 26579,
+          "end": 33361
+        }
+      },
+      "map-005": {
+        "input": "divide/requests/map-005.json",
+        "output": "divide/calls/map-005.json",
+        "input_units": 9996,
+        "source": {
+          "id": 5,
+          "pages": [
+            14,
+            15
+          ],
+          "start": 33211,
+          "end": 40022
+        }
+      },
+      "map-006": {
+        "input": "divide/requests/map-006.json",
+        "output": "divide/calls/map-006.json",
+        "input_units": 9990,
+        "source": {
+          "id": 6,
+          "pages": [
+            15,
+            16,
+            17,
+            18
+          ],
+          "start": 39872,
+          "end": 46649
+        }
+      },
+      "map-007": {
+        "input": "divide/requests/map-007.json",
+        "output": "divide/calls/map-007.json",
+        "input_units": 9999,
+        "source": {
+          "id": 7,
+          "pages": [
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "start": 46499,
+          "end": 53271
+        }
+      },
+      "map-008": {
+        "input": "divide/requests/map-008.json",
+        "output": "divide/calls/map-008.json",
+        "input_units": 10000,
+        "source": {
+          "id": 8,
+          "pages": [
+            22,
+            23,
+            24
+          ],
+          "start": 53121,
+          "end": 59922
+        }
+      },
+      "map-009": {
+        "input": "divide/requests/map-009.json",
+        "output": "divide/calls/map-009.json",
+        "input_units": 9999,
+        "source": {
+          "id": 9,
+          "pages": [
+            24,
+            25,
+            26
+          ],
+          "start": 59772,
+          "end": 66572
+        }
+      },
+      "map-010": {
+        "input": "divide/requests/map-010.json",
+        "output": "divide/calls/map-010.json",
+        "input_units": 9998,
+        "source": {
+          "id": 10,
+          "pages": [
+            26,
+            27,
+            28
+          ],
+          "start": 66422,
+          "end": 73221
+        }
+      },
+      "map-011": {
+        "input": "divide/requests/map-011.json",
+        "output": "divide/calls/map-011.json",
+        "input_units": 9993,
+        "source": {
+          "id": 11,
+          "pages": [
+            28,
+            29,
+            30,
+            31
+          ],
+          "start": 73071,
+          "end": 79851
+        }
+      },
+      "map-012": {
+        "input": "divide/requests/map-012.json",
+        "output": "divide/calls/map-012.json",
+        "input_units": 10000,
+        "source": {
+          "id": 12,
+          "pages": [
+            31,
+            32,
+            33
+          ],
+          "start": 79701,
+          "end": 86502
+        }
+      },
+      "map-013": {
+        "input": "divide/requests/map-013.json",
+        "output": "divide/calls/map-013.json",
+        "input_units": 9994,
+        "source": {
+          "id": 13,
+          "pages": [
+            33,
+            34,
+            35,
+            36
+          ],
+          "start": 86352,
+          "end": 93133
+        }
+      },
+      "map-014": {
+        "input": "divide/requests/map-014.json",
+        "output": "divide/calls/map-014.json",
+        "input_units": 9999,
+        "source": {
+          "id": 14,
+          "pages": [
+            36,
+            37,
+            38
+          ],
+          "start": 92983,
+          "end": 99783
+        }
+      },
+      "map-015": {
+        "input": "divide/requests/map-015.json",
+        "output": "divide/calls/map-015.json",
+        "input_units": 9998,
+        "source": {
+          "id": 15,
+          "pages": [
+            38,
+            39,
+            40,
+            41
+          ],
+          "start": 99633,
+          "end": 106418
+        }
+      },
+      "map-016": {
+        "input": "divide/requests/map-016.json",
+        "output": "divide/calls/map-016.json",
+        "input_units": 9994,
+        "source": {
+          "id": 16,
+          "pages": [
+            41,
+            42
+          ],
+          "start": 106268,
+          "end": 113077
+        }
+      },
+      "map-017": {
+        "input": "divide/requests/map-017.json",
+        "output": "divide/calls/map-017.json",
+        "input_units": 9998,
+        "source": {
+          "id": 17,
+          "pages": [
+            42,
+            43,
+            44,
+            45
+          ],
+          "start": 112927,
+          "end": 119712
+        }
+      },
+      "map-018": {
+        "input": "divide/requests/map-018.json",
+        "output": "divide/calls/map-018.json",
+        "input_units": 9997,
+        "source": {
+          "id": 18,
+          "pages": [
+            45,
+            46,
+            47
+          ],
+          "start": 119562,
+          "end": 126360
+        }
+      },
+      "map-019": {
+        "input": "divide/requests/map-019.json",
+        "output": "divide/calls/map-019.json",
+        "input_units": 10000,
+        "source": {
+          "id": 19,
+          "pages": [
+            47,
+            48,
+            49
+          ],
+          "start": 126210,
+          "end": 133011
+        }
+      },
+      "map-020": {
+        "input": "divide/requests/map-020.json",
+        "output": "divide/calls/map-020.json",
+        "input_units": 9994,
+        "source": {
+          "id": 20,
+          "pages": [
+            49,
+            50,
+            51
+          ],
+          "start": 132861,
+          "end": 139656
+        }
+      },
+      "map-021": {
+        "input": "divide/requests/map-021.json",
+        "output": "divide/calls/map-021.json",
+        "input_units": 6116,
+        "source": {
+          "id": 21,
+          "pages": [
+            51,
+            52,
+            53
+          ],
+          "start": 139506,
+          "end": 142423
+        }
+      },
+      "supervisor": {
+        "input": "divide/requests/supervisor.json",
+        "output": "divide/calls/supervisor.json",
+        "input_units": 9656,
+        "sources": [
+          "map-000",
+          "map-001",
+          "map-002",
+          "map-003",
+          "map-005",
+          "map-006",
+          "map-007",
+          "map-008",
+          "map-012",
+          "map-016",
+          "map-018",
+          "map-019",
+          "map-020",
+          "map-021"
+        ]
+      }
+    }
+  }
+}

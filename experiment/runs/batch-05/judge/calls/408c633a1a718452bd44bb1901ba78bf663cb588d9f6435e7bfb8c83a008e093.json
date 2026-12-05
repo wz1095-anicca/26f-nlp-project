@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "408c633a1a718452bd44bb1901ba78bf663cb588d9f6435e7bfb8c83a008e093",
+  "seconds": 15.68,
+  "usage": {
+    "input_tokens": 23654,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 278,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Each gold period appears in the predictions, and all six non-value fields agree for the corresponding entries. No numeric tolerance is configured, so exact value equality is required. The predictions exceed the gold values by 46 million USD for FY2025 Q2, 91 million USD for FY2025 H1, 39 million USD for FY2024 Q2, and 78 million USD for FY2024 H1. Each value discrepancy makes the entire pair a mismatch.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "FY2025 Q2 — 241 million USD",
+      "FY2025 H1 — 1156 million USD",
+      "FY2024 Q2 — 664 million USD",
+      "FY2024 H1 — 1622 million USD"
+    ],
+    "spurious_pred_items": [
+      "FY2025 Q2 — 287 million USD",
+      "FY2024 Q2 — 703 million USD",
+      "FY2025 H1 — 1247 million USD",
+      "FY2024 H1 — 1700 million USD"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

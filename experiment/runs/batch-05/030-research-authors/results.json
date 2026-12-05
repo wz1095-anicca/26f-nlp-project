@@ -1,0 +1,128 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "name": "Zongxia Li",
+        "email": "zli12321@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Xiyang Wu",
+        "email": "wuxiyang@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Hongyang Du",
+        "email": "hdu1@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Fuxiao Liu",
+        "email": "fl3es@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Huy Nghiem",
+        "email": "nghiemh@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Guangyao Shi",
+        "email": "shig@usc.edu",
+        "affiliation": null
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 113708,
+    "usage": {
+      "input_tokens": 55381,
+      "cached_input_tokens": 19328,
+      "output_tokens": 177
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "name": "Zongxia Li",
+        "email": "zli12321@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Xiyang Wu",
+        "email": "wuxiyang@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Hongyang Du",
+        "email": "hdu1@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Fuxiao Liu",
+        "email": "fl3es@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Huy Nghiem",
+        "email": "nghiemh@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Guangyao Shi",
+        "email": "shig@usc.edu",
+        "affiliation": null
+      }
+    ],
+    "completed_calls": 2,
+    "max_input_units": 5316,
+    "usage": {
+      "input_tokens": 44982,
+      "cached_input_tokens": 38656,
+      "output_tokens": 210
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "name": "Zongxia Li",
+        "email": "zli12321@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Xiyang Wu",
+        "email": "wuxiyang@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Hongyang Du",
+        "email": "hdu1@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Fuxiao Liu",
+        "email": "fl3es@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Huy Nghiem",
+        "email": "nghiemh@umd.edu",
+        "affiliation": null
+      },
+      {
+        "name": "Guangyao Shi",
+        "email": "shig@usc.edu",
+        "affiliation": null
+      }
+    ],
+    "completed_calls": 14,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 337968,
+      "cached_input_tokens": 267008,
+      "output_tokens": 586
+    }
+  }
+}

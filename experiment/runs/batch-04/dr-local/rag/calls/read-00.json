@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "92d25e8f8db24377ffbfb5ab2746821021289b09606fd72db2edcd7f25721f67",
+  "seconds": 2.74,
+  "usage": {
+    "input_tokens": 21971,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 26,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Figure 16\" \"Figure 17\"",
+    "notes": ""
+  },
+  "tool_actions": []
+}

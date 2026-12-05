@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "16d8a47b082594d6d228a1367d9616d5d1882d32a4d26aabe80a48078e4cddfb",
+  "seconds": 8.85,
+  "usage": {
+    "input_tokens": 23819,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 268,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 92: [1064] is cited for human slow thinking, contrasted with fast thinking on p. 93. PDF p. 93: [1065] is cited for empirical analysis of reasoning patterns in o1; [1066] for the difficulty of fully exploring larger search spaces in complex reasoning tasks. PDF p. 94: [1067] STILL-2; [1068] DeepSeek-R1-Lite-Preview; [1069] QwQ-32B-preview; [1070] DeepSeek-R1; [382] Monte Carlo Tree Search (MCTS); [1071] multi-step MCTS for complex problem-solving, with tree nodes representing solution steps; [1072] a multi-agent framework for synthesizing long CoT data. The fragment provides no bibliography entries or author names. The names given for [1067]–[1070] identify the cited work or model in the text, but exact bibliographic titles are unverified. OpenAI’s introduction of o1 (p. 92, footnote 55), the DeepSeek-R1 examples (p. 93, Fig. 19), and ToT and GoT (p. 93) have no explicit citation markers at those mentions."
+  },
+  "tool_actions": []
+}

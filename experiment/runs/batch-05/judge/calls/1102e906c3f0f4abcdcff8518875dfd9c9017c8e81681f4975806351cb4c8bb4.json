@@ -1,0 +1,42 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1102e906c3f0f4abcdcff8518875dfd9c9017c8e81681f4975806351cb4c8bb4",
+  "seconds": 18.77,
+  "usage": {
+    "input_tokens": 25031,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 421,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields agree for each of the 12 matched pairs. Company, Employer Services, and PEO Services each match across all four periods. The numeric representations 1183 and 1183.0 are equal, as are 255 and 255.0. The predictions omit all four Other business segment entries. The match score is 12/16 (0.75).",
+    "matched_items": [
+      "FY2025 Q2 | Company (NA) | 1261.3",
+      "FY2025 Q2 | Employer Services | 1183",
+      "FY2025 Q2 | PEO Services | 251.7",
+      "FY2025 H1 | Company (NA) | 2497.5",
+      "FY2025 H1 | Employer Services | 2347.3",
+      "FY2025 H1 | PEO Services | 477.3",
+      "FY2024 Q2 | Company (NA) | 1143.8",
+      "FY2024 Q2 | Employer Services | 1061.9",
+      "FY2024 Q2 | PEO Services | 255",
+      "FY2024 H1 | Company (NA) | 2236.6",
+      "FY2024 H1 | Employer Services | 2070.4",
+      "FY2024 H1 | PEO Services | 477.9"
+    ],
+    "missed_gold_items": [
+      "FY2025 Q2 | Other | -173.4",
+      "FY2024 Q2 | Other | -173.1",
+      "FY2025 H1 | Other | -327.1",
+      "FY2024 H1 | Other | -311.7"
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 12,
+      "missed_gold": 4,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

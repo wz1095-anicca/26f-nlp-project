@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "658e1c11fa566a4a057bce775d324409e1c6400e64d6a8e4c6f2cf531e1aade1",
+  "seconds": 6.81,
+  "usage": {
+    "input_tokens": 23962,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 182,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords supported by the fragment (no explicit keyword list is shown). PDF pp. 7–8: Vision-Language Models (VLMs), Large Language Models (LLMs), multimodal benchmarks, automated evaluation metrics, answer matching, exact match, open-ended evaluation, multiple-choice and yes/no questions, LLM-based evaluation, benchmark robustness and reliability, image-text alignment, image-caption similarity, text-to-image generation, CLIPScore, ROUGE. PDF pp. 8–9: VLM hallucination, visual question answering (VQA), visual reasoning, VLM safety, multimodal jailbreaking, adversarial attacks, fairness and bias, medical imaging fairness, cultural bias, multimodal alignment. Training and fine-tuning efficiency and data scarcity are named as challenges on p. 8, with no further discussion in this fragment."
+  },
+  "tool_actions": []
+}

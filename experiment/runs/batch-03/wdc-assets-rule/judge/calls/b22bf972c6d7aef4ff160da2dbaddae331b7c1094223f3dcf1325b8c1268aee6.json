@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f476f1964f0c56b022261ea7730416e84784bcd1ae1b0b99b57e29306b8b845c",
+  "seconds": 4.9,
+  "usage": {
+    "input_tokens": 23405,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Every field matches exactly for both periods. FY2025 Q2 reports total assets of 25,456 million USD, and FY2024 reports 24,188 million USD. The different order of object keys does not affect either match.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2024"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

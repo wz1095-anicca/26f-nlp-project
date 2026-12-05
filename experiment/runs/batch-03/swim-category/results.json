@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "Breaststroke",
+    "completed_calls": 1,
+    "max_input_units": 1810,
+    "usage": {
+      "input_tokens": 20845,
+      "cached_input_tokens": 17536,
+      "output_tokens": 11
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "Breaststroke",
+    "completed_calls": 2,
+    "max_input_units": 2409,
+    "usage": {
+      "input_tokens": 42908,
+      "cached_input_tokens": 33024,
+      "output_tokens": 41
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Breaststroke",
+    "completed_calls": 2,
+    "max_input_units": 1887,
+    "usage": {
+      "input_tokens": 42735,
+      "cached_input_tokens": 33024,
+      "output_tokens": 47
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0e1974e13a00b86563818c1d0db54c86a8fd65491c23ed29927e402f1257ee0f",
+  "seconds": 10.79,
+  "usage": {
+    "input_tokens": 22102,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 37,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "Inspect the full résumé on page 1 for work experience, dates, categories, and role descriptions."
+  },
+  "tool_actions": []
+}

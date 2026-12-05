@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e1e52dcd41212748e05b62eb39476756e73653484d27025571adf2996db84dcc",
+  "seconds": 14.95,
+  "usage": {
+    "input_tokens": 22698,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 251,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc., PDF p. 27: Long-term debt carrying amount, including the current portion, is $20,122 million in the first column ($497 million current + $19,625 million noncurrent) and $20,109 million in the second ($488 million current + $19,621 million noncurrent). The table headers are missing from the fragment. The apparent dates are January 25, 2025 (FY2025 Q2, also FY2025 H1) and July 27, 2024 (FY2024), consistent with the balance-sheet comparison dates on p. 28. These figures are partial answers for consolidated total debt. The separate short-term debt section is referenced on p. 27 but absent, so any additional commercial paper or other short-term borrowings remain unverified. The $20,253 million shown in both columns is principal before carrying-value adjustments. On p. 28, the $496 million and $488 million are carrying amounts of hedged items classified as short-term debt and do not establish a separate borrowing balance. The $5 billion revolving credit facility was undrawn as of January 25, 2025."
+  },
+  "tool_actions": []
+}

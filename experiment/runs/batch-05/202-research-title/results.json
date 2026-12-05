@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "completed_calls": 1,
+    "max_input_units": 68620,
+    "usage": {
+      "input_tokens": 42741,
+      "cached_input_tokens": 19328,
+      "output_tokens": 25
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "completed_calls": 2,
+    "max_input_units": 4636,
+    "usage": {
+      "input_tokens": 44698,
+      "cached_input_tokens": 38656,
+      "output_tokens": 53
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "completed_calls": 9,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 214892,
+      "cached_input_tokens": 170368,
+      "output_tokens": 545
+    }
+  }
+}

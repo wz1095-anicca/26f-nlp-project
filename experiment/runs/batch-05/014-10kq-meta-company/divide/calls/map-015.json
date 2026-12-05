@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cf2729905bf4e28a7f3dc45dc0860618c796e20d01148456d81733c2d635c75c",
+  "seconds": 11.2,
+  "usage": {
+    "input_tokens": 22792,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 53 explicitly identifies THOR INDUSTRIES, INC. as the registrant in the signature block. PDF page 52 corroborates the name as Thor Industries, Inc. in Exhibits 3.1 and 3.2. No conflicting entity name appears in the fragment."
+  },
+  "tool_actions": []
+}

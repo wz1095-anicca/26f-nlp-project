@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "255b279ef1755c96917d93f49d180f0049a0c76ed1edf3771c725103761834ed",
+  "seconds": 4.48,
+  "usage": {
+    "input_tokens": 24103,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 82,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No marketable securities amount appears in PDF pages 7–10. PDF page 9 identifies Cisco Systems, Inc.’s consolidated balance sheet dates as January 25, 2025 (FY2025 Q2) and July 27, 2024 (FY2024 year-end). The amounts on PDF pages 7–8 are from statements of equity."
+  },
+  "tool_actions": []
+}

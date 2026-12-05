@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2e1117bbd20ed8a8c180bccbae66e189fbe87f58b130ebaec78b8cbb2ff1b724",
+  "seconds": 14.88,
+  "usage": {
+    "input_tokens": 24585,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 219,
+    "reasoning_output_tokens": 34
+  },
+  "values": {
+    "notes": "PDF p. 40 provides inputs for an estimated consolidated FY2025 H1 actual net income growth of −106.6% YoY (unit %, scale unspecified). For the six months ended January 31, 2025 versus January 31, 2024, pretax income (loss) was (2,756) versus 79,476, and effective income tax rates were −43.7% versus 24.0%. Applying the rounded tax rates implies a net loss of about 3,960 versus prior-year net income of about 60,402, in the same units as the source table. The fragment gives no directly reported net income or net income growth figure. The reported −103.5% on p. 40 is the change in pretax income. Pages 38–39 provide no net income growth figures."
+  },
+  "tool_actions": []
+}

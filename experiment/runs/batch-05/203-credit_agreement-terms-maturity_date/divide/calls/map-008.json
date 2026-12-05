@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "380eb786f4fb2259d2ed97b38b00ae54fb5f8346fddc4519a19cc8c5444f1f8a",
+  "seconds": 13.24,
+  "usage": {
+    "input_tokens": 23962,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 21, repayment clause (c): Term Loan principal is due in full in a single installment on the Term Loan Maturity Date. PDF p. 23, §2.04(d): Accrued interest on all Loans is payable at Maturity. PDF p. 23, §2.05: Term Loan proceeds are used solely to repay Revolving Loans on the Revolving Loan Maturity Date. The fragment names both maturity dates but gives neither a calendar date nor a rule for calculating either one. October 1, 2000 is the first scheduled Base Rate interest payment date."
+  },
+  "tool_actions": []
+}

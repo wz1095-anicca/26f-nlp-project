@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "bf80cfd7293af88c34a4f6a8044dd157d7c5c767aa647be3c734f6ef5ebaac47",
+  "seconds": 9.93,
+  "usage": {
+    "input_tokens": 21917,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"use of proceeds\" \"proceeds of the loans\"",
+    "notes": ""
+  },
+  "tool_actions": []
+}

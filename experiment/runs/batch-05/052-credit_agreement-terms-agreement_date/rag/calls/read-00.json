@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e0f7f52c7ee8725405c9b64ea988e4d7118d8920bc78d1ac734c475e4e4f7e3f",
+  "seconds": 3.58,
+  "usage": {
+    "input_tokens": 21917,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 30,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "credit agreement effective date becomes binding agreement dated as of closing date conditions precedent",
+    "notes": ""
+  },
+  "tool_actions": []
+}

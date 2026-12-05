@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b57dcec0ccfeb1c7b84db33ff863d82113d10202d18ac42f97765ea7268ccd47",
+  "seconds": 18.1,
+  "usage": {
+    "input_tokens": 23487,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 401,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital consolidated net revenue, actual, in $ millions (scale 1000000, currency shown as '$' without explicit USD): FY2025 Q2 4285 and FY2024 Q2 3032 (PDF p. 41), FY2025 H1 8380 and FY2024 H1 5782 (p. 42, row label clipped). PDF p. 43 confirms all four totals. Use segment_type company and segment_name NA. The three- and six-month periods ended Dec. 27, 2024, with comparatives ended Dec. 29, 2023. Fiscal labels are supported by pp. 48 and 56.\nPDF p. 43 actual revenue breakdowns, in the same period order and scale. Business segments: HDD 2409, 1367, 4620, 2561 and Flash 1876, 1665, 3760, 3221. Geographic segments: Asia 1995, 1699, 3832, 3250, Americas 1428, 804, 3118, 1466, and Europe, Middle East and Africa 862, 529, 1430, 1066. Separately labeled end markets: Cloud 2346, 1071, 4554, 1943, Client 1168, 1122, 2377, 2269, and Consumer 771, 839, 1449, 1570.\nPDF p. 44 reports end-market YoY changes only. PDF p. 53 reports combined Obligor Group net sales of $2905 million for FY2025 H1 and $4066 million for FY2024, with separately disclosed intercompany revenue of $597 million and $1416 million, respectively. Exclude these from consolidated revenue. No revenue guidance or conflicting consolidated totals appear."
+  },
+  "tool_actions": []
+}

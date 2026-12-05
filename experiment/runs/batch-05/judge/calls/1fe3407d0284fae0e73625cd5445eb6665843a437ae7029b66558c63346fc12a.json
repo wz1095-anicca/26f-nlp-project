@@ -1,0 +1,58 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1fe3407d0284fae0e73625cd5445eb6665843a437ae7029b66558c63346fc12a",
+  "seconds": 15.19,
+  "usage": {
+    "input_tokens": 23652,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 254,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All six other fields agree for each corresponding period. Every predicted value has the correct magnitude but the opposite sign, and no rule allows sign normalization. All four pairs therefore fail.",
+    "matched_items": [],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "value": 247
+      },
+      {
+        "data_period": "FY2025 H1",
+        "value": 371
+      },
+      {
+        "data_period": "FY2024 H1",
+        "value": 307
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "value": 213
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "value": -247
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "value": -213
+      },
+      {
+        "data_period": "FY2025 H1",
+        "value": -371
+      },
+      {
+        "data_period": "FY2024 H1",
+        "value": -307
+      }
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 4,
+      "spurious_pred": 4
+    }
+  },
+  "tool_actions": []
+}

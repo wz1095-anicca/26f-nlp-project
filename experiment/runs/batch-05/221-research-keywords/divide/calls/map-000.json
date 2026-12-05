@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "53f6c708640d141e352cda5850ded82ff87719ae06a10ac0179b4317a3d9b0f6",
+  "seconds": 3.97,
+  "usage": {
+    "input_tokens": 24036,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 lists six explicit Index Terms: Large Language Models; Emergent Abilities; Adaptation Tuning; Utilization; Alignment; Capacity Evaluation. The abstract also identifies Pre-training as a major survey topic, though it does not appear in the Index Terms. PDF page 2 provides background on the evolution of language models without adding explicit Index Terms."
+  },
+  "tool_actions": []
+}

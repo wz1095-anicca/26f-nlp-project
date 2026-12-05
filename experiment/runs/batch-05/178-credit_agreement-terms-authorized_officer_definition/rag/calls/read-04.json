@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e5973db02e0c84aa8f2d60bb5d2e392dff25321643b3d1712cfc207fa215e73f",
+  "seconds": 12.68,
+  "usage": {
+    "input_tokens": 23917,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 95,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "“Responsible Officer” means “Authorized Officer” duly authorized officer Borrower execute",
+    "notes": "PDF p. 45 §3.01(b)(i)–(iii) ties execution authority to board or committee resolutions and requires Secretary or Assistant Secretary certification of the signer's identity and signature. PDF p. 49 lists titles for financial reporting certificates only. Seek an express definition or execution authority tied to specific titles."
+  },
+  "tool_actions": []
+}

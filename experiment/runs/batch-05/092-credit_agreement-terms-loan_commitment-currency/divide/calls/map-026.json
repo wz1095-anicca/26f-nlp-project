@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6dfba5f7a66969fcf4e5acfe18621bad983f472671125dd3403cf818f1a3251e",
+  "seconds": 11.62,
+  "usage": {
+    "input_tokens": 22293,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 62, Section 8.07(a)(ii), uses the $ symbol for the assignment threshold covering the Commitment and a pro rata share of outstanding Advances ($5,000,000 minimum, with $500,000 increments above it, subject to exceptions). The fragment gives no explicit ISO 4217 code, so USD remains unconfirmed."
+  },
+  "tool_actions": []
+}

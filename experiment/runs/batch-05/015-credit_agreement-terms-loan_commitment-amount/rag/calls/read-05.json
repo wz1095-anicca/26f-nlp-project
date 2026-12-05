@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "23ea8a989dba16df9a8d069fb5c183ffe3aee86c3f1d2015a4a0981ea97f8247",
+  "seconds": 4.52,
+  "usage": {
+    "input_tokens": 24510,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 82,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"SCHEDULE I\" \"COMMITMENTS\" \"TOTAL\"",
+    "notes": "PDF p. 9 defines Aggregate Commitment Amount as the sum of Bank Commitments, and p. 27 §2.1 caps revolving outstandings at that amount. PDF p. 12 identifies Schedule I as the source of each Bank’s original dollar commitment."
+  },
+  "tool_actions": []
+}

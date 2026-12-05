@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d3dcb8280d4d2eab55bc38cce1914ec02e1eae32c4576227cd2859fa0f17b228",
+  "seconds": 14.37,
+  "usage": {
+    "input_tokens": 23985,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 214,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 47 gives consolidated pretax income (loss) and income tax expense in $ millions. Subtracting tax expense yields implied company-level actual net income (loss) of 594 for FY2025 Q2 (three months ended Dec. 27, 2024; 741 − 147), −287 for FY2024 Q2 (three months ended Dec. 29, 2023; −259 − 28), 1,087 for FY2025 H1 (six months ended Dec. 27, 2024; 1,369 − 282), and −972 for FY2024 H1 (six months ended Dec. 29, 2023; −941 − 31). Unit USD, scale 1000000. Fiscal labels are inferred using the June 28, 2024 annual year-end referenced on p. 48. The fragment shows no direct net income line; p. 49 mentions net income or loss without amounts."
+  },
+  "tool_actions": []
+}

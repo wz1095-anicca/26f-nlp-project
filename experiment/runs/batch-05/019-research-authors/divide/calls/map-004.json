@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a0b085f7c3c05599af5c5fa6b77522874f7d07440c2c7fb1d8796f81cdcc5b39",
+  "seconds": 12.43,
+  "usage": {
+    "input_tokens": 24535,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 129,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 11–14 do not show the FlashAttention-3 paper’s byline, author emails, or author affiliations. On p. 12, the Acknowledgments name contributors and credit Meta, Together AI, and Princeton Language and Intelligence (PLI) for compute support. On p. 13, Jay Shah and Ganesh Bikshandi appear as authors of the work cited in [7], and Tri Dao appears as an author of several cited works, including FlashAttention-2 [15] and FlashAttention [17]. These mentions do not establish authorship of the current paper."
+  },
+  "tool_actions": []
+}

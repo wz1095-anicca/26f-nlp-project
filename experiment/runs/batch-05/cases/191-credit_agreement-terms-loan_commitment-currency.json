@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/mmm_credit_agreement_2019_11_15.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/credit_agreement/credit_agreement-schema.json",
+  "field": "terms.loan_commitment.currency",
+  "gold": "../../../../sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/mmm_credit_agreement_2019_11_15.gold.json"
+}

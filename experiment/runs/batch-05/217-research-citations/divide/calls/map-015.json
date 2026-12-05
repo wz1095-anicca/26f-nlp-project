@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "49fe5ab5f4b7c82ed959b470675ea5c60181a20e7dfce6fa64127925de5bca78",
+  "seconds": 18.03,
+  "usage": {
+    "input_tokens": 23946,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 412,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Inline citations appear on PDF pages 24–26. Full bibliographic entries are absent. The names and topics below identify citations as described in the text and may differ from the formal titles.\nPDF p. 24: [289] GeLU, [281, 290] GLU activation and its variants, [285] performance of SwiGLU and GeGLU, [291] additional feed-forward parameters required by GLU variants.\nPDF p. 25: [22] vanilla Transformer (absolute position embeddings, including sinusoidal embeddings, and full attention), [292] relative position embeddings based on key–query offsets, [293, 294] Transformer-XL and relative position embeddings, [82] T5 and its relative attention bias, [64] Gopher, [283] ALiBi and length extrapolation, [282] rotary position embedding (RoPE), [295] study defining the wavelength of each RoPE dimension, [56] PaLM, [57] LLaMA, [296] xPos, [78] BLOOM, [297, 298] efficient Transformer attention variants, [299] Factorized Attention, [55] GPT-3, [300] multi-query attention, [98] StarCoder, [301] grouped-query attention (GQA), [99] LLaMA 2, [302] FlashAttention, [211] PyTorch, [74] DeepSpeed, [75] Megatron-LM, [303] FlashAttention-2.\nPDF p. 26: [304] PagedAttention, [55] GPT-3 and [56] PaLM as examples of decoder-only pretraining with language modeling, [26, 55] studies on transfer to certain tasks via autoregressive prediction without fine-tuning. The work at [26] is unnamed. PaLM and LaMDA are mentioned on p. 24 without an explicit citation number attached to either model there."
+  },
+  "tool_actions": []
+}

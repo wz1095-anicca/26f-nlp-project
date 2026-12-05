@@ -1,0 +1,58 @@
+{
+  "case": "178-credit_agreement-terms-authorized_officer_definition",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.authorized_officer_definition",
+  "gold_present": true,
+  "gold": "the chief executive officer, the president, the chief financial officer, the treasurer or any assistant treasurer of the Borrower",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.authorized_officer_definition",
+      "normalized_path": "authorized_officer_definition",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "the chief executive officer, the president, the chief financial officer, the treasurer or any assistant treasurer of the Borrower",
+      "extracted_value": "The Borrower’s chief executive officer, president, chief financial officer, treasurer, or any assistant treasurer, as defined under “Responsible Officer” in Section 1.01.",
+      "reasoning": "The prediction identifies all five roles with the same scope, including any assistant treasurer of the Borrower. The added definition reference does not change the role list.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "1d1831e831f5c7d074ef0e09ed6aaedec4759789d42831db565a408669643a93"
+      ]
+    },
+    "rag": {
+      "status": "no_submission",
+      "reason": "Reader requested another lookup after 8 queries.",
+      "submission": "no_submission",
+      "reader_status": "failed",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.authorized_officer_definition",
+      "normalized_path": "authorized_officer_definition",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": "the chief executive officer, the president, the chief financial officer, the treasurer or any assistant treasurer of the Borrower",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

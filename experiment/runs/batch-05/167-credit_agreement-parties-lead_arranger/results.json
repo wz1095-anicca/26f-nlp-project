@@ -1,0 +1,50 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "CITIBANK, N.A.",
+      "JPMORGAN CHASE BANK, N.A.",
+      "BNP PARIBAS SECURITIES CORP.",
+      "DEUTSCHE BANK SECURITIES INC."
+    ],
+    "completed_calls": 1,
+    "max_input_units": 299639,
+    "usage": {
+      "input_tokens": 92099,
+      "cached_input_tokens": 19328,
+      "output_tokens": 49
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "CITIBANK, N.A.",
+      "JPMORGAN CHASE BANK, N.A.",
+      "BNP PARIBAS SECURITIES CORP.",
+      "DEUTSCHE BANK SECURITIES INC."
+    ],
+    "completed_calls": 2,
+    "max_input_units": 9978,
+    "usage": {
+      "input_tokens": 44509,
+      "cached_input_tokens": 36864,
+      "output_tokens": 75
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "CITIBANK, N.A.",
+      "JPMORGAN CHASE BANK, N.A.",
+      "BNP PARIBAS SECURITIES CORP.",
+      "DEUTSCHE BANK SECURITIES INC."
+    ],
+    "completed_calls": 34,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 812146,
+      "cached_input_tokens": 653568,
+      "output_tokens": 1304
+    }
+  }
+}

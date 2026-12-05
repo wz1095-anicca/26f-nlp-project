@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c7cc7750a37a0e5d77e9b6cf573a2ef089e7241a47ec5d50b758028d4a88b8dc",
+  "seconds": 3.07,
+  "usage": {
+    "input_tokens": 20960,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 35,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "employees headcount total full-time employees employed workforce as of",
+    "notes": "Looking for reported employee counts and reporting dates."
+  },
+  "tool_actions": []
+}

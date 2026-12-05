@@ -1,0 +1,44 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "Merrill Lynch, Pierce, Fenner & Smith Incorporated",
+      "HSBC Securities (USA) Inc."
+    ],
+    "completed_calls": 1,
+    "max_input_units": 357433,
+    "usage": {
+      "input_tokens": 104163,
+      "cached_input_tokens": 19328,
+      "output_tokens": 30
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "MERRILL LYNCH, PIERCE, FENNER & SMITH INCORPORATED",
+      "HSBC SECURITIES (USA) INC."
+    ],
+    "completed_calls": 2,
+    "max_input_units": 9981,
+    "usage": {
+      "input_tokens": 46299,
+      "cached_input_tokens": 38656,
+      "output_tokens": 66
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "Merrill Lynch, Pierce, Fenner & Smith Incorporated",
+      "HSBC Securities (USA) Inc."
+    ],
+    "completed_calls": 40,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 952739,
+      "cached_input_tokens": 765952,
+      "output_tokens": 1687
+    }
+  }
+}

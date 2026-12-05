@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "632343cb34589a173b9479f30533fa573738a0295cbe05c5de974c38f8a076c4",
+  "seconds": 10.42,
+  "usage": {
+    "input_tokens": 21984,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "1",
+    "notes": "Inspect the sole PDF page for skills and category headings."
+  },
+  "tool_actions": []
+}

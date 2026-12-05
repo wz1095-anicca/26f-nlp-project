@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ccb426ae3fedea277713f518badfa854cfbf19df66905068c6acb5ea0446985f",
+  "seconds": 4.29,
+  "usage": {
+    "input_tokens": 24531,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 80,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 12 identifies the paper’s method as FlashAttention-3 and highlights asynchrony and low-precision attention on Hopper GPUs. The full title and its exact wording do not appear on pp. 12–14. The FlashAttention-2 and FlashAttention titles on p. 13 are references [15] and [17], respectively."
+  },
+  "tool_actions": []
+}

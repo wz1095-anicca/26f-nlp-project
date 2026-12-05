@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "5dc09202cceebd2fa4a1440739d8ecc535f5095c16cbc7aa9b8869bae95d2614",
+  "seconds": 3.67,
+  "usage": {
+    "input_tokens": 24236,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 71,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 28–31 show “$2.5 Billion” in the repeated page title, suggesting USD. Section 2.5(a) on PDF p. 29 refers to the aggregate Commitments but does not specify their currency. No explicit currency code or denomination appears in the supplied agreement text."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "4c6c03b6d418a015be5bcc75ed455de281c9938764bc3b7cfd61301acc117c9e",
+  "seconds": 10.19,
+  "usage": {
+    "input_tokens": 22586,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 36,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "net income increased decreased net income growth compared prior year",
+    "notes": "Looking for reported net income growth and its reporting period."
+  },
+  "tool_actions": []
+}

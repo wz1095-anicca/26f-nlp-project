@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "75a89d7488db03e41520c36695b59f31140856969e1c6c3eb8170d6f00513620",
+  "seconds": 13.38,
+  "usage": {
+    "input_tokens": 23407,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 325,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "The FY2025 Q2 prediction matches every gold field. The GBP 39 million prediction differs from the corresponding gold item in data_period. FY2024 identifies the fiscal year, while FY2024 Q4 specifies its fourth quarter. That field difference leaves one gold item unmatched and one prediction spurious.",
+    "matched_items": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 27
+      }
+    ],
+    "missed_gold_items": [
+      {
+        "data_period": "FY2024 Q4",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 39
+      }
+    ],
+    "spurious_pred_items": [
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 39
+      }
+    ],
+    "matches_summary": {
+      "matched": 1,
+      "missed_gold": 1,
+      "spurious_pred": 1
+    }
+  },
+  "tool_actions": []
+}

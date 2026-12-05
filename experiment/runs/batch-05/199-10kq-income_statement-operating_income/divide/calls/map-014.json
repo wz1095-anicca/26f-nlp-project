@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ccc2fd501bd543118423706efede70aa2130da83c34f3a04059f6b99864301e1",
+  "seconds": 12.18,
+  "usage": {
+    "input_tokens": 22660,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 135,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 34–37 contain no reported operating income (EBIT) values for Cisco Systems, Inc. PDF p. 37 reports consolidated income before provision for income taxes ($ millions): 2,887 for FY2025 Q2, 3,161 for FY2024 Q2, 5,154 for FY2025 H1, and 7,603 for FY2024 H1. These are pretax income figures, and the fragment lacks the interest and other non-operating amounts needed to reconcile them to operating income. PDF p. 35 reports only the share-based compensation component of operating expenses."
+  },
+  "tool_actions": []
+}

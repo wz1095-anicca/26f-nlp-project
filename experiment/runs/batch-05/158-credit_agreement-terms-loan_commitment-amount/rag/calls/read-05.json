@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d4fc96147eea1c199180cccc4dc9c94896cd14f236d529f400e2dc3e5b3ba11d",
+  "seconds": 11.8,
+  "usage": {
+    "input_tokens": 23919,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"SCHEDULE I\" \"PROPORTIONATE SHARE\" \"LENDERS\"",
+    "notes": "PDF p. 6 points to Schedule I Part A for lender commitments. PDF pp. 18 and 20 indicate term loans convert outstanding revolvers under the same borrowing cap. The $100 million on p. 23 is an increase-consent threshold. The prior search surfaced a blank assignment form on p. 95. Locate the original lender schedule and its total."
+  },
+  "tool_actions": []
+}

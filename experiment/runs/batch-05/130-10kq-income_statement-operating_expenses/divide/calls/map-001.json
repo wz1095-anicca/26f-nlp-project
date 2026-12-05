@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "b949c2564d0f7adb2084add8fb95a8dd6d02a9580c8398c8926d13ed51b0379d",
+  "seconds": 13.61,
+  "usage": {
+    "input_tokens": 24137,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 184,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 7, Western Digital Corporation’s unaudited Condensed Consolidated Statements of Operations, reports actual company-level Total operating expenses in USD millions (scale 1000000). In column order: 664 for the three months ended December 27, 2024 (FY2025 Q2); 702 for the three months ended December 29, 2023 (FY2024 Q2); 1473 for the six months ended December 27, 2024 (FY2025 H1); and 1397 for the six months ended December 29, 2023 (FY2024 H1). Fiscal labels are inferred from the period lengths and the FY2024 year-end of June 28, 2024 identified on page 4. No segment totals, guidance, or conflicting operating expense values appear in the fragment."
+  },
+  "tool_actions": []
+}

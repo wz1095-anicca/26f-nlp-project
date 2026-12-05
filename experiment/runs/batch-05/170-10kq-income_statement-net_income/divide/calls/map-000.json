@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3588bcdce0c7896abebb08e3c2cdea123e1b04e4aee783ec9de1a0835db39304",
+  "seconds": 6.79,
+  "usage": {
+    "input_tokens": 24450,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 233,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s unaudited Condensed Consolidated Statements of Operations (PDF p. 3) report consolidated Net income of USD 287 million for the three months ended September 30, 2024 (FY2025 Q2), USD 703 million for the three months ended September 30, 2023 (FY2024 Q2), USD 1,247 million for the six months ended September 30, 2024 (FY2025 H1), and USD 1,700 million for the six months ended September 30, 2023 (FY2024 H1). PDF p. 4 confirms all four values. Use metric_type actual, segment_type company, segment_name NA, unit USD, and scale 1000000. Fiscal labels are inferred from the March 31, 2024 balance-sheet comparison date listed on PDF p. 2. The separate Net income attributable to McKesson Corporation row on PDF p. 3 reports 241, 664, 1,156, and 1,622 million in the same order."
+  },
+  "tool_actions": []
+}

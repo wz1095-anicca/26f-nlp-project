@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ba9113a5fe228c3c6c213a025432050a96bbd5a2563d081f6e8ac82ee28c9482",
+  "seconds": 4.81,
+  "usage": {
+    "input_tokens": 23276,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"fiscal 2025\" \"millions\" \"December 31\"",
+    "notes": "PDF p. 29 reports company-level unadjusted EBIT of 1,261.3 and 1,143.8 for the three months ended December 31, 2024 and 2023, and 2,497.5 and 2,236.6 for the corresponding six-month periods. Verify fiscal period labels, currency, and scale."
+  },
+  "tool_actions": []
+}

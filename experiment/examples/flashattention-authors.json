@@ -1,0 +1,12 @@
+{
+  "pdf": "../../sources/extract-bench/dataset/academic/research/pdf+gold/shah24--flashattention-3.pdf",
+  "question": "List every author of this paper as printed in the title-page byline, in printed order. Return the names only.",
+  "shape": "list",
+  "reference": "flashattention-authors.reference.json",
+  "answer_schema": {
+    "type": "array",
+    "items": {
+      "type": "string"
+    }
+  }
+}

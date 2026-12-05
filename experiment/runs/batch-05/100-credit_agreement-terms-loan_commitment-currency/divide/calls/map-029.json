@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0e14461d2430420215ef4c49e31fd8f227849b4873851dafde8f32791624abdb",
+  "seconds": 11.69,
+  "usage": {
+    "input_tokens": 23885,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 73–76 do not state the loan commitment currency. Sections 3.10, 3.16 and 3.18 (PDF pages 74–75) refer to Loans or their proceeds without specifying a denomination. No currency code can be determined from this fragment."
+  },
+  "tool_actions": []
+}

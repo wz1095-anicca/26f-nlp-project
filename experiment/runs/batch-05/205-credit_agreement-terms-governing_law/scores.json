@@ -1,0 +1,71 @@
+{
+  "case": "205-credit_agreement-terms-governing_law",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.governing_law",
+  "gold_present": true,
+  "gold": "State of California",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "State of California",
+      "extracted_value": "State of California",
+      "reasoning": "Both strings identify the State of California as the governing jurisdiction and match exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e65599f9f2e75d49618b62332a2d5641d829fc4eb0b246d35718b664ee219f88"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "State of California",
+      "extracted_value": "State of California",
+      "reasoning": "Both strings identify the State of California as the governing jurisdiction and match exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e65599f9f2e75d49618b62332a2d5641d829fc4eb0b246d35718b664ee219f88"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.governing_law",
+      "normalized_path": "governing_law",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "State of California",
+      "extracted_value": "State of California",
+      "reasoning": "Both strings identify the State of California as the governing jurisdiction and match exactly.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "e65599f9f2e75d49618b62332a2d5641d829fc4eb0b246d35718b664ee219f88"
+      ]
+    }
+  }
+}

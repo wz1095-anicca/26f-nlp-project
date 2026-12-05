@@ -1,0 +1,146 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1261.3
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1143.8
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2497.5
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2236.6
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Employer Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1183.0
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Employer Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1061.9
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Employer Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2347.3
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Employer Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2070.4
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "PEO Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 251.7
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "PEO Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 255.0
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "PEO Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 477.3
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "PEO Services",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 477.9
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 118646,
+    "usage": {
+      "input_tokens": 52584,
+      "cached_input_tokens": 19328,
+      "output_tokens": 587,
+      "reasoning_output_tokens": 40
+    }
+  },
+  "rag": {
+    "status": "failed",
+    "reason": "Reader requested another lookup after 8 queries.",
+    "completed_calls": 9,
+    "max_input_units": 9982,
+    "usage": {
+      "input_tokens": 212601,
+      "cached_input_tokens": 172160,
+      "output_tokens": 815,
+      "reasoning_output_tokens": 57
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": null,
+    "completed_calls": 21,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 498627,
+      "cached_input_tokens": 396928,
+      "output_tokens": 3374
+    }
+  }
+}

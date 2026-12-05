@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8767ebc7cb708e562859a596a935918891de7ee17e702396ab12a4e7e1dabb98",
+  "seconds": 13.33,
+  "usage": {
+    "input_tokens": 24947,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 152,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 5, McKesson Corporation’s unaudited condensed consolidated balance sheets, reports company-level actual cash and cash equivalents of 2509 at September 30, 2024 and 4583 at March 31, 2024 (USD, scale 1000000). The balance sheets show no separate short-term investments line or explicitly reported combined total. The dates correspond to FY2025 Q2 and FY2024, respectively, if the fiscal year ends March 31. Page 7 supports that inference by showing a March 31, 2024 opening balance for the six months ended September 30, 2024. No additional relevant balances appear in the supplied fragment."
+  },
+  "tool_actions": []
+}

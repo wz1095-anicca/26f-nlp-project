@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "19c4947fe33a206c6fb0a110f3e3050cc9113268fb70f8961a279306c723aaf5",
+  "seconds": 3.64,
+  "usage": {
+    "input_tokens": 24611,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 64,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 6, Figure 1: Pingpong scheduling for two warpgroups overlaps one warpgroup’s softmax with the other’s GEMMs. Matching colors indicate the same iteration. Figure 9 does not appear in the supplied fragment (PDF pages 5–8)."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "79ece23ae25e0e9a97bfe34dd3b1342df412b76b6cec51350623d080d41e472c",
+  "seconds": 8.22,
+  "usage": {
+    "input_tokens": 22536,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 297,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson’s Overview of Consolidated Results (PDF p. 40, printed p. 39) directly reports consolidated gross margins of 3.47% for FY2025 Q2, 3.97% for FY2024 Q2, 3.70% for FY2025 H1, and 4.02% for FY2024 H1. All four are actuals with unit %, scale 1, segment_type company, and segment_name NA. McKesson’s April 1–March 31 fiscal year (PDF pp. 9, 36, 39) confirms that Q2 and H1 are the three and six months ended September 30, 2024 for FY2025 and September 30, 2023 for FY2024. The reported margins agree with gross profit divided by revenue on PDF p. 3 (USD millions, same order: 3,248/93,651, 3,069/77,215, 6,400/172,934, 6,091/151,698). PDF p. 34 corroborates the revenue totals. The −50 bp and −32 bp on PDF p. 40 are year-over-year changes for Q2 and H1. The percentages on PDF p. 41 are operating expenses as a share of revenue. No segment gross margins or gross margin guidance appear in the supplied evidence."
+  },
+  "tool_actions": []
+}

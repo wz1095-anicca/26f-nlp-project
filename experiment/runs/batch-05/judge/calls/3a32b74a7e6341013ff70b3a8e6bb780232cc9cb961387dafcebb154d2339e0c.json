@@ -1,0 +1,60 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "3a32b74a7e6341013ff70b3a8e6bb780232cc9cb961387dafcebb154d2339e0c",
+  "seconds": 13.94,
+  "usage": {
+    "input_tokens": 23404,
+    "cached_input_tokens": 7296,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 499,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "33 of 34 gold items match, with 1 unmatched gold item and 0 spurious predictions. Spacing repairs, the correction from “Argerntaria” to “Argentaria,” and the wording changes for Credit Suisse and Royal Bank of Scotland preserve the lender identities. The gold array splits Australia and New Zealand Banking Group Limited into two entries. The single prediction is paired with “Australia andNew Zealand” and can only be counted once, leaving “Banking GroupLimited” unmatched. The resulting score is 33/34 (approximately 0.9706).",
+    "matched_items": [
+      "ABN Amro Bank, N.V.",
+      "Australia and New Zealand Banking Group Limited",
+      "Banco Bilbao Vizcaya Argentaria",
+      "Bank One, NA",
+      "Bank of America, N.A.",
+      "The Bank of Tokyo-Mitsubishi, Ltd.",
+      "Barclays Bank PLC",
+      "Bayerische Landesbank, Cayman Island Branch",
+      "BMO Nesbitt Burns Financing, Inc.",
+      "BNP Paribas",
+      "Citibank, N.A.",
+      "Credit Lyonnais New York Branch",
+      "Credit Suisse First Boston, acting through its Cayman Islands Branch",
+      "Deutsche Bank AG New York Branch",
+      "JPMorgan Chase Bank",
+      "KBC Bank, N.V.",
+      "Keybank National Association",
+      "Lloyds TSB Bank Plc",
+      "Merrill Lynch Bank USA",
+      "Mizuho Corporate Bank, Ltd.",
+      "Morgan Stanley Bank",
+      "The Northern Trust Company",
+      "PNC Bank, National Association",
+      "The Royal Bank of Scotland PLC",
+      "SANPAOLO IMI S.p.a.",
+      "Societe Generale",
+      "Standard Chartered Bank",
+      "Sumitomo Mitsui Banking Corporation",
+      "UBS Loan Finance LLC",
+      "U.S. Bank National Association",
+      "Wachovia Bank, National Association",
+      "Westpac Banking Corporation",
+      "William Street Commitment Corporation"
+    ],
+    "missed_gold_items": [
+      "Banking GroupLimited"
+    ],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 33,
+      "missed_gold": 1,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

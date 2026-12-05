@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "1006f18f38eab31c63b1267fd5f183b1f2c871ce60e0773b49da068182c47e3d",
+  "seconds": 2.73,
+  "usage": {
+    "input_tokens": 22104,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 23,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "experience employment appointments teaching research professional positions",
+    "notes": ""
+  },
+  "tool_actions": []
+}

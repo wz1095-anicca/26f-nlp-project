@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "307d2d3e98d9a283b9859b4a88c09821b9d4c05bdc01a9179c260bda3420801e",
+  "seconds": 3.38,
+  "usage": {
+    "input_tokens": 24140,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 68,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 18 defines “Notice of Borrowing” by reference to Section 2.02(a). That section is absent from the fragment, so the required notice period, submission method, and recipient are unverified. The “Reference Time” deadlines on PDF page 20 apply to benchmark settings."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c8e5e62f2742e23485bc97233dd1676951e064ed132b8feb742058f2c317e0b1",
+  "seconds": 5.75,
+  "usage": {
+    "input_tokens": 24440,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 131,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation’s Form 10-Q covers the quarter ended September 30, 2024 (PDF p. 1). The consolidated statements of operations present dollar amounts in millions for the three and six months ended September 30, 2024 and 2023, but do not separately disclose stock-based compensation (PDF p. 3). No stock-based compensation amount is available in this fragment. The table of contents (PDF p. 2) points to the consolidated statements of cash flows for the six-month periods on filing p. 8, which is outside the supplied fragment."
+  },
+  "tool_actions": []
+}

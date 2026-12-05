@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "10e74130ddf57fd90d88a6451b4c745d0db4b7975835bea2d44413e0da6336b2",
+  "seconds": 6.05,
+  "usage": {
+    "input_tokens": 24566,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 196,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3 shows no explicit total operating expenses line. Consolidated actual operating expenses can be derived by adding selling, general and administrative expenses and amortization of intangible assets, excluding cost of products sold, net interest expense, and other income. In USD thousands (scale 1000 per PDF p. 2), the derived totals are FY2025 Q2: 235,466 (206,222 + 29,244); FY2024 Q2: 252,589 (220,125 + 32,464); FY2025 H1: 505,485 (446,419 + 59,066); FY2024 H1: 502,829 (438,021 + 64,808). PDF p. 3 identifies the periods as the three and six months ended January 31, 2025 and 2024. All four values are company-level actuals."
+  },
+  "tool_actions": []
+}

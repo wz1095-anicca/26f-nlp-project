@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "07bcb7e1c9814c08b0a4284842ad2106f523ea20674ea1b0f76225e64c976fb4",
+  "seconds": 4.68,
+  "usage": {
+    "input_tokens": 24163,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 115,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The paper is titled “Handwritten Digit Recognition with a Back-Propagation Network” (PDF page 8, printed page 403). The author header lists Le Cun, Boser, Denker, Henderson, Howard, Hubbard, and Jackel (PDF pages 7 and 9). No DOI, arXiv ID, or other unique paper identifier is visible in PDF pages 5–9. The similarly authored “Back-Propagation Applied to Handwritten Zipcode Recognition” is a separate work cited on PDF page 9."
+  },
+  "tool_actions": []
+}

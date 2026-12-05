@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "7bdd94bed26314ee4db0cbb9733b0a686ac030f71199226ccd8c298c89d5cb00",
+  "seconds": 16.08,
+  "usage": {
+    "input_tokens": 22562,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 293,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "NIKE, Inc. directly reports consolidated gross margin on PDF pp. 26–27: FY2025 Q2 43.6%, FY2024 Q2 44.6%, FY2025 H1 44.5%, FY2024 H1 44.4%. Q2 and H1 are the three and six months ended November 30, 2024 for FY2025 and November 30, 2023 for FY2024. All four are actuals with segment_type company, segment_name NA, unit %, and scale 1 (unscaled). The p. 24 fragment suggests scale null for the same FY2025 Q2 percentage. Ratios of gross profit to revenue on p. 3 corroborate all four values. Page 24 confirms FY2025 Q2 at 43.6%, down 100 basis points, and p. 28 also confirms H1 rose 10 basis points year over year. Pages 31–32 give only segment changes: North America Q2 flat and H1 up 80 basis points, and Europe, Middle East & Africa Q2 up 100 basis points. Page 28 gives only Converse's contribution to the consolidated change. No absolute segment gross margins are available. Page 24 gives a qualitative outlook for negative gross margin impact over the next several quarters, with no numeric guidance or specific fiscal quarter."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a01e2c1214eca8159939139eccd87bcf2728e8ba8d959e938d2d5db343c7c322",
+  "seconds": 3.78,
+  "usage": {
+    "input_tokens": 22446,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 71,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Schedule I List of Commitments Total aggregate Commitments $",
+    "notes": "PDF p. 1 identifies the 364-Day Credit Agreement but states no amount. PDF pp. 28 and 33 identify aggregate lender Commitments as the borrowing ceiling. Look for the initial commitment schedule and its total."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "127dc1a1958b592c59f65545a821ef80eb736ae2cefbbe208fa947709f59ab33",
+  "seconds": 7.33,
+  "usage": {
+    "input_tokens": 23699,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 253,
+    "reasoning_output_tokens": 36
+  },
+  "values": {
+    "reasoning": "All three roles match one-to-one on employer, job title, dates, and current status. No field-level exact-string rule is assigned, so the descriptions were evaluated by meaning. NexaTech Solutions preserves the platform scale, migration, mentoring, and 45% API response-time reduction. CloudFlow Systems preserves the pipeline throughput, 60% deployment-time reduction, API work, and product collaboration. VentureSpace Digital preserves the application development, payment integration, testing and 85% coverage, and agile practices. The extra null category fields add no conflicting information.",
+    "matched_items": [
+      "NexaTech Solutions — Senior Software Engineer",
+      "CloudFlow Systems — Software Developer",
+      "VentureSpace Digital — Junior Developer"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 3,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ed1d7a25629ffcd78b421f25a97aa21c112cfaa75de2ee08c386d9d796e1f638",
+  "seconds": 4.8,
+  "usage": {
+    "input_tokens": 24354,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems’ consolidated operating cash flow total is absent from this fragment. PDF p. 18 reports supplemental operating cash outflows for amounts included in lease liabilities of $228 million for FY2025 H1 (six months ended January 25, 2025) and $178 million for FY2024 H1 (six months ended January 27, 2024). These figures cover lease payments only. PDF p. 15 reports $606 million of restructuring cash payments for FY2025 H1 in a liability rollforward. PDF p. 16 reports point-in-time cash and restricted cash balances."
+  },
+  "tool_actions": []
+}

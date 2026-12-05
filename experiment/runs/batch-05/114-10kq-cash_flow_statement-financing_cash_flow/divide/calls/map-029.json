@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f70f753b3de9bca51918cf06f300e1f8bf65ec6d3390cb44ed8be2522089732d",
+  "seconds": 4.75,
+  "usage": {
+    "input_tokens": 24001,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 133,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 73, Condensed Consolidated Statements of Cash Flows summary, reports net cash used in financing activities of -4,109 million USD for the six months ended August 2, 2024 (FY2025 H1) and -3,829 million USD for the six months ended August 4, 2023 (FY2024 H1, comparative period). Both are actual company-level values (segment_name NA, scale 1000000). PDF p. 71 explicitly identifies the six months ended August 2, 2024 as the first six months of Fiscal 2025."
+  },
+  "tool_actions": []
+}

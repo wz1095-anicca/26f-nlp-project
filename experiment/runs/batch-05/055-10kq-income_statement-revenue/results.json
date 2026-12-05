@@ -1,0 +1,363 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 12354
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 13388
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 23943
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 26327
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 137236,
+    "usage": {
+      "input_tokens": 55325,
+      "cached_input_tokens": 19328,
+      "output_tokens": 283,
+      "reasoning_output_tokens": 12
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 12354,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 13388,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 23943,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 26327,
+        "metric_type": "actual"
+      }
+    ],
+    "completed_calls": 5,
+    "max_input_units": 9979,
+    "usage": {
+      "input_tokens": 117753,
+      "cached_input_tokens": 96640,
+      "output_tokens": 476
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 12354,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 13388,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 23943,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 26327,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "North America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5179,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "North America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 5625,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "North America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 10005,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "North America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 11048,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East & Africa",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3303,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East & Africa",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3567,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East & Africa",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 6446,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Europe, Middle East & Africa",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 7177,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Greater China",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1711,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Greater China",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1863,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Greater China",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3377,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Greater China",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3598,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific & Latin America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1744,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific & Latin America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1805,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific & Latin America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3206,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "geographic_segment",
+        "segment_name": "Asia Pacific & Latin America",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 3377,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Converse",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 429,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Converse",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 519,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Converse",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 930,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Converse",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1107,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Global Brand Divisions",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 13,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "segment_type": "business_segment",
+        "segment_name": "Global Brand Divisions",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 12,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2025 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Global Brand Divisions",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 27,
+        "metric_type": "actual"
+      },
+      {
+        "data_period": "FY2024 H1",
+        "segment_type": "business_segment",
+        "segment_name": "Global Brand Divisions",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 25,
+        "metric_type": "actual"
+      }
+    ],
+    "completed_calls": 25,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 599681,
+      "cached_input_tokens": 475776,
+      "output_tokens": 6373
+    }
+  }
+}

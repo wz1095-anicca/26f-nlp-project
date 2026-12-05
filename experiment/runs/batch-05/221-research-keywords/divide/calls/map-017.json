@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e662692cc39b57eb44826923a744c2ced8f672e47335d4c0677ea844c7366df7",
+  "seconds": 6.5,
+  "usage": {
+    "input_tokens": 22847,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 208,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from the fragment. No explicit keyword list appears on these pages. PDF pp. 27–28: Large Language Models (LLMs), text generation, decoding strategies, beam search, greedy search, top-k sampling, nucleus (top-p) sampling, temperature sampling, repetition penalties, decoding determinism. PDF p. 28: causal decoder architecture, encoder-decoder architecture, next-word prediction, pre-training objectives, inductive bias, zero-shot and few-shot generalization, scaling laws, instruction tuning, alignment tuning. The fragment notes that the theoretical advantage of causal decoders remains unresolved and that large-scale encoder-decoder evidence is limited. PDF pp. 28–29: model training, optimization, dynamic batch sizing, learning-rate warm-up and decay, Adam, AdamW, Adafactor, weight decay, gradient clipping, training stability, loss spikes, checkpoint recovery, 3D parallelism, mixed-precision training, training throughput, GPU memory."
+  },
+  "tool_actions": []
+}

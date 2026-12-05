@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "fa31fffe630995813d7e943b98cf03e10ab49fb3a27a5b845c14d0f2a35549c7",
+  "seconds": 11.8,
+  "usage": {
+    "input_tokens": 24212,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 38,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 gives the full title across two lines: FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision."
+  },
+  "tool_actions": []
+}

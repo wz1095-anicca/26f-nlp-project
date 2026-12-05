@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e0beccc4ec9aead8be81c004f678dbb40797f0acbece233109313e1babe84702",
+  "seconds": 11.37,
+  "usage": {
+    "input_tokens": 23397,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 70,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 52 identifies Thor Industries, Inc.’s Form 10-Q for the quarter ended January 31, 2025 and lists the Condensed Consolidated Balance Sheets in Exhibit 101. The supplied fragment (PDF pp. 51–53) provides no total liabilities value or applicable scale."
+  },
+  "tool_actions": []
+}

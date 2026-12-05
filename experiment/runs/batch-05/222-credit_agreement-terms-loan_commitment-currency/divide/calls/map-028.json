@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8ed12ca71d87548a9f7df88170b99f01e353b58272539097252efd367ead4572",
+  "seconds": 4.82,
+  "usage": {
+    "input_tokens": 24012,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "USD is a tentative candidate. PDF p. 77, Exhibit A §2(a), uses '$' for the principal amount of a requested Revolving Loan Borrowing under Subparagraph 2.01(b). The form does not identify the dollar currency or expressly state the commitment denomination. PDF p. 76 uses 'US$' for two rent deposits in the Existing Liens schedule, which are separate from the loan commitment. PDF pp. 78–79 add no currency evidence. The commitment currency is unconfirmed in this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ecec7e371d8112ecd9a3d8f7b26adc054deb410f14bd104808d1d4b456cf2224",
+  "seconds": 3.19,
+  "usage": {
+    "input_tokens": 24012,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "35",
+    "notes": "PDF pp. 31–32 reference Maturity Date for interest payments. PDF p. 69 allows conditional 364-day extensions but does not show any took effect. Check the alphabetical definitions after Interest Period for the initial Maturity Date."
+  },
+  "tool_actions": []
+}

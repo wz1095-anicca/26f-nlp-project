@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d5e1270f824724fbd58be01b15e7b8c9584e236d0d87ba1353d1a8e53f597fad",
+  "seconds": 5.21,
+  "usage": {
+    "input_tokens": 22891,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 155,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Likely USD. Schedule 2.01 (PDF p. 175) lists the total commitment as $2,000,000,000.00. The schedule does not spell out the currency or give an ISO code, but Schedule 11.02 (p. 177) lists a New York payment account under “Dollars,” separately from Euros, Sterling, and Yen (pp. 177–178). The Loan Notice (pp. 179–180) allows individual loans in $, €, £, ¥, or another approved currency, and the Form of Note (p. 183) requires repayment in each loan’s currency. Those provisions concern individual loans and do not conflict with the dollar-denominated commitment total."
+  },
+  "tool_actions": []
+}

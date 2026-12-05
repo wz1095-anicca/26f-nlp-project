@@ -1,0 +1,13 @@
+{
+  "pdf": "../../sources/extract-bench/dataset/academic/research/pdf+gold/NIPS-1989-handwritten-digit-recognition-with-a-back-propagation-network-Paper.pdf",
+  "question": "What percentage error rate does the abstract report for handwritten zipcode digit recognition on the U.S. Postal Service data? Return only the number before the percent sign.",
+  "shape": "one",
+  "reference": "handwriting-error-rate.reference.json",
+  "answer_schema": {
+    "type": "array",
+    "items": {
+      "type": "string"
+    },
+    "maxItems": 1
+  }
+}

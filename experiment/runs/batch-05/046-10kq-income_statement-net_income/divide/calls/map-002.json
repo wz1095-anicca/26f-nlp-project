@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "352794e4b8af1cb93c3a2211696703e3d44df09a2dbe2bc3570608a11ac01f9c",
+  "seconds": 15.25,
+  "usage": {
+    "input_tokens": 24614,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 264,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation reported consolidated net income (loss) in USD millions (scale 1000000). All values are actual and company-level (segment_name NA). Using fiscal period labels inferred from the opening equity balances in June, FY2025 Q1 ended September 27, 2024: 493 (PDF p. 10). FY2025 Q2 ended December 27, 2024: 594 (pp. 7, 8, 10). FY2025 H1 ended December 27, 2024: 1087 (pp. 7–9). FY2024 Q1 ended September 29, 2023: -685 (p. 11). FY2024 Q2 ended December 29, 2023: -287 (pp. 7, 8, 11). FY2024 H1 ended December 29, 2023: -972 (pp. 7–9). Page 8 establishes the three- and six-month column order for the matching values on p. 7. Page 7 also reports a separate net income (loss) attributable to common shareholders line of 581, -301, 1062, and -1001 in that order."
+  },
+  "tool_actions": []
+}

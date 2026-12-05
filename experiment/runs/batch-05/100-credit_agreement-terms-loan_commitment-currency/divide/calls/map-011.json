@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "faaa0b9ebcd74b7e56d53dbe7dd107df850c54ec429909d3694c8f4b8ab523ea",
+  "seconds": 13.04,
+  "usage": {
+    "input_tokens": 23949,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 94,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 35 defines “US Dollars” or “US$” and uses US Dollars as the reference currency for converting Revolving Loans denominated in other currencies under Section 1.05. This points to USD as a candidate, but PDF pages 33–35 do not expressly state the loan commitment currency. Page 33 mentions Euros in the TARGET Day definition, and page 34 lists interest-rate benchmarks by loan Type."
+  },
+  "tool_actions": []
+}

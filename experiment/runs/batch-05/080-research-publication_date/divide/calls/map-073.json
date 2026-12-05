@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "48278d60d746a261e8808671603e9594d2f179388728b806a9baddaf3664d5fb",
+  "seconds": 11.23,
+  "usage": {
+    "input_tokens": 25101,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 112–114 contain bibliography entries and do not state the document’s publication date. The latest explicit year among the visible references is 2023, including [271]–[273] on page 112 and [295], [301], and [303] on page 113. Those years date the cited works only."
+  },
+  "tool_actions": []
+}

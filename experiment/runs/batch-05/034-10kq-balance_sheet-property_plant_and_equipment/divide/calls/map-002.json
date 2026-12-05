@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f4a1f3eda3930dd85f2f39d8a93e69dceb5f716e1569f1cf1ac9119f59332f53",
+  "seconds": 13.36,
+  "usage": {
+    "input_tokens": 24003,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 125,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No net PP&E balance is reported in this fragment. PDF p. 8 shows investing cash outflows for “Payments for property, plant, and equipment” of (242) and (153). These are cash flows and should be excluded from the balance-sheet extraction. The column headers and scale are outside the fragment. PDF p. 9 identifies McKesson Corporation and its fiscal year ending March 31, which maps the September 30, 2024 and 2023 interim dates to FY2025 Q2 and FY2024 Q2, respectively."
+  },
+  "tool_actions": []
+}

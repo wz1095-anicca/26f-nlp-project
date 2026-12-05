@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ac41fdd861b9e5e9549364bf7a5eb3e52a838724c3a9ac4d76492b669e77ffdb",
+  "seconds": 10.83,
+  "usage": {
+    "input_tokens": 22583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 39,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "restructuring charge restructuring costs reorganization severance",
+    "notes": "Seek reported charges and guidance with fiscal periods, units, and scale."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6c5792b87c9dcb8364bc9c09f4796ab08df071e16481b32dc0a03382e82db56e",
+  "seconds": 10.7,
+  "usage": {
+    "input_tokens": 21940,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 34,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "maturity date final repayment all outstanding principal and accrued interest due and payable",
+    "notes": "No passages inspected yet."
+  },
+  "tool_actions": []
+}

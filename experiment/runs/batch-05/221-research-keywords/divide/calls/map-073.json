@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "40e2d342466aca69d4cbe8323a3ee7282bbd9da053eefeeeb48abfdd89bc17d4",
+  "seconds": 8.32,
+  "usage": {
+    "input_tokens": 25096,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 303,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Candidate keywords inferred from bibliography titles. PDF p. 112 [277–284] covers Transformer scaling (DeepNet), activation functions (ReLU, GLU variants), restricted Boltzmann machines, GLUE and natural language understanding, rotary position embeddings (RoFormer), attention with linear biases, input length extrapolation, and batch normalization. PDF p. 113 [285–308] covers Transformer architecture and training, layer normalization, adaptive input representations, GELU, neural language modeling, gated convolutional networks, compute budgets, relative position representations, long-context language modeling (Transformer-XL, YaRN), autoregressive pretraining (XLNet), length extrapolation, random feature attention, sparse Transformers (Big Bird), fast Transformer decoding, generalized multi-query models (GQA), FlashAttention, FlashAttention-2, LLM serving (vLLM, PagedAttention), neural machine translation and length bias, neural text degeneration, and speech understanding. PDF pp. 113–114 [309] covers Google's neural machine translation system. PDF p. 114 [310–317] covers abstractive summarization, diverse beam search, hierarchical story generation, truncation sampling, locally typical sampling, contrastive text generation and decoding, and LLM factuality (DoLa). The fragment contains no author-provided keyword list. The citation at the start of p. 112 and the DoLa entry at the end of p. 114 are incomplete."
+  },
+  "tool_actions": []
+}

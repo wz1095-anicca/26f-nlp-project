@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "369b333ed7153317d6200172d0ccb217654badf428d8003a883ecab15a30a030",
+  "seconds": 13.44,
+  "usage": {
+    "input_tokens": 23410,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 162,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "Both predictions match their corresponding gold items field for field. The FY2025 Q2 value is 621.6 million USD and the FY2024 value is 566.4 million USD. Both pairs also agree on metric type (actual), segment type (company), and segment name (NA).",
+    "matched_items": [
+      "FY2025 Q2 at 621.6 million USD",
+      "FY2024 at 566.4 million USD"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 2,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

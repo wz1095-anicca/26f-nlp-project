@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "Citibank, N.A.",
+    "completed_calls": 1,
+    "max_input_units": 299648,
+    "usage": {
+      "input_tokens": 90470,
+      "cached_input_tokens": 13696,
+      "output_tokens": 15
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "CITIBANK, N.A.",
+    "completed_calls": 3,
+    "max_input_units": 9982,
+    "usage": {
+      "input_tokens": 66635,
+      "cached_input_tokens": 46720,
+      "output_tokens": 92
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Citibank, N.A.",
+    "completed_calls": 36,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 855269,
+      "cached_input_tokens": 675328,
+      "output_tokens": 3955
+    }
+  }
+}

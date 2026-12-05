@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "50fbd9d65d7b502f50eacf5340a87494e90bd83f23c40f2307b6d9dc5fd2d48a",
+  "seconds": 4.14,
+  "usage": {
+    "input_tokens": 24013,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not identify the legal entity defined as “Borrower” under the Bakersfield Refinery Senior Credit Agreement. PDF pp. 22–23 (agreement pp. 15–16) refer to “Borrower” in the Funding Office and Guarantee definitions without naming it. PDF p. 24 defines “HoldCo Borrower” as BKRF HCB, LLC, a Delaware limited liability company. That defined term does not establish the identity of the Senior Credit Agreement Borrower."
+  },
+  "tool_actions": []
+}

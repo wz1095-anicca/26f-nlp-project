@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "23ecedfe43e3412154f29b5cb35ff971b23003b9592f373c830f36bb83085d2d",
+  "seconds": 12.08,
+  "usage": {
+    "input_tokens": 24083,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 refers to the credit agreement’s Effective Date in clause (v) of the Secured Debt definition but gives no calendar date. PDF p. 41 gives 2017-05-02 as the effective date of the separate Support Agreement and 2020-07-16 as the credit agreement’s Termination Date, subject to extension or business-day adjustment. The credit agreement’s effective date cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,33 @@
+{
+  "lookups": [
+    {
+      "tool": "read_page",
+      "argument": "1",
+      "returned": "[offset 0:3954; next_offset=3954]\n[PDF page 1]\n‐ 1 ‐ \nA survey of dimensionality reduction techniques \nC.O.S. Sorzano1, †, J. Vargas1, A. Pascual‐Montano1 \n1Natl. Centre for Biotechnology (CSIC) \nC/Darwin, 3. Campus Univ. Autónoma, 28049 Cantoblanco, Madrid, Spain \n{coss,jvargas,pascual}@cnb.csic.es  \n†Corresponding author \n \nAbstract—Experimental life sciences like biology or chemistry have seen in the recent decades an explosion of \nthe  data  available  from  experiments.  Laboratory  instruments  become  more  and  more  complex  and  report \nhundreds  or  thousands  measurements  for  a  single  experiment  and  therefore  the  statistical  methods  face \nchallenging tasks when dealing with such high‐dimensional data. However, much of the data is highly redundant \nand  can  be  efficiently  brought  down  to  a  much  smaller  number  of  variables  without  a  significant  loss  of \ninformation. The mathematical procedures making possible this reduction are called dimensionality reduction \ntechniques; they have widely been developed by fields like Statistics or Machine Learning, and are currently a \nhot research topic. In this review we categorize the plethora of dimension reduction techniques available and \ngive the mathematical insight behind them. \nKeywords: Dimensionality Reduction, Data Mining, Machine Learning, Statistics \n1. Introduction \nDuring the last decade life sciences have undergone a tremendous revolution with the accelerated development \nof  high  technologies  and  laboratory  instrumentations.  A  good  example  is  the  biomedical  domain  that  has \nexperienced  a  drastic  advance  since  the  advent  of  complete  genome  sequences.  This  post‐genomics  era  has \nleaded to the development of new high‐throughput techniques that are generating enormous amounts of data, \nwhich  have  implied  the  exponential  growth  of  many  biological  databases.  In  many  cases,  these  datasets  have \nmuch  more  variables  than  observations.  For  example,  standard  microarray  datasets  usually  are  composed  by \nthousands of variables (genes) in dozens of samples. This situation is not exclusive of biomedical research and \nmany  other  scientific  fields  have  also  seen  an  explosion  of  the  number  of  variables  measured  for  a  single \nexperiment. This is the case of image processing, mass spectrometry, time series analysis, internet search engines, \nand automatic text analysis among others.  \nStatistical and machine reasoning methods face a formidable problem when dealing with such high‐dimensional \ndata, and normally the number of input variables is reduced before a data mining algorithm can be successfully \napplied.  The  dimensionality  reduction  can  be  made  in  two  different  ways:  by  only  keeping  the  most  relevant \nvariables from the original dataset (this technique is called feature selection) or by exploiting the redundancy of \nthe input data and by finding a smaller set of new variables, each being a combination of the input variables, \ncontaining basically the same information as the input variables (this technique is called dimensionality reduction). \nThis situation is not new in Statistics. In fact one of the most widely used dimensionality reduction techniques, \nPrincipal Component Analysis (PCA), dates back to Karl Pearson in 1901 [Pearson1901]. The key idea is to find a \nnew coordinate system in which the input data can be expressed with many less variables without a significant \nerror. This new basis can be global or local and can fulfill very different properties. The recent explosion of data \navailable  together  with  the  evermore  powerful  computational  resources  have  attracted  the  attention  of  many \nresearchers  in  Statistics,  Computer  Science  and  Applied  Mathematics  who  have  developed  a  wide  range  of \ncomputational  techniques  dealing  with  the  dimensionality  reduction  problem  (for  reviews  see  [Carreira1997, \nFodor2002,Mateen2009]). \n"
+    }
+  ],
+  "calls": {
+    "read-00": {
+      "input_units": 889,
+      "usage": {
+        "input_tokens": 20276,
+        "cached_input_tokens": 13696,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 28,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 11.25
+    },
+    "read-01": {
+      "input_units": 4968,
+      "usage": {
+        "input_tokens": 23275,
+        "cached_input_tokens": 19328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 15,
+        "reasoning_output_tokens": 0
+      },
+      "seconds": 2.35
+    }
+  }
+}

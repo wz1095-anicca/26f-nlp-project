@@ -1,0 +1,23 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "47c14632b8ed9c5e325cbdcdb56111a8d1cc621e68a0c6db8073bdf95adcd626",
+  "seconds": 3.92,
+  "usage": {
+    "input_tokens": 23010,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 92,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "institution": "Crestview State University",
+        "qualificationTitle": "Bachelor of Business Administration (BBA) - Marketing",
+        "endDate": "May 2015",
+        "description": "GPA: 3.6/4.0. Dean's List: Fall 2013, Spring 2014, Fall 2014."
+      }
+    ]
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "12c49c39f203ef4a93ea06faee496802295dee8d9e71bf3ad778f1abcb8de10e",
+  "seconds": 10.71,
+  "usage": {
+    "input_tokens": 22003,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 35,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 1.0,
+    "reasoning": "The predicted title matches the full gold title exactly."
+  },
+  "tool_actions": []
+}

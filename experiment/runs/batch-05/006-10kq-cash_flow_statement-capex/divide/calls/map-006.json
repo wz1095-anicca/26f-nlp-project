@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e82ff3aa75fde8c4027d094c957a613604842e9cc90b0cbdc32ee1b037f72462",
+  "seconds": 3.94,
+  "usage": {
+    "input_tokens": 24449,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No cash flow statement capex amounts appear on PDF pages 17–19. Page 18 reports goodwill and intangible asset carrying amounts and amortization, but provides no capital expenditure or cash purchase amounts. Page 17 covers earnings per share, and page 19 covers debt and financing."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,41 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      "(503) 555-0891"
+    ],
+    "completed_calls": 1,
+    "max_input_units": 5149,
+    "usage": {
+      "input_tokens": 22731,
+      "cached_input_tokens": 19328,
+      "output_tokens": 17
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      "(503) 555-0891"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3112,
+    "usage": {
+      "input_tokens": 44233,
+      "cached_input_tokens": 38656,
+      "output_tokens": 45
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      "(503) 555-0891"
+    ],
+    "completed_calls": 2,
+    "max_input_units": 5226,
+    "usage": {
+      "input_tokens": 44607,
+      "cached_input_tokens": 38656,
+      "output_tokens": 58
+    }
+  }
+}

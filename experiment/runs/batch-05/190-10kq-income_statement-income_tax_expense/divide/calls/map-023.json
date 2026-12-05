@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9dbc8747bdce01eb2d749cb32e6d3eb446a36e16a5e7fe3f1fc78f1eb0b843ed",
+  "seconds": 5.66,
+  "usage": {
+    "input_tokens": 24113,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 166,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pages 47–48 do not report McKesson Corporation’s provision for income taxes. PDF page 47 (printed page 46) reports consolidated income before income taxes in millions of dollars: 534 and 916 for the three months ended September 30, 2024 and 2023, respectively, and 1,618 and 2,007 for the corresponding six-month periods. The fragment supplies neither net income nor an effective tax rate to derive the provision. PDF page 48 identifies the September 2024 periods as fiscal 2025 through its discussion of the Rite Aid credit. The period labels are therefore FY2025 Q2 and FY2025 H1, with FY2024 Q2 and FY2024 H1 as comparatives."
+  },
+  "tool_actions": []
+}

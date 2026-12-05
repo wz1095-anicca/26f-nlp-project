@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "339ba41dc82c42b1f58e18d80335be188e7fa5aa59f13bb3a9bcb1d8e83cc415",
+  "seconds": 9.96,
+  "usage": {
+    "input_tokens": 24183,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 178,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Western Digital Corporation’s consolidated total current liabilities are unavailable in this fragment. PDF p. 22, Note 7, reports one component, the current portion of long-term debt: $150 million at December 27, 2024 (FY2025 Q2) and $1,750 million at June 28, 2024 (FY2024 year-end, also Q4). The debt reconciliation shows these amounts in parentheses because it subtracts them to calculate long-term debt. PDF p. 20 confirms the fiscal quarter labels and reports total debt carrying values, which do not represent total current liabilities. PDF p. 21 states that substantially all outstanding foreign exchange forward contracts mature within 12 months but gives no derivative liability amount. PDF p. 23 ends mid-sentence before stating how the convertible notes were classified."
+  },
+  "tool_actions": []
+}

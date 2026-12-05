@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ed5b6cd2bea1a3ae11b79c4ba1bfee1b40381dfadc5baa5bb64f0b5d5b760919",
+  "seconds": 11.91,
+  "usage": {
+    "input_tokens": 23939,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 95,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The aggregate loan commitment is not stated in the supplied fragment. On PDF p. 126, §10.04(b) identifies $500,000 as a minimum for certain lender assignments and $3,500 as a processing and recordation fee. On PDF p. 127, §10.04(c) says the Register records the principal owing to each Lender from time to time, but provides no balances or commitment amounts."
+  },
+  "tool_actions": []
+}

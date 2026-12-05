@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f2a8d17b3cdf29940feb306b877e03ccdc8740b6c1310cbbd01bab1c0d63b447",
+  "seconds": 5.27,
+  "usage": {
+    "input_tokens": 23994,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 130,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 42, §2.20(b), tests aggregate Commitments against outstanding Advances denominated in Dollars plus the Equivalent in Dollars of outstanding Advances denominated in Foreign Currencies. PDF pp. 42–43, §2.20(c), sets a $25,000,000 minimum for an Assuming Lender’s Commitment unless the Declining Lender’s Commitment is smaller, in which case the full smaller amount is assumed. This supports Dollars as the commitment currency. USD is a candidate, but the fragment contains neither the ISO code nor a definition of “Dollars.”"
+  },
+  "tool_actions": []
+}

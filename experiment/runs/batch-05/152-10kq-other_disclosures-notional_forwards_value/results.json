@@ -1,0 +1,128 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 27
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 34
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 39
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 50
+      }
+    ],
+    "completed_calls": 1,
+    "max_input_units": 197486,
+    "usage": {
+      "input_tokens": 66924,
+      "cached_input_tokens": 19328,
+      "output_tokens": 261
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 27
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 39
+      }
+    ],
+    "completed_calls": 3,
+    "max_input_units": 9988,
+    "usage": {
+      "input_tokens": 70460,
+      "cached_input_tokens": 57984,
+      "output_tokens": 204
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": [
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 27
+      },
+      {
+        "data_period": "FY2025 Q2",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 34
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "GBP",
+        "scale": 1000000,
+        "value": 39
+      },
+      {
+        "data_period": "FY2024",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "metric_type": "actual",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 50
+      }
+    ],
+    "completed_calls": 31,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 739325,
+      "cached_input_tokens": 593792,
+      "output_tokens": 1418
+    }
+  }
+}

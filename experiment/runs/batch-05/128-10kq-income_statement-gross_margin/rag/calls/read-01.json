@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "ff5a5278dc647f44999c1b9f669f2faa06dc42ac0d184065ce87342529ef06ef",
+  "seconds": 12.28,
+  "usage": {
+    "input_tokens": 23976,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 114,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Statements of Consolidated Earnings total revenues operating expenses systems development and programming costs depreciation and amortization total costs of revenues",
+    "notes": "PDF p. 27 reports total revenues of 5,048.4 and 4,668.0 for the December 2024 and 2023 quarters, and 9,881.1 and 9,180.3 for the corresponding six-month periods. Prior search did not surface a reported gross margin. Check the consolidated statement for a cost-of-revenue subtotal."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,243 @@
+{
+  "field": "education",
+  "gold": [
+    {
+      "endDate": "1982",
+      "startDate": "1978",
+      "description": "Dissertation: \"Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence\". Supervisor: Prof. Roberto Longhi (posthumously), Prof. Mina Gregori",
+      "institution": "Scuola Normale Superiore di Pisa, Italy",
+      "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History"
+    },
+    {
+      "endDate": "1978",
+      "startDate": "1973",
+      "description": "Summa cum laude. Thesis on Caravaggio's early Roman period.",
+      "institution": "Università degli Studi di Roma \"La Sapienza\"",
+      "qualificationTitle": "Laurea in Lettere (MA equivalent)"
+    },
+    {
+      "endDate": "1973",
+      "startDate": "1968",
+      "institution": "Liceo Classico Torquato Tasso, Rome",
+      "qualificationTitle": "Liceo Classico Diploma"
+    }
+  ],
+  "judge": "gpt-6.2-sol",
+  "outcomes": {
+    "full": {
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "endDate": "1982",
+          "startDate": "1978",
+          "description": "Dissertation: \"Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence\". Supervisor: Prof. Roberto Longhi (posthumously), Prof. Mina Gregori",
+          "institution": "Scuola Normale Superiore di Pisa, Italy",
+          "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History"
+        },
+        {
+          "endDate": "1978",
+          "startDate": "1973",
+          "description": "Summa cum laude. Thesis on Caravaggio's early Roman period.",
+          "institution": "Università degli Studi di Roma \"La Sapienza\"",
+          "qualificationTitle": "Laurea in Lettere (MA equivalent)"
+        },
+        {
+          "endDate": "1973",
+          "startDate": "1968",
+          "institution": "Liceo Classico Torquato Tasso, Rome",
+          "qualificationTitle": "Liceo Classico Diploma"
+        }
+      ],
+      "extracted_value": [
+        {
+          "institution": "Scuola Normale Superiore di Pisa",
+          "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History",
+          "startDate": 1978,
+          "endDate": 1982,
+          "description": "Dissertation: \"Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence\". Supervisors: Prof. Roberto Longhi (posthumously) and Prof. Mina Gregori."
+        },
+        {
+          "institution": "Università degli Studi di Roma \"La Sapienza\"",
+          "qualificationTitle": "Laurea in Lettere (MA equivalent)",
+          "startDate": 1973,
+          "endDate": 1978,
+          "description": "Summa cum laude. Thesis on Caravaggio's early Roman period."
+        },
+        {
+          "institution": "Liceo Classico Torquato Tasso",
+          "qualificationTitle": "Liceo Classico Diploma",
+          "startDate": 1968,
+          "endDate": 1973
+        }
+      ],
+      "reasoning": "The schema assigns no field-specific metrics, so I used exact JSON value equality without type coercion. All three predictions give the correct years as numbers, while the gold entries store them as s...",
+      "array_breakdown": {
+        "matched": 0,
+        "missed_gold": 3,
+        "spurious_pred": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "matched_items": [],
+        "missed_gold_items": [
+          "Dottorato di Ricerca (PhD) in Art History",
+          "Laurea in Lettere (MA equivalent)",
+          "Liceo Classico Diploma"
+        ],
+        "spurious_pred_items": [
+          "Dottorato di Ricerca (PhD) in Art History",
+          "Laurea in Lettere (MA equivalent)",
+          "Liceo Classico Diploma"
+        ]
+      }
+    },
+    "rag": {
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.6666666666666666,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "endDate": "1982",
+          "startDate": "1978",
+          "description": "Dissertation: \"Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence\". Supervisor: Prof. Roberto Longhi (posthumously), Prof. Mina Gregori",
+          "institution": "Scuola Normale Superiore di Pisa, Italy",
+          "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History"
+        },
+        {
+          "endDate": "1978",
+          "startDate": "1973",
+          "description": "Summa cum laude. Thesis on Caravaggio's early Roman period.",
+          "institution": "Università degli Studi di Roma \"La Sapienza\"",
+          "qualificationTitle": "Laurea in Lettere (MA equivalent)"
+        },
+        {
+          "endDate": "1973",
+          "startDate": "1968",
+          "institution": "Liceo Classico Torquato Tasso, Rome",
+          "qualificationTitle": "Liceo Classico Diploma"
+        }
+      ],
+      "extracted_value": [
+        {
+          "startDate": 1978,
+          "endDate": 1982,
+          "institution": "Scuola Normale Superiore di Pisa",
+          "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History",
+          "description": "Dissertation: “Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence.” Supervisors: Prof. Roberto Longhi (posthumously) and Prof. Mina Gregori."
+        },
+        {
+          "startDate": 1973,
+          "endDate": 1978,
+          "institution": "Università degli Studi di Roma \"La Sapienza\"",
+          "qualificationTitle": "Laurea in Lettere (MA equivalent)",
+          "description": "Summa cum laude. Thesis on Caravaggio's early Roman period."
+        },
+        {
+          "startDate": 1968,
+          "endDate": 1973,
+          "institution": "Liceo Classico Torquato Tasso, Rome",
+          "qualificationTitle": "Liceo Classico Diploma"
+        }
+      ],
+      "reasoning": "No per-field metrics are assigned. I compared the year fields by integer value and the text fields by exact equality. The Laurea and Liceo entries agree on every field. The PhD entry has the correct y...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 1,
+        "spurious_pred": 1,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666,
+        "matched_items": [
+          "Laurea in Lettere (MA equivalent), 1973–1978",
+          "Liceo Classico Diploma, 1968–1973"
+        ],
+        "missed_gold_items": [
+          "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, Italy, 1978–1982"
+        ],
+        "spurious_pred_items": [
+          "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, 1978–1982"
+        ]
+      }
+    },
+    "divide": {
+      "path": "$.properties.education",
+      "normalized_path": "education",
+      "metric_id": "array_llm",
+      "score": 0.3333333333333333,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "endDate": "1982",
+          "startDate": "1978",
+          "description": "Dissertation: \"Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence\". Supervisor: Prof. Roberto Longhi (posthumously), Prof. Mina Gregori",
+          "institution": "Scuola Normale Superiore di Pisa, Italy",
+          "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History"
+        },
+        {
+          "endDate": "1978",
+          "startDate": "1973",
+          "description": "Summa cum laude. Thesis on Caravaggio's early Roman period.",
+          "institution": "Università degli Studi di Roma \"La Sapienza\"",
+          "qualificationTitle": "Laurea in Lettere (MA equivalent)"
+        },
+        {
+          "endDate": "1973",
+          "startDate": "1968",
+          "institution": "Liceo Classico Torquato Tasso, Rome",
+          "qualificationTitle": "Liceo Classico Diploma"
+        }
+      ],
+      "extracted_value": [
+        {
+          "startDate": 1978,
+          "endDate": 1982,
+          "institution": "Scuola Normale Superiore di Pisa",
+          "qualificationTitle": "Dottorato di Ricerca (PhD) in Art History",
+          "description": "Dissertation: \"Patronage and Power: The Medici Court and Artistic Production in Late 16th Century Florence.\" Supervisors listed as Prof. Roberto Longhi (posthumously) and Prof. Mina Gregori."
+        },
+        {
+          "startDate": 1973,
+          "endDate": 1978,
+          "institution": "Università degli Studi di Roma \"La Sapienza\"",
+          "qualificationTitle": "Laurea in Lettere (MA equivalent)",
+          "description": "Summa cum laude. Thesis on Caravaggio's early Roman period."
+        },
+        {
+          "startDate": 1968,
+          "endDate": 1973,
+          "institution": "Liceo Classico Torquato Tasso",
+          "qualificationTitle": "Liceo Classico Diploma"
+        }
+      ],
+      "reasoning": "No field-specific metrics are configured. The date fields pass integer equality because the gold strings and predicted numbers represent the same years. The La Sapienza entry also matches exactly on i...",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 2,
+        "spurious_pred": 2,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333,
+        "matched_items": [
+          "Laurea in Lettere (MA equivalent), 1973–1978"
+        ],
+        "missed_gold_items": [
+          "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, Italy, 1978–1982",
+          "Liceo Classico Diploma, Liceo Classico Torquato Tasso, Rome, 1968–1973"
+        ],
+        "spurious_pred_items": [
+          "Dottorato di Ricerca (PhD) in Art History, Scuola Normale Superiore di Pisa, 1978–1982",
+          "Liceo Classico Diploma, Liceo Classico Torquato Tasso, 1968–1973"
+        ]
+      }
+    }
+  }
+}

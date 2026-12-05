@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c3a46e271f6bf718d6269e973983e21a07d91402ac3c3bf2e82f48387a1460ef",
+  "seconds": 4.75,
+  "usage": {
+    "input_tokens": 22236,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 124,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment does not state the effective date of the Senior Credit Agreement. PDF pages 95–96 use the Closing Date as a reference for deadlines but give no calendar date or definition for it. PDF page 95 also refers to the Tranche A Funding Date and uses “as of the date hereof,” without supplying a calendar date. PDF page 97 refers to the Term Conversion Date. The timestamp “03/11/2025, 17:52” appears in the SEC webpage footer on PDF pages 94–96 and is not identified as an agreement date."
+  },
+  "tool_actions": []
+}

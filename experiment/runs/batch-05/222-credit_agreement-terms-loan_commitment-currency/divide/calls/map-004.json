@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "c391ffe808279e799219ab8b7d4b626f04eba550d126b0e1b8570ec1ae4c9cd6",
+  "seconds": 11.75,
+  "usage": {
+    "input_tokens": 24004,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 78,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 12 mentions Total Commitment and Defaulting Lenders’ Commitments in the definition of Majority Lenders but gives no amount or currency. It defines Loan as a Revolving Loan or a Term Loan. No loan commitment currency is stated on PDF pages 12–14, so an ISO 4217 code cannot be determined from this fragment."
+  },
+  "tool_actions": []
+}

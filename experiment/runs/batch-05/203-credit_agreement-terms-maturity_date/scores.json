@@ -1,0 +1,69 @@
+{
+  "case": "203-credit_agreement-terms-maturity_date",
+  "judge": "gpt-6.2-sol",
+  "field": "terms.maturity_date",
+  "gold_present": true,
+  "gold": "2003-08-08",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2003-08-08",
+      "extracted_value": "2003-08-08",
+      "reasoning": "The predicted date exactly matches the gold date in the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "da91dfee6ecfdddb3a3398f6e6600e1d995858b39591c42549557367c33d9ad4"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "2003-08-08",
+      "extracted_value": "2003-08-08",
+      "reasoning": "The predicted date exactly matches the gold date in the required YYYY-MM-DD format.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "da91dfee6ecfdddb3a3398f6e6600e1d995858b39591c42549557367c33d9ad4"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.maturity_date",
+      "normalized_path": "maturity_date",
+      "metric_id": "string_semantic",
+      "score": 0.0,
+      "passed": false,
+      "reason": "extracted_null",
+      "gold_value": "2003-08-08",
+      "extracted_value": null,
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "abstention",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f9bf8a750d82784c5547908ca94171f7c69f04510f8a0ed99a4f282ce97be832",
+  "seconds": 17.76,
+  "usage": {
+    "input_tokens": 23911,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 377,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 44 cites PEFT [419], LoRA [149], AdaLoRA [414], prefix-tuning [404, 409], P-Tuning [410], prompt-tuning [405], in-context learning [50, 55], chain-of-thought prompting [33], planning [432], prior work on prompting [36], prompt engineering [445, 446], prompt-design papers [446, 447], and prompt-design websites [448–450]. Footnote 33 links to https://github.com/tloen/alpaca-lora and is distinct from bracketed citation [33]. Footnote 34 links to https://github.com/huggingface/peft for PEFT [419].\nPDF p. 45, Table 11, names KATE [420], EPR [421], SG-ICL [422], APE [423], Structured Prompting [424], GlobalE & LocalE [425], Complex CoT [426], Auto-CoT [427], Selection-Inference [428], Self-consistency [429], DIVERSE [430], Rationale-augmented ensembles [431], Least-to-most prompting [432], DECOMP [433], PS [434], Faithful CoT [435], PAL [436], HuggingGPT [437], AdaPlanner [438], TIP [439], RAP [440], ChatCoT [441], ReAct [442], Reflexion [443], and Tree of Thoughts [444]. The prose also cites structured-data linearization [451], executable code for structured data [452, 453], retrieval quality and relevance [454], multi-turn prompting [441], and clear task directives [66]. The fragment provides citation numbers and some method or resource names. Full bibliographic entries are absent."
+  },
+  "tool_actions": []
+}

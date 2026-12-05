@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "KDD 2024",
+    "completed_calls": 1,
+    "max_input_units": 125743,
+    "usage": {
+      "input_tokens": 53911,
+      "cached_input_tokens": 19328,
+      "output_tokens": 13
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "KDD 2024",
+    "completed_calls": 2,
+    "max_input_units": 5967,
+    "usage": {
+      "input_tokens": 45007,
+      "cached_input_tokens": 38656,
+      "output_tokens": 31
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Proceedings of the 30th ACM SIGKDD Conference on Knowledge Discovery & Data Mining (KDD 2024)",
+    "completed_calls": 15,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 359652,
+      "cached_input_tokens": 288128,
+      "output_tokens": 1060
+    }
+  }
+}

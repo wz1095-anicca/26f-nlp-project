@@ -1,0 +1,65 @@
+{
+  "case": "069-research-ids",
+  "judge": "gpt-6.2-sol",
+  "field": "ids",
+  "gold_present": true,
+  "gold": "arXiv:2407.08608v2",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_exact"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.ids",
+      "normalized_path": "ids",
+      "metric_id": "string_exact",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": "arXiv:2407.08608v2",
+      "extracted_value": "arXiv:2407.08608",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.ids",
+      "normalized_path": "ids",
+      "metric_id": "string_exact",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": "arXiv:2407.08608v2",
+      "extracted_value": "arXiv:2407.08608v2",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.ids",
+      "normalized_path": "ids",
+      "metric_id": "string_exact",
+      "score": 0.0,
+      "passed": false,
+      "reason": null,
+      "gold_value": "arXiv:2407.08608v2",
+      "extracted_value": "arXiv:2407.08608",
+      "reasoning": null,
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": []
+    }
+  }
+}

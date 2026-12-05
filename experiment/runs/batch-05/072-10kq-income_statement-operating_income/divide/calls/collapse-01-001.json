@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "351a97552f47c3cce57d75b22e13d518a96bbaa751faeccbced4c44ef0689ef7",
+  "seconds": 15.36,
+  "usage": {
+    "input_tokens": 23489,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 274,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Consolidated operating income (loss), actual, company level (segment_name NA), USD millions (scale 1000000). PDF p. 41: FY2025 Q2 852 (ended Dec. 27, 2024), FY2024 Q2 -210 (ended Dec. 29, 2023). PDF p. 42: FY2025 H1 1594 and FY2024 H1 -806, both with the same respective end dates. The p. 42 row label is clipped, but both values reconcile to gross profit less total operating expenses. Fiscal labels are inferred on pp. 41–42, with FY2025 supported by p. 51 and FY2025 Q2 explicitly identified on p. 56. No segment operating income or guidance appears in the supplied evidence. Exclude gross profit, margin and expense figures (pp. 43–46), pretax income (p. 47), operating cash flow (pp. 48–49), and market-risk sensitivities (p. 56). The Obligor Group amounts on p. 53 (255 for FY2025 H1 and -927 for FY2024, USD millions) cover only the guarantor group and do not qualify as consolidated company or segment results."
+  },
+  "tool_actions": []
+}

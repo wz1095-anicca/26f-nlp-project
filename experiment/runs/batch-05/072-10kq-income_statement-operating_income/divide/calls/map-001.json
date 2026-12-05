@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "622bc200ab80934cc34ffab5ec2ad441f1f173f9c6a3716c2458e0abcb980a83",
+  "seconds": 6.37,
+  "usage": {
+    "input_tokens": 24138,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 183,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 7, Western Digital Corporation’s unaudited Condensed Consolidated Statements of Operations, reports consolidated operating income (loss) in USD millions (scale 1000000). FY2025 Q2 (three months ended Dec. 27, 2024): 852. FY2024 Q2 (three months ended Dec. 29, 2023): -210. FY2025 H1 (six months ended Dec. 27, 2024): 1594. FY2024 H1 (six months ended Dec. 29, 2023): -806. All four are actuals with segment_type company and segment_name NA. Fiscal labels follow from the FY2024 year-end of June 28, 2024 cited on PDF p. 4 and the period lengths on p. 7."
+  },
+  "tool_actions": []
+}

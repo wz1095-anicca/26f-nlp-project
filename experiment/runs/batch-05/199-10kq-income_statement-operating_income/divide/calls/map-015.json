@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f2fec8d2fe003207f98d7c77cb7420897bc7532dc85df54606d629db16b4a63b",
+  "seconds": 14.59,
+  "usage": {
+    "input_tokens": 22632,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 202,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc. PDF pp. 37–39 provide no operating income (EBIT) actuals or guidance. On p. 37, the period columns correspond to FY2025 Q2, FY2024 Q2, FY2025 H1, and FY2024 H1, respectively. The tax table reports income before provision for income taxes of $2,887, $3,161, $5,154, and $7,603 in that order. Its scale header is outside the fragment, and the figures are pretax income. The segment table reports revenue and gross margin for Americas, EMEA, and APJC in millions. R&D, sales and marketing, and general and administrative expenses are not allocated to segments, so the table does not support deriving geographic segment operating income. P. 38 reports product and service revenue and net income. P. 39 contains general forward-looking language without an EBIT figure."
+  },
+  "tool_actions": []
+}

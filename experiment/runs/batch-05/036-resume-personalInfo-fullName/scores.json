@@ -1,0 +1,71 @@
+{
+  "case": "036-resume-personalInfo-fullName",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.fullName",
+  "gold_present": true,
+  "gold": "Isabella Rossi",
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "string_semantic"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.fullName",
+      "normalized_path": "fullName",
+      "metric_id": "string_semantic",
+      "score": 0.9,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Isabella Rossi",
+      "extracted_value": "Dr. Isabella Rossi",
+      "reasoning": "The candidate’s full name matches exactly. The prediction adds the title “Dr.”, which the gold reference does not include and the schema treats as part of the value.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a0b060cd630dc3d9f2e09cb6c6dffc0142f47f859bd9ab2e8019dfe8be8d4337"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.fullName",
+      "normalized_path": "fullName",
+      "metric_id": "string_semantic",
+      "score": 0.9,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Isabella Rossi",
+      "extracted_value": "Dr. Isabella Rossi",
+      "reasoning": "The candidate’s full name matches exactly. The prediction adds the title “Dr.”, which the gold reference does not include and the schema treats as part of the value.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a0b060cd630dc3d9f2e09cb6c6dffc0142f47f859bd9ab2e8019dfe8be8d4337"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.fullName",
+      "normalized_path": "fullName",
+      "metric_id": "string_semantic",
+      "score": 0.9,
+      "passed": true,
+      "reason": null,
+      "gold_value": "Isabella Rossi",
+      "extracted_value": "Dr. Isabella Rossi",
+      "reasoning": "The candidate’s full name matches exactly. The prediction adds the title “Dr.”, which the gold reference does not include and the schema treats as part of the value.",
+      "array_breakdown": null,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "a0b060cd630dc3d9f2e09cb6c6dffc0142f47f859bd9ab2e8019dfe8be8d4337"
+      ]
+    }
+  }
+}

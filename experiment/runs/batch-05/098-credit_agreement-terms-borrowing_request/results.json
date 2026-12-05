@@ -1,0 +1,35 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": "The Borrower must give the Designated Agent a Notice of Borrowing substantially in the form of Exhibit A, either in writing or by telephone with immediate written confirmation. The deadline is 11:00 a.m. New York City time on the borrowing date for Base Rate Advances, on the third Business Day before borrowing for Term SOFR, EURIBOR, or TIBOR Advances, and on the fifth RFR Business Day before borrowing for SONIA or, where applicable under Section 2.08, Daily Simple SOFR Advances.",
+    "completed_calls": 1,
+    "max_input_units": 299667,
+    "usage": {
+      "input_tokens": 92104,
+      "cached_input_tokens": 19328,
+      "output_tokens": 116
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": "Submit a Notice of Borrowing to the Designated Agent in writing or by telephone with immediate written confirmation, substantially in the form of Exhibit A. The deadline is 11:00 a.m. New York City time on the borrowing date for Base Rate Advances, on the third Business Day before borrowing for EURIBOR, TIBOR, or Term SOFR Advances, and on the fifth RFR Business Day before borrowing for SONIA Advances or Daily Simple SOFR Advances if applicable under §2.08 (§2.02(a), PDF p. 26).",
+    "completed_calls": 3,
+    "max_input_units": 9988,
+    "usage": {
+      "input_tokens": 70342,
+      "cached_input_tokens": 57984,
+      "output_tokens": 278
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": "Submit a Notice of Borrowing substantially in the form of Exhibit A to the Designated Agent in writing or by telephone with immediate written confirmation. The deadline is 11:00 a.m. New York City time on the borrowing date for Base Rate Advances, on the third Business Day before borrowing for EURIBOR, TIBOR, or Term SOFR Advances, and on the fifth RFR Business Day before borrowing for SONIA Advances or Daily Simple SOFR Advances (if applicable under § 2.08).",
+    "completed_calls": 34,
+    "max_input_units": 10000,
+    "usage": {
+      "input_tokens": 810115,
+      "cached_input_tokens": 646144,
+      "output_tokens": 2421
+    }
+  }
+}

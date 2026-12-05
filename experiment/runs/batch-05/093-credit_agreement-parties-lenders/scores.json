@@ -1,0 +1,159 @@
+{
+  "case": "093-credit_agreement-parties-lenders",
+  "judge": "gpt-6.2-sol",
+  "field": "parties.lenders",
+  "gold_present": true,
+  "gold": [
+    "JPMorgan Chase Bank, N.A.",
+    "Citibank, N.A.",
+    "Deutsche Bank AG New York Branch",
+    "Bank of America, N.A.",
+    "Barclays Bank PLC",
+    "BNP Paribas",
+    "Credit Suisse AG, Cayman Islands Branch",
+    "Goldman Sachs Bank USA",
+    "Morgan Stanley Bank, N.A.",
+    "Wells Fargo Bank, National Association"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.lenders",
+      "normalized_path": "lenders",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "JPMorgan Chase Bank, N.A.",
+        "Citibank, N.A.",
+        "Deutsche Bank AG New York Branch",
+        "Bank of America, N.A.",
+        "Barclays Bank PLC",
+        "BNP Paribas",
+        "Credit Suisse AG, Cayman Islands Branch",
+        "Goldman Sachs Bank USA",
+        "Morgan Stanley Bank, N.A.",
+        "Wells Fargo Bank, National Association"
+      ],
+      "extracted_value": [
+        "JPMorgan Chase Bank, N.A.",
+        "Citibank, N.A.",
+        "Deutsche Bank AG New York Branch",
+        "Bank of America, N.A.",
+        "Barclays Bank PLC",
+        "BNP Paribas",
+        "Credit Suisse AG, Cayman Islands Branch",
+        "Goldman Sachs Bank USA",
+        "Morgan Stanley Bank, N.A.",
+        "Wells Fargo Bank, National Association"
+      ],
+      "reasoning": "All 10 gold lender names match predicted names exactly in a one-to-one comparison, including the branch designations for Deutsche Bank AG New York Branch and Credit Suisse AG, Cayman Islands Branch. N...",
+      "array_breakdown": {
+        "matched": 10,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "JPMorgan Chase Bank, N.A.",
+          "Citibank, N.A.",
+          "Deutsche Bank AG New York Branch",
+          "Bank of America, N.A.",
+          "Barclays Bank PLC",
+          "BNP Paribas",
+          "Credit Suisse AG, Cayman Islands Branch",
+          "Goldman Sachs Bank USA",
+          "Morgan Stanley Bank, N.A.",
+          "Wells Fargo Bank, National Association"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "50a25a9f139c1977e15a2f28a143cd954f22787b9f2550c6a124098238dac827"
+      ]
+    },
+    "rag": {
+      "status": "no_submission",
+      "reason": "Reader requested another lookup after 8 queries.",
+      "submission": "no_submission",
+      "reader_status": "failed",
+      "judge_calls": []
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.lenders",
+      "normalized_path": "lenders",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "JPMorgan Chase Bank, N.A.",
+        "Citibank, N.A.",
+        "Deutsche Bank AG New York Branch",
+        "Bank of America, N.A.",
+        "Barclays Bank PLC",
+        "BNP Paribas",
+        "Credit Suisse AG, Cayman Islands Branch",
+        "Goldman Sachs Bank USA",
+        "Morgan Stanley Bank, N.A.",
+        "Wells Fargo Bank, National Association"
+      ],
+      "extracted_value": [
+        "JPMorgan Chase Bank, N.A.",
+        "Citibank, N.A.",
+        "Deutsche Bank AG New York Branch",
+        "Bank of America, N.A.",
+        "Barclays Bank PLC",
+        "BNP Paribas",
+        "Credit Suisse AG, Cayman Islands Branch",
+        "Goldman Sachs Bank USA",
+        "Morgan Stanley Bank, N.A.",
+        "Wells Fargo Bank, National Association"
+      ],
+      "reasoning": "All 10 gold lender names match predicted names exactly in a one-to-one comparison, including the branch designations for Deutsche Bank AG New York Branch and Credit Suisse AG, Cayman Islands Branch. N...",
+      "array_breakdown": {
+        "matched": 10,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "JPMorgan Chase Bank, N.A.",
+          "Citibank, N.A.",
+          "Deutsche Bank AG New York Branch",
+          "Bank of America, N.A.",
+          "Barclays Bank PLC",
+          "BNP Paribas",
+          "Credit Suisse AG, Cayman Islands Branch",
+          "Goldman Sachs Bank USA",
+          "Morgan Stanley Bank, N.A.",
+          "Wells Fargo Bank, National Association"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "50a25a9f139c1977e15a2f28a143cd954f22787b9f2550c6a124098238dac827"
+      ]
+    }
+  }
+}

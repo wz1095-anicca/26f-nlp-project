@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "71adca0bb30ae0f8998af617d08e1320f6e19a699a115f44ed1bdc5195db5dcd",
+  "seconds": 12.11,
+  "usage": {
+    "input_tokens": 24480,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 105,
+    "reasoning_output_tokens": 12
+  },
+  "values": {
+    "tool": "search",
+    "argument": "second quarter of fiscal 2025 second quarter of fiscal 2024 November 30",
+    "notes": "PDF pp. 3 and 14 report consolidated basic EPS of $0.78 and $1.04 for the three-month columns and $1.48 and $1.99 for the six-month columns, in 2024 and 2023 column order. Verify fiscal-year labels."
+  },
+  "tool_actions": []
+}

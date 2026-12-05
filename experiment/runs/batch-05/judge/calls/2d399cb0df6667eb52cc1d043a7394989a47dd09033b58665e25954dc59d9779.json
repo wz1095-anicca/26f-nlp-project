@@ -1,0 +1,29 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2d399cb0df6667eb52cc1d043a7394989a47dd09033b58665e25954dc59d9779",
+  "seconds": 14.02,
+  "usage": {
+    "input_tokens": 23655,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 174,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "reasoning": "All seven fields match exactly for each of the four reporting periods. The EBIT values are 852 for FY2025 Q2, 1594 for FY2025 H1, -210 for FY2024 Q2, and -806 for FY2024 H1, all in millions of USD. Array order is ignored, so each gold item has exactly one matching prediction.",
+    "matched_items": [
+      "FY2025 Q2",
+      "FY2025 H1",
+      "FY2024 Q2",
+      "FY2024 H1"
+    ],
+    "missed_gold_items": [],
+    "spurious_pred_items": [],
+    "matches_summary": {
+      "matched": 4,
+      "missed_gold": 0,
+      "spurious_pred": 0
+    }
+  },
+  "tool_actions": []
+}

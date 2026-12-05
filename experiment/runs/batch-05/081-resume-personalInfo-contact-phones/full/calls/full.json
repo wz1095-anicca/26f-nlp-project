@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "dc399d871d835e60988c037298529ee63376319d2cd52e4e101a8a2c11658c79",
+  "seconds": 10.03,
+  "usage": {
+    "input_tokens": 22202,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 12,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      "123456789"
+    ]
+  },
+  "tool_actions": []
+}

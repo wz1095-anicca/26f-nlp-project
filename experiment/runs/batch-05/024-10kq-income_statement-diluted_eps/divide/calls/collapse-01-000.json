@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "8d9c0439b1de8a98a93cf506be157b14e36a52e72964a61408521d9942d309db",
+  "seconds": 7.04,
+  "usage": {
+    "input_tokens": 24237,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 223,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation reported actual consolidated diluted EPS attributable to the company of 1.87 for FY2025 Q2, 4.92 for FY2024 Q2, 8.89 for FY2025 H1, and 11.95 for FY2024 H1. All four entries use unit USD, scale 1, metric_type actual, segment_type company, and segment_name NA. PDF pp. 3, 17, 37 (printed p. 36), and 40 (printed p. 39) agree. The periods are the three months (Q2) and six months (H1) ended September 30, 2024 for FY2025 and September 30, 2023 for FY2024. PDF pp. 9 and 36 confirm the April 1–March 31 fiscal year. The 62% quarterly and 26% half-year declines on PDF p. 40 are year-over-year comparisons. No diluted EPS guidance or conflicting values appear in the supplied evidence."
+  },
+  "tool_actions": []
+}

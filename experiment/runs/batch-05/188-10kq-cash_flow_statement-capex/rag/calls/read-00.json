@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "65f97223d953d955edf3c01b329f8b966a5b1f3d21337af0c89181aa6e6bb3ef",
+  "seconds": 2.81,
+  "usage": {
+    "input_tokens": 22583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 28,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "cash flows capital expenditures purchases of property plant equipment capitalized software",
+    "notes": ""
+  },
+  "tool_actions": []
+}

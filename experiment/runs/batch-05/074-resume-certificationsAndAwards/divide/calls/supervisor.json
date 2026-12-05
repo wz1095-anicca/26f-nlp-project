@@ -1,0 +1,54 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "86c86fe92cf8e51eb7f814d413ae85358a5654c9597987ccddbcfe2830ca5639",
+  "seconds": 14.91,
+  "usage": {
+    "input_tokens": 22091,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 258,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "answer": [
+      {
+        "date": "2011",
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Riverside State Bar"
+      },
+      {
+        "date": "2012",
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Northern District State Bar"
+      },
+      {
+        "category": "License",
+        "description": "Bar admission",
+        "organization": "Federal District Court, Southern Region"
+      },
+      {
+        "category": "Membership",
+        "description": "Member",
+        "organization": "National Bar Association (NBA)"
+      },
+      {
+        "category": "Affiliation",
+        "description": "Corporate Law Section affiliation",
+        "organization": "State Bar Association"
+      },
+      {
+        "category": "Affiliation",
+        "description": "Professional affiliation",
+        "organization": "Association of Corporate Counsel (ACC)"
+      },
+      {
+        "category": "Honor",
+        "description": "Summa Cum Laude for the BA in Political Science. The degree period ended in May 2008.",
+        "organization": "Northgate University"
+      }
+    ]
+  },
+  "tool_actions": []
+}

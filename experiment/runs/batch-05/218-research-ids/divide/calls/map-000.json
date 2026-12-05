@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "001936c88c5a111ffe1c4d24d1ceb505bbfb3c514076f63d14a618a638fd9c9f",
+  "seconds": 4.76,
+  "usage": {
+    "input_tokens": 23935,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 107,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 1 (printed page 396) identifies the paper as \"Handwritten Digit Recognition with a Back-Propagation Network\" by Y. Le Cun, B. Boser, J. S. Denker, D. Henderson, R. E. Howard, W. Hubbard, and L. D. Jackel. No DOI, arXiv ID, or other unique paper identifier appears in the supplied fragment (PDF pages 1–5, printed pages 396–400)."
+  },
+  "tool_actions": []
+}

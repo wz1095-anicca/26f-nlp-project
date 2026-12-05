@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "cbb06823daf9da99de9c014075853ffb55ff499eb68a91dbf837618b885a86ea",
+  "seconds": 9.68,
+  "usage": {
+    "input_tokens": 23955,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 374,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 53–55 contain numbered in-text citations without bibliography entries. Explicit names below are as written in the fragment and may name a method or benchmark rather than the full work.\nPDF p. 53: [521] XoT; [31] emergence of CoT reasoning; [33] model scale and when CoT prompting improves performance; [431] CoT underperforming standard prompting on some tasks; [279] GLUE.\nPDF p. 54: [47], [522], [523] strong reasoning in models trained on code; [69] instruction tuning on non-CoT data and held-out CoT benchmarks; [524] effects of symbols, patterns, and text in CoT prompts; [525] multimodal CoT; [526] multilingual CoT; [527] mathematical reasoning; [528] multi-hop question answering; [432] natural-language action sequences; [436] executable plans (named PAL on p. 55); [434] Plan-and-Solve, also cited for LLM execution of textual tasks; [443] code interpreters and natural-language feedback; [529] LLM itself as environment; [530] Minecraft as a virtual environment; [439] multimodal feedback; [531] Self-planning; [433] DECOMP.\nPDF p. 55: [80] ToolFormer; [437] HuggingGPT; [435] Faithful CoT; [436] PAL; [532] PROGPROMPT; [533] LLM+P. RAP is named at the cutoff with no citation number visible. ToT is named at the beginning of p. 53 with no citation number visible. The fragment supplies no authors, publication years, or full bibliographic entries."
+  },
+  "tool_actions": []
+}

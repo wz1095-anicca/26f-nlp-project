@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "a24ba92296b69b62bbde458cd33ec2a13c35f59244040cf9c6d29d9338e3ead0",
+  "seconds": 11.95,
+  "usage": {
+    "input_tokens": 23869,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 93,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 56 identifies the reporting period as FY2025 Q2, ended December 27, 2024. Its Foreign Currency Risk section reports a hypothetical $239 million fair value loss across all foreign currency derivative contracts under a 10% adverse exchange-rate move. This is a sensitivity estimate, not an options notional value. No total notional value of option contracts is disclosed on PDF pages 54–57."
+  },
+  "tool_actions": []
+}

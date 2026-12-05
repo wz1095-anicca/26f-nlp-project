@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "029f50f9d251fe81ec10bbaa865d89341a3e7494e322de5411b36da322c0ceaf",
+  "seconds": 4.5,
+  "usage": {
+    "input_tokens": 23898,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 88,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 60, §2.05 requires each Borrower to repay all outstanding loan principal on the Maturity Date. PDF p. 61, §2.06(c) requires interest payments in arrears on each applicable Interest Payment Date and at other times specified in the agreement. The fragment provides no definition or calculation rule for Maturity Date, so the absolute date cannot be determined."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2331b45c0c080431283973f0751984f172c07a6638ddf335dfeda1460f0d91bf",
+  "seconds": 12.21,
+  "usage": {
+    "input_tokens": 23925,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 50 begins McKesson Corporation’s consolidated cash flow summary for the six months ended September 30, 2024 and 2023 (FY2025 H1 and FY2024 H1), in USD millions (scale 1000000). The fragment ends before the financing cash flow row, so neither value is available. The $4.0 billion revolving credit facility is reported as a source of liquidity."
+  },
+  "tool_actions": []
+}

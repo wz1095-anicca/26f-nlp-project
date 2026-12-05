@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0d35d1dce6d2f0bb0daf1e16eee9c450c1f3040cce60e92016e7fda494f982a9",
+  "seconds": 11.46,
+  "usage": {
+    "input_tokens": 22884,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 74,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "condensed consolidated balance sheets current liabilities current portion of long-term debt short-term borrowings",
+    "notes": "Pages 5, 9, 17, 24, and 29 do not establish short-term debt. Locate the balance sheet and verify the current debt line, reporting dates, currency, and scale."
+  },
+  "tool_actions": []
+}

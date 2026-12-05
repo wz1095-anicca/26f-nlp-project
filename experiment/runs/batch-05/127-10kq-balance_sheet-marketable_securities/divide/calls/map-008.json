@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9e025b8dd23b87b6870fa7e1ff5fca9ab7ec5a06f66aa8062116828ba6e292ef",
+  "seconds": 14.21,
+  "usage": {
+    "input_tokens": 24565,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 233,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco consolidated investment notes, USD millions. Available-for-sale debt investments had total fair value of 7,958 at January 25, 2025 (FY2025 Q2, PDF p. 22) and 9,865 at July 27, 2024 (FY2024 year-end, PDF p. 23). At January 25, 2025, debt investments contractually maturing within one year had fair value of 3,207 and amortized cost of 3,238. Fair value was 4,015 for maturities after one through five years and 736 for mortgage-backed securities with no single maturity (PDF p. 24). Actual maturities may differ due to calls or prepayments. Marketable equity securities were 339 at January 25, 2025 and 481 at July 27, 2024 (PDF p. 24). The fragment does not show the consolidated balance-sheet line or establish the current classification of the equity securities. The one-year debt maturity bucket is a partial figure. Verify the reported short-term balance against the balance sheet."
+  },
+  "tool_actions": []
+}

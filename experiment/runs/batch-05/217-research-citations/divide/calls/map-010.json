@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0db7e2eb54593e886651103dd741ef63f1125edbbc2b6e14678f41ce60dda518",
+  "seconds": 18.4,
+  "usage": {
+    "input_tokens": 24124,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 404,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment contains numbered in-text citations but no bibliography. PDF p. 16 cites [55, 56] for language understanding and generation skills acquired through pre-training. PDF p. 17 cites [55, 56, 90] for general pre-training data, [35, 56, 86] for specialized data, [26, 82] for web data, CommonCrawl [168], [90] for conversational competence and effects of excessive dialogue data, [56] for question answering, [163, 217] in the discussion of public conversation corpora (PushShift.io Reddit corpus is the example; the individual reference mapping is unclear), the Pile [166] as the source of Books3 and Bookcorpus2, BLOOM [78], PaLM [56], and FLM [102] (discussion continues on p. 18). PDF p. 18 cites [35, 218] for scientific pre-training and [219] for scientific and reasoning tasks, [105, 220–223] for program synthesis, [176, 224] for PLMs trained on code (GPT-J is explicitly linked to [176]), [105, 223] for improvements from code training, [105] for expert-designed unit tests, [114] for competitive programming, Stack Exchange [225], [86, 105, 223] in the discussion of public code repositories such as GitHub, [226] for code structure and formatting reasoning tasks as code, [47] for the hypothesis that code training contributes to reasoning, [33] for chain-of-thought, [56, 64, 227] for data preprocessing, Data-Juicer [228], and [64, 78, 112] for preprocessing strategies. Figure 6 on p. 17 names additional models and datasets without attaching citation numbers to those labels. The reference list is needed to recover bibliographic entries."
+  },
+  "tool_actions": []
+}

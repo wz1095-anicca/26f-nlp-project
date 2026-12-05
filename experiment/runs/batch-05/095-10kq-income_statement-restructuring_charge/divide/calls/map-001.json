@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0c5c2b4c9c9f84c32dc346c01f75805f2dc275572027cf8da38382485ba49a96",
+  "seconds": 13.64,
+  "usage": {
+    "input_tokens": 24583,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 172,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 4 reports Cisco Systems, Inc.'s consolidated operating expense line “Restructuring and other charges.” Actual values in column order are FY2025 Q2 = 10, FY2024 Q2 = 12, FY2025 H1 = 675, and FY2024 H1 = 135. Use segment_type company, segment_name NA, unit USD, and scale 1000000. The page 4 fragment omits the column headers and scale. PDF page 5 shows the identical four net income values in the same order, labels the three- and six-month periods ended January 25, 2025 and January 27, 2024, and specifies amounts in millions. The expense line includes other charges, and the fragment gives no restructuring-only breakdown."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f005e4442f44c6aeaf786b4864040b38b7c9e31421d7b74b8c13df8a797f9135",
+  "seconds": 10.98,
+  "usage": {
+    "input_tokens": 23951,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Total Commitment\" \"shall mean\" \"aggregate amount\"",
+    "notes": "PDF pp. 18, 20 establish that Total Commitment caps revolving borrowing and that term loans convert outstanding revolvers. PDF p. 6 points to Schedule I Part A for lender commitments. The previous search did not surface the schedule total."
+  },
+  "tool_actions": []
+}

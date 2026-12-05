@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9a34c7ec28245b44ddbd000384a98e93bf6cba8ddb602c6282b599f603722991",
+  "seconds": 5.71,
+  "usage": {
+    "input_tokens": 23875,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 170,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 26 reports ADP consolidated revenue of $9,881.1 million for the six months ended December 31, 2024, up 8% year over year on a reported basis and 7% on an organic constant-currency basis. Both are actual company-level metrics (segment_name NA, data_period FY2025 H1, comparison_type Yoy, unit %, scale 1). The schema has no field to distinguish reported growth from organic constant-currency growth. PDF p. 25 identifies organic constant currency as a non-GAAP measure and establishes fiscal 2024 ended June 30, 2024. The fragment supplies no quarterly or segment revenue growth and no revenue growth guidance. PDF p. 27 contains only the start of a section heading."
+  },
+  "tool_actions": []
+}

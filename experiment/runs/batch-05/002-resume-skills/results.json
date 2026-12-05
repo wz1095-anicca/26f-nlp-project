@@ -1,0 +1,79 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": {
+      "RESEARCH AREAS": [
+        "Italian Renaissance and Baroque painting (15th-17th centuries)",
+        "Caravaggio and Caravaggism",
+        "Artistic patronage and collecting practices",
+        "Cultural exchange between Italy and Northern Europe",
+        "Gender and art in early modern Italy",
+        "Conservation and technical art history",
+        "Reception history and historiography of Italian art",
+        "Sacred and profane imagery in Counter-Reformation Rome"
+      ],
+      "LANGUAGES": [
+        "Italian (Native)",
+        "English (Fluent)",
+        "French (Fluent)",
+        "German (Reading proficiency)",
+        "Latin (Reading proficiency)"
+      ]
+    },
+    "completed_calls": 1,
+    "max_input_units": 13617,
+    "usage": {
+      "input_tokens": 25426,
+      "cached_input_tokens": 19328,
+      "output_tokens": 158
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": {
+      "LANGUAGES": [
+        "Italian (Native)",
+        "English (Fluent)",
+        "French (Fluent)",
+        "German (Reading proficiency)",
+        "Latin (Reading proficiency)"
+      ]
+    },
+    "completed_calls": 4,
+    "max_input_units": 9882,
+    "usage": {
+      "input_tokens": 92620,
+      "cached_input_tokens": 75520,
+      "output_tokens": 191
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": {
+      "RESEARCH AREAS": [
+        "Italian Renaissance and Baroque painting (15th-17th centuries)",
+        "Caravaggio and Caravaggism",
+        "Artistic patronage and collecting practices",
+        "Cultural exchange between Italy and Northern Europe",
+        "Gender and art in early modern Italy",
+        "Conservation and technical art history",
+        "Reception history and historiography of Italian art",
+        "Sacred and profane imagery in Counter-Reformation Rome"
+      ],
+      "LANGUAGES": [
+        "Italian (Native)",
+        "English (Fluent)",
+        "French (Fluent)",
+        "German (Reading proficiency)",
+        "Latin (Reading proficiency)"
+      ]
+    },
+    "completed_calls": 3,
+    "max_input_units": 9995,
+    "usage": {
+      "input_tokens": 68082,
+      "cached_input_tokens": 56192,
+      "output_tokens": 575
+    }
+  }
+}

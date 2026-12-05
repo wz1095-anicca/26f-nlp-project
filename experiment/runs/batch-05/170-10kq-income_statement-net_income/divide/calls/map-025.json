@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "02dab4abca67f7ac76682d15655a82599c1e86e18eec51fa3510424bc62639d2",
+  "seconds": 12.53,
+  "usage": {
+    "input_tokens": 24052,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 138,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "McKesson Corporation reports company-level actual net income of $1.7 billion for the six months ended September 30, 2023 (FY2024 H1). Partial answer: {\"data_period\":\"FY2024 H1\",\"segment_type\":\"company\",\"segment_name\":\"NA\",\"metric_type\":\"actual\",\"unit\":\"USD\",\"scale\":1000000000,\"value\":1.7}. Source: operating activities discussion on PDF page 50 (printed page 49). The amount is rounded as presented in the narrative. This fragment provides no net income amount for the six months ended September 30, 2024."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e415c81051f9777abb9f21d29e5fc2c03ba257d9b7c0d5eba4453bf5ea8d4e7d",
+  "seconds": 11.39,
+  "usage": {
+    "input_tokens": 21979,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 57,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "score": 0.0,
+    "reasoning": "The gold date normalizes to 2025-03-11. The prediction, 2023-03-31, differs in both year and day."
+  },
+  "tool_actions": []
+}

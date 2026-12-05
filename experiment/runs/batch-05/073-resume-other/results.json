@@ -1,0 +1,40 @@
+{
+  "full": {
+    "status": "ok",
+    "answer": null,
+    "completed_calls": 1,
+    "max_input_units": 2854,
+    "usage": {
+      "input_tokens": 22332,
+      "cached_input_tokens": 19328,
+      "output_tokens": 9
+    }
+  },
+  "rag": {
+    "status": "ok",
+    "answer": [
+      {
+        "sectionTitle": "Languages",
+        "content": "English (Native), French (Fluent), German (Intermediate)"
+      }
+    ],
+    "completed_calls": 2,
+    "max_input_units": 3428,
+    "usage": {
+      "input_tokens": 44397,
+      "cached_input_tokens": 38656,
+      "output_tokens": 69
+    }
+  },
+  "divide": {
+    "status": "ok",
+    "answer": null,
+    "completed_calls": 2,
+    "max_input_units": 2931,
+    "usage": {
+      "input_tokens": 44320,
+      "cached_input_tokens": 38656,
+      "output_tokens": 130
+    }
+  }
+}

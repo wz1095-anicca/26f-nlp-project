@@ -1,0 +1,6 @@
+{
+  "pdf": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/nke_10q_fy2025q2.pdf",
+  "schema": "../../../../sources/extract-bench/dataset/finance/10kq/10kq-schema.json",
+  "field": "balance_sheet.accounts_payable",
+  "gold": "../../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/nke_10q_fy2025q2.gold.json"
+}

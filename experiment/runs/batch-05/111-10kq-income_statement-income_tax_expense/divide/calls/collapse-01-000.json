@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "954dcae728ce621d43ff623e6b41eba4ae8d3e107f8e1e339f3f902fc91e60d1",
+  "seconds": 7.95,
+  "usage": {
+    "input_tokens": 24293,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 278,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 3, ADP’s Statements of Consolidated Earnings, directly reports actual company-level provision for income taxes in USD millions (scale 1000000, segment_name NA). Three months ended Dec. 31, 2024 (FY2025 Q2): 298.1. Three months ended Dec. 31, 2023 (FY2024 Q2): 265.4. Six months ended Dec. 31, 2024 (FY2025 H1): 578.0. Six months ended Dec. 31, 2023 (FY2024 H1): 498.8. Fiscal labels follow from the June 30 fiscal year-end confirmed on pp. 7 and 25. The GAAP reconciliation on p. 34 repeats all four values. Its supplied fragment omits the currency and scale heading, which p. 3 establishes. Pretax earnings (pp. 24, 29, 31) less net earnings (pp. 20–21, 30) also match all four amounts using rounded figures. Keep the GAAP provision distinct from the adjusted provision described on p. 33, effective tax rates, deferred taxes, taxes payable, cash taxes paid, and OCI tax effects. No conflicting provision amounts appear in the supplied evidence."
+  },
+  "tool_actions": []
+}

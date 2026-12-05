@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "95ba8ade63503f2b0385b6f77f44104430512f1c7b7183ba89ee0733b9d1b99d",
+  "seconds": 12.63,
+  "usage": {
+    "input_tokens": 22393,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 116,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF pp. 145–150 identify the facility in the page header as a “$2 Billion Revolving Credit Facility.” This supports USD as a tentative answer, but the fragment gives only the $ symbol and does not explicitly identify the commitment currency. Section 11.06(b)(i)(B) on p. 148 gives a $25,000,000 minimum for certain assignments. Section 11.05 on p. 147 refers to the applicable currency of a recovery or payment without specifying the commitment currency."
+  },
+  "tool_actions": []
+}

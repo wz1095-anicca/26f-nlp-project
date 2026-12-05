@@ -1,0 +1,589 @@
+{
+  "case": "195-10kq-balance_sheet-goodwill",
+  "judge": "gpt-6.2-sol",
+  "field": "balance_sheet.goodwill",
+  "gold_present": true,
+  "gold": [
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 58719
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "company",
+      "segment_name": "NA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 58660
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Americas",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 36169
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "Americas",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 36210
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "EMEA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 14283
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "EMEA",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 14298
+    },
+    {
+      "data_period": "FY2024",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "APJC",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 8208
+    },
+    {
+      "data_period": "FY2025 Q2",
+      "metric_type": "actual",
+      "segment_type": "geographic_segment",
+      "segment_name": "APJC",
+      "unit": "USD",
+      "scale": 1000000,
+      "value": 8211
+    }
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.goodwill",
+      "normalized_path": "goodwill",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58719
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58660
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36169
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36210
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14283
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14298
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8208
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8211
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58719,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36210,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14298,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8211,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58660,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36169,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14283,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8208,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "Every gold item has exactly one predicted counterpart with all seven fields matching exactly. The company total and the Americas, EMEA, and APJC segment values match for both FY2024 and FY2025 Q2. Arr...",
+      "array_breakdown": {
+        "matched": 8,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 | Company (NA) | 58,719 million USD",
+          "FY2024 | Company (NA) | 58,660 million USD",
+          "FY2024 | Americas | 36,169 million USD",
+          "FY2025 Q2 | Americas | 36,210 million USD",
+          "FY2024 | EMEA | 14,283 million USD",
+          "FY2025 Q2 | EMEA | 14,298 million USD",
+          "FY2024 | APJC | 8,208 million USD",
+          "FY2025 Q2 | APJC | 8,211 million USD"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0e95bc0c5b440d0a24753e9e251199a4a84dc4339f5df0fced7ac9204d7eb2d3"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.goodwill",
+      "normalized_path": "goodwill",
+      "metric_id": "array_llm",
+      "score": 0.25,
+      "passed": false,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58719
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58660
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36169
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36210
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14283
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14298
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8208
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8211
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58719
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "metric_type": "actual",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58660
+        }
+      ],
+      "reasoning": "Both company-level goodwill predictions match every field in their corresponding gold records. The Americas, EMEA, and APJC records are missing for both periods. All predictions matched, and gold cove...",
+      "array_breakdown": {
+        "matched": 2,
+        "missed_gold": 6,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "matched_items": [
+          "FY2025 Q2 company (NA), 58,719 million USD",
+          "FY2024 company (NA), 58,660 million USD"
+        ],
+        "missed_gold_items": [
+          "FY2024 Americas, 36,169 million USD",
+          "FY2025 Q2 Americas, 36,210 million USD",
+          "FY2024 EMEA, 14,283 million USD",
+          "FY2025 Q2 EMEA, 14,298 million USD",
+          "FY2024 APJC, 8,208 million USD",
+          "FY2025 Q2 APJC, 8,211 million USD"
+        ],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "3fb306ef581051bc59fcbd426072c2c68813df8126d203a53da04d9c56a185b7"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.goodwill",
+      "normalized_path": "goodwill",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58719
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58660
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36169
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36210
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14283
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14298
+        },
+        {
+          "data_period": "FY2024",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8208
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "metric_type": "actual",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8211
+        }
+      ],
+      "extracted_value": [
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58719,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36210,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14298,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2025 Q2",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8211,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "company",
+          "segment_name": "NA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 58660,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "Americas",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 36169,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "EMEA",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 14283,
+          "metric_type": "actual"
+        },
+        {
+          "data_period": "FY2024",
+          "segment_type": "geographic_segment",
+          "segment_name": "APJC",
+          "unit": "USD",
+          "scale": 1000000,
+          "value": 8208,
+          "metric_type": "actual"
+        }
+      ],
+      "reasoning": "Every gold item has exactly one predicted counterpart with all seven fields matching exactly. The company total and the Americas, EMEA, and APJC segment values match for both FY2024 and FY2025 Q2. Arr...",
+      "array_breakdown": {
+        "matched": 8,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "FY2025 Q2 | Company (NA) | 58,719 million USD",
+          "FY2024 | Company (NA) | 58,660 million USD",
+          "FY2024 | Americas | 36,169 million USD",
+          "FY2025 Q2 | Americas | 36,210 million USD",
+          "FY2024 | EMEA | 14,283 million USD",
+          "FY2025 Q2 | EMEA | 14,298 million USD",
+          "FY2024 | APJC | 8,208 million USD",
+          "FY2025 Q2 | APJC | 8,211 million USD"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0e95bc0c5b440d0a24753e9e251199a4a84dc4339f5df0fced7ac9204d7eb2d3"
+      ]
+    }
+  }
+}

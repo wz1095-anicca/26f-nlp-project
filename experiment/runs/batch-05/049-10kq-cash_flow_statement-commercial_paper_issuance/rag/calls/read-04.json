@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f18d2a938fb1a5c3d228e8771a05e36eb815526e31148e90c3da66e227fa639d",
+  "seconds": 12.57,
+  "usage": {
+    "input_tokens": 22752,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 98,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "Commercial Paper liquidity financing activities net issuances repayments commercial paper first six months",
+    "notes": "PDF p. 6 shows net short-term borrowings and aggregate debt issuances. PDF p. 26 shows commercial paper balances of 10,916 and 10,853 million and a 15 billion program limit. PDF p. 52 mentions issuances without an amount. Check liquidity discussion near p. 57 for gross proceeds."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6458cd3b8b324809b00e25f0a650277759de5e3e57f549bbea13fef42379ef7c",
+  "seconds": 12.85,
+  "usage": {
+    "input_tokens": 24131,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 145,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated total operating expenses are reported in this fragment. PDF p. 31 reports only stock-based compensation components in millions of dollars. For the three months ended Dec. 27, 2024 and Dec. 29, 2023, respectively, R&D was 35 and 32, and SG&A was 30 and 27. For the six months ended on those dates, R&D was 74 and 66, and SG&A was 61 and 57. The stock-based compensation subtotals of 77, 72, 161, and 149 also include cost of revenue and should not be used as total operating expenses."
+  },
+  "tool_actions": []
+}

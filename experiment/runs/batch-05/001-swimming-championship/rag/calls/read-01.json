@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "9288695c2b6d191ae024050485dc55dcaa542dcc79a41e4e257e5d29b48359b9",
+  "seconds": 3.84,
+  "usage": {
+    "input_tokens": 22082,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 59,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "championship competition title World Aquatics Masters Kyushu",
+    "notes": "PDF page 1 shows Event No. 17, men's 200m individual medley, and a SEIKO results footer. No competition title appears on that page."
+  },
+  "tool_actions": []
+}

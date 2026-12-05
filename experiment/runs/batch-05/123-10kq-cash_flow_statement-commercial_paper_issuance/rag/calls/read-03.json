@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "402f723daa598070df20da573aba8b0f13da38c545dc6fd119e4a38336cbb491",
+  "seconds": 11.62,
+  "usage": {
+    "input_tokens": 24052,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 66,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "read_page",
+    "argument": "28",
+    "notes": "PDF p. 8 reports aggregate debt proceeds only. PDF pp. 27–28 identify the commercial paper program, and p. 71 describes outstanding issuances at a point in time. Check the full debt note for period issuance proceeds."
+  },
+  "tool_actions": []
+}

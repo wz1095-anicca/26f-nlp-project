@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e63d588343d988645cf3039072a79aa6749ee0c7f2d5e4cc9b65d45136337691",
+  "seconds": 10.88,
+  "usage": {
+    "input_tokens": 24415,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 213,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No explicit keyword list appears in PDF pp. 98–100. Candidate tags inferred from the survey revision history include Large Language Models (LLMs), Language Model Evolution, GPT-series Models, LLaMA, Scaling Laws, Emergent Abilities, Model Architectures, Instruction Tuning, Model Alignment, RLHF, Parameter-Efficient Adaptation, In-Context Learning (ICL), Prompt Engineering, Complex Task Planning, LLM Evaluation, and LLM Applications in Finance and Scientific Research (p. 98). Additional candidate tags include Training Data Preparation, SSM-Based Architectures, Decoding Strategies, Long-Context Modeling, LLM-Based Agents, Training and Inference Optimization, Model Compression, Quantization, Retrieval-Augmented Generation, Hallucination, and Chain-of-Thought Prompting and Reasoning (p. 99). PDF p. 100 contains references on related background topics, including Natural Language Processing and Statistical Language Modeling. The authors’ exact keyword wording and ordering are unverified."
+  },
+  "tool_actions": []
+}

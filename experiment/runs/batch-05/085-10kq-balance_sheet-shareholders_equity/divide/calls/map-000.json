@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f128a3080a0999adcf578294fba63f5961873cf392e1da5d3e9b369d077c97a8",
+  "seconds": 7.69,
+  "usage": {
+    "input_tokens": 24507,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 277,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 5 (printed p. 3), NIKE, Inc. Unaudited Condensed Consolidated Balance Sheets, reports November 30, 2024 and May 31, 2024 in USD millions. The fragment cuts off before the total shareholders’ equity row. Total assets less the listed liabilities imply consolidated shareholders’ equity of 14,037 at November 30, 2024 (37,959 − 11,246 − 7,973 − 2,562 − 2,141) and 14,430 at May 31, 2024 (38,110 − 10,593 − 7,903 − 2,566 − 2,618). Redeemable preferred stock is shown as a dash for both dates. Verify the inferred values against the reported total if the continuation is available. Candidate entries are company-level actuals with segment_name NA, unit USD, scale 1000000, and periods FY2025 Q2 and FY2024, respectively. The fiscal labels are inferred from the May 31 comparative balance-sheet date and the six months ended November 30, 2024 shown on PDF pp. 3–4. PDF p. 2 lists the Statements of Shareholders’ Equity starting at printed p. 5."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "6338d25aa3a04f2c1f3e2a8b05867fe50d025f37b5ef40dd8299420b00c48a54",
+  "seconds": 6.02,
+  "usage": {
+    "input_tokens": 24126,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 173,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 52, Cisco Systems, Inc. Operating Income table, reports four consolidated actuals in USD millions (segment_type company, segment_name NA, metric_type actual, scale 1000000). FY2025 Q2: 3113 for the three months ended January 25, 2025. FY2024 Q2: 3096 for the three months ended January 27, 2024. FY2025 H1: 5471 for the six months ended January 25, 2025. FY2024 H1: 7372 for the six months ended January 27, 2024. The table separately reports operating income as a percentage of revenue. No segment operating income, operating income guidance, or conflicting values appear on PDF pages 51–53."
+  },
+  "tool_actions": []
+}

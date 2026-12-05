@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0be685a0d74aebc965bc76d45ebbdc43b547f171c98e7b194a119e5cf8b00751",
+  "seconds": 10.65,
+  "usage": {
+    "input_tokens": 21919,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 46,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "lenders signature pages commitments schedule initial lenders assignees assignment and assumption",
+    "notes": "Locate named lenders in the commitment schedule and signature pages, and check for executed assignments."
+  },
+  "tool_actions": []
+}

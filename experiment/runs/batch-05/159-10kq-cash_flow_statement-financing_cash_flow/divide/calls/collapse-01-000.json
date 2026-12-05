@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "682250365a7b333ab1a08932b5e526a3b30b7d6c4d6958f5248a65fc0af994b3",
+  "seconds": 14.2,
+  "usage": {
+    "input_tokens": 24110,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 216,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "Cisco Systems, Inc.’s unaudited Consolidated Statements of Cash Flows (PDF p. 6) report net cash used in financing activities of -6,729 for FY2025 H1 (six months ended January 25, 2025) and -2,721 for FY2024 H1 (six months ended January 27, 2024). Both are actual company-level values in USD millions (scale 1000000, segment_name NA). PDF p. 5 confirms the fiscal period labels. The supplied evidence contains no standalone quarterly total. PDF p. 41 reports repurchases and dividends paid as positive outflow amounts in USD millions: 3,239 and 3,185 for FY2025 H1, and 2,506 and 3,163 for FY2024 H1, respectively. PDF p. 54 rounds each FY2025 H1 component to USD 3.2 billion. Use the signed net totals from p. 6 for extraction."
+  },
+  "tool_actions": []
+}

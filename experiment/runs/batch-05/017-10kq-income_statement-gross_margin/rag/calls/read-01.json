@@ -1,0 +1,18 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "27682bce4a9e04bb845c9dcdc37f3624458e5b2ae49643fbecc240c3abf10c02",
+  "seconds": 11.71,
+  "usage": {
+    "input_tokens": 23997,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 76,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "tool": "search",
+    "argument": "\"Gross margin\" \"Gross profit\" \"Basis points\"",
+    "notes": "PDF pp. 32–34 identify fiscal 2025 and fiscal 2024 comparatives. PDF p. 34 gives a segment gross margin change in basis points. Seek the consolidated results table for reported quarterly and six-month margin levels."
+  },
+  "tool_actions": []
+}

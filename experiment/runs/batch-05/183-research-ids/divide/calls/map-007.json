@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "2466764df9860e19538b44a795f5dcb904682aaa7207b945336848c2146a1982",
+  "seconds": 13.46,
+  "usage": {
+    "input_tokens": 24032,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 99,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 13 gives the title “A Survey on RAG Meeting LLMs: Towards Retrieval-Augmented Large Language Models.” No DOI, arXiv ID, or other unique paper identifier is shown on PDF pp. 12–13. The bracketed numbers are references to cited works. The p. 13 header reads “Conference’17, July 2017, Washington, DC, USA” and does not establish an identifier."
+  },
+  "tool_actions": []
+}

@@ -1,0 +1,124 @@
+{
+  "case": "040-resume-personalInfo-contact-phones",
+  "judge": "gpt-6.2-sol",
+  "field": "personalInfo.contact.phones",
+  "gold_present": true,
+  "gold": [
+    "(617) 555-0276"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "(617) 555-0276"
+      ],
+      "extracted_value": [
+        "(617) 555-0276"
+      ],
+      "reasoning": "The predicted phone number exactly matches the sole gold phone number, including its formatting. No gold items were missed and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "(617) 555-0276"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b1e8361c8106e9ea61026e411fa8cb5808f7102e0b78e307c98d2d2442247672"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "(617) 555-0276"
+      ],
+      "extracted_value": [
+        "(617) 555-0276"
+      ],
+      "reasoning": "The predicted phone number exactly matches the sole gold phone number, including its formatting. No gold items were missed and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "(617) 555-0276"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "b1e8361c8106e9ea61026e411fa8cb5808f7102e0b78e307c98d2d2442247672"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.phones",
+      "normalized_path": "phones",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "(617) 555-0276"
+      ],
+      "extracted_value": [
+        "617-555-0276"
+      ],
+      "reasoning": "Both entries represent the same phone number, 6175550276. The punctuation and spacing differ, and the schema specifies no required format.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "(617) 555-0276"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "7fe6f2925162835c8452fe7777d30a0ed08b086c34afb3760f7c6204cab1ecee"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "d8d0d4fa5ed03c7283c9f8e6088615553b6a61df665cc46cf3cc3b1cb6605c6c",
+  "seconds": 14.25,
+  "usage": {
+    "input_tokens": 24588,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 183,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 40 gives consolidated pretax loss of (2,756) and an effective income tax rate of (43.7)% for the six months ended January 31, 2025 (FY2025 H1), versus pretax income of 79,476 and an effective tax rate of 24.0% for the six months ended January 31, 2024 (FY2024 H1). These imply positive income tax expense of approximately 1,204 and 19,074, respectively, in the same dollar scale as the pretax figures. The rates are rounded, so the exact reported provision cannot be recovered from this fragment. The discussion identifies U.S. dollars as the consolidated reporting currency, but the numeric scale is unspecified here. No quarterly or segment income tax provision is reported on pp. 38–41."
+  },
+  "tool_actions": []
+}

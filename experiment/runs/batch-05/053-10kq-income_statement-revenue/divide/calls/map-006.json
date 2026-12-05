@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0a481e266ef8018c73e8ca575b857bd3da900d5d82c57367ca4d2fe04ebd04dc",
+  "seconds": 14.24,
+  "usage": {
+    "input_tokens": 22634,
+    "cached_input_tokens": 17536,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 176,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "No consolidated total revenue, business or geographic segment revenue totals, or revenue guidance are present in PDF pp. 18–22. PDF p. 21 reports actual net product revenue from sales-type leases only (USD millions, scale 1000000): FY2025 Q2 622 and FY2024 Q2 292 for the three months ended August 2, 2024 and August 4, 2023, respectively, and FY2025 H1 1350 and FY2024 H1 539 for the six months ended on those dates. PDF p. 22 shows operating lease payment income of USD 362 million and USD 330 million for the same respective three-month periods. The fragment cuts off before the six-month values. Both disclosures are lease-specific components and should be excluded from total revenue extraction."
+  },
+  "tool_actions": []
+}

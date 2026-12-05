@@ -1,0 +1,55 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "e8496431266642a94fb56dcf44c16ccede31431f1c2b490409a547079187b3cb",
+  "seconds": 16.31,
+  "usage": {
+    "input_tokens": 24864,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 703,
+    "reasoning_output_tokens": 17
+  },
+  "values": {
+    "reasoning": "No field-level metric is assigned, so I used exact equality for the five fields in the gold records. All seven closest predictions have different employer strings. KAIST and MIT CSAIL use abbreviations, while the Stanford, ETH Zurich, and Carnegie Mellon employer values omit the named lab or institute. Some descriptions supply the missing affiliation, but that information is outside the employer field. The 2011–2015 KAIST prediction also lists Assistant Professor instead of Associate Professor. The other 15 predictions have no corresponding gold record.",
+    "matched_items": [],
+    "missed_gold_items": [
+      "KAIST, School of Mechanical Engineering — Professor, 2020–present",
+      "KAIST, School of Mechanical Engineering — Associate Professor, 2015–2020",
+      "KAIST, School of Mechanical Engineering — Associate Professor, 2011–2015",
+      "Massachusetts Institute of Technology, Computer Science and Artificial Intelligence Laboratory (CSAIL) — Postdoctoral Research Associate, 2009–2011",
+      "Stanford University, CHARM Lab — Visiting Professor, Summer 2019",
+      "ETH Zurich, Multi-Scale Robotics Lab — Visiting Researcher, 2017",
+      "Carnegie Mellon University, Robotics Institute — Visiting Scholar, 2014"
+    ],
+    "spurious_pred_items": [
+      "KAIST — Professor, 2020–present",
+      "KAIST — Associate Professor, 2015–2020",
+      "KAIST — Assistant Professor, 2011–2015",
+      "MIT CSAIL — Postdoctoral Research Associate, 2009–2011",
+      "Stanford — Visiting Professor, Summer 2019",
+      "ETH Zurich — Visiting Researcher, 2017",
+      "Carnegie Mellon — Visiting Scholar, 2014",
+      "KAIST — Instructor, 2011–present",
+      "Center for Intelligent Soft Robotics — Director, start year 2020",
+      "IEEE Transactions on Robotics — Associate Editor, 2021–present",
+      "Soft Robotics — Associate Editor, 2019–present",
+      "International Journal of Robotics Research — Editorial Board Member, 2020–present",
+      "IEEE Robotics & Automation Magazine — Guest Editor, 2022",
+      "IEEE International Conference on Soft Robotics (RoboSoft) — Program Chair, 2025",
+      "IEEE ICRA — Area Chair, 2020–2024",
+      "IEEE/RSJ IROS — Area Chair, 2019–2024",
+      "RSS Workshop on Soft Robotics — Co-organizer, 2019–2023",
+      "Korean Robotics Society Annual Conference — General Chair, 2023",
+      "Korean Robotics Society — Vice President, 2022–2024",
+      "IEEE RAS Technical Committee on Soft Robotics — Member, 2017–present",
+      "IEEE RAS Technical Committee on Human-Robot Interaction — Member, 2015–present",
+      "SoftRobot Inc. — Co-founder and Technical Advisor, start year 2020"
+    ],
+    "matches_summary": {
+      "matched": 0,
+      "missed_gold": 7,
+      "spurious_pred": 22
+    }
+  },
+  "tool_actions": []
+}

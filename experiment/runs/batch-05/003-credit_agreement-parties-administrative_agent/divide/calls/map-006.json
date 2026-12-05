@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "0347339f112dd4308a5303f8bd2da230ec6a2f31f46a9dfdfc9e5f6ba4581544",
+  "seconds": 6.93,
+  "usage": {
+    "input_tokens": 24129,
+    "cached_input_tokens": 13696,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 137,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "The fragment refers to the administrative role as “Designated Agent” but does not identify the institution holding it. On PDF p. 19, the Designated Agent determines the foreign-currency Overnight Rate and selects its foreign-currency Payment Office, notifying the Borrower and Lenders. On PDF p. 18, it selects a federal funds broker and receives a fallback quote. On PDF p. 20, it determines the Reference Time when no specified benchmark rule applies. PDF p. 19 names Citibank, N.A. as the source of the Prime Rate, but does not explicitly link it to the Designated Agent role."
+  },
+  "tool_actions": []
+}

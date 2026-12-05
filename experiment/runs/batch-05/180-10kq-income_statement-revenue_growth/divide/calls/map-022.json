@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "f4f05951b82199d7d4dce17d0ad99bfcef86a3789cf125940e8ca9dc6280f1af",
+  "seconds": 15.91,
+  "usage": {
+    "input_tokens": 24060,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 277,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF page 45 (printed page 44) reports actual YoY revenue growth for the three and six months ended September 30, 2024 versus the corresponding 2023 periods. Reported percentages in three-month / six-month order: McKesson consolidated total 21 / 14 (company, segment_name NA), U.S. Pharmaceutical 23 / 15, Prescription Technology Solutions (RxTS) 11 / 5, Medical-Surgical Solutions 4 / 3, and International 7 / 7. The four named entries appear under Segment Revenues. International is presented as a segment, with Canada and Norway discussed within it. Use comparison_type Yoy for both periods, unit %, and scale 1. The fragment gives calendar end dates but does not explicitly identify the fiscal-year label. Corporate shows dashes for both changes, with $3 million in each 2024 period and dashes in both prior-year periods. The table says non-meaningful changes are displayed as zero percent, but the Corporate cells do not report a numeric percentage. PDF page 46 (printed page 45) confirms Medical-Surgical Solutions six-month growth of 3% and International growth of 7% for both periods. Canada and Norway have dollar changes only. No revenue growth guidance appears in the fragment."
+  },
+  "tool_actions": []
+}

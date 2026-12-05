@@ -1,0 +1,124 @@
+{
+  "case": "169-credit_agreement-parties-lead_arranger",
+  "judge": "gpt-6.2-sol",
+  "field": "parties.lead_arranger",
+  "gold_present": true,
+  "gold": [
+    "WELLS FARGO SECURITIES, LLC"
+  ],
+  "metric_config": {
+    "metrics": [
+      {
+        "metric_id": "array_llm"
+      }
+    ]
+  },
+  "benchmark_status": "ready",
+  "outcomes": {
+    "full": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "WELLS FARGO SECURITIES, LLC"
+      ],
+      "extracted_value": [
+        "Wells Fargo Securities, LLC"
+      ],
+      "reasoning": "The two strings differ only in capitalization and identify the same financial institution, including the LLC suffix. The sole gold item matches the sole prediction.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "WELLS FARGO SECURITIES, LLC"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "59c32bf85ce0716c751ac9df272189cbf268a4a8d9be9325d07798aa8bf277fe"
+      ]
+    },
+    "rag": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "WELLS FARGO SECURITIES, LLC"
+      ],
+      "extracted_value": [
+        "WELLS FARGO SECURITIES, LLC"
+      ],
+      "reasoning": "The sole predicted item, WELLS FARGO SECURITIES, LLC, exactly matches the sole gold item. No gold items were missed and no predictions were spurious.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "WELLS FARGO SECURITIES, LLC"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "0757c954e953ccff9bcd3b04fdf63cd35551478d5f4de874c74c91f2884aab2b"
+      ]
+    },
+    "divide": {
+      "status": "scored",
+      "path": "$.properties.lead_arranger",
+      "normalized_path": "lead_arranger",
+      "metric_id": "array_llm",
+      "score": 1.0,
+      "passed": true,
+      "reason": null,
+      "gold_value": [
+        "WELLS FARGO SECURITIES, LLC"
+      ],
+      "extracted_value": [
+        "Wells Fargo Securities, LLC"
+      ],
+      "reasoning": "The two strings differ only in capitalization and identify the same financial institution, including the LLC suffix. The sole gold item matches the sole prediction.",
+      "array_breakdown": {
+        "matched": 1,
+        "missed_gold": 0,
+        "spurious_pred": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "matched_items": [
+          "WELLS FARGO SECURITIES, LLC"
+        ],
+        "missed_gold_items": [],
+        "spurious_pred_items": []
+      },
+      "judge_counts_consistent": true,
+      "submission": "submitted",
+      "reader_status": "ok",
+      "judge_calls": [
+        "59c32bf85ce0716c751ac9df272189cbf268a4a8d9be9325d07798aa8bf277fe"
+      ]
+    }
+  }
+}

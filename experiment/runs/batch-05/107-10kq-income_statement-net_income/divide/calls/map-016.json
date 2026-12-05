@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "fingerprint": "279dce9aed7f22ba93fb515f74cbe5cba84b3200dd14f4e6e91e5dda45ea4492",
+  "seconds": 14.42,
+  "usage": {
+    "input_tokens": 24205,
+    "cached_input_tokens": 19328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 207,
+    "reasoning_output_tokens": 0
+  },
+  "values": {
+    "notes": "PDF p. 39 reports four actual consolidated net income amounts for Cisco Systems, Inc. All entries use unit USD, scale 1000000, metric_type actual, segment_type company, and segment_name NA. FY2025 Q2 (three months ended January 25, 2025): 2428. FY2024 Q2 (three months ended January 27, 2024): 2634. FY2025 H1 (six months ended January 25, 2025): 5139. FY2024 H1 (six months ended January 27, 2024): 6272. PDF p. 40 confirms the Q2 fiscal-year labels and the 8% year-over-year decline. PDF p. 41 confirms the first-half comparison and the 18% year-over-year decline. The percentage changes and net income margins are separate from the requested amounts. The fragment provides no net income guidance or segment-level net income."
+  },
+  "tool_actions": []
+}
