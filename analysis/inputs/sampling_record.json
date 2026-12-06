@@ -1,0 +1,306 @@
+{
+  "seed": 20261206,
+  "rule": "same category/single/list/any coverage rule; exclude original 15; no score-based selection",
+  "cases": [
+    {
+      "case": "147-10kq-meta-report_period_end_date",
+      "category": "10kq",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "pdf_sha256": "2f485b19abeabe7b480c502b68df0ac27c6b30c0f2b0010bc9ea2b9711390649",
+      "field": "meta.report_period_end_date",
+      "cardinality": "single",
+      "answer_form": "date",
+      "gold_status": "present",
+      "gold_tokens": "8",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "061-10kq-other_disclosures-notional_options_value",
+      "category": "10kq",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "pdf_sha256": "9b0d9141d62df656d7d22a05378ec8f6d39601a545c33f9d69bbc662db63c8f4",
+      "field": "other_disclosures.notional_options_value",
+      "cardinality": "list",
+      "answer_form": "mixed_record_list",
+      "gold_status": "present",
+      "gold_tokens": "38",
+      "length_group": "medium_33_256",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "032-10kq-cash_flow_statement-shares_repurchased",
+      "category": "10kq",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "pdf_sha256": "cae1f39418336bd3346737b1f28d6e07f985a6d8685c127a101663eb232a9043",
+      "field": "cash_flow_statement.shares_repurchased",
+      "cardinality": "list",
+      "answer_form": "mixed_record_list",
+      "gold_status": "present",
+      "gold_tokens": "162",
+      "length_group": "medium_33_256",
+      "length_sensitivity": "medium_65_512",
+      "joint_scored": "True"
+    },
+    {
+      "case": "158-credit_agreement-terms-loan_commitment-amount",
+      "category": "credit_agreement",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "pdf_sha256": "17634b3ced4f6a0195918c7251049ccd257a7de1a7348b4a8a4582a354e0ef31",
+      "field": "terms.loan_commitment.amount",
+      "cardinality": "single",
+      "answer_form": "number",
+      "gold_status": "present",
+      "gold_tokens": "5",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "False"
+    },
+    {
+      "case": "140-credit_agreement-parties-lead_arranger",
+      "category": "credit_agreement",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "pdf_sha256": "17634b3ced4f6a0195918c7251049ccd257a7de1a7348b4a8a4582a354e0ef31",
+      "field": "parties.lead_arranger",
+      "cardinality": "list",
+      "answer_form": "name_identifier",
+      "gold_status": "null",
+      "gold_tokens": "1",
+      "length_group": "null",
+      "length_sensitivity": "null",
+      "joint_scored": "True"
+    },
+    {
+      "case": "023-credit_agreement-terms-maturity_date",
+      "category": "credit_agreement",
+      "pdf": "ba_credit_agreement_2003_11_21.pdf",
+      "pdf_sha256": "fbf3917f4fcffab12f658e373dc058b8a90a09c73c00968c9165482697cf6e4d",
+      "field": "terms.maturity_date",
+      "cardinality": "single",
+      "answer_form": "date",
+      "gold_status": "present",
+      "gold_tokens": "8",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "206-research-title",
+      "category": "research",
+      "pdf": "[li25] vlm survey.pdf",
+      "pdf_sha256": "5174e2a4d87899cb80be068923eb9b553a22380d075e86d6e316f13e6a6f856e",
+      "field": "title",
+      "cardinality": "single",
+      "answer_form": "free_text",
+      "gold_status": "present",
+      "gold_tokens": "22",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "149-research-keywords",
+      "category": "research",
+      "pdf": "[li25] vlm survey.pdf",
+      "pdf_sha256": "5174e2a4d87899cb80be068923eb9b553a22380d075e86d6e316f13e6a6f856e",
+      "field": "keywords",
+      "cardinality": "list",
+      "answer_form": "free_text",
+      "gold_status": "empty",
+      "gold_tokens": "1",
+      "length_group": "empty",
+      "length_sensitivity": "empty",
+      "joint_scored": "True"
+    },
+    {
+      "case": "204-research-venue",
+      "category": "research",
+      "pdf": "shah24--flashattention-3.pdf",
+      "pdf_sha256": "3d05ca102802e6b8ebbae5181efe777b7d258cd75e2fe9cca209efd2f5e6c6cb",
+      "field": "venue",
+      "cardinality": "single",
+      "answer_form": "name_identifier",
+      "gold_status": "present",
+      "gold_tokens": "5",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "063-resume-personalInfo-personalStatement",
+      "category": "resume",
+      "pdf": "Resume-Academic01.pdf",
+      "pdf_sha256": "4d68f221e4e3a33e2d47cea16802bb370cce5d2c8d192054d0ebf8f658fc2d15",
+      "field": "personalInfo.personalStatement",
+      "cardinality": "single",
+      "answer_form": "free_text",
+      "gold_status": "present",
+      "gold_tokens": "33",
+      "length_group": "medium_33_256",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "081-resume-personalInfo-contact-phones",
+      "category": "resume",
+      "pdf": "Resume-Finance.pdf",
+      "pdf_sha256": "e3129d4330908a994ec4ee5a1b62e5257de3e620e47f6d6399670974f860a9be",
+      "field": "personalInfo.contact.phones",
+      "cardinality": "list",
+      "answer_form": "name_identifier",
+      "gold_status": "present",
+      "gold_tokens": "5",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "074-resume-certificationsAndAwards",
+      "category": "resume",
+      "pdf": "Resume-Legal.pdf",
+      "pdf_sha256": "c82a6305842ca328d704b55665bc492b16d4404f71f9774fb46c03fa13e539de",
+      "field": "certificationsAndAwards",
+      "cardinality": "list",
+      "answer_form": "mixed_record_list",
+      "gold_status": "present",
+      "gold_tokens": "37",
+      "length_group": "medium_33_256",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "001-swimming-championship",
+      "category": "swimming",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "pdf_sha256": "626106bddd42b3d0b5590ca12996fe3b41836ecb213f22fd645641b4d909750f",
+      "field": "championship",
+      "cardinality": "single",
+      "answer_form": "name_identifier",
+      "gold_status": "present",
+      "gold_tokens": "21",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "153-swimming-event_details-category",
+      "category": "swimming",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "pdf_sha256": "626106bddd42b3d0b5590ca12996fe3b41836ecb213f22fd645641b4d909750f",
+      "field": "event_details.category",
+      "cardinality": "single",
+      "answer_form": "name_identifier",
+      "gold_status": "present",
+      "gold_tokens": "5",
+      "length_group": "short_1_32",
+      "length_sensitivity": "short_1_64",
+      "joint_scored": "True"
+    },
+    {
+      "case": "111-10kq-income_statement-income_tax_expense",
+      "category": "10kq",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "pdf_sha256": "cae1f39418336bd3346737b1f28d6e07f985a6d8685c127a101663eb232a9043",
+      "field": "income_statement.income_tax_expense",
+      "cardinality": "list",
+      "answer_form": "mixed_record_list",
+      "gold_status": "present",
+      "gold_tokens": "160",
+      "length_group": "medium_33_256",
+      "length_sensitivity": "medium_65_512",
+      "joint_scored": "True"
+    }
+  ],
+  "exception": "Only two previously unselected swimming cases exist; one uniformly shuffled eligible remaining case fills the 15th slot.",
+  "anonymous_orders": {
+    "147-10kq-meta-report_period_end_date": {
+      "A": "divide",
+      "B": "full",
+      "C": "rag"
+    },
+    "061-10kq-other_disclosures-notional_options_value": {
+      "A": "rag",
+      "B": "divide",
+      "C": "full"
+    },
+    "032-10kq-cash_flow_statement-shares_repurchased": {
+      "A": "divide",
+      "B": "rag",
+      "C": "full"
+    },
+    "158-credit_agreement-terms-loan_commitment-amount": {
+      "A": "divide",
+      "B": "full",
+      "C": "rag"
+    },
+    "140-credit_agreement-parties-lead_arranger": {
+      "A": "full",
+      "B": "rag",
+      "C": "divide"
+    },
+    "023-credit_agreement-terms-maturity_date": {
+      "A": "rag",
+      "B": "divide",
+      "C": "full"
+    },
+    "206-research-title": {
+      "A": "rag",
+      "B": "full",
+      "C": "divide"
+    },
+    "204-research-venue": {
+      "A": "rag",
+      "B": "full",
+      "C": "divide"
+    },
+    "063-resume-personalInfo-personalStatement": {
+      "A": "rag",
+      "B": "divide",
+      "C": "full"
+    },
+    "081-resume-personalInfo-contact-phones": {
+      "A": "divide",
+      "B": "full",
+      "C": "rag"
+    },
+    "074-resume-certificationsAndAwards": {
+      "A": "full",
+      "B": "rag",
+      "C": "divide"
+    },
+    "001-swimming-championship": {
+      "A": "full",
+      "B": "divide",
+      "C": "rag"
+    },
+    "153-swimming-event_details-category": {
+      "A": "divide",
+      "B": "rag",
+      "C": "full"
+    },
+    "111-10kq-income_statement-income_tax_expense": {
+      "A": "rag",
+      "B": "full",
+      "C": "divide"
+    },
+    "149-research-keywords": {
+      "A": "divide",
+      "B": "full",
+      "C": "rag"
+    }
+  },
+  "workload_replacement": {
+    "excluded": "038-research-citations",
+    "reason": "200 bibliography entries exceeds practical human-review workload; user questioned size",
+    "eligible_rule": "previously unselected research list cases with nonmissing gold and <=30 gold items; no performance criterion",
+    "replacement": "149-research-keywords",
+    "eligible_cases": [
+      "149-research-keywords",
+      "019-research-authors",
+      "221-research-keywords"
+    ],
+    "seed": 20261206
+  }
+}

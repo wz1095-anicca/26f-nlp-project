@@ -1,0 +1,632 @@
+[
+  {
+    "case": "141-10kq-meta-company",
+    "anonymous": "A",
+    "judgment_cell": "I32",
+    "notes_cell": "K32"
+  },
+  {
+    "case": "141-10kq-meta-company",
+    "anonymous": "B",
+    "judgment_cell": "I33",
+    "notes_cell": "K33"
+  },
+  {
+    "case": "141-10kq-meta-company",
+    "anonymous": "C",
+    "judgment_cell": "I34",
+    "notes_cell": "K34"
+  },
+  {
+    "case": "099-10kq-balance_sheet-shareholders_equity",
+    "anonymous": "A",
+    "judgment_cell": "I52",
+    "notes_cell": "K52"
+  },
+  {
+    "case": "099-10kq-balance_sheet-shareholders_equity",
+    "anonymous": "B",
+    "judgment_cell": "I53",
+    "notes_cell": "K53"
+  },
+  {
+    "case": "099-10kq-balance_sheet-shareholders_equity",
+    "anonymous": "C",
+    "judgment_cell": "I57",
+    "notes_cell": "K57"
+  },
+  {
+    "case": "171-10kq-balance_sheet-marketable_securities",
+    "anonymous": "A",
+    "judgment_cell": "I104",
+    "notes_cell": "K104"
+  },
+  {
+    "case": "171-10kq-balance_sheet-marketable_securities",
+    "anonymous": "B",
+    "judgment_cell": "I105",
+    "notes_cell": "K105"
+  },
+  {
+    "case": "171-10kq-balance_sheet-marketable_securities",
+    "anonymous": "C",
+    "judgment_cell": "I106",
+    "notes_cell": "K106"
+  },
+  {
+    "case": "213-credit_agreement-terms-loan_commitment-currency",
+    "anonymous": "A",
+    "judgment_cell": "I124",
+    "notes_cell": "K124"
+  },
+  {
+    "case": "213-credit_agreement-terms-loan_commitment-currency",
+    "anonymous": "B",
+    "judgment_cell": "I125",
+    "notes_cell": "K125"
+  },
+  {
+    "case": "213-credit_agreement-terms-loan_commitment-currency",
+    "anonymous": "C",
+    "judgment_cell": "I126",
+    "notes_cell": "K126"
+  },
+  {
+    "case": "093-credit_agreement-parties-lenders",
+    "anonymous": "A",
+    "judgment_cell": "I144",
+    "notes_cell": "K144"
+  },
+  {
+    "case": "093-credit_agreement-parties-lenders",
+    "anonymous": "C",
+    "judgment_cell": "I145",
+    "notes_cell": "K145"
+  },
+  {
+    "case": "093-credit_agreement-parties-lenders",
+    "anonymous": "B",
+    "judgment_cell": "I149",
+    "notes_cell": "K149"
+  },
+  {
+    "case": "207-credit_agreement-parties-lenders",
+    "anonymous": "A",
+    "judgment_cell": "I179",
+    "notes_cell": "K179"
+  },
+  {
+    "case": "207-credit_agreement-parties-lenders",
+    "anonymous": "B",
+    "judgment_cell": "I184",
+    "notes_cell": "K184"
+  },
+  {
+    "case": "207-credit_agreement-parties-lenders",
+    "anonymous": "C",
+    "judgment_cell": "I188",
+    "notes_cell": "K188"
+  },
+  {
+    "case": "202-research-title",
+    "anonymous": "A",
+    "judgment_cell": "I579",
+    "notes_cell": "K579"
+  },
+  {
+    "case": "202-research-title",
+    "anonymous": "B",
+    "judgment_cell": "I580",
+    "notes_cell": "K580"
+  },
+  {
+    "case": "202-research-title",
+    "anonymous": "C",
+    "judgment_cell": "I581",
+    "notes_cell": "K581"
+  },
+  {
+    "case": "030-research-authors",
+    "anonymous": "A",
+    "judgment_cell": "I599",
+    "notes_cell": "K599"
+  },
+  {
+    "case": "030-research-authors",
+    "anonymous": "B",
+    "judgment_cell": "I600",
+    "notes_cell": "K600"
+  },
+  {
+    "case": "030-research-authors",
+    "anonymous": "C",
+    "judgment_cell": "I601",
+    "notes_cell": "K601"
+  },
+  {
+    "case": "183-research-ids",
+    "anonymous": "A",
+    "judgment_cell": "I619",
+    "notes_cell": "K619"
+  },
+  {
+    "case": "183-research-ids",
+    "anonymous": "B",
+    "judgment_cell": "I623",
+    "notes_cell": "K623"
+  },
+  {
+    "case": "183-research-ids",
+    "anonymous": "C",
+    "judgment_cell": "I624",
+    "notes_cell": "K624"
+  },
+  {
+    "case": "036-resume-personalInfo-fullName",
+    "anonymous": "A",
+    "judgment_cell": "I662",
+    "notes_cell": "K662"
+  },
+  {
+    "case": "036-resume-personalInfo-fullName",
+    "anonymous": "B",
+    "judgment_cell": "I663",
+    "notes_cell": "K663"
+  },
+  {
+    "case": "036-resume-personalInfo-fullName",
+    "anonymous": "C",
+    "judgment_cell": "I664",
+    "notes_cell": "K664"
+  },
+  {
+    "case": "163-resume-publications",
+    "anonymous": "A",
+    "judgment_cell": "I686",
+    "notes_cell": "K686"
+  },
+  {
+    "case": "163-resume-publications",
+    "anonymous": "B",
+    "judgment_cell": "I691",
+    "notes_cell": "K691"
+  },
+  {
+    "case": "163-resume-publications",
+    "anonymous": "C",
+    "judgment_cell": "I697",
+    "notes_cell": "K697"
+  },
+  {
+    "case": "162-resume-personalInfo-contact-phones",
+    "anonymous": "A",
+    "judgment_cell": "I744",
+    "notes_cell": "K744"
+  },
+  {
+    "case": "162-resume-personalInfo-contact-phones",
+    "anonymous": "B",
+    "judgment_cell": "I745",
+    "notes_cell": "K745"
+  },
+  {
+    "case": "162-resume-personalInfo-contact-phones",
+    "anonymous": "C",
+    "judgment_cell": "I746",
+    "notes_cell": "K746"
+  },
+  {
+    "case": "004-swimming-championship",
+    "anonymous": "A",
+    "judgment_cell": "I764",
+    "notes_cell": "K764"
+  },
+  {
+    "case": "004-swimming-championship",
+    "anonymous": "B",
+    "judgment_cell": "I765",
+    "notes_cell": "K765"
+  },
+  {
+    "case": "004-swimming-championship",
+    "anonymous": "C",
+    "judgment_cell": "I766",
+    "notes_cell": "K766"
+  },
+  {
+    "case": "028-swimming-event_details-sex",
+    "anonymous": "A",
+    "judgment_cell": "I784",
+    "notes_cell": "K784"
+  },
+  {
+    "case": "028-swimming-event_details-sex",
+    "anonymous": "B",
+    "judgment_cell": "I785",
+    "notes_cell": "K785"
+  },
+  {
+    "case": "028-swimming-event_details-sex",
+    "anonymous": "C",
+    "judgment_cell": "I786",
+    "notes_cell": "K786"
+  },
+  {
+    "case": "039-swimming-event_details-sex",
+    "anonymous": "A",
+    "judgment_cell": "I804",
+    "notes_cell": "K804"
+  },
+  {
+    "case": "039-swimming-event_details-sex",
+    "anonymous": "B",
+    "judgment_cell": "I805",
+    "notes_cell": "K805"
+  },
+  {
+    "case": "039-swimming-event_details-sex",
+    "anonymous": "C",
+    "judgment_cell": "I806",
+    "notes_cell": "K806"
+  },
+  {
+    "case": "147-10kq-meta-report_period_end_date",
+    "anonymous": "A",
+    "judgment_cell": "I846",
+    "notes_cell": "K846",
+    "gold_cell": "J852",
+    "gold_notes_cell": "L852"
+  },
+  {
+    "case": "147-10kq-meta-report_period_end_date",
+    "anonymous": "B",
+    "judgment_cell": "I847",
+    "notes_cell": "K847",
+    "gold_cell": "J852",
+    "gold_notes_cell": "L852"
+  },
+  {
+    "case": "147-10kq-meta-report_period_end_date",
+    "anonymous": "C",
+    "judgment_cell": "I848",
+    "notes_cell": "K848",
+    "gold_cell": "J852",
+    "gold_notes_cell": "L852"
+  },
+  {
+    "case": "061-10kq-other_disclosures-notional_options_value",
+    "anonymous": "A",
+    "judgment_cell": "I862",
+    "notes_cell": "K862",
+    "gold_cell": "J868",
+    "gold_notes_cell": "L868"
+  },
+  {
+    "case": "061-10kq-other_disclosures-notional_options_value",
+    "anonymous": "B",
+    "judgment_cell": "I863",
+    "notes_cell": "K863",
+    "gold_cell": "J868",
+    "gold_notes_cell": "L868"
+  },
+  {
+    "case": "061-10kq-other_disclosures-notional_options_value",
+    "anonymous": "C",
+    "judgment_cell": "I864",
+    "notes_cell": "K864",
+    "gold_cell": "J868",
+    "gold_notes_cell": "L868"
+  },
+  {
+    "case": "032-10kq-cash_flow_statement-shares_repurchased",
+    "anonymous": "A",
+    "judgment_cell": "I883",
+    "notes_cell": "K883",
+    "gold_cell": "J892",
+    "gold_notes_cell": "L892"
+  },
+  {
+    "case": "032-10kq-cash_flow_statement-shares_repurchased",
+    "anonymous": "B",
+    "judgment_cell": "I884",
+    "notes_cell": "K884",
+    "gold_cell": "J892",
+    "gold_notes_cell": "L892"
+  },
+  {
+    "case": "032-10kq-cash_flow_statement-shares_repurchased",
+    "anonymous": "C",
+    "judgment_cell": "I888",
+    "notes_cell": "K888",
+    "gold_cell": "J892",
+    "gold_notes_cell": "L892"
+  },
+  {
+    "case": "158-credit_agreement-terms-loan_commitment-amount",
+    "anonymous": "A",
+    "judgment_cell": "I902",
+    "notes_cell": "K902",
+    "gold_cell": "J911",
+    "gold_notes_cell": "L911"
+  },
+  {
+    "case": "158-credit_agreement-terms-loan_commitment-amount",
+    "anonymous": "B",
+    "judgment_cell": "I903",
+    "notes_cell": "K903",
+    "gold_cell": "J911",
+    "gold_notes_cell": "L911"
+  },
+  {
+    "case": "158-credit_agreement-terms-loan_commitment-amount",
+    "anonymous": "C",
+    "judgment_cell": "I907",
+    "notes_cell": "K907",
+    "gold_cell": "J911",
+    "gold_notes_cell": "L911"
+  },
+  {
+    "case": "140-credit_agreement-parties-lead_arranger",
+    "anonymous": "A",
+    "judgment_cell": "I938",
+    "notes_cell": "K938",
+    "gold_cell": "J944",
+    "gold_notes_cell": "L944"
+  },
+  {
+    "case": "140-credit_agreement-parties-lead_arranger",
+    "anonymous": "B",
+    "judgment_cell": "I939",
+    "notes_cell": "K939",
+    "gold_cell": "J944",
+    "gold_notes_cell": "L944"
+  },
+  {
+    "case": "140-credit_agreement-parties-lead_arranger",
+    "anonymous": "C",
+    "judgment_cell": "I940",
+    "notes_cell": "K940",
+    "gold_cell": "J944",
+    "gold_notes_cell": "L944"
+  },
+  {
+    "case": "023-credit_agreement-terms-maturity_date",
+    "anonymous": "A",
+    "judgment_cell": "I959",
+    "notes_cell": "K959",
+    "gold_cell": "J968",
+    "gold_notes_cell": "L968"
+  },
+  {
+    "case": "023-credit_agreement-terms-maturity_date",
+    "anonymous": "C",
+    "judgment_cell": "I960",
+    "notes_cell": "K960",
+    "gold_cell": "J968",
+    "gold_notes_cell": "L968"
+  },
+  {
+    "case": "023-credit_agreement-terms-maturity_date",
+    "anonymous": "B",
+    "judgment_cell": "I964",
+    "notes_cell": "K964",
+    "gold_cell": "J968",
+    "gold_notes_cell": "L968"
+  },
+  {
+    "case": "206-research-title",
+    "anonymous": "A",
+    "judgment_cell": "I979",
+    "notes_cell": "K979",
+    "gold_cell": "J985",
+    "gold_notes_cell": "L985"
+  },
+  {
+    "case": "206-research-title",
+    "anonymous": "B",
+    "judgment_cell": "I980",
+    "notes_cell": "K980",
+    "gold_cell": "J985",
+    "gold_notes_cell": "L985"
+  },
+  {
+    "case": "206-research-title",
+    "anonymous": "C",
+    "judgment_cell": "I981",
+    "notes_cell": "K981",
+    "gold_cell": "J985",
+    "gold_notes_cell": "L985"
+  },
+  {
+    "case": "149-research-keywords",
+    "anonymous": "A",
+    "judgment_cell": "I995",
+    "notes_cell": "K995",
+    "gold_cell": "J1007",
+    "gold_notes_cell": "L1007"
+  },
+  {
+    "case": "149-research-keywords",
+    "anonymous": "B",
+    "judgment_cell": "I999",
+    "notes_cell": "K999",
+    "gold_cell": "J1007",
+    "gold_notes_cell": "L1007"
+  },
+  {
+    "case": "149-research-keywords",
+    "anonymous": "C",
+    "judgment_cell": "I1003",
+    "notes_cell": "K1003",
+    "gold_cell": "J1007",
+    "gold_notes_cell": "L1007"
+  },
+  {
+    "case": "204-research-venue",
+    "anonymous": "A",
+    "judgment_cell": "I1068",
+    "notes_cell": "K1068",
+    "gold_cell": "J1074",
+    "gold_notes_cell": "L1074"
+  },
+  {
+    "case": "204-research-venue",
+    "anonymous": "B",
+    "judgment_cell": "I1069",
+    "notes_cell": "K1069",
+    "gold_cell": "J1074",
+    "gold_notes_cell": "L1074"
+  },
+  {
+    "case": "204-research-venue",
+    "anonymous": "C",
+    "judgment_cell": "I1070",
+    "notes_cell": "K1070",
+    "gold_cell": "J1074",
+    "gold_notes_cell": "L1074"
+  },
+  {
+    "case": "063-resume-personalInfo-personalStatement",
+    "anonymous": "A",
+    "judgment_cell": "I1132",
+    "notes_cell": "K1132",
+    "gold_cell": "J1138",
+    "gold_notes_cell": "L1138"
+  },
+  {
+    "case": "063-resume-personalInfo-personalStatement",
+    "anonymous": "B",
+    "judgment_cell": "I1133",
+    "notes_cell": "K1133",
+    "gold_cell": "J1138",
+    "gold_notes_cell": "L1138"
+  },
+  {
+    "case": "063-resume-personalInfo-personalStatement",
+    "anonymous": "C",
+    "judgment_cell": "I1134",
+    "notes_cell": "K1134",
+    "gold_cell": "J1138",
+    "gold_notes_cell": "L1138"
+  },
+  {
+    "case": "081-resume-personalInfo-contact-phones",
+    "anonymous": "A",
+    "judgment_cell": "I1148",
+    "notes_cell": "K1148",
+    "gold_cell": "J1157",
+    "gold_notes_cell": "L1157"
+  },
+  {
+    "case": "081-resume-personalInfo-contact-phones",
+    "anonymous": "B",
+    "judgment_cell": "I1152",
+    "notes_cell": "K1152",
+    "gold_cell": "J1157",
+    "gold_notes_cell": "L1157"
+  },
+  {
+    "case": "081-resume-personalInfo-contact-phones",
+    "anonymous": "C",
+    "judgment_cell": "I1153",
+    "notes_cell": "K1153",
+    "gold_cell": "J1157",
+    "gold_notes_cell": "L1157"
+  },
+  {
+    "case": "074-resume-certificationsAndAwards",
+    "anonymous": "A",
+    "judgment_cell": "I1167",
+    "notes_cell": "K1167",
+    "gold_cell": "J1179",
+    "gold_notes_cell": "L1179"
+  },
+  {
+    "case": "074-resume-certificationsAndAwards",
+    "anonymous": "B",
+    "judgment_cell": "I1171",
+    "notes_cell": "K1171",
+    "gold_cell": "J1179",
+    "gold_notes_cell": "L1179"
+  },
+  {
+    "case": "074-resume-certificationsAndAwards",
+    "anonymous": "C",
+    "judgment_cell": "I1175",
+    "notes_cell": "K1175",
+    "gold_cell": "J1179",
+    "gold_notes_cell": "L1179"
+  },
+  {
+    "case": "001-swimming-championship",
+    "anonymous": "A",
+    "judgment_cell": "I1193",
+    "notes_cell": "K1193",
+    "gold_cell": "J1199",
+    "gold_notes_cell": "L1199"
+  },
+  {
+    "case": "001-swimming-championship",
+    "anonymous": "B",
+    "judgment_cell": "I1194",
+    "notes_cell": "K1194",
+    "gold_cell": "J1199",
+    "gold_notes_cell": "L1199"
+  },
+  {
+    "case": "001-swimming-championship",
+    "anonymous": "C",
+    "judgment_cell": "I1195",
+    "notes_cell": "K1195",
+    "gold_cell": "J1199",
+    "gold_notes_cell": "L1199"
+  },
+  {
+    "case": "153-swimming-event_details-category",
+    "anonymous": "A",
+    "judgment_cell": "I1209",
+    "notes_cell": "K1209",
+    "gold_cell": "J1215",
+    "gold_notes_cell": "L1215"
+  },
+  {
+    "case": "153-swimming-event_details-category",
+    "anonymous": "B",
+    "judgment_cell": "I1210",
+    "notes_cell": "K1210",
+    "gold_cell": "J1215",
+    "gold_notes_cell": "L1215"
+  },
+  {
+    "case": "153-swimming-event_details-category",
+    "anonymous": "C",
+    "judgment_cell": "I1211",
+    "notes_cell": "K1211",
+    "gold_cell": "J1215",
+    "gold_notes_cell": "L1215"
+  },
+  {
+    "case": "111-10kq-income_statement-income_tax_expense",
+    "anonymous": "A",
+    "judgment_cell": "I1225",
+    "notes_cell": "K1225",
+    "gold_cell": "J1231",
+    "gold_notes_cell": "L1231"
+  },
+  {
+    "case": "111-10kq-income_statement-income_tax_expense",
+    "anonymous": "B",
+    "judgment_cell": "I1226",
+    "notes_cell": "K1226",
+    "gold_cell": "J1231",
+    "gold_notes_cell": "L1231"
+  },
+  {
+    "case": "111-10kq-income_statement-income_tax_expense",
+    "anonymous": "C",
+    "judgment_cell": "I1227",
+    "notes_cell": "K1227",
+    "gold_cell": "J1231",
+    "gold_notes_cell": "L1231"
+  }
+]

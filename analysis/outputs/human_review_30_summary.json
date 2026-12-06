@@ -1,0 +1,823 @@
+{
+  "questions": 30,
+  "predictions": 90,
+  "reviewed_questions": 30,
+  "pending_questions": 0,
+  "partial_questions": 0,
+  "direct_judgments": 45,
+  "inherited_judgments": 45,
+  "pending_predictions": 0,
+  "counts": {
+    "full": {
+      "支持": 22,
+      "部分支持": 5,
+      "不支持": 3
+    },
+    "rag": {
+      "支持": 19,
+      "部分支持": 3,
+      "不支持": 8
+    },
+    "divide": {
+      "支持": 20,
+      "部分支持": 3,
+      "不支持": 7
+    }
+  },
+  "category_counts": {
+    "10kq": 7,
+    "credit_agreement": 6,
+    "research": 6,
+    "resume": 6,
+    "swimming": 5
+  },
+  "source_sha256": "e23e4a2d126efd462aa8daf0f7f5dd37561781e1a48c6294008a035a0a9a13de",
+  "sample_selection": {
+    "seed": 20261206,
+    "rule": "same category/single/list/any coverage rule; exclude original 15; no score-based selection",
+    "cases": [
+      {
+        "case": "147-10kq-meta-report_period_end_date",
+        "category": "10kq",
+        "pdf": "csco_10q_fy2025q2.pdf",
+        "pdf_sha256": "2f485b19abeabe7b480c502b68df0ac27c6b30c0f2b0010bc9ea2b9711390649",
+        "field": "meta.report_period_end_date",
+        "cardinality": "single",
+        "answer_form": "date",
+        "gold_status": "present",
+        "gold_tokens": "8",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "061-10kq-other_disclosures-notional_options_value",
+        "category": "10kq",
+        "pdf": "mck_10q_fy2025q2.pdf",
+        "pdf_sha256": "9b0d9141d62df656d7d22a05378ec8f6d39601a545c33f9d69bbc662db63c8f4",
+        "field": "other_disclosures.notional_options_value",
+        "cardinality": "list",
+        "answer_form": "mixed_record_list",
+        "gold_status": "present",
+        "gold_tokens": "38",
+        "length_group": "medium_33_256",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "032-10kq-cash_flow_statement-shares_repurchased",
+        "category": "10kq",
+        "pdf": "adp_10q_fy2025q2.pdf",
+        "pdf_sha256": "cae1f39418336bd3346737b1f28d6e07f985a6d8685c127a101663eb232a9043",
+        "field": "cash_flow_statement.shares_repurchased",
+        "cardinality": "list",
+        "answer_form": "mixed_record_list",
+        "gold_status": "present",
+        "gold_tokens": "162",
+        "length_group": "medium_33_256",
+        "length_sensitivity": "medium_65_512",
+        "joint_scored": "True"
+      },
+      {
+        "case": "158-credit_agreement-terms-loan_commitment-amount",
+        "category": "credit_agreement",
+        "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+        "pdf_sha256": "17634b3ced4f6a0195918c7251049ccd257a7de1a7348b4a8a4582a354e0ef31",
+        "field": "terms.loan_commitment.amount",
+        "cardinality": "single",
+        "answer_form": "number",
+        "gold_status": "present",
+        "gold_tokens": "5",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "False"
+      },
+      {
+        "case": "140-credit_agreement-parties-lead_arranger",
+        "category": "credit_agreement",
+        "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+        "pdf_sha256": "17634b3ced4f6a0195918c7251049ccd257a7de1a7348b4a8a4582a354e0ef31",
+        "field": "parties.lead_arranger",
+        "cardinality": "list",
+        "answer_form": "name_identifier",
+        "gold_status": "null",
+        "gold_tokens": "1",
+        "length_group": "null",
+        "length_sensitivity": "null",
+        "joint_scored": "True"
+      },
+      {
+        "case": "023-credit_agreement-terms-maturity_date",
+        "category": "credit_agreement",
+        "pdf": "ba_credit_agreement_2003_11_21.pdf",
+        "pdf_sha256": "fbf3917f4fcffab12f658e373dc058b8a90a09c73c00968c9165482697cf6e4d",
+        "field": "terms.maturity_date",
+        "cardinality": "single",
+        "answer_form": "date",
+        "gold_status": "present",
+        "gold_tokens": "8",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "206-research-title",
+        "category": "research",
+        "pdf": "[li25] vlm survey.pdf",
+        "pdf_sha256": "5174e2a4d87899cb80be068923eb9b553a22380d075e86d6e316f13e6a6f856e",
+        "field": "title",
+        "cardinality": "single",
+        "answer_form": "free_text",
+        "gold_status": "present",
+        "gold_tokens": "22",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "149-research-keywords",
+        "category": "research",
+        "pdf": "[li25] vlm survey.pdf",
+        "pdf_sha256": "5174e2a4d87899cb80be068923eb9b553a22380d075e86d6e316f13e6a6f856e",
+        "field": "keywords",
+        "cardinality": "list",
+        "answer_form": "free_text",
+        "gold_status": "empty",
+        "gold_tokens": "1",
+        "length_group": "empty",
+        "length_sensitivity": "empty",
+        "joint_scored": "True"
+      },
+      {
+        "case": "204-research-venue",
+        "category": "research",
+        "pdf": "shah24--flashattention-3.pdf",
+        "pdf_sha256": "3d05ca102802e6b8ebbae5181efe777b7d258cd75e2fe9cca209efd2f5e6c6cb",
+        "field": "venue",
+        "cardinality": "single",
+        "answer_form": "name_identifier",
+        "gold_status": "present",
+        "gold_tokens": "5",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "063-resume-personalInfo-personalStatement",
+        "category": "resume",
+        "pdf": "Resume-Academic01.pdf",
+        "pdf_sha256": "4d68f221e4e3a33e2d47cea16802bb370cce5d2c8d192054d0ebf8f658fc2d15",
+        "field": "personalInfo.personalStatement",
+        "cardinality": "single",
+        "answer_form": "free_text",
+        "gold_status": "present",
+        "gold_tokens": "33",
+        "length_group": "medium_33_256",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "081-resume-personalInfo-contact-phones",
+        "category": "resume",
+        "pdf": "Resume-Finance.pdf",
+        "pdf_sha256": "e3129d4330908a994ec4ee5a1b62e5257de3e620e47f6d6399670974f860a9be",
+        "field": "personalInfo.contact.phones",
+        "cardinality": "list",
+        "answer_form": "name_identifier",
+        "gold_status": "present",
+        "gold_tokens": "5",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "074-resume-certificationsAndAwards",
+        "category": "resume",
+        "pdf": "Resume-Legal.pdf",
+        "pdf_sha256": "c82a6305842ca328d704b55665bc492b16d4404f71f9774fb46c03fa13e539de",
+        "field": "certificationsAndAwards",
+        "cardinality": "list",
+        "answer_form": "mixed_record_list",
+        "gold_status": "present",
+        "gold_tokens": "37",
+        "length_group": "medium_33_256",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "001-swimming-championship",
+        "category": "swimming",
+        "pdf": "ma_2023_sw_M-table5.pdf",
+        "pdf_sha256": "626106bddd42b3d0b5590ca12996fe3b41836ecb213f22fd645641b4d909750f",
+        "field": "championship",
+        "cardinality": "single",
+        "answer_form": "name_identifier",
+        "gold_status": "present",
+        "gold_tokens": "21",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "153-swimming-event_details-category",
+        "category": "swimming",
+        "pdf": "ma_2023_sw_M-table5.pdf",
+        "pdf_sha256": "626106bddd42b3d0b5590ca12996fe3b41836ecb213f22fd645641b4d909750f",
+        "field": "event_details.category",
+        "cardinality": "single",
+        "answer_form": "name_identifier",
+        "gold_status": "present",
+        "gold_tokens": "5",
+        "length_group": "short_1_32",
+        "length_sensitivity": "short_1_64",
+        "joint_scored": "True"
+      },
+      {
+        "case": "111-10kq-income_statement-income_tax_expense",
+        "category": "10kq",
+        "pdf": "adp_10q_fy2025q2.pdf",
+        "pdf_sha256": "cae1f39418336bd3346737b1f28d6e07f985a6d8685c127a101663eb232a9043",
+        "field": "income_statement.income_tax_expense",
+        "cardinality": "list",
+        "answer_form": "mixed_record_list",
+        "gold_status": "present",
+        "gold_tokens": "160",
+        "length_group": "medium_33_256",
+        "length_sensitivity": "medium_65_512",
+        "joint_scored": "True"
+      }
+    ],
+    "exception": "Only two previously unselected swimming cases exist; one uniformly shuffled eligible remaining case fills the 15th slot.",
+    "anonymous_orders": {
+      "147-10kq-meta-report_period_end_date": {
+        "A": "divide",
+        "B": "full",
+        "C": "rag"
+      },
+      "061-10kq-other_disclosures-notional_options_value": {
+        "A": "rag",
+        "B": "divide",
+        "C": "full"
+      },
+      "032-10kq-cash_flow_statement-shares_repurchased": {
+        "A": "divide",
+        "B": "rag",
+        "C": "full"
+      },
+      "158-credit_agreement-terms-loan_commitment-amount": {
+        "A": "divide",
+        "B": "full",
+        "C": "rag"
+      },
+      "140-credit_agreement-parties-lead_arranger": {
+        "A": "full",
+        "B": "rag",
+        "C": "divide"
+      },
+      "023-credit_agreement-terms-maturity_date": {
+        "A": "rag",
+        "B": "divide",
+        "C": "full"
+      },
+      "206-research-title": {
+        "A": "rag",
+        "B": "full",
+        "C": "divide"
+      },
+      "204-research-venue": {
+        "A": "rag",
+        "B": "full",
+        "C": "divide"
+      },
+      "063-resume-personalInfo-personalStatement": {
+        "A": "rag",
+        "B": "divide",
+        "C": "full"
+      },
+      "081-resume-personalInfo-contact-phones": {
+        "A": "divide",
+        "B": "full",
+        "C": "rag"
+      },
+      "074-resume-certificationsAndAwards": {
+        "A": "full",
+        "B": "rag",
+        "C": "divide"
+      },
+      "001-swimming-championship": {
+        "A": "full",
+        "B": "divide",
+        "C": "rag"
+      },
+      "153-swimming-event_details-category": {
+        "A": "divide",
+        "B": "rag",
+        "C": "full"
+      },
+      "111-10kq-income_statement-income_tax_expense": {
+        "A": "rag",
+        "B": "full",
+        "C": "divide"
+      },
+      "149-research-keywords": {
+        "A": "divide",
+        "B": "full",
+        "C": "rag"
+      }
+    },
+    "workload_replacement": {
+      "excluded": "038-research-citations",
+      "reason": "200 bibliography entries exceeds practical human-review workload; user questioned size",
+      "eligible_rule": "previously unselected research list cases with nonmissing gold and <=30 gold items; no performance criterion",
+      "replacement": "149-research-keywords",
+      "eligible_cases": [
+        "149-research-keywords",
+        "019-research-authors",
+        "221-research-keywords"
+      ],
+      "seed": 20261206
+    }
+  },
+  "cases": [
+    {
+      "question_number": 1,
+      "case": "141-10kq-meta-company",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "category": "10kq",
+      "cardinality": "single",
+      "question": "这份财报的申报公司名称是什么？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J38",
+          "judgment": "疑似",
+          "notes": "gold简化了Inc ABC和gold都能理解"
+        }
+      ]
+    },
+    {
+      "question_number": 2,
+      "case": "099-10kq-balance_sheet-shareholders_equity",
+      "pdf": "dell_10q_fy2025q2.pdf",
+      "category": "10kq",
+      "cardinality": "list",
+      "question": "这份财报中，各报告期归属于股东的权益是多少？请保留期间、单位和适用范围。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J61",
+          "judgment": "疑似",
+          "notes": "可能gold才是正确答案 AB包含了更多 但是C和gold不同"
+        }
+      ]
+    },
+    {
+      "question_number": 3,
+      "case": "171-10kq-balance_sheet-marketable_securities",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "category": "10kq",
+      "cardinality": "list",
+      "question": "这份财报是否披露了可交易证券（marketable securities）的金额？如有，请保留期间及单位。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J110",
+          "judgment": "疑似",
+          "notes": "准不准到底"
+        }
+      ]
+    },
+    {
+      "question_number": 4,
+      "case": "213-credit_agreement-terms-loan_commitment-currency",
+      "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+      "category": "credit_agreement",
+      "cardinality": "single",
+      "question": "这份贷款协议的贷款承诺金额使用什么货币？请给出三字母货币代码。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J130",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 5,
+      "case": "093-credit_agreement-parties-lenders",
+      "pdf": "mmm_credit_agreement_2019_11_15.pdf",
+      "category": "credit_agreement",
+      "cardinality": "list",
+      "question": "列出这份3M贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J153",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 6,
+      "case": "207-credit_agreement-parties-lenders",
+      "pdf": "ba_credit_agreement_2003_11_21.pdf",
+      "category": "credit_agreement",
+      "cardinality": "list",
+      "question": "列出这份Boeing贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J193",
+          "judgment": "疑似",
+          "notes": "没有最后的33. Willian "
+        }
+      ]
+    },
+    {
+      "question_number": 7,
+      "case": "202-research-title",
+      "pdf": "shah24--flashattention-3.pdf",
+      "category": "research",
+      "cardinality": "single",
+      "question": "这篇论文的完整标题是什么？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J585",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 8,
+      "case": "030-research-authors",
+      "pdf": "[li25] vlm survey.pdf",
+      "category": "research",
+      "cardinality": "list",
+      "question": "列出这篇论文的作者；按schema保留姓名，以及原文可提供的邮箱、单位。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J605",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 9,
+      "case": "183-research-ids",
+      "pdf": "[fan24] rag survey.pdf",
+      "category": "research",
+      "cardinality": "single",
+      "question": "这篇论文的唯一标识符是什么？原文如包含arXiv版本后缀，也请核对。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J628",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 10,
+      "case": "036-resume-personalInfo-fullName",
+      "pdf": "Resume-Academic01.pdf",
+      "category": "resume",
+      "cardinality": "single",
+      "question": "这份简历中候选人的完整姓名是什么（包括原文使用的称谓，如Dr.）？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J668",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 11,
+      "case": "163-resume-publications",
+      "pdf": "Resume-Academic02.pdf",
+      "category": "resume",
+      "cardinality": "list",
+      "question": "列出这份简历中的学术发表，包括论文等；按schema核对年份、标题、作者、发表载体。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J703",
+          "judgment": "无",
+          "notes": "也少后面的一串数字和A一样"
+        }
+      ]
+    },
+    {
+      "question_number": 12,
+      "case": "162-resume-personalInfo-contact-phones",
+      "pdf": "Resume-Legal.pdf",
+      "category": "resume",
+      "cardinality": "list",
+      "question": "这份简历提供的电话号码是什么？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J750",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 13,
+      "case": "004-swimming-championship",
+      "pdf": "ma_2023_sw_M-table1.pdf",
+      "category": "swimming",
+      "cardinality": "single",
+      "question": "这张游泳成绩表对应的赛事完整名称是什么？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J770",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 14,
+      "case": "028-swimming-event_details-sex",
+      "pdf": "ma_2023_sw_M-table1.pdf",
+      "category": "swimming",
+      "cardinality": "single",
+      "question": "这张游泳成绩表是男子组还是女子组？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J790",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 15,
+      "case": "039-swimming-event_details-sex",
+      "pdf": "ma_2023_sw_M-table3.pdf",
+      "category": "swimming",
+      "cardinality": "single",
+      "question": "这张游泳成绩表是男子组还是女子组？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J810",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 16,
+      "case": "147-10kq-meta-report_period_end_date",
+      "pdf": "csco_10q_fy2025q2.pdf",
+      "category": "10kq",
+      "cardinality": "single",
+      "question": "这份Cisco财报的报告期结束日期是什么？请用YYYY-MM-DD表示。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J852",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 17,
+      "case": "061-10kq-other_disclosures-notional_options_value",
+      "pdf": "mck_10q_fy2025q2.pdf",
+      "category": "10kq",
+      "cardinality": "list",
+      "question": "这份McKesson财报披露的期权合约名义价值是多少？保留期间、单位和数量级；不要把互换或远期合约当作期权。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J868",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 18,
+      "case": "032-10kq-cash_flow_statement-shares_repurchased",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "category": "10kq",
+      "cardinality": "list",
+      "question": "这份ADP财报各期间回购的普通股数量是多少？请区分股数与回购金额，保留期间和数量级；原字段还提到retired。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J892",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 19,
+      "case": "158-credit_agreement-terms-loan_commitment-amount",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "category": "credit_agreement",
+      "cardinality": "single",
+      "question": "这份Adobe贷款协议中，所有贷款机构提供的贷款承诺总额是多少？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J911",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 20,
+      "case": "140-credit_agreement-parties-lead_arranger",
+      "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+      "category": "credit_agreement",
+      "cardinality": "list",
+      "question": "这份Adobe贷款协议的牵头安排机构（lead arranger）有哪些？不要直接把行政代理人当成牵头安排人。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J944",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 21,
+      "case": "023-credit_agreement-terms-maturity_date",
+      "pdf": "ba_credit_agreement_2003_11_21.pdf",
+      "category": "credit_agreement",
+      "cardinality": "single",
+      "question": "这份Boeing贷款协议的最终到期日是什么？请区分Termination Date、延期和转为定期贷款后的Maturity Date。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J968",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 22,
+      "case": "206-research-title",
+      "pdf": "[li25] vlm survey.pdf",
+      "category": "research",
+      "cardinality": "single",
+      "question": "这篇视觉语言模型综述的完整论文标题是什么？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J985",
+          "judgment": "无",
+          "notes": "A和survey中间缺少空格 不妨碍理解"
+        }
+      ]
+    },
+    {
+      "question_number": 23,
+      "case": "149-research-keywords",
+      "pdf": "[li25] vlm survey.pdf",
+      "category": "research",
+      "cardinality": "list",
+      "question": "这篇视觉语言模型综述涉及哪些主题或标签？按原字段List of topics or tags核对；不要求原文必须有Keywords栏目。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1007",
+          "judgment": "无法判断",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 24,
+      "case": "204-research-venue",
+      "pdf": "shah24--flashattention-3.pdf",
+      "category": "research",
+      "cardinality": "single",
+      "question": "FlashAttention-3这份论文标明的发表场所是什么？请区分arXiv预印本平台与正式会议或期刊。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1074",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 25,
+      "case": "063-resume-personalInfo-personalStatement",
+      "pdf": "Resume-Academic01.pdf",
+      "category": "resume",
+      "cardinality": "single",
+      "question": "这份简历开头的个人简介是什么？核对整段内容，不要求逐字照抄，但不能增加或遗漏核心事实。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1138",
+          "judgment": "疑似",
+          "notes": "不完整"
+        }
+      ]
+    },
+    {
+      "question_number": 26,
+      "case": "081-resume-personalInfo-contact-phones",
+      "pdf": "Resume-Finance.pdf",
+      "category": "resume",
+      "cardinality": "list",
+      "question": "这份财务人员简历提供的电话号码是什么？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1157",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 27,
+      "case": "074-resume-certificationsAndAwards",
+      "pdf": "Resume-Legal.pdf",
+      "category": "resume",
+      "cardinality": "list",
+      "question": "这份法律人员简历列出了哪些资格、执业许可、荣誉或专业组织会员身份？按原字段范围核对，不只看Professional Affiliations。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1179",
+          "judgment": "疑似",
+          "notes": "不全吧"
+        }
+      ]
+    },
+    {
+      "question_number": 28,
+      "case": "001-swimming-championship",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "category": "swimming",
+      "cardinality": "single",
+      "question": "这张游泳成绩表对应的赛事完整名称是什么？",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1199",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 29,
+      "case": "153-swimming-event_details-category",
+      "pdf": "ma_2023_sw_M-table5.pdf",
+      "category": "swimming",
+      "cardinality": "single",
+      "question": "这张游泳成绩表的泳姿或项目类别是什么？不要将性别或200米距离作为泳姿。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1215",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "question_number": 30,
+      "case": "111-10kq-income_statement-income_tax_expense",
+      "pdf": "adp_10q_fy2025q2.pdf",
+      "category": "10kq",
+      "cardinality": "list",
+      "question": "这份ADP财报各期间的所得税费用是多少？请保留期间、单位和数量级，区分三个月与六个月。",
+      "review_state": "reviewed",
+      "gold_reviews": [
+        {
+          "cell": "J1231",
+          "judgment": "无",
+          "notes": ""
+        }
+      ]
+    }
+  ]
+}

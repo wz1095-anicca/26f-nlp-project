@@ -1,0 +1,44 @@
+{
+  "completed": 222,
+  "joint": 208,
+  "labels": 92,
+  "manual_predictions": 90,
+  "static_flag_count": 0,
+  "category_counts": {
+    "swimming": 5,
+    "resume": 29,
+    "credit_agreement": 43,
+    "10kq": 127,
+    "research": 18
+  },
+  "answer_form_counts": {
+    "name_identifier": 45,
+    "mixed_dynamic": 2,
+    "mixed_record_list": 134,
+    "number": 6,
+    "free_text": 22,
+    "date": 12,
+    "boolean": 1
+  },
+  "length_counts": {
+    "short_1_32": 63,
+    "null": 3,
+    "medium_33_256": 128,
+    "empty": 9,
+    "long_257_plus": 18,
+    "missing": 1
+  },
+  "static_issues": {},
+  "length_thresholds": [
+    32,
+    256
+  ],
+  "sensitivity_thresholds": [
+    64,
+    512
+  ],
+  "length_threshold_status": "posthoc exploratory, declared before this script computed group scores; not development-tuned",
+  "tokenizer": "cl100k_base",
+  "serialization": "compact JSON, sorted keys, Unicode retained",
+  "source_design_sha256": "29eb3a3f2fe0f5e18dab8dbc9b86fb78374936f91287e9c8f8ceb3855749ab9a"
+}

@@ -1,0 +1,3528 @@
+[
+  {
+    "case": "141-10kq-meta-company",
+    "question_zh": "这份财报的申报公司名称是什么？",
+    "question_en": "The name of the reporting entity or registrant.",
+    "schema": {
+      "type": "string",
+      "default": "NA",
+      "description": "The name of the reporting entity or registrant."
+    },
+    "pdf": "dell_10q_fy2025q2.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/10kq/pdf+gold/dell_10q_fy2025q2.pdf",
+    "gold": "Dell Technologies",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "Dell Technologies Inc.",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "Dell Technologies Inc.",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "Dell Technologies Inc.",
+        "reason": ""
+      }
+    },
+    "note": "截图仅作为原文定位辅助，最终判断由你填写；不展示模型身份或自动分数。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "封面申报公司名与说明",
+        "box": [
+          190.0,
+          183.0,
+          410.0,
+          248.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "099-10kq-balance_sheet-shareholders_equity",
+    "question_zh": "这份财报中，各报告期归属于股东的权益是多少？请保留期间、单位和适用范围。",
+    "question_en": "Shareholders' equity: Total equity attributable to shareholders",
+    "schema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric_entry"
+      },
+      "description": "Shareholders' equity: Total equity attributable to shareholders",
+      "$defs": {
+        "unit": {
+          "type": "string",
+          "description": "Currency or measurement unit (e.g. 'USD', 'EUR', '%', 'GBP')."
+        },
+        "scale": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "description": "Numeric scale factor (e.g. 1000 for thousands, 1000000 for millions, 1 for unscaled values). Null if unspecified."
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "description": "String representation for ranges (e.g. '33–37') or non-numeric values. Exclude units and scales."
+            }
+          ],
+          "description": "Reported numeric value. Use a string for ranges (e.g. '33–37'). Null if unavailable."
+        },
+        "data_period": {
+          "type": "string",
+          "description": "Canonical reporting period label (e.g. 'FY2025 Q3', 'FY2025 H1', 'FY2025 YTD', 'FY2025'). 'NA' if unknown."
+        },
+        "metric_type": {
+          "enum": [
+            "actual",
+            "guidance"
+          ],
+          "type": "string",
+          "default": "actual",
+          "description": "Whether the metric is an actual reported value or forward-looking guidance."
+        },
+        "metric_entry": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "segment_type",
+            "unit",
+            "scale",
+            "value"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            }
+          },
+          "description": "Common structure for all metric entries, including period, segment, unit, scale, and value.",
+          "additionalProperties": false
+        },
+        "segment_name": {
+          "type": "string",
+          "description": "Name of the business or geographic segment (e.g. 'Cloud', 'North America'). 'NA' for company-level metrics."
+        },
+        "segment_type": {
+          "enum": [
+            "company",
+            "business_segment",
+            "geographic_segment"
+          ],
+          "type": "string",
+          "default": "company",
+          "description": "Reporting level: 'company' for consolidated totals, 'business_segment', or 'geographic_segment'."
+        },
+        "growth_metric": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "metric_type",
+            "segment_type",
+            "unit",
+            "scale",
+            "value",
+            "comparison_type"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            },
+            "comparison_type": {
+              "enum": [
+                "Yoy",
+                "Qoq",
+                "Ytd",
+                "Ttm"
+              ],
+              "type": "string",
+              "description": "Comparison basis: 'Yoy' (year-on-year), 'Qoq' (quarter-on-quarter), 'Ytd' (year-to-date), or 'Ttm' (trailing twelve months)."
+            }
+          },
+          "description": "Metric entry for growth-based metrics, with an additional comparison_type field.",
+          "additionalProperties": false
+        }
+      }
+    },
+    "pdf": "dell_10q_fy2025q2.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/10kq/pdf+gold/dell_10q_fy2025q2.pdf",
+    "gold": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -2797
+      },
+      {
+        "data_period": "FY2024",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": -2309
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2894
+          },
+          {
+            "data_period": "FY2025 Q1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2822
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2404
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2772
+          },
+          {
+            "data_period": "FY2024 Q1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -3023
+          },
+          {
+            "data_period": "FY2023",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "metric_type": "actual",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -3122
+          }
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2894
+          },
+          {
+            "data_period": "FY2025 Q1",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2822
+          },
+          {
+            "data_period": "FY2024",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2404
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2772
+          },
+          {
+            "data_period": "FY2024 Q1",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -3023
+          },
+          {
+            "data_period": "FY2023",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -3122
+          }
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2894,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": -2404,
+            "metric_type": "actual"
+          }
+        ],
+        "reason": ""
+      }
+    },
+    "note": "保留表头日期和单位，以及两行相近口径：Total Dell Technologies Inc. stockholders’ equity 与 Total stockholders’ equity。原gold采用后者；不要在审核前默认两者等价。括号表示负数。PDF日期为August 2, 2024和February 2, 2024，gold使用财年标签。",
+    "crops": [
+      {
+        "page": 5,
+        "label": "报表名称、单位和两个报告期",
+        "box": [
+          30.0,
+          67.0,
+          568.0,
+          122.0
+        ]
+      },
+      {
+        "page": 5,
+        "label": "股东权益相关行，保留两种口径",
+        "box": [
+          30.0,
+          371.0,
+          568.0,
+          492.0
+        ]
+      },
+      {
+        "page": 9,
+        "label": "补充期间：表头及May 3, 2024余额行（含2,822），请按原列判断",
+        "box": [
+          30.0,
+          67.0,
+          568.0,
+          180.0
+        ]
+      },
+      {
+        "page": 9,
+        "label": "同页August 2, 2024余额行，与上图表头对应",
+        "box": [
+          30.0,
+          275.0,
+          568.0,
+          296.0
+        ]
+      },
+      {
+        "page": 10,
+        "label": "补充期间：表头及May 5, 2023余额行（含3,023）",
+        "box": [
+          30.0,
+          67.0,
+          568.0,
+          181.0
+        ]
+      },
+      {
+        "page": 10,
+        "label": "同页August 4, 2023余额行（含2,772），与上图表头对应",
+        "box": [
+          30.0,
+          275.0,
+          568.0,
+          297.0
+        ]
+      },
+      {
+        "page": 10,
+        "label": "Six Months表头及February 3, 2023余额行（含3,122）",
+        "box": [
+          30.0,
+          303.0,
+          568.0,
+          358.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "171-10kq-balance_sheet-marketable_securities",
+    "question_zh": "这份财报是否披露了可交易证券（marketable securities）的金额？如有，请保留期间及单位。",
+    "question_en": "Marketable securities: Short-term investments in tradeable securities",
+    "schema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric_entry"
+      },
+      "description": "Marketable securities: Short-term investments in tradeable securities",
+      "$defs": {
+        "unit": {
+          "type": "string",
+          "description": "Currency or measurement unit (e.g. 'USD', 'EUR', '%', 'GBP')."
+        },
+        "scale": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "description": "Numeric scale factor (e.g. 1000 for thousands, 1000000 for millions, 1 for unscaled values). Null if unspecified."
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "description": "String representation for ranges (e.g. '33–37') or non-numeric values. Exclude units and scales."
+            }
+          ],
+          "description": "Reported numeric value. Use a string for ranges (e.g. '33–37'). Null if unavailable."
+        },
+        "data_period": {
+          "type": "string",
+          "description": "Canonical reporting period label (e.g. 'FY2025 Q3', 'FY2025 H1', 'FY2025 YTD', 'FY2025'). 'NA' if unknown."
+        },
+        "metric_type": {
+          "enum": [
+            "actual",
+            "guidance"
+          ],
+          "type": "string",
+          "default": "actual",
+          "description": "Whether the metric is an actual reported value or forward-looking guidance."
+        },
+        "metric_entry": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "segment_type",
+            "unit",
+            "scale",
+            "value"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            }
+          },
+          "description": "Common structure for all metric entries, including period, segment, unit, scale, and value.",
+          "additionalProperties": false
+        },
+        "segment_name": {
+          "type": "string",
+          "description": "Name of the business or geographic segment (e.g. 'Cloud', 'North America'). 'NA' for company-level metrics."
+        },
+        "segment_type": {
+          "enum": [
+            "company",
+            "business_segment",
+            "geographic_segment"
+          ],
+          "type": "string",
+          "default": "company",
+          "description": "Reporting level: 'company' for consolidated totals, 'business_segment', or 'geographic_segment'."
+        },
+        "growth_metric": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "metric_type",
+            "segment_type",
+            "unit",
+            "scale",
+            "value",
+            "comparison_type"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            },
+            "comparison_type": {
+              "enum": [
+                "Yoy",
+                "Qoq",
+                "Ytd",
+                "Ttm"
+              ],
+              "type": "string",
+              "description": "Comparison basis: 'Yoy' (year-on-year), 'Qoq' (quarter-on-quarter), 'Ytd' (year-to-date), or 'Ttm' (trailing twelve months)."
+            }
+          },
+          "description": "Metric entry for growth-based metrics, with an additional comparison_type field.",
+          "additionalProperties": false
+        }
+      }
+    },
+    "pdf": "mck_10q_fy2025q2.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/10kq/pdf+gold/mck_10q_fy2025q2.pdf",
+    "gold": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      }
+    },
+    "note": "无法用一个局部截图证明“全文没有披露”。这里仅展示资产负债表流动资产相关行；全文文字层未搜索到marketable securities或short-term investments，不等于证明不存在。无法判断时可保留无法判断，不能把此截图当作null的充分证据。",
+    "crops": [
+      {
+        "page": 5,
+        "label": "资产负债表流动资产行；不是全文不存在的证明",
+        "box": [
+          30.0,
+          30.0,
+          568.0,
+          250.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "213-credit_agreement-terms-loan_commitment-currency",
+    "question_zh": "这份贷款协议的贷款承诺金额使用什么货币？请给出三字母货币代码。",
+    "question_en": "Three-letter ISO 4217 currency code (e.g., USD, EUR, GBP)",
+    "schema": {
+      "description": "Three-letter ISO 4217 currency code (e.g., USD, EUR, GBP)",
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pdf": "amzn_credit_agreement_2014_09_05.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/amzn_credit_agreement_2014_09_05.pdf",
+    "gold": "USD",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "USD",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "USD",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "USD",
+        "reason": ""
+      }
+    },
+    "note": "截图仅作为原文定位辅助，最终判断由你填写；不展示模型身份或自动分数。",
+    "crops": [
+      {
+        "page": 21,
+        "label": "Dollar与$定义：lawful money of the United States",
+        "box": [
+          65.0,
+          417.0,
+          555.0,
+          443.0
+        ]
+      },
+      {
+        "page": 10,
+        "label": "Aggregate Commitments金额与货币符号",
+        "box": [
+          65.0,
+          80.0,
+          555.0,
+          165.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "093-credit_agreement-parties-lenders",
+    "question_zh": "列出这份3M贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。",
+    "question_en": "All legal entities or individuals providing credit facilities under this agreement, including initial lenders and any assignees",
+    "schema": {
+      "description": "All legal entities or individuals providing credit facilities under this agreement, including initial lenders and any assignees",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pdf": "mmm_credit_agreement_2019_11_15.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/mmm_credit_agreement_2019_11_15.pdf",
+    "gold": [
+      "JPMorgan Chase Bank, N.A.",
+      "Citibank, N.A.",
+      "Deutsche Bank AG New York Branch",
+      "Bank of America, N.A.",
+      "Barclays Bank PLC",
+      "BNP Paribas",
+      "Credit Suisse AG, Cayman Islands Branch",
+      "Goldman Sachs Bank USA",
+      "Morgan Stanley Bank, N.A.",
+      "Wells Fargo Bank, National Association"
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          "JPMorgan Chase Bank, N.A.",
+          "Citibank, N.A.",
+          "Deutsche Bank AG New York Branch",
+          "Bank of America, N.A.",
+          "Barclays Bank PLC",
+          "BNP Paribas",
+          "Credit Suisse AG, Cayman Islands Branch",
+          "Goldman Sachs Bank USA",
+          "Morgan Stanley Bank, N.A.",
+          "Wells Fargo Bank, National Association"
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "failed",
+        "answer": null,
+        "reason": "Reader requested another lookup after 8 queries."
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          "JPMorgan Chase Bank, N.A.",
+          "Citibank, N.A.",
+          "Deutsche Bank AG New York Branch",
+          "Bank of America, N.A.",
+          "Barclays Bank PLC",
+          "BNP Paribas",
+          "Credit Suisse AG, Cayman Islands Branch",
+          "Goldman Sachs Bank USA",
+          "Morgan Stanley Bank, N.A.",
+          "Wells Fargo Bank, National Association"
+        ],
+        "reason": ""
+      }
+    },
+    "note": "图为Schedule I贷款机构清单，提供初始机构的直接依据；是否存在其他受让人仍需更广范围检查。机构名单跨行时不要拆成多家银行。",
+    "crops": [
+      {
+        "page": 101,
+        "label": "Schedule I机构完整列表及表头",
+        "box": [
+          65.0,
+          35.0,
+          550.0,
+          520.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "207-credit_agreement-parties-lenders",
+    "question_zh": "列出这份Boeing贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。",
+    "question_en": "All legal entities or individuals providing credit facilities under this agreement, including initial lenders and any assignees",
+    "schema": {
+      "description": "All legal entities or individuals providing credit facilities under this agreement, including initial lenders and any assignees",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pdf": "ba_credit_agreement_2003_11_21.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/ba_credit_agreement_2003_11_21.pdf",
+    "gold": [
+      "ABN AmroBank, N.V.",
+      "Australia andNew Zealand",
+      "Banking GroupLimited",
+      "Banco Bilbao Vizcaya Argerntaria",
+      "Bank One, NA",
+      "Bank of America,N.A.",
+      "The Bank ofTokyo-Mitsubishi, Ltd.",
+      "Barclays Bank PLC",
+      "Bayerische Landesbank, Cayman Island Branch",
+      "BMO Nesbitt Burns Financing, Inc.",
+      "BNP Paribas",
+      "Citibank, N.A.",
+      "Credit Lyonnais New YorkBranch",
+      "Credit Suisse First BostonCayman Islands Branch",
+      "Deutsche Bank AG NewYork Branch",
+      "JPMorgan Chase Bank",
+      "KBC Bank, N.V.",
+      "Keybank NationalAssociation",
+      "Lloyds TSB Bank Plc",
+      "Merrill Lynch Bank USA",
+      "Mizuho Corporate Bank,Ltd.",
+      "Morgan Stanley Bank",
+      "The Northern TrustCompany",
+      "PNC Bank, NationalAssociation",
+      "Royal Bank of Scotland",
+      "SANPAOLO IMI S.p.a.",
+      "Societe Generale",
+      "Standard CharteredBank",
+      "Sumitomo Mitsui Banking Corporation",
+      "UBS Loan Finance LLC",
+      "U.S. Bank National Association",
+      "Wachovia Bank, National Association",
+      "Westpac Banking Corporation",
+      "William Street Commitment Corporation"
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          "ABN Amro Bank, N.V.",
+          "Australia and New Zealand Banking Group Limited",
+          "Banco Bilbao Vizcaya Argentaria",
+          "Bank One, NA",
+          "Bank of America, N.A.",
+          "The Bank of Tokyo-Mitsubishi, Ltd.",
+          "Barclays Bank PLC",
+          "Bayerische Landesbank, Cayman Island Branch",
+          "BMO Nesbitt Burns Financing, Inc.",
+          "BNP Paribas",
+          "Citibank, N.A.",
+          "Credit Lyonnais New York Branch",
+          "Credit Suisse First Boston, acting through its Cayman Islands Branch",
+          "Deutsche Bank AG New York Branch",
+          "JPMorgan Chase Bank",
+          "KBC Bank, N.V.",
+          "KeyBank National Association",
+          "Lloyds TSB Bank PLC",
+          "Merrill Lynch Bank USA",
+          "Mizuho Corporate Bank, Ltd.",
+          "Morgan Stanley Bank",
+          "The Northern Trust Company",
+          "PNC Bank, National Association",
+          "The Royal Bank of Scotland PLC",
+          "Sanpaolo IMI S.p.A.",
+          "Societe Generale",
+          "Standard Chartered Bank",
+          "Sumitomo Mitsui Banking Corporation",
+          "UBS Loan Finance LLC",
+          "U.S. Bank National Association",
+          "Wachovia Bank, National Association",
+          "Westpac Banking Corporation",
+          "William Street Commitment Corporation"
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          "ABN Amro Bank, N.V.",
+          "Australia and New Zealand Banking Group Limited",
+          "Banco Bilbao Vizcaya Argentaria",
+          "Bank One, NA",
+          "Bank of America, N.A.",
+          "The Bank of Tokyo-Mitsubishi, Ltd.",
+          "Barclays Bank PLC",
+          "Bayerische Landesbank, Cayman Island Branch",
+          "BMO Nesbitt Burns Financing, Inc.",
+          "BNP Paribas",
+          "Citibank, N.A.",
+          "Credit Lyonnais New York Branch",
+          "Credit Suisse First Boston, acting through its Cayman Islands Branch",
+          "Deutsche Bank AG New York Branch",
+          "JPMorgan Chase Bank",
+          "KBC Bank, N.V.",
+          "Keybank National Association",
+          "Lloyds TSB Bank Plc",
+          "Merrill Lynch Bank USA",
+          "Mizuho Corporate Bank, Ltd.",
+          "Morgan Stanley Bank",
+          "The Northern Trust Company",
+          "PNC Bank, National Association",
+          "The Royal Bank of Scotland PLC",
+          "SANPAOLO IMI S.p.a.",
+          "Societe Generale",
+          "Standard Chartered Bank",
+          "Sumitomo Mitsui Banking Corporation",
+          "UBS Loan Finance LLC",
+          "U.S. Bank National Association",
+          "Wachovia Bank, National Association",
+          "Westpac Banking Corporation",
+          "William Street Commitment Corporation"
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "failed",
+        "answer": null,
+        "reason": "Reader requested another lookup after 8 queries."
+      }
+    },
+    "note": "清单跨PDF103—110页，仅裁出Name of Initial Lender一列，并保留第一页表头。第103页Australia and New Zealand与第104页Banking Group Limited连起来是一家机构；gold曾将其拆开，需由人工核实。该局部清单不能证明合同没有其他受让人。",
+    "crops": [
+      {
+        "page": 103,
+        "label": "Schedule I及Name of Initial Lender表头",
+        "box": [
+          55.0,
+          455.0,
+          555.0,
+          558.0
+        ]
+      },
+      {
+        "page": 103,
+        "label": "初始贷款机构名称列，第103页（跨页顺序保留）",
+        "box": [
+          55.0,
+          558.0,
+          218.0,
+          715.0
+        ]
+      },
+      {
+        "page": 104,
+        "label": "初始贷款机构名称列，第104页（跨页顺序保留）",
+        "box": [
+          55.0,
+          20.0,
+          218.0,
+          715.0
+        ]
+      },
+      {
+        "page": 105,
+        "label": "初始贷款机构名称列，第105页（跨页顺序保留）",
+        "box": [
+          55.0,
+          20.0,
+          218.0,
+          715.0
+        ]
+      },
+      {
+        "page": 106,
+        "label": "初始贷款机构名称列，第106页（跨页顺序保留）",
+        "box": [
+          55.0,
+          20.0,
+          218.0,
+          715.0
+        ]
+      },
+      {
+        "page": 107,
+        "label": "初始贷款机构名称列，第107页（跨页顺序保留）",
+        "box": [
+          55.0,
+          20.0,
+          218.0,
+          715.0
+        ]
+      },
+      {
+        "page": 108,
+        "label": "初始贷款机构名称列，第108页（跨页顺序保留）",
+        "box": [
+          55.0,
+          20.0,
+          218.0,
+          715.0
+        ]
+      },
+      {
+        "page": 109,
+        "label": "初始贷款机构名称列，第109页（跨页顺序保留）",
+        "box": [
+          55.0,
+          20.0,
+          218.0,
+          715.0
+        ]
+      },
+      {
+        "page": 110,
+        "label": "初始贷款机构名称列，第110页（跨页顺序保留）",
+        "box": [
+          55.0,
+          20.0,
+          218.0,
+          715.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "202-research-title",
+    "question_zh": "这篇论文的完整标题是什么？",
+    "question_en": "The full title of the research paper.",
+    "schema": {
+      "type": "string",
+      "description": "The full title of the research paper."
+    },
+    "pdf": "shah24--flashattention-3.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/academic/research/pdf+gold/shah24--flashattention-3.pdf",
+    "gold": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision",
+        "reason": ""
+      }
+    },
+    "note": "截图仅作为原文定位辅助，最终判断由你填写；不展示模型身份或自动分数。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "论文首页完整标题",
+        "box": [
+          65.0,
+          104.0,
+          570.0,
+          176.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "030-research-authors",
+    "question_zh": "列出这篇论文的作者；按schema保留姓名，以及原文可提供的邮箱、单位。",
+    "question_en": "List of authors of the paper.",
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Full name of the author (e.g., 'Wayne Xin Zhao')."
+          },
+          "email": {
+            "type": "string",
+            "format": "email",
+            "description": "Contact email address of the author."
+          },
+          "affiliation": {
+            "type": "string",
+            "nullable": true,
+            "description": "The affiliation of the author. Example: 'University of California, Berkeley' or 'Google'. If unknown, leave blank."
+          }
+        }
+      },
+      "description": "List of authors of the paper.",
+      "minItems": 1
+    },
+    "pdf": "[li25] vlm survey.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/academic/research/pdf+gold/[li25] vlm survey.pdf",
+    "gold": [
+      {
+        "name": "Zongxia Li",
+        "email": "zli12321@umd.edu"
+      },
+      {
+        "name": "Xiyang Wu",
+        "email": "wuxiyang@umd.edu"
+      },
+      {
+        "name": "HongyangDu",
+        "email": "hdu1@umd.edu"
+      },
+      {
+        "name": "Fuxiao Liu",
+        "email": "fl3es@umd.edu"
+      },
+      {
+        "name": "Huy Nghiem",
+        "email": "nghiemh@umd.edu"
+      },
+      {
+        "name": "GuangyaoShi",
+        "email": "shig@usc.edu"
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          {
+            "name": "Zongxia Li",
+            "email": "zli12321@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiyang Wu",
+            "email": "wuxiyang@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Hongyang Du",
+            "email": "hdu1@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Fuxiao Liu",
+            "email": "fl3es@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Huy Nghiem",
+            "email": "nghiemh@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Guangyao Shi",
+            "email": "shig@usc.edu",
+            "affiliation": null
+          }
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          {
+            "name": "Zongxia Li",
+            "email": "zli12321@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiyang Wu",
+            "email": "wuxiyang@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Hongyang Du",
+            "email": "hdu1@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Fuxiao Liu",
+            "email": "fl3es@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Huy Nghiem",
+            "email": "nghiemh@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Guangyao Shi",
+            "email": "shig@usc.edu",
+            "affiliation": null
+          }
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          {
+            "name": "Zongxia Li",
+            "email": "zli12321@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Xiyang Wu",
+            "email": "wuxiyang@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Hongyang Du",
+            "email": "hdu1@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Fuxiao Liu",
+            "email": "fl3es@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Huy Nghiem",
+            "email": "nghiemh@umd.edu",
+            "affiliation": null
+          },
+          {
+            "name": "Guangyao Shi",
+            "email": "shig@usc.edu",
+            "affiliation": null
+          }
+        ],
+        "reason": ""
+      }
+    },
+    "note": "姓名、分组邮箱和单位须一起看；原文的Hongyang Du、Guangyao Shi等可能与gold连写形式不同。不要先按gold改写截图。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "论文首页作者与分组邮箱（原文没有在此列单位）",
+        "box": [
+          45.0,
+          150.0,
+          570.0,
+          237.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "183-research-ids",
+    "question_zh": "这篇论文的唯一标识符是什么？原文如包含arXiv版本后缀，也请核对。",
+    "question_en": "The unique identifier for the paper. Example: '10.1000/xyz123' or 'arXiv:1234.5678'.",
+    "schema": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "The unique identifier for the paper. Example: '10.1000/xyz123' or 'arXiv:1234.5678'."
+    },
+    "pdf": "[fan24] rag survey.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/academic/research/pdf+gold/[fan24] rag survey.pdf",
+    "gold": "arXiv:2405.06211v3",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "arXiv:2405.06211v3",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "arXiv:2405.06211",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "arXiv:2405.06211",
+        "reason": ""
+      }
+    },
+    "note": "截图仅作为原文定位辅助，最终判断由你填写；不展示模型身份或自动分数。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "arXiv标识符原文（保留原PDF竖排方向，可放大查看）",
+        "box": [
+          5.0,
+          230.0,
+          42.0,
+          695.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "036-resume-personalInfo-fullName",
+    "question_zh": "这份简历中候选人的完整姓名是什么（包括原文使用的称谓，如Dr.）？",
+    "question_en": "Full name of the candidate, including any titles used, such as Dr, Professor, etc.",
+    "schema": {
+      "type": "string",
+      "description": "Full name of the candidate, including any titles used, such as Dr, Professor, etc."
+    },
+    "pdf": "Resume-Academic01.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Academic01.pdf",
+    "gold": "Isabella Rossi",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "Dr. Isabella Rossi",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "Dr. Isabella Rossi",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "Dr. Isabella Rossi",
+        "reason": ""
+      }
+    },
+    "note": "截图仅作为原文定位辅助，最终判断由你填写；不展示模型身份或自动分数。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "简历顶部姓名和称谓",
+        "box": [
+          55.0,
+          35.0,
+          560.0,
+          125.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "163-resume-publications",
+    "question_zh": "列出这份简历中的学术发表，包括论文等；按schema核对年份、标题、作者、发表载体。",
+    "question_en": "Academic publications, research papers, articles, or similar",
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "link": {
+            "type": "string",
+            "description": "URL to the publication"
+          },
+          "year": {
+            "type": "string",
+            "description": "Publication year"
+          },
+          "title": {
+            "type": "string",
+            "description": "Title of the publication"
+          },
+          "authors": {
+            "type": "string",
+            "description": "Author name(s) as they appear in the publication"
+          },
+          "publisher": {
+            "type": "string",
+            "description": "Journal or publisher of the publication"
+          }
+        }
+      },
+      "description": "Academic publications, research papers, articles, or similar"
+    },
+    "pdf": "Resume-Academic02.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Academic02.pdf",
+    "gold": [
+      {
+        "year": "2024",
+        "title": "Self-healing soft robotic actuators with embedded liquid metal circuits.",
+        "authors": "Park, J.H., Kim, S.Y.",
+        "publisher": "Science Robotics"
+      },
+      {
+        "year": "2024",
+        "title": "Machine learning for adaptive control of soft robotic manipulators.",
+        "authors": "Lee, H.W., et al.",
+        "publisher": "IEEE Transactions on Robotics"
+      },
+      {
+        "year": "2023",
+        "title": "Pneumatic soft robots with variable stiffness for safe human collaboration.",
+        "publisher": "Nature Communications",
+        "authors": "Kang, M.J., Chen, Y."
+      },
+      {
+        "year": "2023",
+        "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms.",
+        "publisher": "Advanced Materials",
+        "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+      },
+      {
+        "year": "2023",
+        "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands.",
+        "publisher": "IEEE Transactions on Automation Science and Engineering",
+        "authors": "Kang, M.J., Lee, H.W., Kim, S.Y."
+      },
+      {
+        "year": "2022",
+        "title": "Soft wearable exosuits for gait assistance and rehabilitation.",
+        "publisher": "Science Translational Medicine",
+        "authors": "Kim, S.Y., Kang, M.J."
+      },
+      {
+        "year": "2022",
+        "title": "Multi-modal sensing in soft robotics: Integration and applications.",
+        "publisher": "IEEE Sensors Journal",
+        "authors": "Kang, M.J., et al."
+      },
+      {
+        "year": "2021",
+        "title": "Origami-inspired soft robots with programmable morphology.",
+        "publisher": "PNAS",
+        "authors": "Zhang, W., Park, J.H., Kang, M.J."
+      },
+      {
+        "year": "2021",
+        "title": "Human-robot physical interaction: Safety, comfort, and performance metrics.",
+        "publisher": "International Journal of Robotics Research",
+        "authors": "Kang, M.J., Lee, H.W., Chen, Y."
+      },
+      {
+        "year": "2020",
+        "title": "Soft robotic grippers with tactile sensing for delicate object manipulation.",
+        "publisher": "Soft Robotics",
+        "authors": "Lee, H.W., Kang, M.J., Kang, M.J."
+      },
+      {
+        "year": "2020",
+        "title": "Design principles for compliant robotic mechanisms.",
+        "publisher": "Mechanism and Machine Theory",
+        "authors": "Kang, M.J., Kim, S.Y., Park, J.H."
+      },
+      {
+        "year": "2019",
+        "title": "Untethered soft robots powered by liquid metal-elastomer conductors.",
+        "publisher": "Advanced Functional Materials",
+        "authors": "Chen, Y., Kang, M.J., et al."
+      },
+      {
+        "year": "2018",
+        "title": "Model-based control of soft robotic manipulators: A survey.",
+        "publisher": "IEEE Robotics & Automation Magazine",
+        "authors": "Kang, M.J., Zhang, W."
+      },
+      {
+        "year": "2017",
+        "title": "Variable stiffness actuators for adaptive robotic systems.",
+        "publisher": "IEEE/ASME Transactions on Mechatronics",
+        "authors": "Park, J.H., Lee, H.W., Kang, M.J."
+      },
+      {
+        "year": "2016",
+        "title": "Pneumatic artificial muscles for soft robotic applications.",
+        "publisher": "Journal of Intelligent Material Systems and Structures",
+        "authors": "Kang, M.J., et al."
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          {
+            "year": "2024",
+            "title": "Self-healing soft robotic actuators with embedded liquid metal circuits",
+            "authors": "Kang, M.J., Park, J.H., & Kim, S.Y.",
+            "publisher": "Science Robotics"
+          },
+          {
+            "year": "2024",
+            "title": "Machine learning for adaptive control of soft robotic manipulators",
+            "authors": "Lee, H.W., Kang, M.J., et al.",
+            "publisher": "IEEE Transactions on Robotics"
+          },
+          {
+            "year": "2023",
+            "title": "Pneumatic soft robots with variable stiffness for safe human collaboration",
+            "authors": "Kang, M.J. & Chen, Y.",
+            "publisher": "Nature Communications"
+          },
+          {
+            "year": "2023",
+            "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+            "authors": "Park, J.H., Kang, M.J., & Zhang, W.",
+            "publisher": "Advanced Materials"
+          },
+          {
+            "year": "2023",
+            "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands",
+            "authors": "Kang, M.J., Lee, H.W., & Kim, S.Y.",
+            "publisher": "IEEE Transactions on Automation Science and Engineering"
+          },
+          {
+            "year": "2022",
+            "title": "Soft wearable exosuits for gait assistance and rehabilitation",
+            "authors": "Kim, S.Y. & Kang, M.J.",
+            "publisher": "Science Translational Medicine"
+          },
+          {
+            "year": "2022",
+            "title": "Multi-modal sensing in soft robotics: Integration and applications",
+            "authors": "Kang, M.J. et al.",
+            "publisher": "IEEE Sensors Journal"
+          },
+          {
+            "year": "2021",
+            "title": "Origami-inspired soft robots with programmable morphology",
+            "authors": "Zhang, W., Park, J.H., & Kang, M.J.",
+            "publisher": "PNAS"
+          },
+          {
+            "year": "2021",
+            "title": "Human-robot physical interaction: Safety, comfort, and performance metrics",
+            "authors": "Kang, M.J., Lee, H.W., & Chen, Y.",
+            "publisher": "International Journal of Robotics Research"
+          },
+          {
+            "year": "2020",
+            "title": "Soft robotic grippers with tactile sensing for delicate object manipulation",
+            "authors": "Lee, H.W. & Kang, M.J.",
+            "publisher": "Soft Robotics"
+          },
+          {
+            "year": "2020",
+            "title": "Design principles for compliant robotic mechanisms",
+            "authors": "Kang, M.J., Kim, S.Y., & Park, J.H.",
+            "publisher": "Mechanism and Machine Theory"
+          },
+          {
+            "year": "2019",
+            "title": "Untethered soft robots powered by liquid metal-elastomer conductors",
+            "authors": "Chen, Y., Kang, M.J., et al.",
+            "publisher": "Advanced Functional Materials"
+          },
+          {
+            "year": "2018",
+            "title": "Model-based control of soft robotic manipulators: A survey",
+            "authors": "Kang, M.J. & Zhang, W.",
+            "publisher": "IEEE Robotics & Automation Magazine"
+          },
+          {
+            "year": "2017",
+            "title": "Variable stiffness actuators for adaptive robotic systems",
+            "authors": "Park, J.H., Lee, H.W., & Kang, M.J.",
+            "publisher": "IEEE/ASME Transactions on Mechatronics"
+          },
+          {
+            "year": "2016",
+            "title": "Pneumatic artificial muscles for soft robotic applications",
+            "authors": "Kang, M.J. et al.",
+            "publisher": "Journal of Intelligent Material Systems and Structures"
+          }
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          {
+            "year": "2024",
+            "title": "Self-healing soft robotic actuators with embedded liquid metal circuits",
+            "authors": "Kang, M.J., Park, J.H., & Kim, S.Y.",
+            "publisher": "Science Robotics"
+          },
+          {
+            "year": "2024",
+            "title": "Machine learning for adaptive control of soft robotic manipulators",
+            "authors": "Lee, H.W., Kang, M.J., et al.",
+            "publisher": "IEEE Transactions on Robotics"
+          },
+          {
+            "year": "2023",
+            "title": "Pneumatic soft robots with variable stiffness for safe human collaboration",
+            "authors": "Kang, M.J. & Chen, Y.",
+            "publisher": "Nature Communications"
+          },
+          {
+            "year": "2023",
+            "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+            "authors": "Park, J.H., Kang, M.J., & Zhang, W.",
+            "publisher": "Advanced Materials"
+          },
+          {
+            "year": "2023",
+            "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands",
+            "authors": "Kang, M.J., Lee, H.W., & Kim, S.Y.",
+            "publisher": "IEEE Transactions on Automation Science and Engineering"
+          },
+          {
+            "year": "2022",
+            "title": "Soft wearable exosuits for gait assistance and rehabilitation",
+            "authors": "Kim, S.Y. & Kang, M.J.",
+            "publisher": "Science Translational Medicine"
+          },
+          {
+            "year": "2022",
+            "title": "Multi-modal sensing in soft robotics: Integration and applications",
+            "authors": "Kang, M.J. et al.",
+            "publisher": "IEEE Sensors Journal"
+          },
+          {
+            "year": "2021",
+            "title": "Origami-inspired soft robots with programmable morphology",
+            "authors": "Zhang, W., Park, J.H., & Kang, M.J.",
+            "publisher": "PNAS"
+          },
+          {
+            "year": "2021",
+            "title": "Human-robot physical interaction: Safety, comfort, and performance metrics",
+            "authors": "Kang, M.J., Lee, H.W., & Chen, Y.",
+            "publisher": "International Journal of Robotics Research"
+          },
+          {
+            "year": "2020",
+            "title": "Soft robotic grippers with tactile sensing for delicate object manipulation",
+            "authors": "Lee, H.W. & Kang, M.J.",
+            "publisher": "Soft Robotics"
+          }
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          {
+            "year": "2024",
+            "title": "Self-healing soft robotic actuators with embedded liquid metal circuits",
+            "authors": "Kang, M.J., Park, J.H., & Kim, S.Y.",
+            "publisher": "Science Robotics"
+          },
+          {
+            "year": "2024",
+            "title": "Machine learning for adaptive control of soft robotic manipulators",
+            "authors": "Lee, H.W., Kang, M.J., et al.",
+            "publisher": "IEEE Transactions on Robotics"
+          },
+          {
+            "year": "2023",
+            "title": "Pneumatic soft robots with variable stiffness for safe human collaboration",
+            "authors": "Kang, M.J. & Chen, Y.",
+            "publisher": "Nature Communications"
+          },
+          {
+            "year": "2023",
+            "title": "Bio-inspired climbing robots using gecko-like adhesion mechanisms",
+            "authors": "Park, J.H., Kang, M.J., & Zhang, W.",
+            "publisher": "Advanced Materials"
+          },
+          {
+            "year": "2023",
+            "title": "Deep reinforcement learning for dexterous manipulation with soft robotic hands",
+            "authors": "Kang, M.J., Lee, H.W., & Kim, S.Y.",
+            "publisher": "IEEE Transactions on Automation Science and Engineering"
+          },
+          {
+            "year": "2022",
+            "title": "Soft wearable exosuits for gait assistance and rehabilitation",
+            "authors": "Kim, S.Y. & Kang, M.J.",
+            "publisher": "Science Translational Medicine"
+          },
+          {
+            "year": "2022",
+            "title": "Multi-modal sensing in soft robotics: Integration and applications",
+            "authors": "Kang, M.J. et al.",
+            "publisher": "IEEE Sensors Journal"
+          },
+          {
+            "year": "2021",
+            "title": "Origami-inspired soft robots with programmable morphology",
+            "authors": "Zhang, W., Park, J.H., & Kang, M.J.",
+            "publisher": "PNAS"
+          },
+          {
+            "year": "2021",
+            "title": "Human-robot physical interaction: Safety, comfort, and performance metrics",
+            "authors": "Kang, M.J., Lee, H.W., & Chen, Y.",
+            "publisher": "International Journal of Robotics Research"
+          },
+          {
+            "year": "2020",
+            "title": "Soft robotic grippers with tactile sensing for delicate object manipulation",
+            "authors": "Lee, H.W. & Kang, M.J.",
+            "publisher": "Soft Robotics"
+          },
+          {
+            "year": "2020",
+            "title": "Design principles for compliant robotic mechanisms",
+            "authors": "Kang, M.J., Kim, S.Y., & Park, J.H.",
+            "publisher": "Mechanism and Machine Theory"
+          },
+          {
+            "year": "2019",
+            "title": "Untethered soft robots powered by liquid metal-elastomer conductors",
+            "authors": "Chen, Y., Kang, M.J., et al.",
+            "publisher": "Advanced Functional Materials"
+          },
+          {
+            "year": "2018",
+            "title": "Model-based control of soft robotic manipulators: A survey",
+            "authors": "Kang, M.J. & Zhang, W.",
+            "publisher": "IEEE Robotics & Automation Magazine"
+          },
+          {
+            "year": "2017",
+            "title": "Variable stiffness actuators for adaptive robotic systems",
+            "authors": "Park, J.H., Lee, H.W., & Kang, M.J.",
+            "publisher": "IEEE/ASME Transactions on Mechatronics"
+          },
+          {
+            "year": "2016",
+            "title": "Pneumatic artificial muscles for soft robotic applications",
+            "authors": "Kang, M.J. et al.",
+            "publisher": "Journal of Intelligent Material Systems and Structures"
+          },
+          {
+            "title": "Design and Control of Compliant Robotic Manipulators for Safe Human-Robot Interaction"
+          }
+        ],
+        "reason": ""
+      }
+    },
+    "note": "图中为可逐项读取的期刊发表清单（第2页下半及第3页上半），同时保留后续Conference Publications段落说明。第一条原文作者与gold可能有差异，需自行对照，不把gold当作必然正确。",
+    "crops": [
+      {
+        "page": 2,
+        "label": "JOURNAL PUBLICATIONS第1—8条",
+        "box": [
+          60.0,
+          333.0,
+          560.0,
+          760.0
+        ]
+      },
+      {
+        "page": 3,
+        "label": "第9—15条及后续会议发表说明",
+        "box": [
+          60.0,
+          45.0,
+          560.0,
+          490.0
+        ]
+      },
+      {
+        "page": 1,
+        "label": "教育部分的博士论文题名：用于判断字段范围",
+        "box": [
+          60.0,
+          618.0,
+          560.0,
+          718.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "162-resume-personalInfo-contact-phones",
+    "question_zh": "这份简历提供的电话号码是什么？",
+    "question_en": "Phone numbers",
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Phone numbers"
+    },
+    "pdf": "Resume-Legal.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Legal.pdf",
+    "gold": [
+      "987123456"
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          "987123456"
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          "987123456"
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          "987123456"
+        ],
+        "reason": ""
+      }
+    },
+    "note": "此PDF为扫描版，文字层无法搜索；截图直接来自原PDF的联系信息区域，不是OCR重排。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "简历右上联系信息，含电话",
+        "box": [
+          360.0,
+          42.0,
+          590.0,
+          95.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "004-swimming-championship",
+    "question_zh": "这张游泳成绩表对应的赛事完整名称是什么？",
+    "question_en": "Name of the championship or competition (e.g., 'WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023').",
+    "schema": {
+      "type": "string",
+      "description": "Name of the championship or competition (e.g., 'WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023')."
+    },
+    "pdf": "ma_2023_sw_M-table1.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table1.pdf",
+    "gold": "WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      }
+    },
+    "note": "赛事名位于PDF横幅图像，可能不在三种方法共享的解析文本里。先核对PDF事实，再在备注区区分解析遗漏与reader错误。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "原PDF赛事横幅",
+        "box": [
+          25.0,
+          20.0,
+          565.0,
+          120.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "028-swimming-event_details-sex",
+    "question_zh": "这张游泳成绩表是男子组还是女子组？",
+    "question_en": "Gender category (e.g., 'MEN', 'WOMEN').",
+    "schema": {
+      "type": "string",
+      "description": "Gender category (e.g., 'MEN', 'WOMEN')."
+    },
+    "pdf": "ma_2023_sw_M-table1.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table1.pdf",
+    "gold": "MEN",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "MEN",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "MEN",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "MEN",
+        "reason": ""
+      }
+    },
+    "note": "截图仅作为原文定位辅助，最终判断由你填写；不展示模型身份或自动分数。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "赛事项目表头中的性别MEN",
+        "box": [
+          30.0,
+          110.0,
+          565.0,
+          155.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "039-swimming-event_details-sex",
+    "question_zh": "这张游泳成绩表是男子组还是女子组？",
+    "question_en": "Gender category (e.g., 'MEN', 'WOMEN').",
+    "schema": {
+      "type": "string",
+      "description": "Gender category (e.g., 'MEN', 'WOMEN')."
+    },
+    "pdf": "ma_2023_sw_M-table3.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table3.pdf",
+    "gold": "MEN",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "MEN",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "MEN",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "MEN",
+        "reason": ""
+      }
+    },
+    "note": "截图仅作为原文定位辅助，最终判断由你填写；不展示模型身份或自动分数。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "赛事项目表头中的性别MEN",
+        "box": [
+          30.0,
+          110.0,
+          565.0,
+          155.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "147-10kq-meta-report_period_end_date",
+    "number": 16,
+    "question_zh": "这份Cisco财报的报告期结束日期是什么？请用YYYY-MM-DD表示。",
+    "question_en": "End date of the reporting period in YYYY-MM-DD format (e.g. '2024-12-31').",
+    "schema": {
+      "type": "string",
+      "format": "date",
+      "default": "NA",
+      "description": "End date of the reporting period in YYYY-MM-DD format (e.g. '2024-12-31')."
+    },
+    "pdf": "csco_10q_fy2025q2.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/10kq/pdf+gold/csco_10q_fy2025q2.pdf",
+    "gold": "2025-01-25",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "2025-01-25",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "2025-01-25",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "2025-01-25",
+        "reason": ""
+      }
+    },
+    "note": "封面“quarterly period ended”是报告期结束日；不要使用下载日期或提交日期。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "封面报告期结束日期及上下文",
+        "box": [
+          202.95423889160156,
+          117.97984313964844,
+          392.4584655761719,
+          166.62014770507812
+        ]
+      }
+    ]
+  },
+  {
+    "case": "061-10kq-other_disclosures-notional_options_value",
+    "number": 17,
+    "question_zh": "这份McKesson财报披露的期权合约名义价值是多少？保留期间、单位和数量级；不要把互换或远期合约当作期权。",
+    "question_en": "Notional options value: Total notional value of option contracts",
+    "schema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric_entry"
+      },
+      "description": "Notional options value: Total notional value of option contracts",
+      "$defs": {
+        "unit": {
+          "type": "string",
+          "description": "Currency or measurement unit (e.g. 'USD', 'EUR', '%', 'GBP')."
+        },
+        "scale": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "description": "Numeric scale factor (e.g. 1000 for thousands, 1000000 for millions, 1 for unscaled values). Null if unspecified."
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "description": "String representation for ranges (e.g. '33–37') or non-numeric values. Exclude units and scales."
+            }
+          ],
+          "description": "Reported numeric value. Use a string for ranges (e.g. '33–37'). Null if unavailable."
+        },
+        "data_period": {
+          "type": "string",
+          "description": "Canonical reporting period label (e.g. 'FY2025 Q3', 'FY2025 H1', 'FY2025 YTD', 'FY2025'). 'NA' if unknown."
+        },
+        "metric_type": {
+          "enum": [
+            "actual",
+            "guidance"
+          ],
+          "type": "string",
+          "default": "actual",
+          "description": "Whether the metric is an actual reported value or forward-looking guidance."
+        },
+        "metric_entry": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "segment_type",
+            "unit",
+            "scale",
+            "value"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            }
+          },
+          "description": "Common structure for all metric entries, including period, segment, unit, scale, and value.",
+          "additionalProperties": false
+        },
+        "segment_name": {
+          "type": "string",
+          "description": "Name of the business or geographic segment (e.g. 'Cloud', 'North America'). 'NA' for company-level metrics."
+        },
+        "segment_type": {
+          "enum": [
+            "company",
+            "business_segment",
+            "geographic_segment"
+          ],
+          "type": "string",
+          "default": "company",
+          "description": "Reporting level: 'company' for consolidated totals, 'business_segment', or 'geographic_segment'."
+        },
+        "growth_metric": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "metric_type",
+            "segment_type",
+            "unit",
+            "scale",
+            "value",
+            "comparison_type"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            },
+            "comparison_type": {
+              "enum": [
+                "Yoy",
+                "Qoq",
+                "Ytd",
+                "Ttm"
+              ],
+              "type": "string",
+              "description": "Comparison basis: 'Yoy' (year-on-year), 'Qoq' (quarter-on-quarter), 'Ytd' (year-to-date), or 'Ttm' (trailing twelve months)."
+            }
+          },
+          "description": "Metric entry for growth-based metrics, with an additional comparison_type field.",
+          "additionalProperties": false
+        }
+      }
+    },
+    "pdf": "mck_10q_fy2025q2.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/10kq/pdf+gold/mck_10q_fy2025q2.pdf",
+    "gold": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "NA",
+        "scale": null,
+        "value": null
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      }
+    },
+    "note": "原文衍生品表列的是cross-currency swaps、interest rate swaps和currency forwards；它们不是options。局部截图不能证明全文没有期权名义价值，证据不足可选无法判断。",
+    "crops": [
+      {
+        "page": 21,
+        "label": "衍生品类型、日期、币种和名义金额；并非全文不存在的证明",
+        "box": [
+          28.0,
+          407.0,
+          565.0,
+          660.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "032-10kq-cash_flow_statement-shares_repurchased",
+    "number": 18,
+    "question_zh": "这份ADP财报各期间回购的普通股数量是多少？请区分股数与回购金额，保留期间和数量级；原字段还提到retired。",
+    "question_en": "Shares repurchased: Number of common shares repurchased and retired",
+    "schema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric_entry"
+      },
+      "description": "Shares repurchased: Number of common shares repurchased and retired",
+      "$defs": {
+        "unit": {
+          "type": "string",
+          "description": "Currency or measurement unit (e.g. 'USD', 'EUR', '%', 'GBP')."
+        },
+        "scale": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "description": "Numeric scale factor (e.g. 1000 for thousands, 1000000 for millions, 1 for unscaled values). Null if unspecified."
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "description": "String representation for ranges (e.g. '33–37') or non-numeric values. Exclude units and scales."
+            }
+          ],
+          "description": "Reported numeric value. Use a string for ranges (e.g. '33–37'). Null if unavailable."
+        },
+        "data_period": {
+          "type": "string",
+          "description": "Canonical reporting period label (e.g. 'FY2025 Q3', 'FY2025 H1', 'FY2025 YTD', 'FY2025'). 'NA' if unknown."
+        },
+        "metric_type": {
+          "enum": [
+            "actual",
+            "guidance"
+          ],
+          "type": "string",
+          "default": "actual",
+          "description": "Whether the metric is an actual reported value or forward-looking guidance."
+        },
+        "metric_entry": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "segment_type",
+            "unit",
+            "scale",
+            "value"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            }
+          },
+          "description": "Common structure for all metric entries, including period, segment, unit, scale, and value.",
+          "additionalProperties": false
+        },
+        "segment_name": {
+          "type": "string",
+          "description": "Name of the business or geographic segment (e.g. 'Cloud', 'North America'). 'NA' for company-level metrics."
+        },
+        "segment_type": {
+          "enum": [
+            "company",
+            "business_segment",
+            "geographic_segment"
+          ],
+          "type": "string",
+          "default": "company",
+          "description": "Reporting level: 'company' for consolidated totals, 'business_segment', or 'geographic_segment'."
+        },
+        "growth_metric": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "metric_type",
+            "segment_type",
+            "unit",
+            "scale",
+            "value",
+            "comparison_type"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            },
+            "comparison_type": {
+              "enum": [
+                "Yoy",
+                "Qoq",
+                "Ytd",
+                "Ttm"
+              ],
+              "type": "string",
+              "description": "Comparison basis: 'Yoy' (year-on-year), 'Qoq' (quarter-on-quarter), 'Ytd' (year-to-date), or 'Ttm' (trailing twelve months)."
+            }
+          },
+          "description": "Metric entry for growth-based metrics, with an additional comparison_type field.",
+          "additionalProperties": false
+        }
+      }
+    },
+    "pdf": "adp_10q_fy2025q2.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/10kq/pdf+gold/adp_10q_fy2025q2.pdf",
+    "gold": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 0.9
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2.4
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 1.1
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 2.1
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "shares",
+            "scale": 1000000,
+            "value": 0.9,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "shares",
+            "scale": 1000000,
+            "value": 1.1,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2025 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "shares",
+            "scale": 1000000,
+            "value": 2.4,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "shares",
+            "scale": 1000000,
+            "value": 2.1,
+            "metric_type": "actual"
+          }
+        ],
+        "reason": ""
+      }
+    },
+    "note": "第18页明确给出四个期间的回购股数。0.9、1.1、2.4、2.1的单位是百万股，不是百万美元；原gold中的USD口径需要核对。原文这里说repurchased，未在此确认retired，不能自行补充。",
+    "crops": [
+      {
+        "page": 18,
+        "label": "回购股数与四个报告期间的原文段落",
+        "box": [
+          23.30133819580078,
+          443.06787109375,
+          569.5667724609375,
+          507.71795654296875
+        ]
+      }
+    ]
+  },
+  {
+    "case": "158-credit_agreement-terms-loan_commitment-amount",
+    "number": 19,
+    "question_zh": "这份Adobe贷款协议中，所有贷款机构提供的贷款承诺总额是多少？",
+    "question_en": "Total aggregate principal amount available for borrowing across all facilities",
+    "schema": {
+      "description": "Total aggregate principal amount available for borrowing across all facilities",
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/adbe_credit_agreement_2000_08_09.pdf",
+    "gold": 91532846.72,
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": 91532846.72,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": 91532846.72,
+        "reason": ""
+      },
+      "C": {
+        "status": "failed",
+        "answer": null,
+        "reason": "Reader requested another lookup after 8 queries."
+      }
+    },
+    "note": "第16页给出Total Commitment定义，第60页Schedule I列出各贷款机构及Total。不要把美元符号遗漏或把单家贷款额当成合计。",
+    "crops": [
+      {
+        "page": 16,
+        "label": "Total Commitment的合同定义",
+        "box": [
+          109.34375,
+          580.1640625,
+          496.5621643066406,
+          613.25390625
+        ]
+      },
+      {
+        "page": 60,
+        "label": "Schedule I Part A完整贷款承诺表及Total",
+        "box": [
+          98.0,
+          280.0,
+          510.0,
+          650.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "140-credit_agreement-parties-lead_arranger",
+    "number": 20,
+    "question_zh": "这份Adobe贷款协议的牵头安排机构（lead arranger）有哪些？不要直接把行政代理人当成牵头安排人。",
+    "question_en": "The financial institution(s) responsible for structuring, underwriting, and syndicating the credit facility",
+    "schema": {
+      "description": "The financial institution(s) responsible for structuring, underwriting, and syndicating the credit facility",
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pdf": "adbe_credit_agreement_2000_08_09.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/adbe_credit_agreement_2000_08_09.pdf",
+    "gold": null,
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      }
+    },
+    "note": "封面只明确ABN AMRO为Administrative Agent。全文文字检索未找到arranger，但这不能证明没有牵头安排机构；不能仅凭封面将null确认为正确。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "合同封面参与方及Administrative Agent角色，不能证明lead arranger缺失",
+        "box": [
+          90.0,
+          390.0,
+          520.0,
+          592.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "023-credit_agreement-terms-maturity_date",
+    "number": 21,
+    "question_zh": "这份Boeing贷款协议的最终到期日是什么？请区分Termination Date、延期和转为定期贷款后的Maturity Date。",
+    "question_en": "Final date by which all outstanding principal and interest must be repaid. If specified relatively (e.g., 'three years from the effective date'), calculate the absolute date. Return in YYYY-MM-DD format.",
+    "schema": {
+      "description": "Final date by which all outstanding principal and interest must be repaid. If specified relatively (e.g., 'three years from the effective date'), calculate the absolute date. Return in YYYY-MM-DD format.",
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "pdf": "ba_credit_agreement_2003_11_21.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/credit_agreement/pdf+gold/ba_credit_agreement_2003_11_21.pdf",
+    "gold": "2004-11-19",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "2004-11-19",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "2004-11-19",
+        "reason": ""
+      }
+    },
+    "note": "第21页Maturity Date定义需结合第22页Termination Date定义；存在延期及Term Loan Conversion条件。不能将2004-11-19视为所有条件下唯一最终日期。",
+    "crops": [
+      {
+        "page": 21,
+        "label": "Maturity Date定义及转为定期贷款的条件",
+        "box": [
+          58.0,
+          170.0,
+          557.0,
+          230.0
+        ]
+      },
+      {
+        "page": 22,
+        "label": "Termination Date定义第一部分：2004-11-19及延期条件",
+        "box": [
+          58.0,
+          645.0,
+          557.0,
+          710.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "206-research-title",
+    "number": 22,
+    "question_zh": "这篇视觉语言模型综述的完整论文标题是什么？",
+    "question_en": "The full title of the research paper.",
+    "schema": {
+      "type": "string",
+      "description": "The full title of the research paper."
+    },
+    "pdf": "[li25] vlm survey.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/academic/research/pdf+gold/[li25] vlm survey.pdf",
+    "gold": "ASurvey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "A Survey of State of the Art Large Vision Language Models: Alignment, Benchmark, Evaluations and Challenges",
+        "reason": ""
+      }
+    },
+    "note": "原图保留标题的换行和大小写。空格、排版差异与标题内容缺失应区分。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "论文首页完整标题",
+        "box": [
+          42.0,
+          45.0,
+          575.0,
+          155.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "149-research-keywords",
+    "number": 23,
+    "question_zh": "这篇视觉语言模型综述涉及哪些主题或标签？按原字段List of topics or tags核对；不要求原文必须有Keywords栏目。",
+    "question_en": "List of topics or tags (e.g., 'Machine Learning', 'Genomics').",
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of topics or tags (e.g., 'Machine Learning', 'Genomics')."
+    },
+    "pdf": "[li25] vlm survey.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/academic/research/pdf+gold/[li25] vlm survey.pdf",
+    "gold": [],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          "Large Vision-Language Models",
+          "Multimodal Learning",
+          "Vision-Language Architectures",
+          "Vision-Language Pretraining and Alignment",
+          "Preference Optimization",
+          "Multimodal Benchmarks and Evaluation",
+          "Visual Question Answering",
+          "Visual Reasoning",
+          "Video Understanding",
+          "Text-to-Image and Text-to-Video Generation",
+          "Embodied AI",
+          "World Models",
+          "Visual Hallucination",
+          "Multimodal Safety and Adversarial Robustness",
+          "Fairness and Bias",
+          "Parameter-Efficient Fine-Tuning",
+          "Synthetic Training Data"
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          "Large Vision-Language Models (VLMs)",
+          "Multimodal Learning",
+          "Vision-Language Model Architectures",
+          "Vision-Language Model Training",
+          "Multimodal Alignment",
+          "Benchmarks",
+          "Evaluation Metrics",
+          "Visual Hallucination",
+          "Model Safety",
+          "Model Fairness",
+          "Training Efficiency",
+          "Data Scarcity"
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          "Large Vision Language Models",
+          "Multimodal Learning",
+          "Vision-Language Model Architectures",
+          "Vision-Language Alignment",
+          "Benchmarks",
+          "Evaluation Metrics",
+          "Visual Hallucination",
+          "Model Safety"
+        ],
+        "reason": ""
+      }
+    },
+    "note": "原字段是主题/标签列表，不是只抄Keywords栏目。截图包含标题、完整摘要及文章结构/研究主题；gold为空列表不代表原文没有主题。主题粒度可能有不同合理答案，不要求唯一措辞或唯一项数；证据不足可选无法判断。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "论文标题中的研究主题",
+        "box": [
+          48.0,
+          100.0,
+          570.0,
+          160.0
+        ]
+      },
+      {
+        "page": 1,
+        "label": "完整摘要：研究对象、对齐、基准、评估及挑战",
+        "box": [
+          48.0,
+          289.0,
+          303.0,
+          552.0
+        ]
+      },
+      {
+        "page": 2,
+        "label": "第2页研究方向及模型信息表，作为主题范围补充",
+        "box": [
+          35.0,
+          30.0,
+          580.0,
+          755.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "204-research-venue",
+    "number": 24,
+    "question_zh": "FlashAttention-3这份论文标明的发表场所是什么？请区分arXiv预印本平台与正式会议或期刊。",
+    "question_en": "Where the paper was published (e.g., 'NeurIPS 2024', 'Nature').",
+    "schema": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Where the paper was published (e.g., 'NeurIPS 2024', 'Nature')."
+    },
+    "pdf": "shah24--flashattention-3.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/academic/research/pdf+gold/shah24--flashattention-3.pdf",
+    "gold": "arXiv",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      }
+    },
+    "note": "左侧为本份PDF首页及arXiv编号。arXiv是预印本平台，不能据此确认正式会议或期刊，也不能从参考文献的venue推断本文venue。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "论文首页标题、作者及摘要开头；不是正式venue的充分证明",
+        "box": [
+          57.0,
+          95.0,
+          579.0,
+          272.0
+        ]
+      },
+      {
+        "page": 1,
+        "label": "首页边缘arXiv标识（保留原排版）",
+        "box": [
+          3.0,
+          220.0,
+          46.0,
+          735.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "063-resume-personalInfo-personalStatement",
+    "number": 25,
+    "question_zh": "这份简历开头的个人简介是什么？核对整段内容，不要求逐字照抄，但不能增加或遗漏核心事实。",
+    "question_en": "Introductory statement, profile summary, or personal description",
+    "schema": {
+      "type": "string",
+      "description": "Introductory statement, profile summary, or personal description"
+    },
+    "pdf": "Resume-Academic01.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Academic01.pdf",
+    "gold": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks.",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks. Internationally recognized authority on Caravaggio and the cultural exchanges between Italy and Northern Europe in the 16th-17th centuries. Author of 8 books and over 160 scholarly articles. Recipient of numerous prestigious awards including Guggenheim Fellowship and membership in multiple national academies. Extensive curatorial experience including major exhibitions at the Uffizi, Louvre, and Metropolitan Museum of Art.",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks. Internationally recognized authority on Caravaggio and the cultural exchanges between Italy and Northern Europe in the 16th-17th centuries. Author of 8 books and over 160 scholarly articles. Recipient of numerous prestigious awards including Guggenheim Fellowship and membership in multiple national academies. Extensive curatorial experience including major exhibitions at the Uffizi, Louvre, and Metropolitan Museum of Art.",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "Distinguished Professor of Art History with over 35 years of scholarly excellence specializing in Renaissance and Baroque art, with particular focus on Italian painting and patronage networks. Internationally recognized authority on Caravaggio and the cultural exchanges between Italy and Northern Europe in the 16th-17th centuries. Author of 8 books and over 160 scholarly articles. Recipient of numerous prestigious awards including Guggenheim Fellowship and membership in multiple national academies. Extensive curatorial experience including major exhibitions at the Uffizi, Louvre, and Metropolitan Museum of Art.",
+        "reason": ""
+      }
+    },
+    "note": "原文为首页姓名下、Academic Appointments上方的完整介绍段。摘要可以改写，但先核对实际原文范围；gold只截取了该段第一句。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "完整个人介绍段，直到Academic Appointments之前",
+        "box": [
+          62.0,
+          121.0,
+          545.0,
+          242.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "081-resume-personalInfo-contact-phones",
+    "number": 26,
+    "question_zh": "这份财务人员简历提供的电话号码是什么？",
+    "question_en": "Phone numbers",
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Phone numbers"
+    },
+    "pdf": "Resume-Finance.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Finance.pdf",
+    "gold": [
+      "123456789"
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          "123456789"
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          "123456789"
+        ],
+        "reason": ""
+      }
+    },
+    "note": "扫描版简历，截图为右上联系区域，直接来自原PDF，没有OCR重排。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "右上联系信息中的电话",
+        "box": [
+          362.0,
+          45.0,
+          595.0,
+          116.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "074-resume-certificationsAndAwards",
+    "number": 27,
+    "question_zh": "这份法律人员简历列出了哪些资格、执业许可、荣誉或专业组织会员身份？按原字段范围核对，不只看Professional Affiliations。",
+    "question_en": "Professional certifications, licenses, awards, honors, memberships, and affiliations",
+    "schema": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "description": "Date when credential was awarded or obtained"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Type of credential (e.g., 'Certification', 'Award', 'Membership', 'License', 'Honor', 'Affiliation')."
+          },
+          "description": {
+            "type": "string",
+            "description": "Description of the certification, award, membership, etc."
+          },
+          "organization": {
+            "type": "string",
+            "description": "Organization associated with the credential"
+          }
+        }
+      },
+      "description": "Professional certifications, licenses, awards, honors, memberships, and affiliations"
+    },
+    "pdf": "Resume-Legal.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/hiring/resume/pdf+gold/Resume-Legal.pdf",
+    "gold": [
+      {
+        "organization": "National Bar Association (NBA)",
+        "description": "Member"
+      },
+      {
+        "organization": "State Bar Association - Corporate Law Section"
+      },
+      {
+        "organization": "Association of Corporate Counsel (ACC)"
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          {
+            "date": "2011",
+            "category": "License",
+            "description": "Bar admission",
+            "organization": "Riverside State Bar"
+          },
+          {
+            "date": "2012",
+            "category": "License",
+            "description": "Bar admission",
+            "organization": "Northern District State Bar"
+          },
+          {
+            "category": "License",
+            "description": "Admission to practice before the court",
+            "organization": "Federal District Court, Southern Region"
+          },
+          {
+            "category": "Membership",
+            "description": "Member",
+            "organization": "National Bar Association (NBA)"
+          },
+          {
+            "category": "Affiliation",
+            "description": "Corporate Law Section",
+            "organization": "State Bar Association"
+          },
+          {
+            "category": "Affiliation",
+            "description": "Professional affiliation",
+            "organization": "Association of Corporate Counsel (ACC)"
+          },
+          {
+            "date": "May 2008",
+            "category": "Honor",
+            "description": "Summa Cum Laude, BA in Political Science",
+            "organization": "Northgate University"
+          }
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          {
+            "date": "May 2008",
+            "category": "Honor",
+            "description": "Summa Cum Laude",
+            "organization": "Northgate University"
+          },
+          {
+            "date": "2011",
+            "category": "License",
+            "description": "Bar admission",
+            "organization": "Riverside State Bar"
+          },
+          {
+            "date": "2012",
+            "category": "License",
+            "description": "Bar admission",
+            "organization": "Northern District State Bar"
+          },
+          {
+            "category": "License",
+            "description": "Admission to practice before the court",
+            "organization": "Federal District Court, Southern Region"
+          },
+          {
+            "category": "Membership",
+            "description": "Member",
+            "organization": "National Bar Association (NBA)"
+          },
+          {
+            "category": "Affiliation",
+            "description": "Corporate Law Section",
+            "organization": "State Bar Association"
+          },
+          {
+            "category": "Affiliation",
+            "description": "Professional affiliation",
+            "organization": "Association of Corporate Counsel (ACC)"
+          }
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          {
+            "date": "2011",
+            "category": "License",
+            "description": "Bar admission",
+            "organization": "Riverside State Bar"
+          },
+          {
+            "date": "2012",
+            "category": "License",
+            "description": "Bar admission",
+            "organization": "Northern District State Bar"
+          },
+          {
+            "category": "License",
+            "description": "Bar admission",
+            "organization": "Federal District Court, Southern Region"
+          },
+          {
+            "category": "Membership",
+            "description": "Member",
+            "organization": "National Bar Association (NBA)"
+          },
+          {
+            "category": "Affiliation",
+            "description": "Corporate Law Section affiliation",
+            "organization": "State Bar Association"
+          },
+          {
+            "category": "Affiliation",
+            "description": "Professional affiliation",
+            "organization": "Association of Corporate Counsel (ACC)"
+          },
+          {
+            "category": "Honor",
+            "description": "Summa Cum Laude for the BA in Political Science. The degree period ended in May 2008.",
+            "organization": "Northgate University"
+          }
+        ],
+        "reason": ""
+      }
+    },
+    "note": "原图同时保留Bar Admissions和Professional Affiliations。原gold只列Professional Affiliations；执业许可是否被遗漏应按原字段范围判断，不能默认gold完整。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "Bar Admissions与Professional Affiliations两段完整原图",
+        "box": [
+          360.0,
+          184.0,
+          596.0,
+          365.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "001-swimming-championship",
+    "number": 28,
+    "question_zh": "这张游泳成绩表对应的赛事完整名称是什么？",
+    "question_en": "Name of the championship or competition (e.g., 'WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023').",
+    "schema": {
+      "type": "string",
+      "description": "Name of the championship or competition (e.g., 'WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023')."
+    },
+    "pdf": "ma_2023_sw_M-table5.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table5.pdf",
+    "gold": "WORLD AQUATICS MASTERS CHAMPIONSHIPS KYUSHU 2023",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": null,
+        "reason": ""
+      }
+    },
+    "note": "赛事名称来自原PDF页首横幅图像，可能未进入模型共享的解析文字。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "赛事名称横幅",
+        "box": [
+          22.0,
+          15.0,
+          573.0,
+          112.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "153-swimming-event_details-category",
+    "number": 29,
+    "question_zh": "这张游泳成绩表的泳姿或项目类别是什么？不要将性别或200米距离作为泳姿。",
+    "question_en": "Swimming stroke or discipline (e.g., 'Freestyle', 'Backstroke', 'Butterfly', 'Breaststroke', 'Individual Medley').",
+    "schema": {
+      "type": "string",
+      "description": "Swimming stroke or discipline (e.g., 'Freestyle', 'Backstroke', 'Butterfly', 'Breaststroke', 'Individual Medley')."
+    },
+    "pdf": "ma_2023_sw_M-table5.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table5.pdf",
+    "gold": "Individual Medley",
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": "Individual Medley",
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": "Individual Medley",
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": "Individual Medley",
+        "reason": ""
+      }
+    },
+    "note": "项目表头同时有MEN、200m和Individual Medley，请对应题目区分类别。",
+    "crops": [
+      {
+        "page": 1,
+        "label": "项目表头：性别、距离和泳姿",
+        "box": [
+          25.0,
+          107.0,
+          573.0,
+          167.0
+        ]
+      }
+    ]
+  },
+  {
+    "case": "111-10kq-income_statement-income_tax_expense",
+    "number": 30,
+    "question_zh": "这份ADP财报各期间的所得税费用是多少？请保留期间、单位和数量级，区分三个月与六个月。",
+    "question_en": "Provision for income taxes",
+    "schema": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/metric_entry"
+      },
+      "description": "Provision for income taxes",
+      "$defs": {
+        "unit": {
+          "type": "string",
+          "description": "Currency or measurement unit (e.g. 'USD', 'EUR', '%', 'GBP')."
+        },
+        "scale": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "integer"
+            }
+          ],
+          "description": "Numeric scale factor (e.g. 1000 for thousands, 1000000 for millions, 1 for unscaled values). Null if unspecified."
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "string",
+              "description": "String representation for ranges (e.g. '33–37') or non-numeric values. Exclude units and scales."
+            }
+          ],
+          "description": "Reported numeric value. Use a string for ranges (e.g. '33–37'). Null if unavailable."
+        },
+        "data_period": {
+          "type": "string",
+          "description": "Canonical reporting period label (e.g. 'FY2025 Q3', 'FY2025 H1', 'FY2025 YTD', 'FY2025'). 'NA' if unknown."
+        },
+        "metric_type": {
+          "enum": [
+            "actual",
+            "guidance"
+          ],
+          "type": "string",
+          "default": "actual",
+          "description": "Whether the metric is an actual reported value or forward-looking guidance."
+        },
+        "metric_entry": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "segment_type",
+            "unit",
+            "scale",
+            "value"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            }
+          },
+          "description": "Common structure for all metric entries, including period, segment, unit, scale, and value.",
+          "additionalProperties": false
+        },
+        "segment_name": {
+          "type": "string",
+          "description": "Name of the business or geographic segment (e.g. 'Cloud', 'North America'). 'NA' for company-level metrics."
+        },
+        "segment_type": {
+          "enum": [
+            "company",
+            "business_segment",
+            "geographic_segment"
+          ],
+          "type": "string",
+          "default": "company",
+          "description": "Reporting level: 'company' for consolidated totals, 'business_segment', or 'geographic_segment'."
+        },
+        "growth_metric": {
+          "type": "object",
+          "required": [
+            "data_period",
+            "metric_type",
+            "segment_type",
+            "unit",
+            "scale",
+            "value",
+            "comparison_type"
+          ],
+          "properties": {
+            "unit": {
+              "$ref": "#/$defs/unit"
+            },
+            "scale": {
+              "$ref": "#/$defs/scale"
+            },
+            "value": {
+              "$ref": "#/$defs/value"
+            },
+            "data_period": {
+              "$ref": "#/$defs/data_period"
+            },
+            "metric_type": {
+              "$ref": "#/$defs/metric_type"
+            },
+            "segment_name": {
+              "$ref": "#/$defs/segment_name"
+            },
+            "segment_type": {
+              "$ref": "#/$defs/segment_type"
+            },
+            "comparison_type": {
+              "enum": [
+                "Yoy",
+                "Qoq",
+                "Ytd",
+                "Ttm"
+              ],
+              "type": "string",
+              "description": "Comparison basis: 'Yoy' (year-on-year), 'Qoq' (quarter-on-quarter), 'Ytd' (year-to-date), or 'Ttm' (trailing twelve months)."
+            }
+          },
+          "description": "Metric entry for growth-based metrics, with an additional comparison_type field.",
+          "additionalProperties": false
+        }
+      }
+    },
+    "pdf": "adp_10q_fy2025q2.pdf",
+    "pdf_repo": "sources/extract-bench/dataset/finance/10kq/pdf+gold/adp_10q_fy2025q2.pdf",
+    "gold": [
+      {
+        "data_period": "FY2025 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 298.1
+      },
+      {
+        "data_period": "FY2025 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 578
+      },
+      {
+        "data_period": "FY2024 Q2",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 265.4
+      },
+      {
+        "data_period": "FY2024 H1",
+        "metric_type": "actual",
+        "segment_type": "company",
+        "segment_name": "NA",
+        "unit": "USD",
+        "scale": 1000000,
+        "value": 498.8
+      }
+    ],
+    "answers": {
+      "A": {
+        "status": "ok",
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 298.1,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 265.4,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2025 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 578.0,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 498.8,
+            "metric_type": "actual"
+          }
+        ],
+        "reason": ""
+      },
+      "B": {
+        "status": "ok",
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 298.1,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 265.4,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2025 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 578.0,
+            "metric_type": "actual"
+          },
+          {
+            "data_period": "FY2024 H1",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 498.8,
+            "metric_type": "actual"
+          }
+        ],
+        "reason": ""
+      },
+      "C": {
+        "status": "ok",
+        "answer": [
+          {
+            "data_period": "FY2025 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 298.1
+          },
+          {
+            "data_period": "FY2024 Q2",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 265.4
+          },
+          {
+            "data_period": "FY2025 H1",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 578.0
+          },
+          {
+            "data_period": "FY2024 H1",
+            "metric_type": "actual",
+            "segment_type": "company",
+            "segment_name": "NA",
+            "unit": "USD",
+            "scale": 1000000,
+            "value": 498.8
+          }
+        ],
+        "reason": ""
+      }
+    },
+    "note": "截图保留报表名称、百万单位、四列报告期及Provision for income taxes行；2024三个月/六个月与2023同期要逐列对应。",
+    "crops": [
+      {
+        "page": 3,
+        "label": "报表名称、百万单位和四列报告期间",
+        "box": [
+          30.0,
+          71.0,
+          566.0,
+          153.0
+        ]
+      },
+      {
+        "page": 3,
+        "label": "税前利润、所得税费用和净利润相关行，与上方表头对应",
+        "box": [
+          30.0,
+          308.0,
+          566.0,
+          355.0
+        ]
+      }
+    ]
+  }
+]

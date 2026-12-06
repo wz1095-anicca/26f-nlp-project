@@ -1,0 +1,241 @@
+﻿dimension,group,method,cases,documents,scored,joint_cases,joint_documents,joint_mean,joint_document_macro,available_mean,failure_as_zero_mean,unsubmitted,null_submissions,median_reader_calls,interpretation
+answer_form,boolean,full,1,1,1,1,1,1.0,1.0,1.0,1.0,0,0,1,descriptive_small_group
+answer_form,boolean,rag,1,1,1,1,1,1.0,1.0,1.0,1.0,0,0,5,descriptive_small_group
+answer_form,boolean,divide,1,1,1,1,1,0.0,0.0,0.0,0.0,0,1,38,descriptive_small_group
+answer_form,date,full,12,11,12,9,8,0.8888888888888888,0.875,0.75,0.75,0,2,1.0,descriptive_small_group
+answer_form,date,rag,12,11,9,9,8,1.0,1.0,1.0,0.75,3,0,3.5,descriptive_small_group
+answer_form,date,divide,12,11,12,9,8,0.5333333333333333,0.5375,0.4,0.4,0,6,37.5,descriptive_small_group
+answer_form,free_text,full,22,16,22,18,15,0.8494444444444444,0.8926666666666667,0.8722727272727273,0.8722727272727273,0,1,1.0,descriptive
+answer_form,free_text,rag,22,16,19,18,15,0.8574074074074074,0.9077777777777778,0.8649122807017544,0.746969696969697,3,1,2.5,descriptive
+answer_form,free_text,divide,22,16,20,18,15,0.8324074074074074,0.8777777777777778,0.7841666666666667,0.7128787878787879,2,1,16.0,descriptive
+answer_form,mixed_dynamic,full,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,1.0,descriptive_small_group
+answer_form,mixed_dynamic,rag,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,3.0,descriptive_small_group
+answer_form,mixed_dynamic,divide,2,2,2,2,2,0.43333333333333335,0.43333333333333335,0.43333333333333335,0.43333333333333335,0,0,2.5,descriptive_small_group
+answer_form,mixed_record_list,full,134,16,133,131,16,0.5884405670665213,0.49279169717129273,0.5852309344790548,0.5852309344790548,0,21,1.0,descriptive
+answer_form,mixed_record_list,rag,134,16,131,131,16,0.548673209741912,0.4208433136512181,0.548673209741912,0.5404224847833871,2,21,3.0,descriptive
+answer_form,mixed_record_list,divide,134,16,133,131,16,0.5711014176663032,0.5104770768787312,0.570032223415682,0.570032223415682,0,26,27.0,descriptive
+answer_form,name_identifier,full,45,26,45,43,26,0.8461106655974339,0.8741379310344828,0.8516430020283976,0.8516430020283976,0,6,1,descriptive
+answer_form,name_identifier,rag,45,26,43,43,26,0.8887463245121625,0.9109969053934571,0.8887463245121625,0.8492464878671775,2,6,2,descriptive
+answer_form,name_identifier,divide,45,26,45,43,26,0.8228548516439455,0.8549071618037135,0.8300743745774172,0.8300743745774172,0,7,22,descriptive
+answer_form,number,full,6,6,6,4,4,1.0,1.0,1.0,1.0,0,0,1.0,descriptive_small_group
+answer_form,number,rag,6,6,4,4,4,1.0,1.0,1.0,0.6666666666666666,2,0,3.5,descriptive_small_group
+answer_form,number,divide,6,6,6,4,4,0.75,0.75,0.8333333333333334,0.8333333333333334,0,1,37.0,descriptive_small_group
+cardinality,list,full,155,24,154,148,20,0.6222007722007722,0.6870905005941771,0.6284213685474189,0.6284213685474189,0,24,1,descriptive
+cardinality,list,rag,155,24,149,148,20,0.5858751608751609,0.6419524286987522,0.5886545222115692,0.5695423623995053,5,24,3,descriptive
+cardinality,list,divide,155,24,152,148,20,0.5989703989703989,0.6660403916617151,0.6027513637033761,0.5949234239150205,2,29,25,descriptive
+cardinality,mixed_dynamic,full,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,1.0,descriptive_small_group
+cardinality,mixed_dynamic,rag,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,3.0,descriptive_small_group
+cardinality,mixed_dynamic,divide,2,2,2,2,2,0.43333333333333335,0.43333333333333335,0.43333333333333335,0.43333333333333335,0,0,2.5,descriptive_small_group
+cardinality,single,full,65,26,65,58,26,0.8564268727705113,0.8802316534040672,0.8395809018567639,0.8395809018567639,0,6,1,descriptive
+cardinality,single,rag,65,26,58,58,26,0.9106222750693619,0.924776525198939,0.9106222750693619,0.812555260831123,7,4,2,descriptive
+cardinality,single,divide,65,26,65,58,26,0.7643579072532699,0.8218854995579133,0.7235809018567639,0.7235809018567639,0,13,34,descriptive
+category,10kq,full,127,7,126,124,7,0.6268817204301075,0.5969083986251505,0.6228835978835979,0.6228835978835979,0,19,1,descriptive
+category,10kq,rag,127,7,124,124,7,0.5952380952380952,0.5705438093111641,0.5952380952380952,0.5857898715041572,2,20,3,descriptive
+category,10kq,divide,127,7,126,124,7,0.6035714285714285,0.5745226520559915,0.6019274376417234,0.6019274376417234,0,24,27,descriptive
+category,credit_agreement,full,43,10,43,34,10,0.9697870182555781,0.9734885057471264,0.9259054672390207,0.9259054672390207,0,3,1,descriptive
+category,credit_agreement,rag,43,10,34,34,10,0.9740027045300879,0.9812107279693487,0.9740027045300879,0.7701416733493718,9,1,3,descriptive
+category,credit_agreement,divide,43,10,43,34,10,0.8486105476673428,0.8877551724137931,0.779612717581018,0.779612717581018,0,9,38,descriptive
+category,research,full,18,6,18,16,6,0.5833333333333334,0.6537037037037037,0.6296296296296297,0.6296296296296297,0,2,1.0,descriptive
+category,research,rag,18,6,17,16,6,0.7708333333333334,0.825925925925926,0.7843137254901961,0.7407407407407407,1,2,2.0,descriptive
+category,research,divide,18,6,16,16,6,0.5070833333333333,0.5625925925925926,0.5070833333333333,0.4507407407407407,2,3,15.0,descriptive
+category,resume,full,29,7,29,29,7,0.6707717569786535,0.7014965986394558,0.6707717569786535,0.6707717569786535,0,4,1,descriptive
+category,resume,rag,29,7,29,29,7,0.6206896551724138,0.6203174603174603,0.6206896551724138,0.6206896551724138,0,3,2,descriptive
+category,resume,divide,29,7,29,29,7,0.6564860426929392,0.6833106575963719,0.6564860426929392,0.6564860426929392,0,4,2,descriptive
+category,swimming,full,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,1,descriptive_small_group
+category,swimming,rag,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+category,swimming,divide,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+category_by_answer_form,10kq / date,full,3,3,3,3,3,1.0,1.0,1.0,1.0,0,0,1,descriptive_small_group
+category_by_answer_form,10kq / date,rag,3,3,3,3,3,1.0,1.0,1.0,1.0,0,0,2,descriptive_small_group
+category_by_answer_form,10kq / date,divide,3,3,3,3,3,1.0,1.0,1.0,1.0,0,0,25,descriptive_small_group
+category_by_answer_form,10kq / mixed_record_list,full,121,7,120,118,7,0.607909604519774,0.5760408860513903,0.6040277777777778,0.6040277777777778,0,19,1,descriptive
+category_by_answer_form,10kq / mixed_record_list,rag,121,7,118,118,7,0.5746569814366425,0.5476418597742128,0.5746569814366425,0.5650793650793651,2,20,3,descriptive
+category_by_answer_form,10kq / mixed_record_list,divide,121,7,120,118,7,0.5834140435835351,0.551838760756828,0.5820238095238095,0.5820238095238095,0,24,27,descriptive
+category_by_answer_form,10kq / name_identifier,full,3,3,3,3,3,1.0,1.0,1.0,1.0,0,0,1,descriptive_small_group
+category_by_answer_form,10kq / name_identifier,rag,3,3,3,3,3,1.0,1.0,1.0,1.0,0,0,2,descriptive_small_group
+category_by_answer_form,10kq / name_identifier,divide,3,3,3,3,3,1.0,1.0,1.0,1.0,0,0,25,descriptive_small_group
+category_by_answer_form,credit_agreement / boolean,full,1,1,1,1,1,1.0,1.0,1.0,1.0,0,0,1,descriptive_small_group
+category_by_answer_form,credit_agreement / boolean,rag,1,1,1,1,1,1.0,1.0,1.0,1.0,0,0,5,descriptive_small_group
+category_by_answer_form,credit_agreement / boolean,divide,1,1,1,1,1,0.0,0.0,0.0,0.0,0,1,38,descriptive_small_group
+category_by_answer_form,credit_agreement / date,full,7,6,7,4,3,1.0,1.0,0.7142857142857143,0.7142857142857143,0,2,1,descriptive_small_group
+category_by_answer_form,credit_agreement / date,rag,7,6,4,4,3,1.0,1.0,1.0,0.5714285714285714,3,0,6,descriptive_small_group
+category_by_answer_form,credit_agreement / date,divide,7,6,7,4,3,0.25,0.16666666666666666,0.14285714285714285,0.14285714285714285,0,6,38,descriptive_small_group
+category_by_answer_form,credit_agreement / free_text,full,8,6,8,6,6,0.915,0.915,0.92375,0.92375,0,0,1.0,descriptive_small_group
+category_by_answer_form,credit_agreement / free_text,rag,8,6,6,6,6,0.9666666666666667,0.9666666666666667,0.9666666666666667,0.725,2,0,3.5,descriptive_small_group
+category_by_answer_form,credit_agreement / free_text,divide,8,6,8,6,6,0.895,0.895,0.75875,0.75875,0,1,41.5,descriptive_small_group
+category_by_answer_form,credit_agreement / name_identifier,full,22,10,22,20,10,0.9741379310344828,0.9827586206896551,0.9738152314217223,0.9738152314217223,0,1,1.0,descriptive
+category_by_answer_form,credit_agreement / name_identifier,rag,22,10,20,20,10,0.9658045977011495,0.9785919540229885,0.9658045977011495,0.8780041797283177,2,1,3.0,descriptive
+category_by_answer_form,credit_agreement / name_identifier,divide,22,10,22,20,10,0.9741379310344828,0.9827586206896551,0.9751521298174443,0.9751521298174443,0,1,36.5,descriptive
+category_by_answer_form,credit_agreement / number,full,5,5,5,3,3,1.0,1.0,1.0,1.0,0,0,1,descriptive_small_group
+category_by_answer_form,credit_agreement / number,rag,5,5,3,3,3,1.0,1.0,1.0,0.6,2,0,4,descriptive_small_group
+category_by_answer_form,credit_agreement / number,divide,5,5,5,3,3,1.0,1.0,1.0,1.0,0,0,38,descriptive_small_group
+category_by_answer_form,research / date,full,2,2,2,2,2,0.5,0.5,0.5,0.5,0,0,1.0,descriptive_small_group
+category_by_answer_form,research / date,rag,2,2,2,2,2,1.0,1.0,1.0,1.0,0,0,2.0,descriptive_small_group
+category_by_answer_form,research / date,divide,2,2,2,2,2,0.4,0.4,0.4,0.4,0,0,53.0,descriptive_small_group
+category_by_answer_form,research / free_text,full,7,5,7,5,4,0.8,0.875,0.8571428571428571,0.8571428571428571,0,0,1,descriptive_small_group
+category_by_answer_form,research / free_text,rag,7,5,6,5,4,0.8,0.875,0.8333333333333334,0.7142857142857143,1,0,2,descriptive_small_group
+category_by_answer_form,research / free_text,divide,7,5,5,5,4,0.796,0.87,0.796,0.5685714285714286,2,0,16,descriptive_small_group
+category_by_answer_form,research / mixed_record_list,full,2,2,2,2,2,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,0,1.0,descriptive_small_group
+category_by_answer_form,research / mixed_record_list,rag,2,2,2,2,2,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,0,2.0,descriptive_small_group
+category_by_answer_form,research / mixed_record_list,divide,2,2,2,2,2,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,0,11.5,descriptive_small_group
+category_by_answer_form,research / name_identifier,full,6,4,6,6,4,0.3333333333333333,0.5,0.3333333333333333,0.3333333333333333,0,2,1.0,descriptive_small_group
+category_by_answer_form,research / name_identifier,rag,6,4,6,6,4,0.6666666666666666,0.75,0.6666666666666666,0.6666666666666666,0,2,2.0,descriptive_small_group
+category_by_answer_form,research / name_identifier,divide,6,4,6,6,4,0.3333333333333333,0.5,0.3333333333333333,0.3333333333333333,0,2,12.0,descriptive_small_group
+category_by_answer_form,research / number,full,1,1,1,1,1,1.0,1.0,1.0,1.0,0,0,1,descriptive_small_group
+category_by_answer_form,research / number,rag,1,1,1,1,1,1.0,1.0,1.0,1.0,0,0,1,descriptive_small_group
+category_by_answer_form,research / number,divide,1,1,1,1,1,0.0,0.0,0.0,0.0,0,1,16,descriptive_small_group
+category_by_answer_form,resume / free_text,full,7,5,7,7,5,0.8285714285714286,0.88,0.8285714285714286,0.8285714285714286,0,1,1,descriptive_small_group
+category_by_answer_form,resume / free_text,rag,7,5,7,7,5,0.8047619047619048,0.8633333333333333,0.8047619047619048,0.8047619047619048,0,1,2,descriptive_small_group
+category_by_answer_form,resume / free_text,divide,7,5,7,7,5,0.8047619047619048,0.8633333333333333,0.8047619047619048,0.8047619047619048,0,0,2,descriptive_small_group
+category_by_answer_form,resume / mixed_dynamic,full,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,1.0,descriptive_small_group
+category_by_answer_form,resume / mixed_dynamic,rag,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,3.0,descriptive_small_group
+category_by_answer_form,resume / mixed_dynamic,divide,2,2,2,2,2,0.43333333333333335,0.43333333333333335,0.43333333333333335,0.43333333333333335,0,0,2.5,descriptive_small_group
+category_by_answer_form,resume / mixed_record_list,full,11,7,11,11,7,0.36536796536796534,0.35986394557823126,0.36536796536796534,0.36536796536796534,0,2,1,descriptive
+category_by_answer_form,resume / mixed_record_list,rag,11,7,11,11,7,0.24848484848484848,0.22380952380952382,0.24848484848484848,0.24848484848484848,0,1,2,descriptive
+category_by_answer_form,resume / mixed_record_list,divide,11,7,11,11,7,0.42164502164502166,0.42448979591836733,0.42164502164502166,0.42164502164502166,0,2,2,descriptive
+category_by_answer_form,resume / name_identifier,full,9,6,9,9,6,0.9888888888888889,0.9833333333333334,0.9888888888888889,0.9888888888888889,0,1,1,descriptive_small_group
+category_by_answer_form,resume / name_identifier,rag,9,6,9,9,6,0.9888888888888889,0.9833333333333334,0.9888888888888889,0.9888888888888889,0,1,2,descriptive_small_group
+category_by_answer_form,resume / name_identifier,divide,9,6,9,9,6,0.8777777777777778,0.9,0.8777777777777778,0.8777777777777778,0,2,2,descriptive_small_group
+category_by_answer_form,swimming / name_identifier,full,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,1,descriptive_small_group
+category_by_answer_form,swimming / name_identifier,rag,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+category_by_answer_form,swimming / name_identifier,divide,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+category_by_cardinality,10kq / list,full,121,7,120,118,7,0.607909604519774,0.5760408860513903,0.6040277777777778,0.6040277777777778,0,19,1,descriptive
+category_by_cardinality,10kq / list,rag,121,7,118,118,7,0.5746569814366425,0.5476418597742128,0.5746569814366425,0.5650793650793651,2,20,3,descriptive
+category_by_cardinality,10kq / list,divide,121,7,120,118,7,0.5834140435835351,0.551838760756828,0.5820238095238095,0.5820238095238095,0,24,27,descriptive
+category_by_cardinality,10kq / single,full,6,4,6,6,4,1.0,1.0,1.0,1.0,0,0,1.0,descriptive_small_group
+category_by_cardinality,10kq / single,rag,6,4,6,6,4,1.0,1.0,1.0,1.0,0,0,2.0,descriptive_small_group
+category_by_cardinality,10kq / single,divide,6,4,6,6,4,1.0,1.0,1.0,1.0,0,0,25.0,descriptive_small_group
+category_by_cardinality,credit_agreement / list,full,6,6,6,4,4,1.0,1.0,0.9901960784313726,0.9901960784313726,0,1,1.0,descriptive_small_group
+category_by_cardinality,credit_agreement / list,rag,6,6,4,4,4,1.0,1.0,1.0,0.6666666666666666,2,1,3.5,descriptive_small_group
+category_by_cardinality,credit_agreement / list,divide,6,6,6,4,4,1.0,1.0,0.9950980392156863,0.9950980392156863,0,1,35.0,descriptive_small_group
+category_by_cardinality,credit_agreement / single,full,37,10,37,30,10,0.9657586206896551,0.9702689655172414,0.915479962721342,0.915479962721342,0,2,1,descriptive
+category_by_cardinality,credit_agreement / single,rag,37,10,30,30,10,0.970536398467433,0.9777522988505747,0.970536398467433,0.7869214041627834,7,0,3,descriptive
+category_by_cardinality,credit_agreement / single,divide,37,10,37,30,10,0.8284252873563218,0.874235632183908,0.7446691519105312,0.7446691519105312,0,8,38,descriptive
+category_by_cardinality,research / list,full,5,4,5,3,2,0.4444444444444444,0.5,0.6666666666666666,0.6666666666666666,0,0,1,descriptive_small_group
+category_by_cardinality,research / list,rag,5,4,4,3,2,0.4444444444444444,0.5,0.5833333333333333,0.4666666666666667,1,0,3,descriptive_small_group
+category_by_cardinality,research / list,divide,5,4,3,3,2,0.4444444444444444,0.5,0.4444444444444444,0.26666666666666666,2,0,16,descriptive_small_group
+category_by_cardinality,research / single,full,13,6,13,13,6,0.6153846153846154,0.7222222222222222,0.6153846153846154,0.6153846153846154,0,2,1,descriptive
+category_by_cardinality,research / single,rag,13,6,13,13,6,0.8461538461538461,0.9027777777777778,0.8461538461538461,0.8461538461538461,0,2,2,descriptive
+category_by_cardinality,research / single,divide,13,6,13,13,6,0.5215384615384615,0.6294444444444445,0.5215384615384615,0.5215384615384615,0,3,15,descriptive
+category_by_cardinality,resume / list,full,23,7,23,23,7,0.6530020703933748,0.6727891156462584,0.6530020703933748,0.6530020703933748,0,4,1,descriptive
+category_by_cardinality,resume / list,rag,23,7,23,23,7,0.5898550724637681,0.5722222222222222,0.5898550724637681,0.5898550724637681,0,3,2,descriptive
+category_by_cardinality,resume / list,divide,23,7,23,23,7,0.6291925465838509,0.6368480725623582,0.6291925465838509,0.6291925465838509,0,4,2,descriptive
+category_by_cardinality,resume / mixed_dynamic,full,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,1.0,descriptive_small_group
+category_by_cardinality,resume / mixed_dynamic,rag,2,2,2,2,2,0.36666666666666664,0.36666666666666664,0.36666666666666664,0.36666666666666664,0,0,3.0,descriptive_small_group
+category_by_cardinality,resume / mixed_dynamic,divide,2,2,2,2,2,0.43333333333333335,0.43333333333333335,0.43333333333333335,0.43333333333333335,0,0,2.5,descriptive_small_group
+category_by_cardinality,resume / single,full,4,3,4,4,3,0.925,0.9500000000000001,0.925,0.925,0,0,1.0,descriptive_small_group
+category_by_cardinality,resume / single,rag,4,3,4,4,3,0.925,0.9500000000000001,0.925,0.925,0,0,2.0,descriptive_small_group
+category_by_cardinality,resume / single,divide,4,3,4,4,3,0.925,0.9500000000000001,0.925,0.925,0,0,2.5,descriptive_small_group
+category_by_cardinality,swimming / single,full,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,1,descriptive_small_group
+category_by_cardinality,swimming / single,rag,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+category_by_cardinality,swimming / single,divide,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+category_by_length_group,10kq / empty,full,2,2,2,2,2,1.0,1.0,1.0,1.0,0,2,1.0,descriptive_small_group
+category_by_length_group,10kq / empty,rag,2,2,2,2,2,1.0,1.0,1.0,1.0,0,2,6.0,descriptive_small_group
+category_by_length_group,10kq / empty,divide,2,2,2,2,2,1.0,1.0,1.0,1.0,0,2,33.0,descriptive_small_group
+category_by_length_group,10kq / long_257_plus,full,10,6,10,9,6,0.8777777777777778,0.8166666666666667,0.865,0.865,0,0,1.0,descriptive_small_group
+category_by_length_group,10kq / long_257_plus,rag,10,6,9,9,6,0.5529100529100529,0.5515873015873016,0.5529100529100529,0.4976190476190476,1,0,3.5,descriptive_small_group
+category_by_length_group,10kq / long_257_plus,divide,10,6,10,9,6,0.6677248677248677,0.5571428571428572,0.6009523809523809,0.6009523809523809,0,1,35.0,descriptive_small_group
+category_by_length_group,10kq / medium_33_256,full,108,7,108,107,7,0.5778816199376947,0.5556349051705088,0.5725308641975309,0.5725308641975309,0,17,1.0,descriptive
+category_by_length_group,10kq / medium_33_256,rag,108,7,107,107,7,0.5685358255451713,0.5481161081780277,0.5685358255451713,0.5632716049382716,1,18,3.0,descriptive
+category_by_length_group,10kq / medium_33_256,divide,108,7,108,107,7,0.5685358255451713,0.5446458941814979,0.5725308641975309,0.5725308641975309,0,21,27.0,descriptive
+category_by_length_group,10kq / missing,full,1,1,0,0,0,,,,,0,0,1,descriptive_small_group
+category_by_length_group,10kq / missing,rag,1,1,0,0,0,,,,,0,0,2,descriptive_small_group
+category_by_length_group,10kq / missing,divide,1,1,0,0,0,,,,,0,0,19,descriptive_small_group
+category_by_length_group,10kq / short_1_32,full,6,4,6,6,4,1.0,1.0,1.0,1.0,0,0,1.0,descriptive_small_group
+category_by_length_group,10kq / short_1_32,rag,6,4,6,6,4,1.0,1.0,1.0,1.0,0,0,2.0,descriptive_small_group
+category_by_length_group,10kq / short_1_32,divide,6,4,6,6,4,1.0,1.0,1.0,1.0,0,0,25.0,descriptive_small_group
+category_by_length_group,credit_agreement / long_257_plus,full,2,2,2,2,2,0.83,0.83,0.83,0.83,0,0,1.0,descriptive_small_group
+category_by_length_group,credit_agreement / long_257_plus,rag,2,2,2,2,2,0.925,0.925,0.925,0.925,0,0,2.5,descriptive_small_group
+category_by_length_group,credit_agreement / long_257_plus,divide,2,2,2,2,2,0.81,0.81,0.81,0.81,0,0,31.0,descriptive_small_group
+category_by_length_group,credit_agreement / medium_33_256,full,9,7,9,6,5,0.9716666666666667,0.976,0.9634640522875817,0.9634640522875817,0,0,1,descriptive_small_group
+category_by_length_group,credit_agreement / medium_33_256,rag,9,7,6,6,5,0.9916666666666667,0.995,0.9916666666666667,0.6611111111111111,3,0,4,descriptive_small_group
+category_by_length_group,credit_agreement / medium_33_256,divide,9,7,9,6,5,0.9583333333333334,0.962,0.9356209150326797,0.9356209150326797,0,0,40,descriptive_small_group
+category_by_length_group,credit_agreement / null,full,1,1,1,1,1,1.0,1.0,1.0,1.0,0,1,1,descriptive_small_group
+category_by_length_group,credit_agreement / null,rag,1,1,1,1,1,1.0,1.0,1.0,1.0,0,1,5,descriptive_small_group
+category_by_length_group,credit_agreement / null,divide,1,1,1,1,1,1.0,1.0,1.0,1.0,0,1,36,descriptive_small_group
+category_by_length_group,credit_agreement / short_1_32,full,31,10,31,25,10,0.9793103448275862,0.9827586206896551,0.9187986651835373,0.9187986651835373,0,2,1,descriptive
+category_by_length_group,credit_agreement / short_1_32,rag,31,10,25,25,10,0.9726436781609196,0.9785919540229885,0.9726436781609196,0.7843900630329996,6,0,3,descriptive
+category_by_length_group,credit_agreement / short_1_32,divide,31,10,31,25,10,0.8193103448275862,0.8844252873563219,0.7252502780867631,0.7252502780867631,0,8,38,descriptive
+category_by_length_group,research / empty,full,1,1,1,1,1,0.0,0.0,0.0,0.0,0,0,1,descriptive_small_group
+category_by_length_group,research / empty,rag,1,1,1,1,1,0.0,0.0,0.0,0.0,0,0,3,descriptive_small_group
+category_by_length_group,research / empty,divide,1,1,1,1,1,0.0,0.0,0.0,0.0,0,0,16,descriptive_small_group
+category_by_length_group,research / long_257_plus,full,2,1,2,1,1,1.0,1.0,1.0,1.0,0,0,1.0,descriptive_small_group
+category_by_length_group,research / long_257_plus,rag,2,1,1,1,1,1.0,1.0,1.0,0.5,1,0,5.5,descriptive_small_group
+category_by_length_group,research / long_257_plus,divide,2,1,1,1,1,0.98,0.98,0.98,0.49,1,0,46.0,descriptive_small_group
+category_by_length_group,research / medium_33_256,full,2,2,2,2,2,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,0,1.0,descriptive_small_group
+category_by_length_group,research / medium_33_256,rag,2,2,2,2,2,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,0,2.0,descriptive_small_group
+category_by_length_group,research / medium_33_256,divide,2,2,2,2,2,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,0,11.5,descriptive_small_group
+category_by_length_group,research / null,full,1,1,1,1,1,1.0,1.0,1.0,1.0,0,1,1,descriptive_small_group
+category_by_length_group,research / null,rag,1,1,1,1,1,1.0,1.0,1.0,1.0,0,1,3,descriptive_small_group
+category_by_length_group,research / null,divide,1,1,1,1,1,1.0,1.0,1.0,1.0,0,1,4,descriptive_small_group
+category_by_length_group,research / short_1_32,full,12,5,12,11,5,0.5454545454545454,0.6,0.5833333333333334,0.5833333333333334,0,1,1.0,descriptive
+category_by_length_group,research / short_1_32,rag,12,5,12,11,5,0.8181818181818182,0.85,0.8333333333333334,0.8333333333333334,0,1,2.0,descriptive
+category_by_length_group,research / short_1_32,divide,12,5,11,11,5,0.43636363636363634,0.49,0.43636363636363634,0.4,1,2,15.0,descriptive
+category_by_length_group,resume / empty,full,6,4,6,6,4,0.6666666666666666,0.625,0.6666666666666666,0.6666666666666666,0,4,1.0,descriptive_small_group
+category_by_length_group,resume / empty,rag,6,4,6,6,4,0.5,0.375,0.5,0.5,0,3,2.0,descriptive_small_group
+category_by_length_group,resume / empty,divide,6,4,6,6,4,0.6666666666666666,0.625,0.6666666666666666,0.6666666666666666,0,3,2.0,descriptive_small_group
+category_by_length_group,resume / long_257_plus,full,4,4,4,4,4,0.5047619047619047,0.5047619047619047,0.5047619047619047,0.5047619047619047,0,0,1.0,descriptive_small_group
+category_by_length_group,resume / long_257_plus,rag,4,4,4,4,4,0.26666666666666666,0.26666666666666666,0.26666666666666666,0.26666666666666666,0,0,4.0,descriptive_small_group
+category_by_length_group,resume / long_257_plus,divide,4,4,4,4,4,0.4928571428571428,0.4928571428571428,0.4928571428571428,0.4928571428571428,0,0,2.5,descriptive_small_group
+category_by_length_group,resume / medium_33_256,full,9,6,9,9,6,0.5037037037037037,0.5222222222222223,0.5037037037037037,0.5037037037037037,0,0,1,descriptive_small_group
+category_by_length_group,resume / medium_33_256,rag,9,6,9,9,6,0.5592592592592592,0.6194444444444445,0.5592592592592592,0.5592592592592592,0,0,2,descriptive_small_group
+category_by_length_group,resume / medium_33_256,divide,9,6,9,9,6,0.5740740740740741,0.6416666666666666,0.5740740740740741,0.5740740740740741,0,0,2,descriptive_small_group
+category_by_length_group,resume / null,full,1,1,1,1,1,0.0,0.0,0.0,0.0,0,0,1,descriptive_small_group
+category_by_length_group,resume / null,rag,1,1,1,1,1,0.0,0.0,0.0,0.0,0,0,4,descriptive_small_group
+category_by_length_group,resume / null,divide,1,1,1,1,1,0.0,0.0,0.0,0.0,0,0,3,descriptive_small_group
+category_by_length_group,resume / short_1_32,full,9,6,9,9,6,0.9888888888888889,0.9833333333333334,0.9888888888888889,0.9888888888888889,0,0,1,descriptive_small_group
+category_by_length_group,resume / short_1_32,rag,9,6,9,9,6,0.9888888888888889,0.9833333333333334,0.9888888888888889,0.9888888888888889,0,0,2,descriptive_small_group
+category_by_length_group,resume / short_1_32,divide,9,6,9,9,6,0.8777777777777778,0.9,0.8777777777777778,0.8777777777777778,0,1,2,descriptive_small_group
+category_by_length_group,swimming / short_1_32,full,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,1,descriptive_small_group
+category_by_length_group,swimming / short_1_32,rag,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+category_by_length_group,swimming / short_1_32,divide,5,3,5,5,3,0.6,0.6666666666666666,0.6,0.6,0,2,2,descriptive_small_group
+gold_status,empty,full,9,7,9,9,7,0.6666666666666666,0.6428571428571429,0.6666666666666666,0.6666666666666666,0,6,1,descriptive_small_group
+gold_status,empty,rag,9,7,9,9,7,0.5555555555555556,0.5,0.5555555555555556,0.5555555555555556,0,5,2,descriptive_small_group
+gold_status,empty,divide,9,7,9,9,7,0.6666666666666666,0.6428571428571429,0.6666666666666666,0.6666666666666666,0,5,2,descriptive_small_group
+gold_status,missing,full,1,1,0,0,0,,,,,0,0,1,descriptive_small_group
+gold_status,missing,rag,1,1,0,0,0,,,,,0,0,2,descriptive_small_group
+gold_status,missing,divide,1,1,0,0,0,,,,,0,0,19,descriptive_small_group
+gold_status,null,full,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,1,descriptive_small_group
+gold_status,null,rag,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,4,descriptive_small_group
+gold_status,null,divide,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,4,descriptive_small_group
+gold_status,present,full,209,32,209,196,32,0.6861826848966187,0.7567414417602203,0.6893922617718924,0.6893922617718924,0,22,1,descriptive
+gold_status,present,rag,209,32,197,196,32,0.6798925974330619,0.7757146494144941,0.6815175081059905,0.6423873162530149,12,21,3,descriptive
+gold_status,present,divide,209,32,207,196,32,0.6420767568110988,0.6966284269836025,0.6353508819819782,0.6292709692357392,2,35,27,descriptive
+length_group,empty,full,9,7,9,9,7,0.6666666666666666,0.6428571428571429,0.6666666666666666,0.6666666666666666,0,6,1,descriptive_small_group
+length_group,empty,rag,9,7,9,9,7,0.5555555555555556,0.5,0.5555555555555556,0.5555555555555556,0,5,2,descriptive_small_group
+length_group,empty,divide,9,7,9,9,7,0.6666666666666666,0.6428571428571429,0.6666666666666666,0.6666666666666666,0,5,2,descriptive_small_group
+length_group,long_257_plus,full,18,13,18,16,13,0.7861904761904762,0.7368498168498169,0.796058201058201,0.796058201058201,0,0,1.0,descriptive
+length_group,long_257_plus,rag,18,13,16,16,13,0.5558035714285714,0.5558608058608059,0.5558035714285714,0.49404761904761907,2,0,3.0,descriptive
+length_group,long_257_plus,divide,18,13,17,16,13,0.6613095238095238,0.6087912087912087,0.6224089635854342,0.5878306878306878,1,1,24.5,descriptive
+length_group,medium_33_256,full,128,22,128,124,20,0.592983870967742,0.6618055501430115,0.5966498161764706,0.5966498161764706,0,17,1.0,descriptive
+length_group,medium_33_256,rag,128,22,124,124,20,0.5899193548387097,0.6930906378623097,0.5899193548387097,0.571484375,4,18,3.0,descriptive
+length_group,medium_33_256,divide,128,22,128,124,20,0.5893817204301075,0.690292729630191,0.5996400122549019,0.5996400122549019,0,21,27.0,descriptive
+length_group,missing,full,1,1,0,0,0,,,,,0,0,1,descriptive_small_group
+length_group,missing,rag,1,1,0,0,0,,,,,0,0,2,descriptive_small_group
+length_group,missing,divide,1,1,0,0,0,,,,,0,0,19,descriptive_small_group
+length_group,null,full,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,1,descriptive_small_group
+length_group,null,rag,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,4,descriptive_small_group
+length_group,null,divide,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,4,descriptive_small_group
+length_group,short_1_32,full,63,28,63,56,28,0.8639778325123153,0.883128078817734,0.8473453749315818,0.8473453749315818,0,5,1,descriptive
+length_group,short_1_32,rag,63,28,57,56,28,0.9145730706075533,0.9262828407224959,0.91607178866707,0.8288268564130633,6,3,2,descriptive
+length_group,short_1_32,divide,63,28,62,56,28,0.7532635467980295,0.8105090311986863,0.7126251390433815,0.7013136288998358,1,13,25,descriptive
+length_sensitivity,empty,full,9,7,9,9,7,0.6666666666666666,0.6428571428571429,0.6666666666666666,0.6666666666666666,0,6,1,descriptive_small_group
+length_sensitivity,empty,rag,9,7,9,9,7,0.5555555555555556,0.5,0.5555555555555556,0.5555555555555556,0,5,2,descriptive_small_group
+length_sensitivity,empty,divide,9,7,9,9,7,0.6666666666666666,0.6428571428571429,0.6666666666666666,0.6666666666666666,0,5,2,descriptive_small_group
+length_sensitivity,long_513_plus,full,8,7,8,6,5,0.8365079365079365,0.8038095238095238,0.8461309523809524,0.8461309523809524,0,0,1.0,descriptive_small_group
+length_sensitivity,long_513_plus,rag,8,7,6,6,5,0.4654761904761905,0.43357142857142855,0.4654761904761905,0.34910714285714284,2,0,5.5,descriptive_small_group
+length_sensitivity,long_513_plus,divide,8,7,7,6,5,0.6023809523809524,0.5728571428571428,0.5163265306122449,0.4517857142857143,1,1,24.5,descriptive_small_group
+length_sensitivity,medium_65_512,full,110,23,110,107,22,0.7223364485981308,0.7221925712433733,0.7202834224598931,0.7202834224598931,0,3,1.0,descriptive
+length_sensitivity,medium_65_512,rag,110,23,107,107,22,0.6989096573208723,0.7077332723723098,0.6989096573208723,0.6798484848484848,3,4,3.0,descriptive
+length_sensitivity,medium_65_512,divide,110,23,110,107,22,0.706386292834891,0.6948396300669027,0.714126559714795,0.714126559714795,0,5,27.0,descriptive
+length_sensitivity,missing,full,1,1,0,0,0,,,,,0,0,1,descriptive_small_group
+length_sensitivity,missing,rag,1,1,0,0,0,,,,,0,0,2,descriptive_small_group
+length_sensitivity,missing,divide,1,1,0,0,0,,,,,0,0,19,descriptive_small_group
+length_sensitivity,null,full,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,1,descriptive_small_group
+length_sensitivity,null,rag,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,4,descriptive_small_group
+length_sensitivity,null,divide,3,3,3,3,3,0.6666666666666666,0.6666666666666666,0.6666666666666666,0.6666666666666666,0,2,4,descriptive_small_group
+length_sensitivity,short_1_64,full,91,32,91,83,32,0.628707935189032,0.7261673850574712,0.6382720727548313,0.6382720727548313,0,19,1,descriptive
+length_sensitivity,short_1_64,rag,91,32,84,83,32,0.6708766098878272,0.7693965517241379,0.6747947454844007,0.622887457370216,7,17,3,descriptive
+length_sensitivity,short_1_64,divide,91,32,90,83,32,0.5620412685223654,0.6693965517241379,0.5483269476372925,0.5423013767841354,1,29,25,descriptive
+overall,all,full,222,33,221,208,33,0.6850567607679676,0.7498770381983555,0.6881582928069028,0.6881582928069028,0,30,1.0,descriptive
+overall,all,rag,222,33,209,208,33,0.6743218706580776,0.7607179309893761,0.6758801392195222,0.639180765144254,12,28,3.0,descriptive
+overall,all,divide,222,33,219,208,33,0.6434954054566123,0.6987254680987888,0.6370668153893584,0.6313015048428483,2,42,25.0,descriptive

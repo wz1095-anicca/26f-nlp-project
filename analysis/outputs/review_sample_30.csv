@@ -1,0 +1,31 @@
+﻿question_number,case,pdf,category,cardinality,question,review_state
+1,141-10kq-meta-company,dell_10q_fy2025q2.pdf,10kq,single,这份财报的申报公司名称是什么？,reviewed
+2,099-10kq-balance_sheet-shareholders_equity,dell_10q_fy2025q2.pdf,10kq,list,这份财报中，各报告期归属于股东的权益是多少？请保留期间、单位和适用范围。,reviewed
+3,171-10kq-balance_sheet-marketable_securities,mck_10q_fy2025q2.pdf,10kq,list,这份财报是否披露了可交易证券（marketable securities）的金额？如有，请保留期间及单位。,reviewed
+4,213-credit_agreement-terms-loan_commitment-currency,amzn_credit_agreement_2014_09_05.pdf,credit_agreement,single,这份贷款协议的贷款承诺金额使用什么货币？请给出三字母货币代码。,reviewed
+5,093-credit_agreement-parties-lenders,mmm_credit_agreement_2019_11_15.pdf,credit_agreement,list,列出这份3M贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。,reviewed
+6,207-credit_agreement-parties-lenders,ba_credit_agreement_2003_11_21.pdf,credit_agreement,list,列出这份Boeing贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。,reviewed
+7,202-research-title,shah24--flashattention-3.pdf,research,single,这篇论文的完整标题是什么？,reviewed
+8,030-research-authors,[li25] vlm survey.pdf,research,list,列出这篇论文的作者；按schema保留姓名，以及原文可提供的邮箱、单位。,reviewed
+9,183-research-ids,[fan24] rag survey.pdf,research,single,这篇论文的唯一标识符是什么？原文如包含arXiv版本后缀，也请核对。,reviewed
+10,036-resume-personalInfo-fullName,Resume-Academic01.pdf,resume,single,这份简历中候选人的完整姓名是什么（包括原文使用的称谓，如Dr.）？,reviewed
+11,163-resume-publications,Resume-Academic02.pdf,resume,list,列出这份简历中的学术发表，包括论文等；按schema核对年份、标题、作者、发表载体。,reviewed
+12,162-resume-personalInfo-contact-phones,Resume-Legal.pdf,resume,list,这份简历提供的电话号码是什么？,reviewed
+13,004-swimming-championship,ma_2023_sw_M-table1.pdf,swimming,single,这张游泳成绩表对应的赛事完整名称是什么？,reviewed
+14,028-swimming-event_details-sex,ma_2023_sw_M-table1.pdf,swimming,single,这张游泳成绩表是男子组还是女子组？,reviewed
+15,039-swimming-event_details-sex,ma_2023_sw_M-table3.pdf,swimming,single,这张游泳成绩表是男子组还是女子组？,reviewed
+16,147-10kq-meta-report_period_end_date,csco_10q_fy2025q2.pdf,10kq,single,这份Cisco财报的报告期结束日期是什么？请用YYYY-MM-DD表示。,reviewed
+17,061-10kq-other_disclosures-notional_options_value,mck_10q_fy2025q2.pdf,10kq,list,这份McKesson财报披露的期权合约名义价值是多少？保留期间、单位和数量级；不要把互换或远期合约当作期权。,reviewed
+18,032-10kq-cash_flow_statement-shares_repurchased,adp_10q_fy2025q2.pdf,10kq,list,这份ADP财报各期间回购的普通股数量是多少？请区分股数与回购金额，保留期间和数量级；原字段还提到retired。,reviewed
+19,158-credit_agreement-terms-loan_commitment-amount,adbe_credit_agreement_2000_08_09.pdf,credit_agreement,single,这份Adobe贷款协议中，所有贷款机构提供的贷款承诺总额是多少？,reviewed
+20,140-credit_agreement-parties-lead_arranger,adbe_credit_agreement_2000_08_09.pdf,credit_agreement,list,这份Adobe贷款协议的牵头安排机构（lead arranger）有哪些？不要直接把行政代理人当成牵头安排人。,reviewed
+21,023-credit_agreement-terms-maturity_date,ba_credit_agreement_2003_11_21.pdf,credit_agreement,single,这份Boeing贷款协议的最终到期日是什么？请区分Termination Date、延期和转为定期贷款后的Maturity Date。,reviewed
+22,206-research-title,[li25] vlm survey.pdf,research,single,这篇视觉语言模型综述的完整论文标题是什么？,reviewed
+23,149-research-keywords,[li25] vlm survey.pdf,research,list,这篇视觉语言模型综述涉及哪些主题或标签？按原字段List of topics or tags核对；不要求原文必须有Keywords栏目。,reviewed
+24,204-research-venue,shah24--flashattention-3.pdf,research,single,FlashAttention-3这份论文标明的发表场所是什么？请区分arXiv预印本平台与正式会议或期刊。,reviewed
+25,063-resume-personalInfo-personalStatement,Resume-Academic01.pdf,resume,single,这份简历开头的个人简介是什么？核对整段内容，不要求逐字照抄，但不能增加或遗漏核心事实。,reviewed
+26,081-resume-personalInfo-contact-phones,Resume-Finance.pdf,resume,list,这份财务人员简历提供的电话号码是什么？,reviewed
+27,074-resume-certificationsAndAwards,Resume-Legal.pdf,resume,list,这份法律人员简历列出了哪些资格、执业许可、荣誉或专业组织会员身份？按原字段范围核对，不只看Professional Affiliations。,reviewed
+28,001-swimming-championship,ma_2023_sw_M-table5.pdf,swimming,single,这张游泳成绩表对应的赛事完整名称是什么？,reviewed
+29,153-swimming-event_details-category,ma_2023_sw_M-table5.pdf,swimming,single,这张游泳成绩表的泳姿或项目类别是什么？不要将性别或200米距离作为泳姿。,reviewed
+30,111-10kq-income_statement-income_tax_expense,adp_10q_fy2025q2.pdf,10kq,list,这份ADP财报各期间的所得税费用是多少？请保留期间、单位和数量级，区分三个月与六个月。,reviewed

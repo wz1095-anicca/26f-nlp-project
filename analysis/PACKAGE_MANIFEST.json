@@ -1,0 +1,128 @@
+{
+  "source_workbook": {
+    "name": "Human_Review_Completed.xlsx",
+    "library_file_id": "libfile_dfe5f49e2af08191901c53e7835421f2",
+    "sha256": "e23e4a2d126efd462aa8daf0f7f5dd37561781e1a48c6294008a035a0a9a13de",
+    "preserved_byte_for_byte": true
+  },
+  "verification": {
+    "reviewed_questions": 30,
+    "method_output_records": 90,
+    "direct_judgments": 45,
+    "identical_output_inherited_judgments": 45,
+    "ai_assisted_questions": [
+      23,
+      24
+    ],
+    "pending_records": 0,
+    "original_automatic_tables_unchanged": true,
+    "new_model_calls": 0
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4175,
+      "sha256": "90ed0aca2cddb5b246165c4954c0eaa8fd020e70037fcae4499b9a2b0de5cfd6"
+    },
+    {
+      "path": "inputs/review_index.json",
+      "bytes": 6021,
+      "sha256": "a3b81f9e7a767d536198ea4ff14839712903189f55b4eaf97e64067d5a90c220"
+    },
+    {
+      "path": "inputs/review_input_map.json",
+      "bytes": 14689,
+      "sha256": "6c4e4c0d0a1cbf702b77654a6afff50e4a48ff4dc5dddedecd81ef52b5326c05"
+    },
+    {
+      "path": "inputs/review_key.csv",
+      "bytes": 5520,
+      "sha256": "19eff1b1e32306e28b5d3c4777074d664cc79a7d88f4accb0a7cc9d134cb00a8"
+    },
+    {
+      "path": "inputs/review_manifest.json",
+      "bytes": 109687,
+      "sha256": "292b1ceb5ae3243f28edfc5b3a701e5b92108b20e564a80a81c627dc1cfb1408"
+    },
+    {
+      "path": "inputs/sampling_record.json",
+      "bytes": 9957,
+      "sha256": "d1dee5853206e56a2bc3fe41d495c624aa3bf9cc9617f325c74127d9c7b27fa8"
+    },
+    {
+      "path": "outputs/Analysis_Findings_EN.md",
+      "bytes": 4712,
+      "sha256": "e85e315ec3f01a03712ad922e5113e5c900cd3989c40da52c10fec6adfc956dc"
+    },
+    {
+      "path": "outputs/Human_Review_Completed.xlsx",
+      "bytes": 2256045,
+      "sha256": "e23e4a2d126efd462aa8daf0f7f5dd37561781e1a48c6294008a035a0a9a13de"
+    },
+    {
+      "path": "outputs/Human_Review_Summary_EN.md",
+      "bytes": 8172,
+      "sha256": "11a0836158b072af51ffac573a9e1ba22ad714a49f20f9834adea19f3cc54809"
+    },
+    {
+      "path": "outputs/analysis_metadata.json",
+      "bytes": 1003,
+      "sha256": "fbafa4e8275a60d74898fb72a997d8744226d7c331e36aeca793a52674c35296"
+    },
+    {
+      "path": "outputs/case_features.csv",
+      "bytes": 50527,
+      "sha256": "4e7e7909fccb905dcd6d689ca347af2fcba361e83979d3a4f19e63061505f140"
+    },
+    {
+      "path": "outputs/field_labels_for_confirmation.csv",
+      "bytes": 184752,
+      "sha256": "b69e990e9b0f027bcde491ac7a41db9d65ff604d90dc0edcdbf2e7dac5cbde8f"
+    },
+    {
+      "path": "outputs/group_results.csv",
+      "bytes": 32723,
+      "sha256": "65c97bf07863102319fd28ba71d9a9fb3d81aac20330b489e9829afcf9be94ef"
+    },
+    {
+      "path": "outputs/human_review_30.csv",
+      "bytes": 35548,
+      "sha256": "befd1dd91cf032dd0dfac14a5b9002002714006ab248a279786085d2c623189b"
+    },
+    {
+      "path": "outputs/human_review_30_summary.json",
+      "bytes": 25853,
+      "sha256": "31cceaf2f52eb15fd14e94f35beede48e9ada5baec74f0373edb51ecd6c6de17"
+    },
+    {
+      "path": "outputs/predictions_long.csv",
+      "bytes": 176749,
+      "sha256": "2f5677d3bf4734cfed618bfe4bdd99af35902e9bb0bb4251a72ff48aed97e69f"
+    },
+    {
+      "path": "outputs/review_sample_30.csv",
+      "bytes": 5611,
+      "sha256": "6dfef16617ea825773eaf65d941eceac18fa1f3712eefff67052b7b705ca3a4a"
+    },
+    {
+      "path": "outputs/scoring_flags.csv",
+      "bytes": 94,
+      "sha256": "9e8cb852f2f611bda0e95fc9be7ffd218f721a4e89414540a0fdec24030598fa"
+    },
+    {
+      "path": "rebuild_analysis.py",
+      "bytes": 8778,
+      "sha256": "6d6941e296eb79f1ea3c9bbafdc643b4a8e5226fe55491eedcae00dfdcae1f0c"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 9,
+      "sha256": "bb4e9a84677512c9085bf632fb963f8cd2cd6cdd42b45f4ddf29463cf38f04b0"
+    },
+    {
+      "path": "summarize_review.py",
+      "bytes": 7700,
+      "sha256": "9692f9780c91d95305760a017b4928105158c69dd0fbcb69f1c16edc96083f17"
+    }
+  ]
+}

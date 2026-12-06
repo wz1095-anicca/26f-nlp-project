@@ -1,0 +1,167 @@
+[
+  {
+    "case": "141-10kq-meta-company",
+    "start": 24,
+    "question": "这份财报的申报公司名称是什么？"
+  },
+  {
+    "case": "099-10kq-balance_sheet-shareholders_equity",
+    "start": 44,
+    "question": "这份财报中，各报告期归属于股东的权益是多少？请保留期间、单位和适用范围。"
+  },
+  {
+    "case": "171-10kq-balance_sheet-marketable_securities",
+    "start": 96,
+    "question": "这份财报是否披露了可交易证券（marketable securities）的金额？如有，请保留期间及单位。"
+  },
+  {
+    "case": "213-credit_agreement-terms-loan_commitment-currency",
+    "start": 116,
+    "question": "这份贷款协议的贷款承诺金额使用什么货币？请给出三字母货币代码。"
+  },
+  {
+    "case": "093-credit_agreement-parties-lenders",
+    "start": 136,
+    "question": "列出这份3M贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。"
+  },
+  {
+    "case": "207-credit_agreement-parties-lenders",
+    "start": 170,
+    "question": "列出这份Boeing贷款协议中所有提供贷款的机构（含题目要求的受让人，如有）。"
+  },
+  {
+    "case": "202-research-title",
+    "start": 571,
+    "question": "这篇论文的完整标题是什么？"
+  },
+  {
+    "case": "030-research-authors",
+    "start": 591,
+    "question": "列出这篇论文的作者；按schema保留姓名，以及原文可提供的邮箱、单位。"
+  },
+  {
+    "case": "183-research-ids",
+    "start": 611,
+    "question": "这篇论文的唯一标识符是什么？原文如包含arXiv版本后缀，也请核对。"
+  },
+  {
+    "case": "036-resume-personalInfo-fullName",
+    "start": 654,
+    "question": "这份简历中候选人的完整姓名是什么（包括原文使用的称谓，如Dr.）？"
+  },
+  {
+    "case": "163-resume-publications",
+    "start": 674,
+    "question": "列出这份简历中的学术发表，包括论文等；按schema核对年份、标题、作者、发表载体。"
+  },
+  {
+    "case": "162-resume-personalInfo-contact-phones",
+    "start": 736,
+    "question": "这份简历提供的电话号码是什么？"
+  },
+  {
+    "case": "004-swimming-championship",
+    "start": 756,
+    "question": "这张游泳成绩表对应的赛事完整名称是什么？"
+  },
+  {
+    "case": "028-swimming-event_details-sex",
+    "start": 776,
+    "question": "这张游泳成绩表是男子组还是女子组？"
+  },
+  {
+    "case": "039-swimming-event_details-sex",
+    "start": 796,
+    "question": "这张游泳成绩表是男子组还是女子组？"
+  },
+  {
+    "case": "147-10kq-meta-report_period_end_date",
+    "start": 840,
+    "question": "这份Cisco财报的报告期结束日期是什么？请用YYYY-MM-DD表示。",
+    "number": 16
+  },
+  {
+    "case": "061-10kq-other_disclosures-notional_options_value",
+    "start": 856,
+    "question": "这份McKesson财报披露的期权合约名义价值是多少？保留期间、单位和数量级；不要把互换或远期合约当作期权。",
+    "number": 17
+  },
+  {
+    "case": "032-10kq-cash_flow_statement-shares_repurchased",
+    "start": 877,
+    "question": "这份ADP财报各期间回购的普通股数量是多少？请区分股数与回购金额，保留期间和数量级；原字段还提到retired。",
+    "number": 18
+  },
+  {
+    "case": "158-credit_agreement-terms-loan_commitment-amount",
+    "start": 896,
+    "question": "这份Adobe贷款协议中，所有贷款机构提供的贷款承诺总额是多少？",
+    "number": 19
+  },
+  {
+    "case": "140-credit_agreement-parties-lead_arranger",
+    "start": 932,
+    "question": "这份Adobe贷款协议的牵头安排机构（lead arranger）有哪些？不要直接把行政代理人当成牵头安排人。",
+    "number": 20
+  },
+  {
+    "case": "023-credit_agreement-terms-maturity_date",
+    "start": 953,
+    "question": "这份Boeing贷款协议的最终到期日是什么？请区分Termination Date、延期和转为定期贷款后的Maturity Date。",
+    "number": 21
+  },
+  {
+    "case": "206-research-title",
+    "start": 973,
+    "question": "这篇视觉语言模型综述的完整论文标题是什么？",
+    "number": 22
+  },
+  {
+    "case": "149-research-keywords",
+    "start": 989,
+    "question": "这篇视觉语言模型综述涉及哪些主题或标签？按原字段List of topics or tags核对；不要求原文必须有Keywords栏目。",
+    "number": 23
+  },
+  {
+    "case": "204-research-venue",
+    "start": 1062,
+    "question": "FlashAttention-3这份论文标明的发表场所是什么？请区分arXiv预印本平台与正式会议或期刊。",
+    "number": 24
+  },
+  {
+    "case": "063-resume-personalInfo-personalStatement",
+    "start": 1126,
+    "question": "这份简历开头的个人简介是什么？核对整段内容，不要求逐字照抄，但不能增加或遗漏核心事实。",
+    "number": 25
+  },
+  {
+    "case": "081-resume-personalInfo-contact-phones",
+    "start": 1142,
+    "question": "这份财务人员简历提供的电话号码是什么？",
+    "number": 26
+  },
+  {
+    "case": "074-resume-certificationsAndAwards",
+    "start": 1161,
+    "question": "这份法律人员简历列出了哪些资格、执业许可、荣誉或专业组织会员身份？按原字段范围核对，不只看Professional Affiliations。",
+    "number": 27
+  },
+  {
+    "case": "001-swimming-championship",
+    "start": 1187,
+    "question": "这张游泳成绩表对应的赛事完整名称是什么？",
+    "number": 28
+  },
+  {
+    "case": "153-swimming-event_details-category",
+    "start": 1203,
+    "question": "这张游泳成绩表的泳姿或项目类别是什么？不要将性别或200米距离作为泳姿。",
+    "number": 29
+  },
+  {
+    "case": "111-10kq-income_statement-income_tax_expense",
+    "start": 1219,
+    "question": "这份ADP财报各期间的所得税费用是多少？请保留期间、单位和数量级，区分三个月与六个月。",
+    "number": 30
+  }
+]
