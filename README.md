@@ -4,6 +4,25 @@
 
 一次实验给定一份 PDF 和 ExtractBench schema 里的一个字段，例如“这份财报是哪家公司提交的”。三条 pipeline 共用同一份逐页文本、同一道题、同一个输出 schema 和同一型号的 reader（`gpt-6.2-sol`，low）。每次调用都从新上下文开始。三条路径分别决定本次调用能看到哪些原文或中间笔记。参考答案只进入评分阶段。[单题入口](tools/replay.py) · [三条 pipeline 的实现](experiment/reading.py)
 
+## Hint variant handoff
+
+[英文论文提纲](docs/paper-outline.md)从 222 道 ExtractBench 原题的比较出发，讨论同一份 PDF 被问几次怎样改变 reader 成本，再用财报字段检验一段短提示能否改善答案覆盖。[实验与结果索引](experiment/runs/hint-followup/README.md) · [23 道留出题](experiment/runs/hint-variant/README.md)
+
+在一份干净的 `feature/hint-variant` checkout 根目录解压配套的 `hint-variant-data-handoff.zip`。ZIP 内的 `hint-variant-handoff-manifest.json` 记录对应的完整 commit 和各文件的 SHA-256。早期 222 题的记录随 Git 分发，后续实验的逐题输入、原始回答、评分和参考记录随 ZIP 分发。只复算下列表格时，Python 环境安装 `tiktoken==0.14.0` 即可，ZIP 提供该实验使用的词表。
+
+```sh
+unzip -n /path/to/hint-variant-data-handoff.zip
+export TIKTOKEN_CACHE_DIR="$PWD/experiment/runs/hint-followup/costs/tokenizer-cache"
+python experiment/runs/hint-followup/costs/reuse_sensitivity.py
+python experiment/runs/hint-followup/costs/estimate.py
+python experiment/runs/hint-variant/summarize.py
+python experiment/runs/hint-variant/completion_analysis.py
+python experiment/runs/hint-followup/full-factorial/analyze.py
+python experiment/runs/hint-followup/native-issuer-rag/score.py
+```
+
+这些命令读取已有记录。第一条 Python 命令输出 121 道两边都满分的题在三种复用条件下的成本比较，以及将未交卷计零后的 221 题均分。其余脚本分别复算 reader 费用、提示实验、Full 对照和三个新增发行人的参考记录覆盖率。重新调用模型的环境见 [REPRODUCE.md](REPRODUCE.md)。
+
 ## Full-document
 
 整个文档一次送给模型。这里的“全文”是从 PDF 提取的逐页文本，包含页码。五份扫描版简历使用随包提供的同一套 OCR 文本。

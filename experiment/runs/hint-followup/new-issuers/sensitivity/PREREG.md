@@ -1,0 +1,5 @@
+# Exploratory scope-wording sensitivity
+
+The clear-scope extension reached a ceiling. This follow-up was selected after seeing that result and frozen before its own calls. For all three new issuers run the exact original RAG and RAG-plus-domain arms on revenue. Replace one sentence that explicitly requires the consolidated figure and every business grouping with "For each period give all applicable revenue records." Preserve all other text, including the quarter definitions, units, excluded items and the instruction for formatting business labels. The "business" schema property remains required. Thus the resulting prompt still implies that business-level rows are possible.
+
+Use the same original three PDF texts, previous gold (22 comparative revenue records), evaluator, aliases, model, source parsing, index builder and action limit. Report exact record F1 for all three pairs, all wrong or missing records and all no-submissions. Compare with the earlier explicit-scope RAG arms descriptively. This is a one-run, 3-issuer post hoc wording check using the same underlying cases.

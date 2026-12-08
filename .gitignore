@@ -8,3 +8,20 @@ __pycache__/
 
 # Paper PDFs are kept locally only (publisher copyright); see papers/README.md for links
 /papers/core/*.pdf
+
+# The hint-variant companion archive carries generated experiment data.
+/hint-variant-handoff-manifest.json
+/analysis/outputs/rag_attribution.json
+/experiment/runs/hint-variant/full/
+/experiment/runs/hint-variant/rag-*/
+/experiment/runs/hint-variant/*.log
+/experiment/runs/hint-variant/summary.json
+/experiment/runs/hint-variant/completion-analysis.json
+/experiment/runs/hint-variant/four-method-scores.md
+/experiment/runs/hint-followup/**
+!/experiment/runs/hint-followup/**/
+!/experiment/runs/hint-followup/**/*.py
+!/experiment/runs/hint-followup/**/*.md
+!/experiment/runs/hint-followup/new-issuers/domain.txt
+!/experiment/runs/hint-followup/new-issuers/sensitivity/domain.txt
+!/experiment/runs/hint-followup/native-issuer-rag/domain.txt
