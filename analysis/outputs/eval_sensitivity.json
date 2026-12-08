@@ -1,0 +1,364 @@
+{
+ "domain_cardinality": [
+  {
+   "domain": "10kq",
+   "cardinality": "list",
+   "questions": 118,
+   "documents": 7,
+   "full": 0.607909604519774,
+   "rag": 0.5746569814366425,
+   "divide": 0.5834140435835351
+  },
+  {
+   "domain": "10kq",
+   "cardinality": "single",
+   "questions": 6,
+   "documents": 4,
+   "full": 1.0,
+   "rag": 1.0,
+   "divide": 1.0
+  },
+  {
+   "domain": "credit_agreement",
+   "cardinality": "list",
+   "questions": 4,
+   "documents": 4,
+   "full": 1.0,
+   "rag": 1.0,
+   "divide": 1.0
+  },
+  {
+   "domain": "credit_agreement",
+   "cardinality": "single",
+   "questions": 30,
+   "documents": 10,
+   "full": 0.9657586206896552,
+   "rag": 0.9705363984674329,
+   "divide": 0.8284252873563218
+  },
+  {
+   "domain": "research",
+   "cardinality": "list",
+   "questions": 3,
+   "documents": 2,
+   "full": 0.4444444444444444,
+   "rag": 0.4444444444444444,
+   "divide": 0.4444444444444444
+  },
+  {
+   "domain": "research",
+   "cardinality": "single",
+   "questions": 13,
+   "documents": 6,
+   "full": 0.6153846153846154,
+   "rag": 0.8461538461538461,
+   "divide": 0.5215384615384615
+  },
+  {
+   "domain": "resume",
+   "cardinality": "list",
+   "questions": 23,
+   "documents": 7,
+   "full": 0.6530020703933748,
+   "rag": 0.5898550724637681,
+   "divide": 0.6291925465838509
+  },
+  {
+   "domain": "resume",
+   "cardinality": "mixed_dynamic",
+   "questions": 2,
+   "documents": 2,
+   "full": 0.36666666666666664,
+   "rag": 0.36666666666666664,
+   "divide": 0.43333333333333335
+  },
+  {
+   "domain": "resume",
+   "cardinality": "single",
+   "questions": 4,
+   "documents": 3,
+   "full": 0.925,
+   "rag": 0.925,
+   "divide": 0.925
+  },
+  {
+   "domain": "swimming",
+   "cardinality": "single",
+   "questions": 5,
+   "documents": 3,
+   "full": 0.6,
+   "rag": 0.6,
+   "divide": 0.6
+  }
+ ],
+ "attribution": [
+  {
+   "category": "partial_answer",
+   "retrieval_related": true,
+   "questions": 4,
+   "gap_sum": 3.0238095238095237,
+   "gap_share": 0.4194187582562747
+  },
+  {
+   "category": "output_convention",
+   "retrieval_related": false,
+   "questions": 2,
+   "gap_sum": 1.9,
+   "gap_share": 0.26354029062087186
+  },
+  {
+   "category": "judge_gold_wording",
+   "retrieval_related": false,
+   "questions": 5,
+   "gap_sum": 1.2857142857142856,
+   "gap_share": 0.178335535006605
+  },
+  {
+   "category": "field_scope",
+   "retrieval_related": false,
+   "questions": 1,
+   "gap_sum": 1.0,
+   "gap_share": 0.13870541611624834
+  }
+ ],
+ "sensitivity": {
+  "all": {
+   "questions": 208,
+   "documents": 33,
+   "dropped": 0,
+   "full": 0.6850567607679677,
+   "rag": 0.6743218706580776,
+   "divide": 0.6434954054566124,
+   "document_weighted": {
+    "full": 0.7498770381983555,
+    "rag": 0.7607179309893761,
+    "divide": 0.6987254680987888
+   },
+   "full_minus_rag": 0.01073489010989015,
+   "full_minus_divide": 0.0415613553113553,
+   "tests": {
+    "full_minus_rag": {
+     "mean_diff": 0.010734890109890111,
+     "ci95": [
+      -0.02701949173451764,
+      0.0410094246031746
+     ],
+     "wins_losses_ties": [
+      12,
+      9,
+      187
+     ],
+     "sign_test_p": 0.6636238098144531,
+     "questions": 208,
+     "documents": 33
+    },
+    "full_minus_divide": {
+     "mean_diff": 0.04156135531135531,
+     "ci95": [
+      0.016740878169449597,
+      0.07481904761904762
+     ],
+     "wins_losses_ties": [
+      18,
+      5,
+      185
+     ],
+     "sign_test_p": 0.010622024536132812,
+     "questions": 208,
+     "documents": 33
+    }
+   }
+  },
+  "A_drop_eval_flagged_rag_losses": {
+   "questions": 200,
+   "documents": 33,
+   "dropped": 8,
+   "full": 0.6778637931034482,
+   "rag": 0.687628078817734,
+   "divide": 0.6367114121510673,
+   "document_weighted": {
+    "full": 0.7518424061637234,
+    "rag": 0.7876842609557061,
+    "divide": 0.7025686619419826
+   },
+   "full_minus_rag": -0.00976428571428578,
+   "full_minus_divide": 0.04115238095238094,
+   "tests": {
+    "full_minus_rag": {
+     "mean_diff": -0.009764285714285713,
+     "ci95": [
+      -0.04465783664459161,
+      0.015153931339977854
+     ],
+     "wins_losses_ties": [
+      4,
+      9,
+      187
+     ],
+     "sign_test_p": 0.266845703125,
+     "questions": 200,
+     "documents": 33
+    },
+    "full_minus_divide": {
+     "mean_diff": 0.041152380952380954,
+     "ci95": [
+      0.015019263368777933,
+      0.07621118012422361
+     ],
+     "wins_losses_ties": [
+      15,
+      4,
+      181
+     ],
+     "sign_test_p": 0.0192108154296875,
+     "questions": 200,
+     "documents": 33
+    }
+   }
+  },
+  "B_drop_gold_flagged_by_audit": {
+   "questions": 202,
+   "documents": 33,
+   "dropped": 6,
+   "full": 0.6964940902957291,
+   "rag": 0.6821400120307598,
+   "divide": 0.650397909249053,
+   "document_weighted": {
+    "full": 0.7628069938063297,
+    "rag": 0.7686120945027347,
+    "divide": 0.7075417750575106
+   },
+   "full_minus_rag": 0.014354078264969261,
+   "full_minus_divide": 0.04609618104667601,
+   "tests": {
+    "full_minus_rag": {
+     "mean_diff": 0.014354078264969355,
+     "ci95": [
+      -0.023197278911564628,
+      0.04507352941176471
+     ],
+     "wins_losses_ties": [
+      12,
+      8,
+      182
+     ],
+     "sign_test_p": 0.5034446716308594,
+     "questions": 202,
+     "documents": 33
+    },
+    "full_minus_divide": {
+     "mean_diff": 0.046096181046676094,
+     "ci95": [
+      0.022212257100149475,
+      0.07998367346938776
+     ],
+     "wins_losses_ties": [
+      18,
+      4,
+      180
+     ],
+     "sign_test_p": 0.004343509674072266,
+     "questions": 202,
+     "documents": 33
+    }
+   }
+  },
+  "A_and_B": {
+   "questions": 194,
+   "documents": 33,
+   "dropped": 14,
+   "full": 0.6895503021685033,
+   "rag": 0.6961801499839182,
+   "divide": 0.6436887410492104,
+   "document_weighted": {
+    "full": 0.7628247789108021,
+    "rag": 0.79446778244511,
+    "divide": 0.7092729598227511
+   },
+   "full_minus_rag": -0.006629847815414869,
+   "full_minus_divide": 0.04586156111929296,
+   "tests": {
+    "full_minus_rag": {
+     "mean_diff": -0.0066298478154148245,
+     "ci95": [
+      -0.040857142857142856,
+      0.018143664245359164
+     ],
+     "wins_losses_ties": [
+      4,
+      8,
+      182
+     ],
+     "sign_test_p": 0.3876953125,
+     "questions": 194,
+     "documents": 33
+    },
+    "full_minus_divide": {
+     "mean_diff": 0.04586156111929308,
+     "ci95": [
+      0.02072804232804233,
+      0.08134038800705468
+     ],
+     "wins_losses_ties": [
+      15,
+      3,
+      176
+     ],
+     "sign_test_p": 0.007537841796875,
+     "questions": 194,
+     "documents": 33
+    }
+   }
+  }
+ },
+ "failure_inclusive": {
+  "questions": 221,
+  "no_submission": {
+   "full": 0,
+   "rag": 12,
+   "divide": 2
+  },
+  "full": 0.6881582928069027,
+  "rag": 0.639180765144254,
+  "divide": 0.6313015048428483,
+  "full_minus_rag": {
+   "mean_diff": 0.04897752766264877,
+   "ci95": [
+    0.015043828476664297,
+    0.0844433712182191
+   ],
+   "wins_losses_ties": [
+    21,
+    9,
+    191
+   ],
+   "sign_test_p": 0.04277394525706768,
+   "questions": 221,
+   "documents": 33
+  },
+  "full_minus_divide": {
+   "mean_diff": 0.0568567879640544,
+   "ci95": [
+    0.02656399567701096,
+    0.09709467120181405
+   ],
+   "wins_losses_ties": [
+    24,
+    7,
+    190
+   ],
+   "sign_test_p": 0.003326892852783203,
+   "questions": 221,
+   "documents": 33
+  }
+ },
+ "gold_flagged_cases": [
+  "063-resume-personalInfo-personalStatement",
+  "074-resume-certificationsAndAwards",
+  "099-10kq-balance_sheet-shareholders_equity",
+  "141-10kq-meta-company",
+  "149-research-keywords",
+  "171-10kq-balance_sheet-marketable_securities",
+  "207-credit_agreement-parties-lenders"
+ ]
+}
