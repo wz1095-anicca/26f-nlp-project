@@ -1,0 +1,346 @@
+{
+ "seed": "hint-variant-2026-12-07",
+ "dev": [
+  {
+   "pdf": "adp_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_income",
+   "gold_items": 16,
+   "segment_items": 12,
+   "batch05_case": "160-10kq-income_statement-operating_income"
+  },
+  {
+   "pdf": "adp_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue_growth",
+   "gold_items": 8,
+   "segment_items": 4,
+   "batch05_case": "194-10kq-income_statement-revenue_growth"
+  },
+  {
+   "pdf": "csco_10q_fy2025q2.pdf",
+   "field": "income_statement.gross_margin",
+   "gold_items": 16,
+   "segment_items": 12,
+   "batch05_case": "148-10kq-income_statement-gross_margin"
+  },
+  {
+   "pdf": "csco_10q_fy2025q2.pdf",
+   "field": "income_statement.gross_profit",
+   "gold_items": 16,
+   "segment_items": 12,
+   "batch05_case": "044-10kq-income_statement-gross_profit"
+  },
+  {
+   "pdf": "csco_10q_fy2025q2.pdf",
+   "field": "balance_sheet.goodwill",
+   "gold_items": 8,
+   "segment_items": 6,
+   "batch05_case": "195-10kq-balance_sheet-goodwill"
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_income",
+   "gold_items": 12,
+   "segment_items": 8,
+   "batch05_case": "059-10kq-income_statement-operating_income"
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue",
+   "gold_items": 12,
+   "segment_items": 8,
+   "batch05_case": "053-10kq-income_statement-revenue"
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue_growth",
+   "gold_items": 10,
+   "segment_items": 8,
+   "batch05_case": "180-10kq-income_statement-revenue_growth"
+  },
+  {
+   "pdf": "nke_10q_fy2025q2.pdf",
+   "field": "balance_sheet.inventories",
+   "gold_items": 14,
+   "segment_items": 12,
+   "batch05_case": "198-10kq-balance_sheet-inventories"
+  },
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue",
+   "gold_items": 36,
+   "segment_items": 32,
+   "batch05_case": "121-10kq-income_statement-revenue"
+  }
+ ],
+ "held_out": [
+  {
+   "pdf": "adp_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_margin",
+   "gold_items": 12,
+   "segment_items": 8,
+   "batch05_case": null
+  },
+  {
+   "pdf": "adp_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue",
+   "gold_items": 16,
+   "segment_items": 12,
+   "batch05_case": null
+  },
+  {
+   "pdf": "csco_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue",
+   "gold_items": 24,
+   "segment_items": 20,
+   "batch05_case": null
+  },
+  {
+   "pdf": "csco_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue_growth",
+   "gold_items": 20,
+   "segment_items": 18,
+   "batch05_case": null
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_margin",
+   "gold_items": 12,
+   "segment_items": 8,
+   "batch05_case": null
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "income_statement.restructuring_charge",
+   "gold_items": 2,
+   "segment_items": 1,
+   "batch05_case": null
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue_growth",
+   "gold_items": 7,
+   "segment_items": 4,
+   "batch05_case": null
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "balance_sheet.goodwill",
+   "gold_items": 8,
+   "segment_items": 6,
+   "batch05_case": null
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_margin",
+   "gold_items": 17,
+   "segment_items": 16,
+   "batch05_case": null
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "income_statement.restructuring_charge",
+   "gold_items": 13,
+   "segment_items": 12,
+   "batch05_case": null
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue",
+   "gold_items": 23,
+   "segment_items": 19,
+   "batch05_case": null
+  },
+  {
+   "pdf": "nke_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_income",
+   "gold_items": 28,
+   "segment_items": 24,
+   "batch05_case": null
+  },
+  {
+   "pdf": "nke_10q_fy2025q2.pdf",
+   "field": "balance_sheet.accounts_receivable",
+   "gold_items": 16,
+   "segment_items": 14,
+   "batch05_case": null
+  },
+  {
+   "pdf": "nke_10q_fy2025q2.pdf",
+   "field": "balance_sheet.total_receivables",
+   "gold_items": 16,
+   "segment_items": 14,
+   "batch05_case": null
+  },
+  {
+   "pdf": "tho_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue",
+   "gold_items": 16,
+   "segment_items": 12,
+   "batch05_case": null
+  },
+  {
+   "pdf": "tho_10q_fy2025q2.pdf",
+   "field": "income_statement.gross_margin",
+   "gold_items": 20,
+   "segment_items": 16,
+   "batch05_case": null
+  },
+  {
+   "pdf": "tho_10q_fy2025q2.pdf",
+   "field": "income_statement.gross_profit",
+   "gold_items": 20,
+   "segment_items": 16,
+   "batch05_case": null
+  },
+  {
+   "pdf": "tho_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue_growth",
+   "gold_items": 8,
+   "segment_items": 6,
+   "batch05_case": null
+  },
+  {
+   "pdf": "tho_10q_fy2025q2.pdf",
+   "field": "balance_sheet.goodwill",
+   "gold_items": 10,
+   "segment_items": 8,
+   "batch05_case": null
+  },
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "income_statement.gross_margin",
+   "gold_items": 16,
+   "segment_items": 12,
+   "batch05_case": null
+  },
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "income_statement.gross_profit",
+   "gold_items": 16,
+   "segment_items": 12,
+   "batch05_case": null
+  },
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "income_statement.revenue_growth",
+   "gold_items": 12,
+   "segment_items": 10,
+   "batch05_case": null
+  },
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "balance_sheet.goodwill",
+   "gold_items": 6,
+   "segment_items": 4,
+   "batch05_case": null
+  }
+ ],
+ "control": [
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_expenses",
+   "gold_items": 4,
+   "segment_items": 0,
+   "batch05_case": "130-10kq-income_statement-operating_expenses"
+  },
+  {
+   "pdf": "nke_10q_fy2025q2.pdf",
+   "field": "cash_flow_statement.financing_cash_flow",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "066-10kq-cash_flow_statement-financing_cash_flow"
+  },
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "income_statement.operating_margin",
+   "gold_items": 4,
+   "segment_items": 0,
+   "batch05_case": "087-10kq-income_statement-operating_margin"
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "balance_sheet.shareholders_equity",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "058-10kq-balance_sheet-shareholders_equity"
+  },
+  {
+   "pdf": "wdc_10q_fy2025q2.pdf",
+   "field": "income_statement.net_income_growth",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "212-10kq-income_statement-net_income_growth"
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "balance_sheet.property_plant_and_equipment",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "034-10kq-balance_sheet-property_plant_and_equipment"
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "income_statement.gross_profit",
+   "gold_items": 4,
+   "segment_items": 0,
+   "batch05_case": "151-10kq-income_statement-gross_profit"
+  },
+  {
+   "pdf": "adp_10q_fy2025q2.pdf",
+   "field": "balance_sheet.additional_paid_in_capital",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "177-10kq-balance_sheet-additional_paid_in_capital"
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "balance_sheet.retained_earnings",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "200-10kq-balance_sheet-retained_earnings"
+  },
+  {
+   "pdf": "adp_10q_fy2025q2.pdf",
+   "field": "balance_sheet.total_debt",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "109-10kq-balance_sheet-total_debt"
+  },
+  {
+   "pdf": "dell_10q_fy2025q2.pdf",
+   "field": "balance_sheet.total_receivables",
+   "gold_items": 1,
+   "segment_items": 0,
+   "batch05_case": "065-10kq-balance_sheet-total_receivables"
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "balance_sheet.long_term_debt",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "054-10kq-balance_sheet-long_term_debt"
+  },
+  {
+   "pdf": "nke_10q_fy2025q2.pdf",
+   "field": "balance_sheet.accounts_payable",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "208-10kq-balance_sheet-accounts_payable"
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "balance_sheet.cash_st_investments",
+   "gold_items": 1,
+   "segment_items": 0,
+   "batch05_case": "090-10kq-balance_sheet-cash_st_investments"
+  },
+  {
+   "pdf": "mck_10q_fy2025q2.pdf",
+   "field": "balance_sheet.cash",
+   "gold_items": 2,
+   "segment_items": 0,
+   "batch05_case": "209-10kq-balance_sheet-cash"
+  }
+ ],
+ "control_pool_size": 108
+}
