@@ -6,7 +6,7 @@
 
 ## Hint variant handoff
 
-[英文论文提纲](docs/paper-outline.md)从 222 道 ExtractBench 原题的比较出发，讨论同一份 PDF 被问几次怎样改变 reader 成本，再用财报字段检验一段短提示能否改善答案覆盖。[实验与结果索引](experiment/runs/hint-followup/README.md) · [23 道留出题](experiment/runs/hint-variant/README.md)
+论文从 222 道 ExtractBench 原题的比较出发，讨论同一份 PDF 被问几次怎样改变 reader 成本，再用财报字段检验一段短提示能否改善答案覆盖。[实验与结果索引](experiment/runs/hint-followup/README.md) · [23 道留出题](experiment/runs/hint-variant/README.md)
 
 在一份干净的 `feature/hint-variant` checkout 根目录解压配套的 `hint-variant-data-handoff.zip`。ZIP 内的 `hint-variant-handoff-manifest.json` 记录对应的完整 commit 和各文件的 SHA-256。早期 222 题的记录随 Git 分发，后续实验的逐题输入、原始回答、评分和参考记录随 ZIP 分发。只复算下列表格时，Python 环境安装 `tiktoken==0.14.0` 即可，ZIP 提供该实验使用的词表。
 
@@ -100,7 +100,7 @@ python3 tools/verify.py
 
 ## 当前进度与下一步（2026-12-05）
 
-范围以 [调整稿](docs/NLP_Project_Scope_Adjustment.md) 为准：保留三种方法，只分析三个字段维度（答案个数、答案形式、输出长度），跨领域只比较趋势，额外实验最多一个。较早的完整方案见 [题型而非领域](docs/方向调整说明%20-%20题型而非领域.md)。
+范围：保留三种方法，只分析三个字段维度（答案个数、答案形式、输出长度），跨领域只比较趋势，额外实验最多一个。
 
 | 阶段 | 状态 |
 |---|---|
@@ -128,6 +128,5 @@ F 阶段待办：
 
 | 路径 | 内容 |
 |---|---|
-| `docs/` | 方向说明、调整稿；`docs/proposal/` 是已提交的 proposal 和课程项目要求 |
 | `archive/proposal-pilot/` | 写 proposal 时的早期 pilot（解析、BM25 召回、评分器校验），已被现有实验取代 |
 | `papers/core/` | 论文 PDF 只保存在本地，不进 git；链接见 [papers/README.md](papers/README.md) |

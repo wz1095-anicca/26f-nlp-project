@@ -33,7 +33,7 @@
 | 195 | Cisco goodwill | 8 | 2 | 2 |
 | 198 | NIKE inventories | 14 | 4 | 4 |
 
-schema 的 `segment_type` 允许填 `business_segment` 和 `geographic_segment`，所以“还有分部数据”在原则上可以从题目推出来，但模型没有据此继续找。这正是 [想法记录](../docs/ideas-log.md) 第 3 条描述的失败：局部答案被当成了完整答案。
+schema 的 `segment_type` 允许填 `business_segment` 和 `geographic_segment`，所以“还有分部数据”在原则上可以从题目推出来，但模型没有据此继续找。这正是一种典型失败：局部答案被当成了完整答案。
 
 **B：证据看到了，输出口径不同（2 题，财报）。**
 
