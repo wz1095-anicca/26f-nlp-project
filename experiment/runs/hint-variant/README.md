@@ -1,37 +1,37 @@
-# 给 RAG 补充财报知识，能否提高分部明细抽取的得分？
+# Can adding financial-report knowledge to RAG improve scores on segment-level extraction?
 
-**本次实验中，财报领域提示达到了三个预登记门槛。** 在验证组四种方法都能评分的 10 道题上，RAG 加领域提示的字段均分从 0.412 升至 0.588，配对增量为 **+0.175**（按未舍入分数计算）；应用输入字符数相对 Full 的中位比例为 **16.1%**；对照组同题均分变化为 **0.000**。把未交卷记 0 分、计入全部 23 道验证题后，均分从 0.380 升至 0.525。这个结果支持在类似财报上继续检验该提示。验证题来自 7 份财报，主要比较只覆盖其中 5 份，每个条件只跑过一次。[预登记](PREREG.md) · [主分析逐题数据](summary.json) · [补充分析逐题数据](completion-analysis.json)
+**In this experiment, the financial-report domain hint met all three pre-registered thresholds.** On the 10 held-out questions where all four methods can be graded, RAG with the domain hint raised the mean field score from 0.412 to 0.588, a paired gain of **+0.175** (computed on unrounded scores); the median ratio of application input characters relative to Full is **16.1%**; and the same-question mean on the control group changed by **0.000**. Counting unfinished runs as 0 and including all 23 held-out questions, the mean rose from 0.380 to 0.525. This result supports testing the hint further on similar financial reports. The held-out questions come from 7 financial reports, the main comparison covers only 5 of them, and each condition ran only once. [Pre-registration](PREREG.md) ([English translation](PREREG.en.md)) · [Per-question data for the main analysis](summary.json) · [Per-question data for the supplementary analysis](completion-analysis.json)
 
-## 实验比较了什么
+## What the experiment compared
 
-三种 RAG 用同一模型、检索器、8 次查询上限和每次 10,000 字符的应用输入预算。原版使用原任务说明；通用提示让模型把 schema 的可选分类当作检查清单；领域提示说明主表通常给公司总额，分业务或地区的明细可以查财报附注和管理层讨论。Full 在验证组同期重跑，开发组和对照组沿用第五批记录。验证组是第五批没抽到的字段题，同一批财报也用于选开发题，所以跨文档、跨领域复现仍待验证。[原提示文本](hints/) · [冻结名单](design.json)
+The three RAG variants use the same model, retriever, 8-lookup cap and 10,000-character application input budget per call. The base version uses the original task instructions; the generic hint tells the model to treat the schema's optional categories as a checklist; the domain hint explains that the main statements usually give company totals, and that business or regional breakdowns can be found in the notes to the financial statements and in management's discussion. Full was rerun concurrently on the held-out group; the development and control groups reuse batch 5 records. The held-out questions are field questions not drawn in batch 5, and the same financial reports were also used to choose the development questions, so replication across documents and domains remains to be tested. [Original hint texts](hints/) · [Frozen list](design.json)
 
-## 验证组的得分与交卷情况
+## Scores and submissions on the held-out group
 
-| 方法 | 共同可评分的 10 题均分 | 配对输入字符数 / Full，中位数 | 23 题中未交卷 | 全部 23 题均分，未交卷记 0 | 23 题 reader calls |
+| Method | Mean on the 10 jointly gradable questions | Paired input characters / Full, median | Unfinished out of 23 | Mean over all 23, unfinished = 0 | Reader calls over 23 |
 |---|---:|---:|---:|---:|---:|
 | Full-document | 0.655 | 100% | 0 | 0.703 | 23 |
-| 原版 RAG | 0.412 | 20.6% | 3 | 0.380 | 135 |
-| RAG + 通用提示 | 0.570 | 25.6% | 11 | 0.313 | 167 |
-| RAG + 财报领域提示 | 0.588 | 16.1% | 4 | 0.525 | 131 |
+| Base RAG | 0.412 | 20.6% | 3 | 0.380 | 135 |
+| RAG + generic hint | 0.570 | 25.6% | 11 | 0.313 | 167 |
+| RAG + financial domain hint | 0.588 | 16.1% | 4 | 0.525 | 131 |
 
-主分析使用分支原有汇总程序，对每道共同可评分题计算该组累计应用输入字符数与 Full 的比，再取中位数。这个指标不能直接换算成 API 费用。各 RAG 组的“未交卷”都指第八次查询后仍要求继续查。领域提示组和 Full 在验证组还各提交过一次 null，已按原字段规则评分。“全部 23 题均分”是预登记之外的补充分析。[主分析代码](summarize.py) · [补充分析代码](completion_analysis.py)
+The main analysis uses the branch's existing summary program: for each jointly gradable question it computes the ratio of that arm's cumulative application input characters to Full's, then takes the median. This measure cannot be converted directly into API cost. "Unfinished" for every RAG arm means the model still asked to keep searching after the eighth lookup. The domain-hint arm and Full each also submitted one null on the held-out group, graded under the original field rules. "Mean over all 23" is a supplementary analysis outside the pre-registration. [Main analysis code](summarize.py) · [Supplementary analysis code](completion_analysis.py)
 
-预登记要求验证组比原版提高至少 0.10、输入比例不超过 25%、对照组下降不超过 0.05。通用提示的增量为 +0.158，也达到得分门槛，但其输入比例 25.6% 超过上限。两种提示在共同可评分题上的均分仅相差 0.018。实践中更大的差别在交卷率，通用提示有 11/23 道用完预算，领域提示有 4/23 道。
+The pre-registration requires a gain of at least 0.10 over the base version on the held-out group, an input ratio of at most 25%, and a drop of at most 0.05 on the control group. The generic hint's gain of +0.158 also meets the score threshold, but its input ratio of 25.6% exceeds the cap. On jointly gradable questions the two hints' means differ by only 0.018. In practice the bigger difference is the submission rate: the generic hint exhausted its budget on 11/23 questions, the domain hint on 4/23.
 
-领域提示在主要比较中相对原版 **4 胜、1 负、5 平**，按文档重抽样的 95% bootstrap 区间为 **[−0.155, +0.576]**。通用提示为 2 胜、1 负、7 平，区间为 [−0.024, +0.431]。两个区间都跨过零。当前样本能给出工程筛选结果，对优势大小及可推广范围仍有较大不确定性。
+In the main comparison, the domain hint against the base version has **4 wins, 1 loss and 5 ties**, with a 95% bootstrap interval resampled by document of **[−0.155, +0.576]**. The generic hint has 2 wins, 1 loss and 7 ties, with an interval of [−0.024, +0.431]. Both intervals cross zero. The current sample supports an engineering screening result, but there is still considerable uncertainty about the size of the advantage and how far it generalizes.
 
-## 到底改善了什么
+## What actually improved
 
-- **Cisco 营收**。原版交了 4 条公司级记录，4 条匹配 gold，得 0.167。领域提示版交了同样的 4 条公司记录，再加 12 条地区记录，16 条全部匹配，得 0.667；gold 共有 24 条。这是验证组中可直接看到多找回分项的例子。通用提示组未交卷，因此本题进入全部 23 题的补充比较。[原版评分](rag-base/held_out-csco-income_statement-revenue/scores.json) · [领域提示评分](rag-domain/held_out-csco-income_statement-revenue/scores.json)
-- **NIKE 营业利润**。领域提示版也交出了业务和地区记录，但 32 条记录全都缺少 gold 中的 metric_type。judge 按整条记录匹配，给了 0 分，原版得 0.929。找到分部证据之后，字段格式和口径仍会决定得分。[原版评分](rag-base/held_out-nke-income_statement-operating_income/scores.json) · [领域提示评分](rag-domain/held_out-nke-income_statement-operating_income/scores.json)
-- **对照组是否多报**。15 道题的参考答案只有公司总额，领域提示组 15 道均提交具体答案，实际输出中有 0 道列出 business_segment 或 geographic_segment。领域提示和原版在全部 15 题上的均分都为 0.733。这个检查只判断输出的 segment_type，不替代逐条事实复核。[对照组逐题记录](completion-analysis.json)
+- **Cisco revenue**. The base version submitted 4 company-level records, all 4 matching the gold, scoring 0.167. The domain-hint version submitted the same 4 company records plus 12 regional records, all 16 matching, scoring 0.667; the gold has 24 records. This is the held-out example where recovering more breakdown items is directly visible. The generic-hint arm did not finish, so this question enters the supplementary comparison over all 23. [Base grades](rag-base/held_out-csco-income_statement-revenue/scores.json) · [Domain-hint grades](rag-domain/held_out-csco-income_statement-revenue/scores.json)
+- **NIKE operating income**. The domain-hint version also submitted business and regional records, but all 32 records lack the metric_type present in the gold. The judge matches whole records and gave 0, while the base version scored 0.929. After the segment evidence is found, field format and convention still decide the score. [Base grades](rag-base/held_out-nke-income_statement-operating_income/scores.json) · [Domain-hint grades](rag-domain/held_out-nke-income_statement-operating_income/scores.json)
+- **Over-reporting on the control group**. The reference answers of the 15 questions contain only company totals. The domain-hint arm submitted concrete answers on all 15, and 0 of the actual outputs list business_segment or geographic_segment. The domain hint and the base version both have a mean of 0.733 over all 15 questions. This check looks only at the output segment_type and does not replace record-by-record fact checking. [Per-question control records](completion-analysis.json)
 
-## 运行与核验
+## Running and verification
 
-从交接 ZIP 保留了 84 个已有运行结果，续跑 83 个“题目 × 方法”任务，共 167 个，覆盖 48 道不同的字段题。每一个任务都有最终状态及评分记录，其中 143 个有数值评分、24 个按查询预算停止。旧 84 份 results.json 与 ZIP 内对应文件逐字节相同；已核对每条完成调用的 prompt 指纹、reader 配置及 RAG 字符预算。全部实际数值评分未发现数组匹配计数与长度矛盾。三个 RAG 组间有 68 对同题 JSON 相同且均可评分的输出，均得到相同分数。这些检查覆盖记录一致性，语义评分仍取决于原 judge 和 gold。
+84 existing run results were kept from the handoff ZIP and 83 "question × method" tasks were resumed, 167 in total, covering 48 distinct field questions. Every task has a final status and grade record: 143 have numeric scores and 24 stopped on the lookup budget. The 84 old results.json files are byte-for-byte identical to the corresponding files in the ZIP; the prompt fingerprint, reader configuration and RAG character budget of every completed call were checked. No numeric grade shows an array match count inconsistent with its length. Among the three RAG arms, 68 pairs of same-question outputs have identical JSON and are both gradable, and every pair received the same score. These checks cover record consistency; semantic grading still depends on the original judge and gold.
 
-已有评分可离线重建两份汇总。两条命令从 repo 根目录执行：
+Both summaries can be rebuilt offline from the existing grades. Run the two commands from the repo root:
 
 ```sh
 python3 experiment/runs/hint-variant/summarize.py

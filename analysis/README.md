@@ -6,7 +6,7 @@ This is a clean replacement for the project's `analysis` folder. It contains one
 
 - `outputs/Human_Review_Summary_EN.md`: analysis of all 30 reviewed questions and reviewer comments.
 - `outputs/Analysis_Findings_EN.md`: full-experiment results, subgroup interpretation and review implications.
-- `outputs/Human_Review_Completed.xlsx`: exact uploaded workbook; all original judgments, comments and images preserved. Use its visible “人工核查30题” sheet. Historical hidden sheets are retained inside the original file, not as additional working copies.
+- `outputs/Human_Review_Completed.xlsx`: exact uploaded workbook; all original judgments, comments and images preserved. Use its visible sheet named “人工核查30题” (“Human review, 30 questions”; the sheet name is kept in Chinese because `summarize_review.py` reads it by name). Historical hidden sheets are retained inside the original file, not as additional working copies.
 - `outputs/human_review_30.csv`: all 90 mapped output records; original labels/comments, direct versus inherited judgments, AI-assistance and adjudication flags.
 
 ## Contents

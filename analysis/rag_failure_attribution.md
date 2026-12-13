@@ -1,60 +1,60 @@
-# RAG 低于 Full-document 的 12 道题：失败归因
+# The 12 questions where RAG scored below Full-document: failure attribution
 
-范围：第五批中 Full 和 RAG 都有数值分、且 RAG 分数更低的全部 12 道题。只读已保存的记录，没有调用模型，也没有改动任何答案、gold 或评分。
+Scope: all 12 questions in batch 5 where both Full and RAG have a numeric score and RAG scored lower. Only saved records were read; no model was called, and no answer, gold or grade was changed.
 
-方法：
+Method:
 
-1. `analysis/rag_attribution.py` 对每条 gold 记录取一个关键证据（财报取数值，其他取最长的文本字段），依次检查它是否出现在文档中、出现在 RAG 工具返回给模型的文本中，以及出现在 RAG 的答案中。结果在 `outputs/rag_attribution.json`。
-2. 再逐题人工阅读 RAG 的查询、读过的页、最后一步的笔记和 judge 理由，归入下表的类别。
+1. For each gold record, `analysis/rag_attribution.py` takes one key piece of evidence (the numeric value for financial reports, the longest text field otherwise) and checks in turn whether it appears in the document, in the text the RAG tools returned to the model, and in RAG's answer. Results are in `outputs/rag_attribution.json`.
+2. Then, question by question, RAG's lookups, the pages it read, its final-step notes and the judge's rationale were read by hand and assigned to the categories in the table below.
 
-文本匹配比较粗：答案改写、作者列表顺序不同都会让“出现在答案中”漏判，所以最终分类以第 2 步的人工阅读为准。
+The text matching is coarse: paraphrased answers or a different author order make "appears in the answer" miss, so the final classification follows the manual reading in step 2.
 
-## 结果
+## Results
 
-| 类别 | 题号 | 题数 | RAG 比 Full 少的分数合计 |
+| Category | Questions | Count | Total score RAG lost vs. Full |
 |---|---|---:|---:|
-| A 找到局部答案就交卷，没检索到其余部分 | 044、053、195、198 | 4 | 3.03（42%） |
-| B 证据看到了，数值也对，输出口径和 gold 不同 | 180、190 | 2 | 1.90（26%） |
-| C 措辞、judge 尺度或 gold 本身的问题 | 119、122、163、185、187 | 5 | 1.29（18%） |
-| D 字段范围理解不同 | 073 | 1 | 1.00（14%） |
+| A Submitted after finding a partial answer, never retrieved the rest | 044, 053, 195, 198 | 4 | 3.03 (42%) |
+| B Saw the evidence and the values were right, but the output convention differed from gold | 180, 190 | 2 | 1.90 (26%) |
+| C Wording, judge strictness or problems with the gold itself | 119, 122, 163, 185, 187 | 5 | 1.29 (18%) |
+| D Different reading of the field's scope | 073 | 1 | 1.00 (14%) |
 
-## 各类说明
+## Notes on each category
 
-**A：找到局部答案就交卷（4 题，全部是财报）。** 四道题的模式完全一样：
+**A: submitted after finding a partial answer (4 questions, all financial reports).** All four follow exactly the same pattern:
 
-- RAG 搜索“某科目 + consolidated balance sheets / statements of income”，读到主报表那一页，拿到公司总额；
-- 随后直接交卷，8 次查询只用了 2–4 次；
-- 漏掉的都是分地区或分业务的记录。这些记录在附注的 segment 表和 MD&A 里，RAG 一次也没有检索到。
+- RAG searches for "line item + consolidated balance sheets / statements of income", reads the main statement page and gets the company total;
+- it then submits right away, using only 2–4 of its 8 lookups;
+- what it misses are always the per-region or per-segment records. These sit in the segment tables of the notes and in MD&A, and RAG never retrieved them.
 
-| 题号 | 字段 | gold 条数 | RAG 看到的 | 查询次数 |
+| Question | Field | Gold records | Seen by RAG | Lookups |
 |---|---|---:|---:|---:|
-| 044 | Cisco gross profit | 16 | 4（只有公司总额） | 2 |
+| 044 | Cisco gross profit | 16 | 4 (company total only) | 2 |
 | 053 | revenue | 12 | 4 | 2 |
 | 195 | Cisco goodwill | 8 | 2 | 2 |
 | 198 | NIKE inventories | 14 | 4 | 4 |
 
-schema 的 `segment_type` 允许填 `business_segment` 和 `geographic_segment`，所以“还有分部数据”在原则上可以从题目推出来，但模型没有据此继续找。这正是一种典型失败：局部答案被当成了完整答案。
+The schema's `segment_type` allows `business_segment` and `geographic_segment`, so "there is also segment data" could in principle be inferred from the question, but the model did not keep searching on that basis. This is a typical failure: a partial answer taken as the complete answer.
 
-**B：证据看到了，输出口径不同（2 题，财报）。**
+**B: saw the evidence, different output convention (2 questions, financial reports).**
 
-- 180 revenue growth：RAG 找到了 10 条里的 9 条，数值全对，但 `scale` 填了 null，gold 是 1。schema 写的是“未说明时填 null”，所以 RAG 的填法也说得通。按严格比较判 0 分，Full 填了 1，得 0.9 分。
-- 190 income tax expense：RAG 四个数值的绝对值全对，但符号相反（−247 对 247），判 0 分。
+- 180 revenue growth: RAG found 9 of the 10 records with all values correct, but filled `scale` with null where the gold has 1. The schema says "fill null when not stated", so RAG's choice is defensible. Strict comparison gives it 0; Full filled in 1 and scored 0.9.
+- 190 income tax expense: all four of RAG's values have the right absolute value but the opposite sign (−247 vs. 247), graded 0.
 
-这两题不是检索问题，而是口径问题：单位约定、正负号约定没有说清楚，评分又是严格匹配。
+These two are not retrieval problems but convention problems: the unit and sign conventions are not stated clearly, and grading uses strict matching.
 
-**C：措辞、judge 或 gold 问题（5 题）。** 证据都看到了，答案内容基本正确：
+**C: wording, judge or gold problems (5 questions).** The evidence was seen in every case and the answers are essentially correct:
 
-- 119：“bank of america”对“BANK OF AMERICA, N.A.”，0.83 分；
-- 122、187：描述被改写，judge 只给部分分；
-- 163：RAG 和 Full 给出的作者列表相同，但和 gold 不一致，gold 可能少了作者；
-- 185：同样的研究方向，judge 给三种方法的分数不一致。
+- 119: "bank of america" vs. "BANK OF AMERICA, N.A.", 0.83;
+- 122, 187: the description was paraphrased and the judge gave only partial credit;
+- 163: RAG and Full gave the same author list, which differs from the gold; the gold may be missing authors;
+- 185: same research directions, but the judge scored the three methods inconsistently.
 
-**D：字段范围（1 题）。** 073 的 gold 是空列表，RAG 把语言能力放进了 other 字段，Full 交了 null。这是“这个字段该不该包含某部分”的分歧。
+**D: field scope (1 question).** On 073 the gold is an empty list; RAG put language skills into the other field, and Full submitted null. This is a disagreement over whether the field should include a certain part.
 
-## 结论
+## Conclusions
 
-- **“没检索到正确 chunk”只解释 4/12 题，但这 4 题贡献了最大的分差（42%）。** 而且它们是同一种失败：拿到总额就以为答完了，预算明明还有剩余。这种失败更接近“不知道答案应该有几部分”，而不是检索器排序不准。
-- **另外 58% 的分差和检索无关**，来自输出口径、judge 尺度、gold 质量和字段范围。只看分数，这些都会被误算成“RAG 更差”。
-- **A 类全部出现在财报领域。** 财报的同一个科目会在主报表、附注 segment 表和 MD&A 里各出现一次，答全需要先知道 10-Q 的结构。这可以作为“领域影响方法表现”的一个具体机制。
+- **"Did not retrieve the right chunk" explains only 4/12 questions, but those 4 account for the largest share of the gap (42%).** And they are the same failure: having the total, the model assumes it is done while budget remains. This failure is closer to "not knowing how many parts the answer should have" than to inaccurate retriever ranking.
+- **The other 58% of the gap has nothing to do with retrieval**; it comes from output conventions, judge strictness, gold quality and field scope. Looking at scores alone, all of these would be miscounted as "RAG is worse".
+- **Every category-A case is in the financial-report domain.** In a financial report the same line item appears once each in the main statements, the segment tables in the notes and MD&A; answering completely requires knowing the structure of a 10-Q first. This can serve as one concrete mechanism for "the domain affects method performance".
 
-局限：只有 12 题，A 类只有 4 题，来自 3 份文档（Cisco 两题，Dell、NIKE 各一题）。文本匹配规则是事后定的，分类由一个人（AI 助手）完成，需要组员复核。
+Limitations: only 12 questions, with only 4 in category A, from 3 documents (two Cisco questions, one each for Dell and NIKE). The text-matching rules were set after the fact, and the classification was first made by an AI assistant and then reviewed by a team member.

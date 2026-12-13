@@ -1,30 +1,30 @@
-# 第四批 · 单页与跨页取证
+# Batch 4 · single-page vs. cross-page evidence
 
-本批共 8 道题。**6 道图注题是本项目自拟的诊断题**，使用 ExtractBench 收录的两份论文 PDF。**另 2 道取自 ExtractBench 原 schema**，是同一份游泳成绩表的比赛距离和分组成绩，分别抽出单独作答。官方 benchmark 的完整任务要求生成整份结构化记录。[运行前锁定的题目、来源与计分口径](design.json)
+This batch has 8 questions. **The 6 figure-caption questions are diagnostic questions written for this project**, using two paper PDFs included in ExtractBench. **The other 2 come from the original ExtractBench schema**: the race distance and the results by group from the same swimming results table, each extracted and answered on its own. The full official benchmark task requires generating the entire structured record. [Questions, sources and scoring rules locked before the run](design.json)
 
-## 六道自拟图注题
+## Six self-written figure-caption questions
 
-每份 PDF 做三道。前两道均要求给出两幅指定图的编号和简述，一道的两条图注同页，另一道相距较远。第三道列全每幅编号图，包括附录。模型看不到目标页码和图的总数。正确性以原文对应的编号和图示主题为准，允许同义转述和排序差异。下表是对原 PDF 的人工式 AI 核对，不是 ExtractBench 官方分数。
+Three per PDF. The first two each ask for the numbers and short descriptions of two specified figures; in one the two captions are on the same page, in the other they are far apart. The third asks for every numbered figure, including appendices. The model does not see the target page numbers or the total number of figures. Correctness is judged by the figure number and depicted topic in the source, allowing paraphrase and ordering differences. The table below is a human-style AI check against the original PDF, not an official ExtractBench score.
 
-| PDF 和任务 | 图注的物理页码 | Full-document | RAG | Divide-and-Conquer |
+| PDF and task | Physical page of captions | Full-document | RAG | Divide-and-Conquer |
 |---|---|---:|---:|---:|
-| FlashAttention-3，同页两图 | 6 | 2/2 | 2/2 | 2/2 |
-| FlashAttention-3，跨页两图 | 6、22 | 2/2 | 2/2 | 2/2 |
-| FlashAttention-3，全部编号图 | 6–22，不连续 | 9/9 | 9/9 | 9/9 |
-| 降维综述，同页两图 | 28 | 2/2 | 2/2 | 2/2 |
-| 降维综述，跨页两图 | 3、28 | 2/2 | 2/2 | 2/2 |
-| 降维综述，全部编号图 | 3–30，不连续 | 19/19 | 查询用尽，未交卷 | 19/19 |
+| FlashAttention-3, two figures on the same page | 6 | 2/2 | 2/2 | 2/2 |
+| FlashAttention-3, two figures on different pages | 6, 22 | 2/2 | 2/2 | 2/2 |
+| FlashAttention-3, all numbered figures | 6–22, non-contiguous | 9/9 | 9/9 | 9/9 |
+| Dimensionality-reduction survey, two figures on the same page | 28 | 2/2 | 2/2 | 2/2 |
+| Dimensionality-reduction survey, two figures on different pages | 3, 28 | 2/2 | 2/2 | 2/2 |
+| Dimensionality-reduction survey, all numbered figures | 3–30, non-contiguous | 19/19 | Lookups exhausted, unfinished | 19/19 |
 
-[匿名答卷](review/packets.json) · [原文图注索引](review/source-captions.json) · [主评](review/primary.json) · [独立复核](review/peer.md)
+[Anonymized answer sheets](review/packets.json) · [Index of source captions](review/source-captions.json) · [Primary review](review/primary.json) · [Independent review](review/peer.md)
 
-对两道定数题，FlashAttention-3 的 RAG 查询次数从同页的 2 次变为跨页的 6 次，降维综述从 2 次变为 8 次。虽然交卷内容都正确，取证所用调用数已有差异。每种设置只跑了一次，位置变化也伴随图号和内容变化。全列题同时改变了答案长度、证据数量和停止条件。
+On the two fixed-count questions, RAG's lookups for FlashAttention-3 went from 2 (same page) to 6 (different pages), and for the dimensionality-reduction survey from 2 to 8. Although all submitted answers were correct, the number of calls spent gathering evidence already differs. Each setting ran only once, and changing position also changed the figure numbers and content. The list-all questions change answer length, evidence count and stopping condition at the same time.
 
-**可以从日志定位的一次失败。** 在降维综述的全列题，RAG 执行了五次语义搜索、三次按页读取。给模型的八次返回材料累计覆盖了 19 条图注中 9 条的完整首行。第八次读的是第 28 页；在下一次 reader 调用中，原样保留的检索结果只有这一次，还携带了模型此前写下的笔记。它随后请求第九次查询，框架按既定上限停止，没有生成最终答案。“读到 9 条完整图注首行”是检索覆盖指标，无法换算成答对 9 题。段落还可能从其他位置提到某幅图。[该题的逐步输入输出索引](dr-all/steps.json) · [第九次请求的实际输出](dr-all/rag/calls/read-08.json) · [原文对应位置与逐次覆盖](caption-coverage.json)
+**A failure that can be located from the logs.** On the list-all question for the dimensionality-reduction survey, RAG ran five semantic searches and three page reads. Across the eight returns it got, the material covered the complete first line of 9 of the 19 captions. The eighth read was page 28; in the next reader call, that was the only retrieval result kept verbatim, along with the notes the model had written earlier. It then requested a ninth lookup, and the framework stopped at the preset cap without producing a final answer. "Saw the complete first line of 9 captions" is a retrieval-coverage measure and cannot be converted into 9 correct answers. Paragraphs elsewhere may also mention a figure. [Step-by-step input/output index for this question](dr-all/steps.json) · [Actual output of the ninth request](dr-all/rag/calls/read-08.json) · [Source locations and coverage per lookup](caption-coverage.json)
 
-## 两道 ExtractBench 原字段
+## Two original ExtractBench fields
 
-比赛距离三路均答 50m，官方原字段评分均为 1。分组成绩三份答案相同，均覆盖三个年龄组的 1、4、12 名参赛者，共 17 人。独立复核对照了每条成绩、未出赛者及两项赛会纪录。原判卷给三组均记 0。标准答案省略了 records，judge 将预测中两条 CR 和其他行的 null 判为多余字段。此外有 49.70 与 49.7 的精度表示差异，以及原表 DSQ、原 schema 指定输出 DQ 的区别。三个年龄组各在不同 PDF 页，但整份解析文本可一次读入；这属于多页版面，不构成长上下文压力。[正式距离分数](sw-distance/scores.json) · [正式分组分数](sw-groups/scores.json) · [原始 PDF](../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table4.pdf)
+All three methods answered 50m for the race distance, and the official field score is 1 for each. The three answers for results by group are identical, each covering 1, 4 and 12 competitors in three age groups, 17 people in total. The independent review checked every result, the non-starters and two meet records. The original grading gave 0 to all three groups. The reference answer omits records, and the judge treated the two CRs in the predictions and the nulls in other rows as extra fields. There is also a precision-format difference between 49.70 and 49.7, and the original table's DSQ versus the DQ the original schema specifies as output. The three age groups are on different PDF pages, but the whole parsed text can be read in one pass; this is a multi-page layout, not long-context pressure. [Official distance grades](sw-distance/scores.json) · [Official group grades](sw-groups/scores.json) · [Original PDF](../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table4.pdf)
 
-## 日志的可追溯范围
+## How far the logs can be traced
 
-8 道题共记录并核对 130 次 reader 调用，含 Full-document 8 次、RAG 43 次、Divide-and-Conquer 79 次。每题的 `steps.json` 关联具体调用的输入文件、输出文件与数据来源。RAG 记录每步使用的笔记、仍可见的原始查询结果及字符范围；Divide-and-Conquer 记录 map 的页码、字符范围和进入 supervisor 的中间输出。本批中间笔记均能一次汇总，真实运行没有触发多层压缩。日志描述可观察的请求、返回与停止条件。两份评审均为 AI。[核查代码](verify_trace.py) · [批级审计](audit.json)
+The 8 questions recorded and checked 130 reader calls: 8 for Full-document, 43 for RAG and 79 for Divide-and-Conquer. Each question's `steps.json` links each call to its input file, output file and data source. RAG records the notes used at each step, the raw lookup results still visible and their character ranges; Divide-and-Conquer records map page numbers, character ranges and the intermediate output passed to the supervisor. In this batch all intermediate notes could be combined in one pass, so the real runs never triggered multi-level collapse. The logs describe observable requests, returns and stopping conditions. Both reviews are by AI. [Checking code](verify_trace.py) · [Batch-level audit](audit.json)

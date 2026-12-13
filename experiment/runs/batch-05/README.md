@@ -1,42 +1,42 @@
-# 第五批 · 原字段扩测
+# Batch 5 · scaling up on original fields
 
-**本批已按要求在 222 道收尾。** 第 217 题在合并笔记时停止，保留已有调用，排除在方法比较和资源统计之外。222 道的日志和评分记录均已核验。 在 691 个 PDF × 原字段中排除当前版已测的 21 个，从 670 个剩余组合中预先抽取 223 个，覆盖 33 份 PDF；另 447 个未入选。本批全部使用官方原字段，按文档类型剩余题量比例分配，再用固定种子的 SHA-256 排序。每题独立运行三条 pipeline。首轮原始预测保留；有模型响应、模型弃答、查询预算用尽、输入提取受限和服务错误分开统计。
+**As required, this batch closed at 222 questions.** Question 217 stopped while merging notes; its existing calls are kept, and it is excluded from method comparisons and resource statistics. Logs and grade records for all 222 questions have been verified. From the 691 PDF × original-field combinations, we excluded the 21 already tested in the current version and drew 223 in advance from the remaining 670, covering 33 PDFs; the other 447 were not selected. The whole batch uses official original fields, allocated in proportion to the remaining question count per document type and then ordered by SHA-256 with a fixed seed. Each question runs the three pipelines independently. First-round raw predictions are kept; model responses, model abstentions, exhausted lookup budgets, limited input extraction and service errors are counted separately.
 
-| Schema | 抽中题数 |
+| Schema | Questions drawn |
 |---|---:|
-| 财报 | 127 |
-| 信贷协议 | 43 |
-| 简历 | 29 |
-| 学术论文 | 19 |
-| 游泳成绩 | 5 |
+| Financial report | 127 |
+| Credit agreement | 43 |
+| Resume | 29 |
+| Academic paper | 19 |
+| Swimming results | 5 |
 
-[阶段结果](results.md) · [高于 Full-document 的 13 道题及全部原始答案](higher-than-full.md) · [冻结名单](design.json) · [抽样程序](sample.py) · [运行入口](run_batch.py)
+[Interim results](results.md) · [The 13 questions above Full-document, with all raw answers](higher-than-full.md) · [Frozen list](design.json) · [Sampling program](sample.py) · [Run entry point](run_batch.py)
 
-## 阶段记录
+## Stage record
 
-| 阶段 | 已存证据 |
+| Stage | Stored evidence |
 |---|---|
-| 抽样冻结 | 按五种 schema 比例抽出 223 道，与先前 21 道原题去重。每种 schema 另预选两道盲审题。 |
-| 输入准备 | 五份纯扫描简历经同一套本地 OCR 处理，对应 22 道题。三种方法读取完全相同的页文本。另 201 道使用 PDF 自带的文本层。 |
-| 独立原文复核 | Reviewer 在看到模型输出或 benchmark gold 前写下 10 道题的答案和证据页，并记录有歧义的口径。[原文复核](review/source-first.md) |
-| 运行中抽查 | 看过两道赛事名称题和一道承诺总额题的原文、实际输入或检索记录。[逐题观察](case-notes.md) |
+| Sampling frozen | 223 questions drawn in proportion to the five schemas, deduplicated against the earlier 21 original questions. Two blind-review questions were also preselected per schema. |
+| Input preparation | Five purely scanned resumes went through the same local OCR, covering 22 questions. All three methods read exactly the same page text. The other 201 questions use the PDF's own text layer. |
+| Independent source review | Before seeing model outputs or the benchmark gold, the reviewer wrote down answers and evidence pages for 10 questions and noted ambiguous conventions. [Source review](review/source-first.md) |
+| Spot checks during the run | Looked at the source, actual input or retrieval records for two event-name questions and one total-commitment question. [Per-question observations](case-notes.md) |
 
-## 本批判断
+## Assessment of this batch
 
-在 208 道三者都有数值评分的题上，Full-document、RAG、Divide-and-Conquer 的平均分依次为 0.685、0.674、0.643。Full-document 对 Divide-and-Conquer 有 18 题更高、185 题同分、5 题更低。所有结案的 222 道里，三者各完成 222、777、6,128 次模型调用，累计输入约 1,490 万、1,799 万、1.459 亿个 tokens（含 CLI 上下文及缓存），各自输出约 3.59 万、5.94 万、66.30 万个 tokens。逐方法预算、上下文与并行度不同，未测独立运行的耗时和实付价格。
+On the 208 questions where all three have a numeric score, the mean scores of Full-document, RAG and Divide-and-Conquer are 0.685, 0.674 and 0.643. Full-document beats Divide-and-Conquer on 18 questions, ties on 185 and loses on 5. Across all 222 closed questions, the three made 222, 777 and 6,128 model calls, with cumulative input of about 14.90M, 17.99M and 145.9M tokens (including CLI context and cache) and output of about 35.9K, 59.4K and 663.0K tokens. Budgets, context and parallelism differ by method; standalone run time and actual billed price were not measured.
 
-推荐把能装下完整文本的 Full-document 作为这批题的默认方法。保留 RAG 作为主动查证对照，保留 Divide-and-Conquer 作为受限上下文的比较方法。94 道题需要中间压缩，2 道压缩停滞。supervisor 交 null 而至少另外一种方法交具体值的 15 道已标记；这组观察仍需要核对原文支持情况。
+We recommend Full-document, when the complete text fits, as the default method for this set of questions. RAG is kept as an active evidence-seeking comparison, and Divide-and-Conquer as the method for constrained context. 94 questions needed intermediate collapse and 2 stalled in collapse. The 15 questions where the supervisor submitted null while at least one other method submitted a concrete value are flagged; whether the source supports those answers still needs to be checked.
 
-对照论文 LLM×MapReduce 用受训上下文 8K 的 Llama3-70B-Instruct 处理平均输入超 100K tokens 的 InfiniteBench 任务，并另外报告了 128K 输入的资源实验。当前 PoC 使用 GPT-6.2 Sol，Full-document 在 222 道上全部返回；分块法另设每次 10,000 字符预算，以自由文本笔记合并。论文还使用结构化中间信息和置信度校准。两次实验考察的约束不同。[论文第 4 节](../../../papers/core/04-LLMxMapReduce.pdf) · [结案和资源统计](closure.json)
+The comparison paper LLM×MapReduce uses Llama3-70B-Instruct, trained with an 8K context, on InfiniteBench tasks with average input over 100K tokens, and separately reports a resource experiment with 128K input. This PoC uses GPT-6.2 Sol, and Full-document returned on all 222 questions; the chunking method also has a per-call budget of 10,000 characters and merges free-text notes. The paper additionally uses structured intermediate information and confidence calibration. The two experiments study different constraints. [Section 4 of the paper](../../../papers/core/04-LLMxMapReduce.pdf) · [Closure and resource statistics](closure.json)
 
-## 独立复核的范围和结果
+## Scope and results of the independent review
 
-预先选定的 10 道题，每种 schema 两道。Reviewer 先独立从原 PDF 写出答案和依据，再按每题独立打乱的 A/B/C 标签审阅，一共收到 29 份答卷。9 道有三份答卷的题里，6 道三者意思一致，3 道存在实质差别。余下的第 219 题只有两份已提交答卷，均填 null；合同写明签署文本的日期，但约定生效另有条件。两张游泳成绩表共同弃答也算三者一致。这个抽查的分母是 10，余下题目的文本相同、不同与原字段分数各自记录。
+10 questions selected in advance, two per schema. The reviewer first wrote answers and evidence independently from the original PDF, then reviewed answers under A/B/C labels shuffled separately for each question, receiving 29 answer sheets in total. Among the 9 questions with three answer sheets, the three meant the same thing on 6 and differed in substance on 3. The remaining question, 219, has only two submitted answer sheets, both null; the contract states the date of the signed text, but its effectiveness depends on separate conditions. The joint abstention on the two swimming results tables also counts as three-way agreement. The denominator of this spot check is 10; for the remaining questions, identical text, differences and original field scores are each recorded.
 
-一篇综述的 venue 是一个典型：三种方法都给出了原文支持的会议名称。原字段 gold 采用 arXiv 的版本口径，三者同得 0。逐题复核还能分辨同分但完成度不同的技能清单，以及空清单和 null 所表达的不同含义。[盲审](review/peer.md) · [原文与首次预测举例](case-notes.md)
+The venue of one survey is a typical example: all three methods gave a conference name supported by the source. The original field's gold uses the arXiv version convention, and all three scored 0. The per-question review can also tell apart skill lists with the same score but different completeness, and the different meanings of an empty list and null. [Blind review](review/peer.md) · [Source and first-prediction examples](case-notes.md)
 
-## 等待更多证据的问题
+## Questions awaiting more evidence
 
-- RAG 在限定查询次数内，能否找到完整的清单、保留全部支持材料，并知道何时可以提交？按题记录实际查询、用户层可见的返回材料与最后动作，分别计算有答案、弃答和用尽次数。
-- Divide-and-Conquer 将正确证据送入 supervisor 后，还会在哪些题上弃答或改变事实？保留 map 笔记、中间汇总和最终输入。本批先收集独立题目，不因看到一次异常就改 prompt。
-- 原字段评分与原文是否一致？已知相同答案的重复 judge 结果可能不同。独立核查同时覆盖一致答案、措辞差异和实质分歧；未经复核的题标明范围。
+- Within the lookup cap, can RAG find a complete list, keep all supporting material and know when to submit? Record each question's actual lookups, the returned material visible at the user level and the final action, and count answered, abstained and exhausted runs separately.
+- After Divide-and-Conquer sends correct evidence to the supervisor, on which questions does it still abstain or change the facts? Keep map notes, intermediate summaries and the final input. This batch first collects independent questions and does not change the prompt because of a single anomaly.
+- Do original-field grades agree with the source? Repeated judge results for identical answers are known to differ. The independent check covers agreeing answers, wording differences and substantive disagreements alike; questions not reviewed are marked by scope.

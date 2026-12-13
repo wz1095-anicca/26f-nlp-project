@@ -1,34 +1,34 @@
-# 三种读法的第二轮核查
+# Second-round check of the three reading methods
 
-本轮检验在同一个模型、同一份 PDF 和同一个 ExtractBench 字段下，观察到的分差能否追溯到具体证据。运行前锁定 6 份 PDF、10 道题，核对 reader 代码指纹与上一轮一致。两份简历均为学术简历，两个成绩表出自同一场赛事，财报按解析文本长度选了最短两份。这是有目的的抽样。五份其他简历在现有解析器里没有文本层，未进入三方法比较。[选题与参数](design.json)
+This round tests whether score differences observed under the same model, the same PDF and the same ExtractBench field can be traced to specific evidence. Before the run we locked 6 PDFs and 10 questions and checked that the reader code fingerprint matched the previous round. Both resumes are academic resumes, the two results tables come from the same meet, and the two financial reports were chosen as the shortest by parsed-text length. This is purposive sampling. The five other resumes have no text layer under the current parser and did not enter the three-method comparison. [Question selection and parameters](design.json)
 
-## 首次预测与原始评分
+## First predictions and original grades
 
-分数是匹配记录数占标准答案记录数的比例。比赛距离按字符串直接匹配。每行链接通向原始评分；同目录的 `results.json` 保存原始答案。LLM judge 与 reader 是同一型号、独立调用。
+The score is the number of matched records as a fraction of the records in the reference answer. Race distance is matched directly as a string. Each row links to the original grades; `results.json` in the same directory holds the raw answers. The LLM judge is the same model as the reader, called independently.
 
-| 文档 | 原题 | Full-document | RAG | Divide-and-Conquer |
+| Document | Original question | Full-document | RAG | Divide-and-Conquer |
 |---|---|---:|---:|---:|
-| 简历 1 | [education](cv01-education/scores.json) | 0/3 | 2/3 | 1/3 |
-| 简历 2 | [education](cv02-education/scores.json) | 0/3 | 0/3 | 0/3 |
-| 简历 1 | [workExperience](cv01-work/scores.json) | 4/18 | 8 次查询用尽 | 4/18 |
-| 简历 2 | [workExperience](cv02-work/scores.json) | 0/7 | 0/7 | 0/7 |
-| 游泳表 2 | [比赛距离](swim2-distance/scores.json) | 1 | 1 | 1 |
-| 游泳表 5 | [比赛距离](swim5-distance/scores.json) | 0 | 0 | 0 |
-| 游泳表 2 | [分组成绩](swim2-groups/scores.json) | 2/3 | 2/3 | 2/3 |
-| 游泳表 5 | [分组成绩](swim5-groups/scores.json) | 0/4 | 0/4 | 0/4 |
-| ADP 财报 | [总资产](adp-assets/scores.json) | 2/2 | 2/2 | 0/2 |
-| NIKE 财报 | [总资产](nke-assets/scores.json) | 0/3 | 0/3 | 0/3 |
+| Resume 1 | [education](cv01-education/scores.json) | 0/3 | 2/3 | 1/3 |
+| Resume 2 | [education](cv02-education/scores.json) | 0/3 | 0/3 | 0/3 |
+| Resume 1 | [workExperience](cv01-work/scores.json) | 4/18 | 8 lookups exhausted | 4/18 |
+| Resume 2 | [workExperience](cv02-work/scores.json) | 0/7 | 0/7 | 0/7 |
+| Swimming table 2 | [Race distance](swim2-distance/scores.json) | 1 | 1 | 1 |
+| Swimming table 5 | [Race distance](swim5-distance/scores.json) | 0 | 0 | 0 |
+| Swimming table 2 | [Results by group](swim2-groups/scores.json) | 2/3 | 2/3 | 2/3 |
+| Swimming table 5 | [Results by group](swim5-groups/scores.json) | 0/4 | 0/4 | 0/4 |
+| ADP financial report | [Total assets](adp-assets/scores.json) | 2/2 | 2/2 | 0/2 |
+| NIKE financial report | [Total assets](nke-assets/scores.json) | 0/3 | 0/3 | 0/3 |
 
-## 核对分差
+## Checking the score differences
 
-- **简历 1 的教育经历。** 三份答案都包含三段学历和相同年份。原始 judge 对年份字符串与数字、院校地名和文本改写的处理有差异。给 Full-document 同一份预测原样重判两次，均为 0/3。原始 judge prompt 列出了 metric 定义，但只给出 education 数组的总体描述。诊断时附上原始 schema 中每个子字段对应的 metric，三份原预测均得 3/3。简历 2 用同一对照，三个结果从均为 0/3 变为 1/3、1/3、3/3。新判法的一次结果也不足以充当最终裁决。[原始 judge 请求](cv01-education/judge/requests/) · [补上 schema 后的重判](diagnostics/education-judge-schema/results.json)
-- **简历 1 的工作经历。** RAG 在 8 次查询后请求第 9 次，实验程序停止。诊断保留最初 9 次 reader 调用的输入与输出，单独把查询上限改成 16。模型在第 15 次查询后交卷，给出 32 项，标准答案有 18 项。补跑的 RAG 官方判分为 0/18。此次复核还对原封不动的 Divide-and-Conquer 工作经历答案重新判了分，核对两个 judge 请求逐字节相同，首次 4/18，复判 0/18。Full-document 对照两次均为 4/18。交卷、提取事实和判分的稳定性是三个可分别检查的结果。[对照评分](diagnostics/cv01-work-cap16/scores.json)[首次 RAG 轨迹](cv01-work/rag/trace.json) · [放宽上限后的原始答案](diagnostics/cv01-work-cap16/rag/result.json)
-- **ADP 的总资产。** 三条路径均读出 64,096.7 和 54,362.7，均记录为百万。Full-document 和 RAG 返回的单位为 USD。Divide-and-Conquer 的 map 保留了两笔资产和美元符号，并记录表中未显式写出货币代码。Supervisor 输出单位为 `$`。单位按大小写不敏感字符串比较，因此两个完整记录都未匹配。用相同输入再跑两次 supervisor，都返回了 `$`。[关键 map 笔记](adp-assets/divide/calls/map-001.json) · [supervisor 输入](adp-assets/divide/requests/supervisor.json) · [重放](diagnostics/replay/)
-- **游泳表。** 表 5 的项目标题是男子 200m 混合泳，50m 出现在分段计时表头。三条路径都输出 200m，参考答案为 50m。表 2 中三路均将一名运动员原表的 DSQ 写作 DQ。复查原 schema 后确认，time 字段明确用 DQ 表示被取消资格，参考答案保留 DSQ，judge 因此扣掉整个年龄组。此前将其称作转录错误的解释已更正。表 5 的分组题中，三个原始 JSON 相同；judge 找齐四个年龄组和 23 名运动员，但对 `records` 等子项的差异使四组都未获得分数。[表 5 原 PDF](../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table5.pdf) · [表 2 原 PDF](../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table2.pdf)
-- **NIKE 的总资产。** 三种方法输出相同。第 5 页资产负债表按 2024 年 11 月 30 日、5 月 31 日两列，金额分别为 37,959 和 38,110。三种方法给出的财期标签是 FY2025 Q2 与 FY2024，参考答案包含三个不同财期条目。金额读取与财期归类需要分开核对。[NIKE 原 PDF](../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/nke_10q_fy2025q2.pdf) · [标准答案与评分](nke-assets/scores.json)
+- **Education in resume 1.** All three answers contain the three degrees with the same years. The original judge treated year strings vs. numbers, institution locations and paraphrased text differently. Regrading Full-document's identical prediction twice gave 0/3 both times. The original judge prompt listed the metric definitions but gave only an overall description of the education array. In a diagnostic run that attached the metric for each sub-field from the original schema, all three original predictions scored 3/3. With the same control on resume 2, the three results went from 0/3 each to 1/3, 1/3 and 3/3. A single result under the new grading is not enough to serve as a final verdict either. [Original judge requests](cv01-education/judge/requests/) · [Regrading with the schema added](diagnostics/education-judge-schema/results.json)
+- **Work experience in resume 1.** RAG requested a 9th lookup after 8, and the experiment program stopped. The diagnostic kept the inputs and outputs of the first 9 reader calls and raised only the lookup cap to 16. The model submitted after its 15th lookup, giving 32 items; the reference answer has 18. The official grade of the rerun RAG is 0/18. This review also regraded the untouched Divide-and-Conquer work-experience answer, confirming the two judge requests are byte-for-byte identical: 4/18 the first time, 0/18 on regrade. Full-document's control was 4/18 both times. Submitting, extracting facts and grading stability are three results that can be checked separately. [Control grades](diagnostics/cv01-work-cap16/scores.json) · [First RAG trace](cv01-work/rag/trace.json) · [Raw answer with the cap raised](diagnostics/cv01-work-cap16/rag/result.json)
+- **ADP total assets.** All three paths read 64,096.7 and 54,362.7 and recorded them in millions. Full-document and RAG returned the unit USD. Divide-and-Conquer's map kept the two asset figures and the dollar sign, and noted that the table does not state a currency code explicitly. The supervisor output the unit `$`. Units are compared as case-insensitive strings, so neither complete record matched. Running the supervisor twice more on the same input both returned `$`. [Key map note](adp-assets/divide/calls/map-001.json) · [Supervisor input](adp-assets/divide/requests/supervisor.json) · [Replays](diagnostics/replay/)
+- **Swimming tables.** The event title of table 5 is men's 200m individual medley; 50m appears in the split-time header. All three paths output 200m; the reference answer is 50m. In table 2, all three wrote one swimmer's DSQ from the original table as DQ. Rechecking the original schema confirmed that the time field explicitly uses DQ for disqualification, while the reference answer keeps DSQ, so the judge deducted the whole age group. The earlier explanation calling this a transcription error has been corrected. On the group question for table 5, the three raw JSON outputs are identical; the judge found all four age groups and 23 swimmers, but differences in sub-items such as `records` left all four groups without credit. [Table 5 original PDF](../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table5.pdf) · [Table 2 original PDF](../../../sources/extract-bench/dataset/sport/swimming/pdf+gold/ma_2023_sw_M-table2.pdf)
+- **NIKE total assets.** The three methods gave the same output. The balance sheet on page 5 has two columns, November 30, 2024 and May 31, with amounts 37,959 and 38,110. The three methods labeled the fiscal periods FY2025 Q2 and FY2024; the reference answer has three entries for different fiscal periods. Reading the amounts and classifying the fiscal periods need to be checked separately. [NIKE original PDF](../../../sources/extract-bench/dataset/finance/10kq/pdf+gold/nke_10q_fy2025q2.pdf) · [Reference answer and grades](nke-assets/scores.json)
 
-## Pipeline 与评分器核查
+## Pipeline and grader checks
 
-核对了 106 次初始 reader 调用，含 Full-document 10 次、RAG 35 次、Divide-and-Conquer 61 次。RAG 在 8 道题自主使用语义搜索。检查覆盖全文请求、逐块与 PDF 文本的对应、分块连续覆盖、实际查询与返回片段、片段传入下一轮、非空 map 笔记传递到 supervisor，以及每次实际应用输入受 10,000 字符限制。Full-document 按设计保留完整输入。所有完成调用的指纹与保存的请求一致，事件记录中没有额外工具调用。这批真实输入均未触发多层中间汇总，该分支只有已有离线测试覆盖。[核查代码](audit.py) · [逐题核查结果](audit.json)
+We checked 106 initial reader calls: 10 for Full-document, 35 for RAG and 61 for Divide-and-Conquer. RAG chose to use semantic search on 8 questions. The checks cover full-text requests, the correspondence of each chunk to the PDF text, contiguous chunk coverage, actual lookups and returned passages, passages carried into the next round, non-empty map notes passed to the supervisor, and every actual application input staying within the 10,000-character limit. Full-document keeps the complete input by design. The fingerprints of all completed calls match the saved requests, and the event records show no extra tool calls. None of these real inputs triggered multi-level intermediate summarization; that branch is covered only by existing offline tests. [Checking code](audit.py) · [Per-question check results](audit.json)
 
-财报的原始 schema 用 `$defs` 引用金额、单位等定义。字段评分适配器原先在投影字段时丢掉了这部分，使官方评分器报错。在一个独立的构造样例上复现后，已让适配器传入原始定义，再给财报判卷。这个修复只作用于评分；reader 的四个源码指纹与上一轮一致。
+The original financial-report schema uses `$defs` to reference definitions such as amount and unit. The field-grading adapter used to drop this part when projecting the field, which made the official grader fail. After reproducing this on a separate constructed example, the adapter was changed to pass the original definitions before grading the financial reports. This fix affects grading only; the four reader source fingerprints match the previous round.

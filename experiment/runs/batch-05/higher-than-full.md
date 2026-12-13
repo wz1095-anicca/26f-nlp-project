@@ -1,31 +1,31 @@
-# 第五批中得分高于 Full-document 的全部题目
+# All batch 5 questions scoring higher than Full-document
 
-每道题独立将 RAG、Divide-and-Conquer 与 Full-document 配对。222 道已完成题中，RAG 有 9 道高于全文，Divide-and-Conquer 有 7 道高于全文，3 道重叠。此处按分数严格大于筛选，分数是 0–1 的原字段指标，语义评分由模型完成。每题保留三种方法的原始作答和本地参考答案。两种增强方法可以独立进入比较，因此只要有一项可与全文同题评分即可。
+Each question pairs RAG and Divide-and-Conquer with Full-document independently. Of the 222 completed questions, RAG scores higher than full text on 9 and Divide-and-Conquer on 7, with 3 overlapping. The filter here is strictly greater score; scores are the original field metric on a 0–1 scale, with semantic grading done by the model. Each question keeps the raw answers of all three methods and the local reference answer. The two alternative methods enter the comparison independently, so a question is included as long as one of them can be graded on the same question as full text.
 
-| Case | 题目 | Full-document | RAG | Divide-and-Conquer |
+| Case | Question | Full-document | RAG | Divide-and-Conquer |
 |---|---|---:|---:|---:|
-| 031 | Amazon 协议：借款应如何申请、提前多久通知？ | 0.960 | 0.980 | 0.900 |
-| 047 | 3M 协议：贷款能用在哪里，哪些用途受到限制？ | 0.700 | 0.870 | 0.720 |
-| 069 | FlashAttention-3：论文的标识符是什么？ | 0.000 | 1.000 | 0.000 |
-| 074 | 法律简历：有哪些资质、荣誉或协会经历？ | 0.000 | 0.667 | 0.667 |
-| 080 | 大语言模型综述：这份论文的发布日期是哪天？ | 0.000 | 1.000 | 0.000 |
-| 098 | Disney 协议：各类提款需提前多久通知？ | 0.900 | 0.950 | 0.880 |
-| 106 | Trimble 协议：不同借款类型的申请时限和手续是什么？ | 0.930 | 1.000 | 0.950 |
-| 110 | THOR 财报：两个报告期的总债务是多少？ | 0.000 | 未交卷 | 1.000 |
-| 117 | 金融简历：候选人有哪些技能？ | 0.733 | 0.733 | 0.867 |
-| 183 | Fan 等人的 RAG 综述：论文的标识符是什么？ | 0.000 | 1.000 | 0.000 |
-| 185 | 学术简历：其他栏目有哪些，各自写了什么？ | 0.286 | 0.000 | 0.571 |
-| 194 | ADP 财报：公司和各业务部门的营收同比增长是多少？ | 0.000 | 1.000 | 0.000 |
-| 207 | Boeing 协议：贷款机构有哪些？ | 0.941 | 未交卷 | 0.971 |
+| 031 | Amazon agreement: how must a borrowing be requested, and how much notice is required? | 0.960 | 0.980 | 0.900 |
+| 047 | 3M agreement: what can the loans be used for, and which uses are restricted? | 0.700 | 0.870 | 0.720 |
+| 069 | FlashAttention-3: what are the paper's identifiers? | 0.000 | 1.000 | 0.000 |
+| 074 | Legal resume: what certifications, honors or association memberships are listed? | 0.000 | 0.667 | 0.667 |
+| 080 | LLM survey: what is the paper's publication date? | 0.000 | 1.000 | 0.000 |
+| 098 | Disney agreement: how much notice does each type of borrowing require? | 0.900 | 0.950 | 0.880 |
+| 106 | Trimble agreement: what are the request deadlines and procedures for each borrowing type? | 0.930 | 1.000 | 0.950 |
+| 110 | THOR financial report: what is total debt for the two reporting periods? | 0.000 | Unfinished | 1.000 |
+| 117 | Finance resume: what skills does the candidate have? | 0.733 | 0.733 | 0.867 |
+| 183 | Fan et al. RAG survey: what are the paper's identifiers? | 0.000 | 1.000 | 0.000 |
+| 185 | Academic resume: what other sections are there, and what does each say? | 0.286 | 0.000 | 0.571 |
+| 194 | ADP financial report: what is year-over-year revenue growth for the company and each business segment? | 0.000 | 1.000 | 0.000 |
+| 207 | Boeing agreement: who are the lenders? | 0.941 | Unfinished | 0.971 |
 
-## 031 · Amazon 协议：借款应如何申请、提前多久通知？
+## 031 · Amazon agreement: how must a borrowing be requested, and how much notice is required?
 
-原文件 `amzn_credit_agreement_2014_09_05.pdf`。原字段 `terms.borrowing_request`。
+Source file `amzn_credit_agreement_2014_09_05.pdf`. Original field `terms.borrowing_request`.
 
-[逐步记录](031-credit_agreement-terms-borrowing_request/steps.json) · [原始作答](031-credit_agreement-terms-borrowing_request/results.json) · [分数与 judge 记录](031-credit_agreement-terms-borrowing_request/scores.json)
+[Step-by-step record](031-credit_agreement-terms-borrowing_request/steps.json) · [Raw answers](031-credit_agreement-terms-borrowing_request/results.json) · [Scores and judge record](031-credit_agreement-terms-borrowing_request/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 "a Borrower’s irrevocable notice to the Administrative Agent, which may be given by (A) telephone or (B) a Loan Notice; provided that any telephonic notice must be confirmed immediately by delivery to the Administrative Agent of a Loan Notice. Each such Loan Notice must be received by the Administrative Agent not later than 1:00 p.m. (i) three Business Days prior to the requested date of any Borrowing of, conversion to or continuation of Eurocurrency Rate Loans denominated in Dollars or of any conversion of Eurocurrency Rate Loans denominated in Dollars to Base Rate Loans, (ii) four Business Days (or five Business Days in the case of a Special Notice Currency) prior to the requested date of any Borrowing or continuation of Eurocurrency Rate Loans denominated in Alternative Currencies, and (iii) on the requested date of any Borrowing of Base Rate Loans; provided that if the applicable Borrower wishes to request Eurocurrency Rate Loans having an Interest Period other than one, two, three or six months in duration as provided in the definition of “Interest Period,” the applicable notice must be received by the Administrative Agent not later than 1:00 p.m. (i) four Business Days prior to the requested date of such Borrowing, conversion or continuation of Eurocurrency Rate Loans denominated in Dollars, or (ii) five Business Days (or six Business days in the case of a Special Notice Currency) prior to the requested date of such Borrowing, conversion or continuation of Eurocurrency Rate Loans denominated in Alternative Currencies,"
@@ -61,14 +61,14 @@
 </details>
 
 
-## 047 · 3M 协议：贷款能用在哪里，哪些用途受到限制？
+## 047 · 3M agreement: what can the loans be used for, and which uses are restricted?
 
-原文件 `mmm_credit_agreement_2019_11_15.pdf`。原字段 `terms.use_of_proceeds`。
+Source file `mmm_credit_agreement_2019_11_15.pdf`. Original field `terms.use_of_proceeds`.
 
-[逐步记录](047-credit_agreement-terms-use_of_proceeds/steps.json) · [原始作答](047-credit_agreement-terms-use_of_proceeds/results.json) · [分数与 judge 记录](047-credit_agreement-terms-use_of_proceeds/scores.json)
+[Step-by-step record](047-credit_agreement-terms-use_of_proceeds/steps.json) · [Raw answers](047-credit_agreement-terms-use_of_proceeds/results.json) · [Scores and judge record](047-credit_agreement-terms-use_of_proceeds/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 "Use the proceeds of the Advances solely for the Borrower’s general corporate purposes; provided, however, the proceeds of the Advances shall not be used by the Borrower (i) in connection with any acquisition by the Borrower of other businesses, whether through merger, consolidation, acquisition of assets, acquisition of stock or other ownership interests or otherwise; or (ii) in connection with or preparation for any case or proceeding contemplated by Section 10.1(j) hereof; and (y) not request any Borrowing, and not knowingly use, and use commercially reasonable efforts to procure that its Subsidiaries and its or their respective directors, officers, employees and agents shall not knowingly use, the proceeds of any Borrowing (A) in furtherance of a corrupt offer, payment, promise to pay, or authorization of the payment or giving of money, or anything else of value, to any Person in a manner which constitutes (1) a violation of the FCPA, (2) a violation of the Bribery Act, or (3) a material violation of any other AntiCorruption Laws, (B) for the purpose of funding, financing or facilitating any activities, business or transaction of or with any Sanctioned Person, or in any Sanctioned Country, except to the extent licensed by the Office of Foreign Assets Control of the U.S. Department of the Treasury or the U.S. Department of State or otherwise authorized under the U.S. law, or (C) in any manner that would result in the violation of any Sanctions applicable to any party hereto."
@@ -104,14 +104,14 @@
 </details>
 
 
-## 069 · FlashAttention-3：论文的标识符是什么？
+## 069 · FlashAttention-3: what are the paper's identifiers?
 
-原文件 `shah24--flashattention-3.pdf`。原字段 `ids`。
+Source file `shah24--flashattention-3.pdf`. Original field `ids`.
 
-[逐步记录](069-research-ids/steps.json) · [原始作答](069-research-ids/results.json) · [分数与 judge 记录](069-research-ids/scores.json)
+[Step-by-step record](069-research-ids/steps.json) · [Raw answers](069-research-ids/results.json) · [Scores and judge record](069-research-ids/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 "arXiv:2407.08608v2"
@@ -147,14 +147,14 @@
 </details>
 
 
-## 074 · 法律简历：有哪些资质、荣誉或协会经历？
+## 074 · Legal resume: what certifications, honors or association memberships are listed?
 
-原文件 `Resume-Legal.pdf`。原字段 `certificationsAndAwards`。
+Source file `Resume-Legal.pdf`. Original field `certificationsAndAwards`.
 
-[逐步记录](074-resume-certificationsAndAwards/steps.json) · [原始作答](074-resume-certificationsAndAwards/results.json) · [分数与 judge 记录](074-resume-certificationsAndAwards/scores.json)
+[Step-by-step record](074-resume-certificationsAndAwards/steps.json) · [Raw answers](074-resume-certificationsAndAwards/results.json) · [Scores and judge record](074-resume-certificationsAndAwards/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 [
@@ -317,14 +317,14 @@
 </details>
 
 
-## 080 · 大语言模型综述：这份论文的发布日期是哪天？
+## 080 · LLM survey: what is the paper's publication date?
 
-原文件 `[zhao25] a survey of LLMs.pdf`。原字段 `publication_date`。
+Source file `[zhao25] a survey of LLMs.pdf`. Original field `publication_date`.
 
-[逐步记录](080-research-publication_date/steps.json) · [原始作答](080-research-publication_date/results.json) · [分数与 judge 记录](080-research-publication_date/scores.json)
+[Step-by-step record](080-research-publication_date/steps.json) · [Raw answers](080-research-publication_date/results.json) · [Scores and judge record](080-research-publication_date/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 "11 March 2025"
@@ -360,14 +360,14 @@
 </details>
 
 
-## 098 · Disney 协议：各类提款需提前多久通知？
+## 098 · Disney agreement: how much notice does each type of borrowing require?
 
-原文件 `dis_credit-agreement_2022-03-24.pdf`。原字段 `terms.borrowing_request`。
+Source file `dis_credit-agreement_2022-03-24.pdf`. Original field `terms.borrowing_request`.
 
-[逐步记录](098-credit_agreement-terms-borrowing_request/steps.json) · [原始作答](098-credit_agreement-terms-borrowing_request/results.json) · [分数与 judge 记录](098-credit_agreement-terms-borrowing_request/scores.json)
+[Step-by-step record](098-credit_agreement-terms-borrowing_request/steps.json) · [Raw answers](098-credit_agreement-terms-borrowing_request/results.json) · [Scores and judge record](098-credit_agreement-terms-borrowing_request/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 "Each Borrowing shall be made on notice, given not later than (i) 11:00 A.M. (New York City time) on the same Business Day as the date of a proposed Borrowing comprised of Base Rate Advances, (ii) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of EURIBOR Advances or TIBOR Advances, (iii) 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of SONIA Advances and (iv)(A) 11:00 A.M. (New York City time) on the third Business Day prior to the date of a proposed Borrowing comprised of Term SOFR Advances or (B) if applicable pursuant to Section 2.08, 11:00 A.M. (New York City time) on the fifth RFR Business Day prior to the date of a proposed Borrowing comprised of Daily Simple SOFR Advances, by the Borrower to the Designated Agent, which shall give to each Lender prompt notice thereof."
@@ -403,14 +403,14 @@
 </details>
 
 
-## 106 · Trimble 协议：不同借款类型的申请时限和手续是什么？
+## 106 · Trimble agreement: what are the request deadlines and procedures for each borrowing type?
 
-原文件 `trmb_credit-agreement_2022-03-24.pdf`。原字段 `terms.borrowing_request`。
+Source file `trmb_credit-agreement_2022-03-24.pdf`. Original field `terms.borrowing_request`.
 
-[逐步记录](106-credit_agreement-terms-borrowing_request/steps.json) · [原始作答](106-credit_agreement-terms-borrowing_request/results.json) · [分数与 judge 记录](106-credit_agreement-terms-borrowing_request/scores.json)
+[Step-by-step record](106-credit_agreement-terms-borrowing_request/steps.json) · [Raw answers](106-credit_agreement-terms-borrowing_request/results.json) · [Scores and judge record](106-credit_agreement-terms-borrowing_request/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 "To request a Revolving Borrowing, the applicable Borrower (or the Company on its behalf) shall submit a Borrowing Request, signed by its Authorized Officer, to the Administrative Agent (a) in the case of a Term SOFR Borrowing denominated in US Dollars, not later than 11:00 a.m., Local Time, two Business Days before the date of the proposed Borrowing, (b) in the case of SONIA Borrowing, a EURIBOR Borrowing or any other Borrowing denominated in an Alternative Currency, not later than 11:00 a.m., Local Time, four Business Days before the date of the proposed Borrowing or (c) in the case of an ABR Borrowing, not later than 11:00 a.m., Local Time, on the day of the proposed Borrowing (or, in the case of any ABR Term Borrowing, such later time on such day as may be agreed to in writing by the Administrative Agent)."
@@ -446,14 +446,14 @@
 </details>
 
 
-## 110 · THOR 财报：两个报告期的总债务是多少？
+## 110 · THOR financial report: what is total debt for the two reporting periods?
 
-原文件 `tho_10q_fy2025q2.pdf`。原字段 `balance_sheet.total_debt`。
+Source file `tho_10q_fy2025q2.pdf`. Original field `balance_sheet.total_debt`.
 
-[逐步记录](110-10kq-balance_sheet-total_debt/steps.json) · [原始作答](110-10kq-balance_sheet-total_debt/results.json) · [分数与 judge 记录](110-10kq-balance_sheet-total_debt/scores.json)
+[Step-by-step record](110-10kq-balance_sheet-total_debt/steps.json) · [Raw answers](110-10kq-balance_sheet-total_debt/results.json) · [Scores and judge record](110-10kq-balance_sheet-total_debt/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 [
@@ -549,14 +549,14 @@
 </details>
 
 
-## 117 · 金融简历：候选人有哪些技能？
+## 117 · Finance resume: what skills does the candidate have?
 
-原文件 `Resume-Finance.pdf`。原字段 `skills`。
+Source file `Resume-Finance.pdf`. Original field `skills`.
 
-[逐步记录](117-resume-skills/steps.json) · [原始作答](117-resume-skills/results.json) · [分数与 judge 记录](117-resume-skills/scores.json)
+[Step-by-step record](117-resume-skills/steps.json) · [Raw answers](117-resume-skills/results.json) · [Scores and judge record](117-resume-skills/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 {
@@ -675,14 +675,14 @@
 </details>
 
 
-## 183 · Fan 等人的 RAG 综述：论文的标识符是什么？
+## 183 · Fan et al. RAG survey: what are the paper's identifiers?
 
-原文件 `[fan24] rag survey.pdf`。原字段 `ids`。
+Source file `[fan24] rag survey.pdf`. Original field `ids`.
 
-[逐步记录](183-research-ids/steps.json) · [原始作答](183-research-ids/results.json) · [分数与 judge 记录](183-research-ids/scores.json)
+[Step-by-step record](183-research-ids/steps.json) · [Raw answers](183-research-ids/results.json) · [Scores and judge record](183-research-ids/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 "arXiv:2405.06211v3"
@@ -718,14 +718,14 @@
 </details>
 
 
-## 185 · 学术简历：其他栏目有哪些，各自写了什么？
+## 185 · Academic resume: what other sections are there, and what does each say?
 
-原文件 `Resume-Academic01.pdf`。原字段 `other`。
+Source file `Resume-Academic01.pdf`. Original field `other`.
 
-[逐步记录](185-resume-other/steps.json) · [原始作答](185-resume-other/results.json) · [分数与 judge 记录](185-resume-other/scores.json)
+[Step-by-step record](185-resume-other/steps.json) · [Raw answers](185-resume-other/results.json) · [Scores and judge record](185-resume-other/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 [
@@ -897,14 +897,14 @@
 </details>
 
 
-## 194 · ADP 财报：公司和各业务部门的营收同比增长是多少？
+## 194 · ADP financial report: what is year-over-year revenue growth for the company and each business segment?
 
-原文件 `adp_10q_fy2025q2.pdf`。原字段 `income_statement.revenue_growth`。
+Source file `adp_10q_fy2025q2.pdf`. Original field `income_statement.revenue_growth`.
 
-[逐步记录](194-10kq-income_statement-revenue_growth/steps.json) · [原始作答](194-10kq-income_statement-revenue_growth/results.json) · [分数与 judge 记录](194-10kq-income_statement-revenue_growth/scores.json)
+[Step-by-step record](194-10kq-income_statement-revenue_growth/steps.json) · [Raw answers](194-10kq-income_statement-revenue_growth/results.json) · [Scores and judge record](194-10kq-income_statement-revenue_growth/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 [
@@ -1284,14 +1284,14 @@
 </details>
 
 
-## 207 · Boeing 协议：贷款机构有哪些？
+## 207 · Boeing agreement: who are the lenders?
 
-原文件 `ba_credit_agreement_2003_11_21.pdf`。原字段 `parties.lenders`。
+Source file `ba_credit_agreement_2003_11_21.pdf`. Original field `parties.lenders`.
 
-[逐步记录](207-credit_agreement-parties-lenders/steps.json) · [原始作答](207-credit_agreement-parties-lenders/results.json) · [分数与 judge 记录](207-credit_agreement-parties-lenders/scores.json)
+[Step-by-step record](207-credit_agreement-parties-lenders/steps.json) · [Raw answers](207-credit_agreement-parties-lenders/results.json) · [Scores and judge record](207-credit_agreement-parties-lenders/scores.json)
 
 <details>
-<summary>ExtractBench 参考答案</summary>
+<summary>ExtractBench reference answer</summary>
 
 ```json
 [

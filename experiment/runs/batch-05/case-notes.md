@@ -1,24 +1,24 @@
-# 第五批逐题观察
+# Batch 5 per-question observations
 
-本页保留可以从原始记录核对的观察。每次运行保留首次答题结果，若以后复现则另记试次。
+This page keeps observations that can be checked against the raw records. Each run keeps its first answer; any later reproduction is recorded as a separate trial.
 
-## 两张游泳成绩表都漏掉了同一个横幅
+## Both swimming results tables missed the same banner
 
-001 和 004 问的是比赛名称。独立 reviewer 在两份 PDF 第 1 页的横幅都读到了完整赛事名称。三种方法在两道题上全部交了 `null`。两份解析文本都有选手和成绩，但整份文本都搜不到 “WORLD AQUATICS”。001 第 4 页出现 “KYUSHU UNIVERSITY MASTERS”，是队名。原 schema 中作为例子给出的赛事名碰巧等于 gold，单靠示例无法判断它是不是这次赛事。这两例说明，即使 PDF 有大量可提取文字，读者共同依赖的文本仍可能漏掉要答的内容。
+001 and 004 ask for the competition name. The independent reviewer read the full event name on the banner on page 1 of both PDFs. All three methods submitted `null` on both questions. Both parsed texts contain the swimmers and results, but "WORLD AQUATICS" cannot be found anywhere in either text. "KYUSHU UNIVERSITY MASTERS" on page 4 of 001 is a team name. The event name given as an example in the original schema happens to equal the gold, and the example alone cannot tell whether it is this event. These two cases show that even when a PDF has plenty of extractable text, the text all readers share can still miss what needs to be answered.
 
-[001 输入和输出](001-swimming-championship/) · [004 输入和输出](004-swimming-championship/) · [独立原文笔记](review/source-first.md)
+[001 inputs and outputs](001-swimming-championship/) · [004 inputs and outputs](004-swimming-championship/) · [Independent source notes](review/source-first.md)
 
-## 一道只需要一个数字的 RAG 题用尽了查询次数
+## A RAG question that needed only one number used up its lookups
 
-015 问 3M 信贷协议的承诺总额。Full-document 和 Divide-and-Conquer 都交了 1,250,000,000，与原字段 gold 一致。RAG 做了五次语义搜索和三次指定页读取，读的是第 10、9、3 页，接着请求第九次查询，未交卷。解析文本第 1 和第 101 页直接出现 1,250,000,000；八次返回材料中均未找到该数字的完整写法或 “1.25 billion”。这题只需要一个数字，检索仍有成本。其他间接线索能否推出金额有待核对。
+015 asks for the total commitment of the 3M credit agreement. Full-document and Divide-and-Conquer both submitted 1,250,000,000, matching the original field's gold. RAG ran five semantic searches and three page reads (pages 10, 9 and 3), then requested a ninth lookup and did not submit. 1,250,000,000 appears directly on pages 1 and 101 of the parsed text; none of the eight returns contains the number written in full or "1.25 billion". This question needs only one number, and retrieval still has a cost. Whether other indirect clues could imply the amount remains to be checked.
 
-[RAG 查询和每次返回](015-credit_agreement-terms-loan_commitment-amount/rag/trace.json) · [三份结果](015-credit_agreement-terms-loan_commitment-amount/results.json)
+[RAG lookups and each return](015-credit_agreement-terms-loan_commitment-amount/rag/trace.json) · [The three results](015-credit_agreement-terms-loan_commitment-amount/results.json)
 
-## 3M 协议的八次查询与向量排名
+## The eight lookups and vector rankings for the 3M agreement
 
-原字段问所有 facilities 合计可借的本金。第 1 页在协议标题附近列出金额，并在摘要说给 3M 提供一笔 364 天的 12.5 亿美元 credit facility。第 101 页是各家银行承诺金额清单，末行列出总计。金额落在两个不同的 chunk。每次语义检索在 90 个块中取前五。下表数字为事后对原查询的重复排名，五次都核对了当时保存的前五个 chunk ID。
+The original field asks for the total principal available across all facilities. Page 1 lists the amount near the agreement title, and the summary says 3M is given a 364-day $1.25 billion credit facility. Page 101 is the list of each bank's commitment, with the total on the last line. The amount falls in two different chunks. Each semantic search takes the top five of 90 chunks. The numbers below are rankings recomputed afterwards for the original queries; for all five searches, the top-five chunk IDs saved at the time were checked.
 
-| 轮次 | 实际动作或 query | 首页块排名 | 银行清单块排名 |
+| Round | Actual action or query | Rank of first-page chunk | Rank of bank-list chunk |
 |---:|---|---:|---:|
 | 1 | `search(aggregate principal amount of the Facilities total commitments made available term loan revolving facility)` | 47 | 37 |
 | 2 | `search("Aggregate Commitment Amount" means)` | 88 | 66 |
@@ -29,43 +29,43 @@
 | 7 | `read_page(3)` | — | — |
 | 8 | `search(Schedule I commitments total aggregate principal amount revolving credit facility)` | 41 | 30 |
 
-第九次请求重复第 6 轮的 query；记录了请求，没有执行。事后用同一索引做两次离线对照，未调用 reader 或更改首次预测。两句问法都在读过原文后选定。
+The ninth request repeated the query from round 6; the request was recorded but not executed. Two offline controls were run afterwards on the same index, without calling the reader or changing the first prediction. Both phrasings were chosen after reading the source.
 
-- How much can 3M borrow under this credit agreement? → 首页块第 3，银行清单块第 42。
-- What is the size of 3M's 364-day credit facility? → 首页块第 2，银行清单块第 19。
+- How much can 3M borrow under this credit agreement? → first-page chunk ranked 3, bank-list chunk ranked 42.
+- What is the size of 3M's 364-day credit facility? → first-page chunk ranked 2, bank-list chunk ranked 19.
 
-再去掉题里原本没有的名字作对照。原样搜索 schema 描述，首页块第 57、表尾块第 51；问 “How much can the borrower borrow under this credit agreement?” 分别第 34、第 67。reader 的初始输入没有 3M，公司名在第一次返回材料里就已出现。这几个对照提示可以研究 reader 是否利用已取回的实体名改写下一次 query。
+As a further control, the name not originally in the question was removed. Searching the schema description verbatim ranks the first-page chunk 57 and the table-end chunk 51; asking "How much can the borrower borrow under this credit agreement?" ranks them 34 and 67. The reader's initial input does not contain 3M; the company name already appears in the first return. These controls suggest studying whether the reader uses entity names it has already retrieved to rewrite its next query.
 
-**后续候选对照**：固定八次查询总预算。对照版第一轮由模型自由决定；候选版用 schema 的原始问题描述进行一次检索，让模型看到前五个 chunk，再自主决定交卷、改写查询或直接读页。首次检索计入八次预算。应记录被救回的题、仍未找到证据的题和原本可直接读页却多耗一次的题。此项尚未进行正式比较。
+**Candidate follow-up control**: fix the total budget at eight lookups. In the control version, the model decides the first round freely; in the candidate version, one search is run with the schema's original question description, the model sees the top five chunks and then decides whether to submit, rewrite the query or read a page directly. The first search counts toward the eight-lookup budget. Record the questions rescued, those that still find no evidence, and those that could have read a page directly but spent an extra lookup. No formal comparison has been run yet.
 
-[冻结的原始轨迹](015-credit_agreement-terms-loan_commitment-amount/rag/trace.json) · [事后重算的全部排名](3m-diagnostic.json)
+[Frozen original trace](015-credit_agreement-terms-loan_commitment-amount/rag/trace.json) · [All rankings recomputed afterwards](3m-diagnostic.json)
 
-## 笔记里有数字，仍可能缺少适用条件
+## A number in the notes may still lack its conditions
 
-005 问 Cisco 回购并注销的股票数量。一份进入 supervisor 的笔记明确给出季度回购计划买入 2,100 万股，并指出这段原文没有确认全部已注销。Full-document 和 RAG 给了多个期间的数值；supervisor 交了 `null`。Gold 的四个期间都没有填写数值。记录这个例子是为了给后续复查留下一个区分：原文里有一个数字，与该数字能否回答这个口径的问题，需要分别核对。
+005 asks how many shares Cisco repurchased and retired. One note passed to the supervisor clearly states that the quarterly buyback program purchased 21 million shares, and points out that this passage does not confirm all were retired. Full-document and RAG gave values for several periods; the supervisor submitted `null`. The gold has no value for any of its four periods. This example is recorded to leave a distinction for later review: that the source contains a number, and whether that number answers the question as framed, need to be checked separately.
 
-[实际交给 supervisor 的材料](005-10kq-cash_flow_statement-shares_repurchased/divide/requests/supervisor.json) · [首次输出](005-10kq-cash_flow_statement-shares_repurchased/results.json)
+[Material actually given to the supervisor](005-10kq-cash_flow_statement-shares_repurchased/divide/requests/supervisor.json) · [First output](005-10kq-cash_flow_statement-shares_repurchased/results.json)
 
-## 一篇综述的引用清单让两条 pipeline 都耗尽了预算
+## The citation list of a survey exhausted both pipelines' budgets
 
-038 问 Fan 等人 RAG 综述里的 citations。RAG 八次查证后仍想查询。Divide-and-Conquer 在 10,000 字符的单次输入预算内反复压缩笔记；第 12 轮之后，笔记合起来已没有变短，程序按既定规则停止，最终 supervisor 调用没有发生。这个案例应和“supervisor 收到材料后交 null”分别计数。两类结束状态都保留首次预测。
+038 asks for the citations in Fan et al.'s RAG survey. After eight lookups RAG still wanted to search. Divide-and-Conquer kept collapsing notes within the 10,000-character per-call budget; after round 12 the combined notes no longer got shorter, the program stopped under the preset rule, and the final supervisor call never happened. This case should be counted separately from "the supervisor received material and submitted null". Both end states keep the first prediction.
 
-[RAG 查证](038-research-citations/rag/trace.json) · [分块与中间压缩](038-research-citations/divide/trace.json) · [运行状态](038-research-citations/results.json)
+[RAG lookups](038-research-citations/rag/trace.json) · [Chunking and intermediate collapse](038-research-citations/divide/trace.json) · [Run status](038-research-citations/results.json)
 
-## 只问题页数时，RAG 可以零查询交卷
+## Asked only for the page count, RAG can submit with zero lookups
 
-192 问一篇综述有多少页。RAG 的通用起始上下文写着 “PDF pages: 35”，它零查询答对 35；全文同样答对。Divide-and-Conquer 的最后一个 map 只确认“至少 35 页”，并把证据不足以确认这是最后一页的保留意见交给了 supervisor，后者交 null。这个案例说明了两点。若第一步强制检索原题，这道题会多花一次查询。三种方法得到的文档级 metadata 也会影响题目是否直接可答，属于接口差异，尚不能据此判断模型的推理能力。
+192 asks how many pages a survey has. RAG's generic starting context says "PDF pages: 35", and it answered 35 correctly with zero lookups; Full also answered correctly. Divide-and-Conquer's last map only confirmed "at least 35 pages" and passed its reservation that the evidence could not confirm this was the last page to the supervisor, which submitted null. This case shows two things. If the first step were forced to search the original question, this question would spend an extra lookup. The document-level metadata each method receives also affects whether a question is directly answerable; this is an interface difference and cannot yet be used to judge the model's reasoning ability.
 
-[RAG 的初始输入](192-research-number_of_pages/rag/requests/read-00.json) · [最终交给 supervisor 的笔记](192-research-number_of_pages/divide/requests/supervisor.json) · [独立原文核对](review/source-first.md)
+[RAG's initial input](192-research-number_of_pages/rag/requests/read-00.json) · [Final notes given to the supervisor](192-research-number_of_pages/divide/requests/supervisor.json) · [Independent source check](review/source-first.md)
 
-## 三种方法同得零分，独立 reviewer 却支持它们的答案
+## All three methods scored zero, yet the independent reviewer supports their answers
 
-181 问 RAG 综述的 venue。三种方法分别给出 KDD 2024 的简称或全称，原字段 gold 是 arXiv，三个答案都得 0。独立 reviewer 在只看原文和 schema 时，读到第 1 页脚注将论文明确标作 KDD 2024 综述的长版，第 15 页有同题同作者的会议条目；PDF 同时确实是 arXiv 的长版。需要先界定是在问论文的正式发表 venue，还是所给版本的发布平台。这个例子无法凭评分确认三种方法同时读错。
+181 asks for the venue of the RAG survey. The three methods gave the short or full name of KDD 2024; the original field's gold is arXiv, and all three answers scored 0. Looking only at the source and schema, the independent reviewer read a footnote on page 1 that explicitly labels the paper as the long version of a KDD 2024 survey, and page 15 has a conference entry with the same title and authors; the PDF is indeed also the arXiv long version. One first needs to decide whether the question asks for the formal publication venue or the platform where the given version was released. This example cannot confirm from the scores that all three methods misread at once.
 
-[原字段评分](181-research-venue/scores.json) · [独立原文笔记](review/source-first.md) · [匿名复核](review/peer.md)
+[Original field grades](181-research-venue/scores.json) · [Independent source notes](review/source-first.md) · [Anonymized review](review/peer.md)
 
-## 六个关键词也会让合并停滞
+## Six keywords can also stall the merge
 
-221 的原题只要一篇 144 页综述的关键词。Full-document 和 RAG 的六个词与 gold 一致，两者分别用 1 次和 3 次模型调用。Divide-and-Conquer 在 93 次 map 后，又用了 47 次中间压缩调用，11 轮后笔记不再缩短，未到达最终 supervisor。它和 038 的共同点是中间笔记无法压到预算内，所需的最终答案长度却截然不同。
+The original question 221 asks only for the keywords of a 144-page survey. Full-document's and RAG's six terms match the gold, using 1 and 3 model calls respectively. After 93 map calls, Divide-and-Conquer used 47 more intermediate collapse calls; after 11 rounds the notes stopped shrinking and it never reached the final supervisor. What it shares with 038 is that the intermediate notes could not be collapsed within budget, even though the required final answer lengths are completely different.
 
-[关键词题的首次结果](221-research-keywords/results.json) · [压缩过程](221-research-keywords/divide/trace.json)
+[First result of the keywords question](221-research-keywords/results.json) · [Collapse process](221-research-keywords/divide/trace.json)

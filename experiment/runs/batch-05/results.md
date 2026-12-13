@@ -1,33 +1,33 @@
-# 第五批结果
+# Batch 5 results
 
-共抽取 223 道，已取得 222 道的运行记录，222 道有评分记录，222 道已核验分步日志。每题由三条 pipeline 分别作答。
+223 questions were drawn; run records exist for 222, grade records for 222, and step logs have been verified for 222. Each question is answered separately by the three pipelines.
 
-| Pipeline | 交了具体值（含空清单） | 交了 null | 查询用尽 | 压缩停滞 | 其他运行失败 | 有数值评分 | 可比题均分 | 模型调用 |
+| Pipeline | Submitted a concrete value (incl. empty list) | Submitted null | Lookups exhausted | Collapse stalled | Other run failure | Has numeric score | Mean on comparable questions | Model calls |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Full-document | 192 | 30 | 0 | 0 | 0 | 221 | 0.685 | 222 |
 | RAG | 182 | 28 | 12 | 0 | 0 | 209 | 0.674 | 777 |
 | Divide-and-Conquer | 178 | 42 | 0 | 2 | 0 | 219 | 0.643 | 6,128 |
 
-可比题均分限于三者都有 ExtractBench 数值评分的同一组 208 道题，范围为 0–1。未交卷、参考字段缺失、评分器异常等状态保留在总数中。模型交了 null 时，由该原字段的 metric 决定得分。需要模型判断的原生 metric 使用本实验的 headless GPT-6.2 Sol judge，传入 ExtractBench 的评分要求。完全相同的 judge 请求复用结果，本轮不能据此估计多次独立评分的稳定性。模型调用数包含各方法所有已完成的读题、查证、map 和 supervisor 调用，评分另计。
+The comparable-question mean is restricted to the same 208 questions where all three have an ExtractBench numeric score, on a 0–1 scale. Unfinished runs, missing reference fields, grader errors and similar states remain in the totals. When the model submitted null, the original field's metric decides the score. Native metrics that need model judgment use this experiment's headless GPT-6.2 Sol judge, given ExtractBench's grading requirements. Identical judge requests reuse their result, so this round cannot estimate the stability of multiple independent gradings. Model calls include every completed reading, evidence lookup, map and supervisor call of each method; grading is counted separately.
 
-## 各组覆盖和同题得分
+## Coverage and same-question scores by group
 
-| 组别 | 已运行题目 | 三者均可评分 | Full-document | RAG | Divide-and-Conquer |
+| Group | Questions run | Gradable for all three | Full-document | RAG | Divide-and-Conquer |
 |---|---:|---:|---:|---:|---:|
-| 财报 | 127 | 124 | 0.627 | 0.595 | 0.604 |
-| 信贷协议 | 43 | 34 | 0.970 | 0.974 | 0.849 |
-| 简历 | 29 | 29 | 0.671 | 0.621 | 0.656 |
-| 论文 | 18 | 16 | 0.583 | 0.771 | 0.507 |
-| 游泳成绩 | 5 | 5 | 0.600 | 0.600 | 0.600 |
-| PDF 自带的文本层 | 200 | 186 | 0.687 | 0.678 | 0.643 |
-| 本地 OCR | 22 | 22 | 0.670 | 0.639 | 0.645 |
+| Financial report | 127 | 124 | 0.627 | 0.595 | 0.604 |
+| Credit agreement | 43 | 34 | 0.970 | 0.974 | 0.849 |
+| Resume | 29 | 29 | 0.671 | 0.621 | 0.656 |
+| Paper | 18 | 16 | 0.583 | 0.771 | 0.507 |
+| Swimming results | 5 | 5 | 0.600 | 0.600 | 0.600 |
+| PDF's own text layer | 200 | 186 | 0.687 | 0.678 | 0.643 |
+| Local OCR | 22 | 22 | 0.670 | 0.639 | 0.645 |
 
-同一 PDF 可能贡献多道题。各组的文档数、题量、内容和评分规则不同，这些均分用于定位值得复核的例子。
+The same PDF may contribute several questions. Groups differ in document count, question count, content and grading rules; these means are for locating examples worth reviewing.
 
-## RAG 和 supervisor 的待复核记录
+## RAG and supervisor records awaiting review
 
-- RAG 有 12 道在八次查询之后又请求查询，5 道重复过完全相同的工具及参数。重复查询本身不能判为错误。
-- Divide-and-Conquer 有 94 道用了至少一轮中间压缩。Supervisor 在 15 道交了 null、同时至少另一种方法交了具体值。判定是否丢失证据需要逐题核对任务口径和 supervisor 真正收到的材料。
-- 0 对方法在同题输出结构相同但得分不同。数组评分记录中，有 0 条的匹配、遗漏或多报数与数组长度对不上。数目对得上也仍有可能判错。
+- On 12 questions RAG requested another lookup after its eight; on 5 it repeated exactly the same tool and arguments. A repeated lookup is not by itself an error.
+- Divide-and-Conquer used at least one round of intermediate collapse on 94 questions. On 15 questions the supervisor submitted null while at least one other method submitted a concrete value. Deciding whether evidence was lost requires checking, question by question, the task convention and the material the supervisor actually received.
+- 0 method pairs produced the same output structure on the same question but received different scores. In the array grade records, 0 entries have match, miss or extra counts inconsistent with the array length. Even when the counts are consistent, a grade can still be wrong.
 
-[预登记的独立原文笔记](review/source-first.md) · [匿名答案复核](review/peer.md) · [逐题观察](case-notes.md) · [原始统计与评分例外](summary.json) · [逐题日志核验](comparison-index.json) · [RAG 与 supervisor 可复查的题号](observations.json)
+[Pre-registered independent source notes](review/source-first.md) · [Anonymized answer review](review/peer.md) · [Per-question observations](case-notes.md) · [Raw statistics and grading exceptions](summary.json) · [Per-question log verification](comparison-index.json) · [Question IDs reviewable for RAG and supervisor](observations.json)
